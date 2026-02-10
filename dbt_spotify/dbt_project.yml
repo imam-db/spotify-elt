@@ -23,3 +23,9 @@ models:
     marts:
       +materialized: table
       +schema: marts
+      facts:
+        +materialized: table
+        +schema: marts
+      dimensions:
+        +materialized: table
+        +schema: marts

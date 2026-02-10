@@ -4,10 +4,21 @@ spotify_analytics:
     dev:
       type: bigquery
       method: service-account
-      project: "{{ env_var('GCP_PROJECT_ID') }}"
-      dataset: spotify_data
+      project: spotify-data-pipeline-447607
+      dataset: spotify_staging  # dbt akan transform data di staging
       threads: 4
-      keyfile: "{{ env_var('GOOGLE_APPLICATION_CREDENTIALS') }}"
-      location: US
+      keyfile: ../spotify-sa-key.json
+      location: us-central1
+      priority: interactive
+      timeout_seconds: 300
+    
+    prod:
+      type: bigquery
+      method: service-account
+      project: spotify-data-pipeline-447607
+      dataset: spotify_staging
+      threads: 8
+      keyfile: ../spotify-sa-key.json
+      location: us-central1
       priority: interactive
       timeout_seconds: 300

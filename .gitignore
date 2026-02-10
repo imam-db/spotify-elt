@@ -38,6 +38,8 @@ uv.lock
 # Spotify cache
 .cache
 .spotify_caches/
+.spotify_cache
+.spotify_state.json
 
 # GCP credentials
 *.json

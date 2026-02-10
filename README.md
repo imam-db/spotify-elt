@@ -1,6 +1,34 @@
 # Spotify Data Pipeline - End to End Data Engineering
 
-Pipeline data engineering untuk mengambil data recently played dari Spotify API, menyimpannya ke Google Cloud Storage, memproses di BigQuery dengan dbt, dan visualisasi di Looker Studio.
+Pipeline data engineering untuk mengambil data lengkap dari Spotify API, menyimpannya ke Google Cloud Storage, memproses di BigQuery dengan dbt, dan visualisasi di Looker Studio.
+
+## 🎵 What's New in v2.0
+
+**Data yang ditarik sekarang jauh lebih lengkap!**
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  BEFORE (v1.0)          →        AFTER (v2.0)              │
+├─────────────────────────────────────────────────────────────┤
+│  ❌ Basic track info    →   ✅ 25+ track fields            │
+│  ❌ Single artist       →   ✅ Multiple artists            │
+│  ❌ No audio features   →   ✅ 13 audio features           │
+│  ❌ No playback context →   ✅ Full playback info          │
+│  ❌ No top tracks       →   ✅ Top tracks & artists        │
+│  ❌ No playlists        →   ✅ User playlists              │
+│  ❌ No current playing  →   ✅ Real-time playback          │
+└─────────────────────────────────────────────────────────────┘
+```
+
+📖 **[See CHANGELOG_DATA_ENHANCEMENT.md for full details](CHANGELOG_DATA_ENHANCEMENT.md)**
+
+## 📚 Quick Links
+
+- 🚀 **[Quick Reference](QUICK_REFERENCE.md)** - Quick start & common commands
+- 📊 **[Data Fields](DATA_FIELDS.md)** - Complete field documentation
+- 💡 **[Examples](examples_usage.py)** - Code examples for all features
+- 🏗️ **[Architecture](ARCHITECTURE.md)** - System architecture
+- 💰 **[Cost Optimization](COST_OPTIMIZATION.md)** - Cost optimization guide
 
 ## Arsitektur
 
@@ -112,13 +140,40 @@ dbt debug
 
 ### Manual Run
 
+#### Mode 1: Recently Played Only (Default)
+Mengambil 50 recently played tracks dengan audio features lengkap:
+
 ```bash
 # Dengan uv
 uv run python flows/spotify_etl.py
 
 # Atau dengan python biasa (pastikan venv aktif)
 python flows/spotify_etl.py
+
+# Dengan custom limit
+python flows/spotify_etl.py recently_played 30
 ```
+
+#### Mode 2: Complete Snapshot
+Mengambil SEMUA data listening activity (recently played, top tracks, top artists, playlists, dll):
+
+```bash
+# Complete snapshot
+python flows/spotify_etl.py complete_snapshot
+
+# Dengan custom limit untuk recently played
+python flows/spotify_etl.py complete_snapshot 50
+```
+
+**Data yang ditarik di Complete Snapshot:**
+- Recently played tracks (50) dengan audio features
+- Current playback (jika sedang playing)
+- Top tracks (short & medium term)
+- Top artists (short & medium term)
+- Saved tracks sample
+- User playlists
+
+Lihat [DATA_FIELDS.md](DATA_FIELDS.md) untuk detail lengkap semua field yang tersedia.
 
 ### Deploy dengan Prefect
 
@@ -141,13 +196,43 @@ schedule={"cron": "0 2 * * *"}  # Run setiap hari jam 2 pagi
 
 ## Data Flow
 
-1. **Extract**: Ambil recently played tracks dari Spotify API (last 50 tracks)
+1. **Extract**: Ambil data dari Spotify API
+   - **Recently Played Mode**: 50 tracks terakhir dengan audio features
+   - **Complete Snapshot Mode**: Recently played + top tracks + top artists + playlists + current playback
 2. **Load to GCS**: Simpan raw JSON ke GCS dengan partisi tanggal
 3. **Load to BigQuery**: Load data dari GCS ke BigQuery raw table
 4. **Transform (dbt)**: 
    - Staging: Clean dan normalize data
    - Marts: Agregasi untuk analytics (top artists, listening patterns, dll)
 5. **Visualize**: Connect Looker Studio ke BigQuery marts
+
+### Data yang Tersedia
+
+Pipeline ini mengambil data lengkap dari Spotify:
+
+**Track Information:**
+- Basic: name, duration, popularity, explicit
+- Audio Features: danceability, energy, tempo, valence, acousticness, dll
+- Multiple artists per track
+- Album details: release date, type, label, total tracks
+- ISRC code, preview URL, available markets
+
+**Artist Information:**
+- Genres, popularity, follower count
+- Top artists (short & medium term)
+
+**Listening Context:**
+- Playback context (playlist/album yang sedang diputar)
+- Device information
+- Shuffle/repeat state
+- Current playback status
+
+**User Data:**
+- Playlists (public & private)
+- Saved/liked tracks
+- Top tracks by time range
+
+Lihat [DATA_FIELDS.md](DATA_FIELDS.md) untuk dokumentasi lengkap semua field.
 
 ## dbt Models
 
