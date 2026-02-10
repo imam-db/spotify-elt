@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# uv
+.uv/
+uv.lock
+
+# Environment variables
+.env
+.env.local
+
+# Spotify cache
+.cache
+.spotify_caches/
+
+# GCP credentials
+*.json
+*-key.json
+*-sa-key.json
+service-account*.json
+!dbt_spotify/profiles.yml
+
+# dbt
+dbt_spotify/target/
+dbt_spotify/dbt_packages/
+dbt_spotify/logs/
+
+# Prefect
+.prefect/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

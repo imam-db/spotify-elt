@@ -1,0 +1,7 @@
+prefect>=3.0.0
+prefect-gcp>=0.6.0
+spotipy>=2.23.0
+google-cloud-storage>=2.10.0
+google-cloud-bigquery>=3.11.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
