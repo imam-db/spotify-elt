@@ -1,24 +1,24 @@
+# Auth via Application Default Credentials (no key file):
+#   local:     gcloud auth application-default login
+#   Cloud Run: the job's service account
 spotify_analytics:
-  target: dev
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
   outputs:
     dev:
       type: bigquery
-      method: service-account
-      project: spotify-data-pipeline-447607
-      dataset: spotify_staging  # dbt akan transform data di staging
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      dataset: spotify_staging
       threads: 4
-      keyfile: ../spotify-sa-key.json
-      location: us-central1
+      location: "{{ env_var('BQ_LOCATION', 'us-central1') }}"
       priority: interactive
       timeout_seconds: 300
-    
     prod:
       type: bigquery
-      method: service-account
-      project: spotify-data-pipeline-447607
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
       dataset: spotify_staging
       threads: 8
-      keyfile: ../spotify-sa-key.json
-      location: us-central1
+      location: "{{ env_var('BQ_LOCATION', 'us-central1') }}"
       priority: interactive
       timeout_seconds: 300

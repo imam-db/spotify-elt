@@ -1,4 +1,5 @@
 """Google Cloud Storage operations"""
+import os
 from google.cloud import storage
 import json
 from datetime import datetime
@@ -11,8 +12,11 @@ logger = logging.getLogger(__name__)
 class GCSClient:
     """Wrapper untuk GCS operations"""
     
-    def __init__(self, bucket_name: str):
-        self.client = storage.Client()
+    def __init__(self, bucket_name: str, project: Optional[str] = None):
+        if not bucket_name:
+            raise RuntimeError("GCS_BUCKET_NAME is not set")
+        # Application Default Credentials: no key file needed.
+        self.client = storage.Client(project=project or os.getenv("GCP_PROJECT_ID"))
         self.bucket = self.client.bucket(bucket_name)
     
     def upload_json(self, data, prefix: str = "raw", filename: str = None) -> str:
