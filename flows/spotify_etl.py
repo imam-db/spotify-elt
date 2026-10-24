@@ -4,8 +4,8 @@ Extract recently played tracks → Load ke GCS
 Transformasi dilakukan oleh dbt
 """
 from prefect import flow, task
-from prefect.tasks import task_input_hash
-from datetime import timedelta
+import argparse
+import json
 import sys
 import os
 
@@ -63,6 +63,11 @@ def load_to_gcs(tracks: list) -> str:
     return gcs_uri
 
 
+def latest_played_at(tracks: list) -> str:
+    """Return the newest played_at (ISO-8601 UTC strings sort chronologically)."""
+    return max(t["played_at"] for t in tracks)
+
+
 @flow(
     name="spotify-elt-pipeline",
     description="ELT pipeline untuk Spotify data: API → GCS (transformasi oleh dbt)",
@@ -111,7 +116,7 @@ def spotify_elt_flow(limit: int = 50):
     print(f"✅ Uploaded to {gcs_uri}")
     
     # Update state with latest timestamp
-    latest_timestamp = tracks[0]['played_at']  # Tracks are sorted newest first
+    latest_timestamp = latest_played_at(tracks)
     state_manager.save_timestamp(latest_timestamp)
     print(f"💾 Updated state: {latest_timestamp}")
     
@@ -127,7 +132,17 @@ def spotify_elt_flow(limit: int = 50):
     }
 
 
+def main(argv=None) -> int:
+    """Single CLI entrypoint. Runs the flow in-process; no Prefect server or worker needed."""
+    parser = argparse.ArgumentParser(description="Spotify recently-played -> GCS")
+    parser.add_argument("--limit", type=int, default=50, help="Max tracks per API call (1-50)")
+    args = parser.parse_args(argv)
+    if not 1 <= args.limit <= 50:
+        parser.error("--limit must be between 1 and 50")
+    result = spotify_elt_flow(limit=args.limit)
+    print(json.dumps(result, default=str))
+    return 0
+
+
 if __name__ == "__main__":
-    # Run flow locally
-    result = spotify_elt_flow()
-    print(f"\n📈 Pipeline Result: {result}")
+    sys.exit(main())
