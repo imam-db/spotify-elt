@@ -1,5 +1,10 @@
-"""Spotify API Client wrapper"""
+"""Spotify API Client wrapper
+
+Attribution: parts of this client were adapted from <SOURCE / AUTHOR / LICENSE - TODO: fill in>.
+"""
 import spotipy
+import os
+from spotipy.cache_handler import MemoryCacheHandler
 from spotipy.oauth2 import SpotifyOAuth
 from datetime import datetime
 from typing import List, Dict
@@ -8,20 +13,47 @@ import logging
 logger = logging.getLogger(__name__)
 
 
-class SpotifyClient:
-    """Wrapper untuk Spotify API dengan authentication"""
-    
-    def __init__(self, client_id: str, client_secret: str, redirect_uri: str):
-        self.sp = spotipy.Spotify(
-            auth_manager=SpotifyOAuth(
-                client_id=client_id,
-                client_secret=client_secret,
-                redirect_uri=redirect_uri,
-                scope="user-read-recently-played user-top-read user-library-read user-read-playback-state user-read-currently-playing",
-                cache_path=".spotify_cache"  # Explicit cache path
-            )
+SCOPE = (
+    "user-read-recently-played user-top-read user-library-read "
+    "user-read-playback-state user-read-currently-playing"
+)
+DEFAULT_REDIRECT_URI = "http://127.0.0.1:8888/callback"
+
+
+def build_auth_manager(client_id: str, client_secret: str, refresh_token: str) -> SpotifyOAuth:
+    """Headless OAuth: token kept in memory, refreshed from the refresh token, never opens a browser."""
+    if not (client_id and client_secret and refresh_token):
+        raise RuntimeError(
+            "Missing SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET / SPOTIFY_REFRESH_TOKEN. "
+            "Run scripts/get_refresh_token.py once locally to obtain the refresh token."
         )
-    
+    cache = MemoryCacheHandler(
+        token_info={
+            "access_token": "",
+            "refresh_token": refresh_token,
+            "expires_at": 0,  # force refresh on first use
+            "scope": SCOPE,
+            "token_type": "Bearer",
+        }
+    )
+    return SpotifyOAuth(
+        client_id=client_id,
+        client_secret=client_secret,
+        redirect_uri=os.getenv("SPOTIFY_REDIRECT_URI", DEFAULT_REDIRECT_URI),
+        scope=SCOPE,
+        cache_handler=cache,
+        open_browser=False,
+    )
+
+
+class SpotifyClient:
+    """Wrapper untuk Spotify API dengan headless authentication"""
+
+    def __init__(self, client_id: str, client_secret: str, refresh_token: str):
+        self.sp = spotipy.Spotify(
+            auth_manager=build_auth_manager(client_id, client_secret, refresh_token)
+        )
+
     def _make_request(self, endpoint: str, params: dict = None) -> dict:
         """
         Helper method untuk custom API calls

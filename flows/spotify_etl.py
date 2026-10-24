@@ -18,7 +18,7 @@ from utils.state_manager import StateManager
 from flows.config import (
     SPOTIFY_CLIENT_ID,
     SPOTIFY_CLIENT_SECRET,
-    SPOTIFY_REDIRECT_URI,
+    SPOTIFY_REFRESH_TOKEN,
     GCS_BUCKET_NAME
 )
 
@@ -43,7 +43,7 @@ def extract_spotify_data(limit: int = 50, after_timestamp: str = None) -> list:
     client = SpotifyClient(
         client_id=SPOTIFY_CLIENT_ID,
         client_secret=SPOTIFY_CLIENT_SECRET,
-        redirect_uri=SPOTIFY_REDIRECT_URI
+        refresh_token=SPOTIFY_REFRESH_TOKEN
     )
     
     tracks = client.get_recently_played(limit=limit, after=after_timestamp)
