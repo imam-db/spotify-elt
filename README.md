@@ -52,6 +52,13 @@ Cloud Scheduler yang memicu Cloud Run Job.
    dari env, menyimpan access token hanya di memori, dan tidak pernah membuka browser.
    Tidak ada lagi file `.spotify_cache`.
 
+### Auth GCP tanpa file key
+
+GCS dan dbt (BigQuery `method: oauth`) memakai Application Default Credentials.
+Lokal: `gcloud auth application-default login`. Di Cloud Run: service account milik job.
+Project diambil dari env `GCP_PROJECT_ID` (dbt juga `BQ_LOCATION`, `DBT_TARGET`).
+Langkah membuat `spotify-sa-key.json` di GCS_SETUP.md/QUICKSTART.md sudah tidak dipakai.
+
 ### Atribusi
 
 Sebagian kode `utils/spotify_client.py` diadaptasi dari: _TODO: isi sumber, penulis, dan lisensi_.
@@ -132,7 +139,8 @@ export SPOTIFY_REFRESH_TOKEN="your_refresh_token"  # dari scripts/get_refresh_to
 3. Set environment variable:
 
 ```bash
-export GOOGLE_APPLICATION_CREDENTIALS="path/to/service-account-key.json"
+gcloud auth application-default login   # ADC, tanpa file key
+export GCP_PROJECT_ID="your-gcp-project-id"
 export GCP_PROJECT_ID="your-project-id"
 export GCS_BUCKET_NAME="your-bucket-name"
 export BQ_DATASET="spotify_data"
