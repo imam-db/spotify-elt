@@ -1,7 +1,7 @@
 [project]
 name = "spotify-elt-pipeline"
 version = "0.1.0"
-description = "ELT pipeline untuk Spotify listening data menggunakan Prefect, GCS, dan dbt"
+description = "ELT pipeline for Spotify listening data using Prefect, GCS, BigQuery, and dbt"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

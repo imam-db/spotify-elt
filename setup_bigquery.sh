@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Setup BigQuery datasets untuk Spotify data pipeline
+# Set up BigQuery datasets for the Spotify data pipeline
 # Run: bash setup_bigquery.sh
 
 PROJECT_ID="spotify-data-pipeline-447607"

@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Dimension table untuk album information'
+        description='Dimension table for album information'
     )
 }}
 

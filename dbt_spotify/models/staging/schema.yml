@@ -15,29 +15,29 @@ sources:
           error_after: {count: 24, period: hour}
         columns:
           - name: played_at
-            description: Timestamp kapan track dimainkan
+            description: Timestamp when the track was played
           - name: track_id
-            description: Unique identifier untuk track
+            description: Unique identifier for the track
           - name: track_name
-            description: Nama track
+            description: Track name
           - name: artist_id
-            description: Unique identifier untuk artist
+            description: Unique identifier for the artist
           - name: artist_name
-            description: Nama artist
+            description: Artist name
 
 models:
   - name: stg_spotify_tracks
-    description: Cleaned dan normalized Spotify tracks
+    description: Cleaned and normalized Spotify tracks
     columns:
       - name: track_id
-        description: Unique identifier untuk track
+        description: Unique identifier for the track
         tests:
           - not_null
       - name: played_at
-        description: Timestamp kapan track dimainkan
+        description: Timestamp when the track was played
         tests:
           - not_null
       - name: artist_name
-        description: Nama artist
+        description: Artist name
         tests:
           - not_null

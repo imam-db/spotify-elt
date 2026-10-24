@@ -1,5 +1,5 @@
 """
-Script untuk test GCS connection dan operations
+Script to test the GCS connection and operations
 """
 import os
 from dotenv import load_dotenv

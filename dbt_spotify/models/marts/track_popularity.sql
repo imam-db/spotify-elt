@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Analisis popularitas track berdasarkan play frequency'
+        description='Track popularity analysis based on play frequency'
     )
 }}
 

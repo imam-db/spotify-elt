@@ -2,7 +2,7 @@
     config(
         materialized='incremental',
         unique_key='play_id',
-        description='Fact table untuk listening history - one row per play event'
+        description='Fact table for listening history - one row per play event'
     )
 }}
 

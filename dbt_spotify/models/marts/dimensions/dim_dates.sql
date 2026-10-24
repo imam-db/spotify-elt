@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Date dimension table untuk time-based analysis'
+        description='Date dimension table for time-based analysis'
     )
 }}
 

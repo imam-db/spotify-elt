@@ -1,5 +1,5 @@
 """
-Contoh penggunaan Spotify Client dengan semua fitur lengkap
+Usage examples for the Spotify client covering all features
 """
 import os
 from dotenv import load_dotenv
@@ -19,10 +19,10 @@ client = SpotifyClient(
 print("🎵 Spotify Data Extraction Examples\n")
 
 # ============================================================================
-# Example 1: Recently Played dengan Audio Features
+# Example 1: Recently Played with Audio Features
 # ============================================================================
 print("=" * 70)
-print("1. RECENTLY PLAYED TRACKS (dengan Audio Features)")
+print("1. RECENTLY PLAYED TRACKS (with Audio Features)")
 print("=" * 70)
 
 recently_played = client.get_recently_played(limit=5, include_audio_features=True)

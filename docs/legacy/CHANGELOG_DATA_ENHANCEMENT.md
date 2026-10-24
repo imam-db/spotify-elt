@@ -1,24 +1,26 @@
 # Changelog - Data Enhancement Update
 
+> **Legacy / historical.** This document describes an older setup (Prefect server/worker, service-account key files, `YYYY/MM/DD` raw layout, or menu scripts) that the pipeline no longer uses. The current setup is in the [README](../../README.md): single CLI `python -m flows.spotify_etl`, Cloud Scheduler → Cloud Run Job, Application Default Credentials, Spotify refresh token from env, and `dt=` partitioned raw files read through a BigQuery external table.
+
 ## 🎉 What's New
 
-Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehensif** dari Spotify API!
+The Spotify pipeline now pulls **much richer and more comprehensive data** from the Spotify API!
 
 ---
 
 ## ✨ New Features
 
 ### 1. Enhanced Recently Played Tracks
-**Sebelumnya:**
+**Before:**
 - Basic track info (name, artist, album)
 - Single artist only
 - No audio features
 
-**Sekarang:**
-- ✅ **Audio Features**: danceability, energy, tempo, valence, acousticness, instrumentalness, liveness, speechiness, dll
-- ✅ **Multiple Artists**: Semua artists di track (untuk kolaborasi)
+**Now:**
+- ✅ **Audio Features**: danceability, energy, tempo, valence, acousticness, instrumentalness, liveness, speechiness, etc.
+- ✅ **Multiple Artists**: All artists on a track (for collaborations)
 - ✅ **Album Details**: Release date, type, label, total tracks
-- ✅ **Playback Context**: Playlist/album yang sedang diputar
+- ✅ **Playback Context**: The playlist/album being played
 - ✅ **Track Metadata**: ISRC code, preview URL, available markets
 - ✅ **Track Details**: Track number, disc number, explicit flag
 
@@ -27,13 +29,13 @@ Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehen
 - Currently playing track
 - Device information (name, type, volume)
 - Playback state (playing/paused, shuffle, repeat)
-- Progress dalam track
+- Progress within the track
 - Context (playlist/album/artist)
 
 ### 3. Top Tracks & Artists
 **NEW!** Historical listening data:
 - Top tracks by time range (4 weeks, 6 months, years)
-- Top artists dengan genres dan follower count
+- Top artists with genres and follower count
 - Popularity metrics
 
 ### 4. User Playlists
@@ -44,7 +46,7 @@ Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehen
 
 ### 5. Saved/Liked Tracks
 **NEW!** Library data:
-- Saved tracks dengan timestamp
+- Saved tracks with timestamps
 - Full track details
 
 ### 6. Artist & Album Details (Extended)
@@ -56,7 +58,7 @@ Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehen
 ### 7. Complete Listening Snapshot
 **NEW!** One-call comprehensive data:
 - Combines all data sources above
-- Perfect untuk weekly/monthly analysis
+- Perfect for weekly/monthly analysis
 - Efficient API usage
 
 ---
@@ -66,26 +68,26 @@ Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehen
 ### Updated Files
 
 #### `utils/spotify_client.py`
-- ✅ Enhanced `get_recently_played()` dengan audio features
+- ✅ Enhanced `get_recently_played()` with audio features
 - ✅ Added `get_current_playback()`
 - ✅ Added `get_artist_details()`
 - ✅ Added `get_album_details()`
 - ✅ Added `get_user_playlists()`
 - ✅ Added `get_top_artists()`
 - ✅ Added `get_complete_listening_snapshot()`
-- ✅ Updated OAuth scopes untuk include playback state
+- ✅ Updated OAuth scopes to include playback state
 
 #### `flows/spotify_etl.py`
 - ✅ Added mode parameter: `recently_played` vs `complete_snapshot`
-- ✅ Enhanced extract task untuk handle multiple data types
-- ✅ Updated load task untuk flexible data structure
+- ✅ Enhanced extract task to handle multiple data types
+- ✅ Updated load task for a flexible data structure
 - ✅ Added command-line argument support
 
 #### New Files
-- ✅ `DATA_FIELDS.md` - Dokumentasi lengkap semua field
+- ✅ `DATA_FIELDS.md` - Complete documentation of all fields
 - ✅ `QUICK_REFERENCE.md` - Quick start guide
-- ✅ `examples_usage.py` - Contoh penggunaan semua fitur
-- ✅ `run_spotify_etl.sh` - Bash script untuk Linux/Mac
+- ✅ `examples_usage.py` - Usage examples for all features
+- ✅ `run_spotify_etl.sh` - Bash script for Linux/Mac
 - ✅ `CHANGELOG_DATA_ENHANCEMENT.md` - This file
 
 #### Updated Files
@@ -118,7 +120,7 @@ Pipeline Spotify sekarang mengambil **data yang jauh lebih lengkap dan komprehen
 ### Mode 1: Recently Played (Default)
 ```bash
 python flows/spotify_etl.py
-# atau
+# or
 python flows/spotify_etl.py recently_played 50
 ```
 
@@ -141,7 +143,7 @@ python flows/spotify_etl.py complete_snapshot 50
 
 ## 📈 New Analysis Possibilities
 
-Dengan data lengkap ini, sekarang bisa analisis:
+With this full data set, you can now analyze:
 
 ### 1. Music Characteristics
 - Mood analysis (valence)
@@ -189,7 +191,7 @@ user-read-playback-state       # Current playback info
 user-read-currently-playing    # Currently playing track
 ```
 
-**Note:** Jika sudah pernah authenticate sebelumnya, delete `.spotify_cache` dan re-authenticate untuk mendapatkan scope baru.
+**Note:** If you authenticated before, generate a new refresh token with `scripts/get_refresh_token.py` to get the new scopes.
 
 ---
 
@@ -202,7 +204,7 @@ user-read-currently-playing    # Currently playing track
    git pull
    ```
 
-2. **Re-authenticate (untuk scope baru):**
+2. **Re-authenticate (for the new scopes):**
    ```bash
    rm .spotify_cache
    python test_spotify_auth.py
@@ -215,7 +217,7 @@ user-read-currently-playing    # Currently playing track
 
 4. **Run pipeline:**
    ```bash
-   # Recently played (compatible dengan existing setup)
+   # Recently played (compatible with the existing setup)
    python flows/spotify_etl.py recently_played 50
    
    # Complete snapshot (new!)
@@ -225,15 +227,15 @@ user-read-currently-playing    # Currently playing track
 ### Backward Compatibility
 
 ✅ **Fully backward compatible!**
-- Default mode tetap `recently_played`
-- Existing scripts akan tetap berfungsi
-- Data structure extended, tidak breaking
+- Default mode is still `recently_played`
+- Existing scripts keep working
+- Data structure extended, non-breaking
 
 ---
 
 ## 📚 Documentation
 
-- **[DATA_FIELDS.md](DATA_FIELDS.md)** - Semua field yang tersedia
+- **[DATA_FIELDS.md](DATA_FIELDS.md)** - All available fields
 - **[QUICK_REFERENCE.md](QUICK_REFERENCE.md)** - Quick start guide
 - **[examples_usage.py](examples_usage.py)** - Code examples
 - **[README.md](README.md)** - Full setup guide
@@ -273,7 +275,7 @@ Potential future enhancements:
 
 ## 💬 Feedback
 
-Ada saran atau request fitur baru? Feel free to open an issue!
+Have a suggestion or feature request? Feel free to open an issue!
 
 ---
 

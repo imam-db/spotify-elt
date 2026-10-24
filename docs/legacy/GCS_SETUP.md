@@ -1,21 +1,23 @@
 # Google Cloud Storage Setup Guide
 
-Step-by-step guide untuk setup GCS bucket dan service account.
+> **Legacy / historical.** This document describes an older setup (Prefect server/worker, service-account key files, `YYYY/MM/DD` raw layout, or menu scripts) that the pipeline no longer uses. The current setup is in the [README](../../README.md): single CLI `python -m flows.spotify_etl`, Cloud Scheduler → Cloud Run Job, Application Default Credentials, Spotify refresh token from env, and `dt=` partitioned raw files read through a BigQuery external table.
+
+Step-by-step guide for setting up the GCS bucket and service account.
 
 ## Prerequisites
 
-- Google Cloud Project (buat di [console.cloud.google.com](https://console.cloud.google.com))
-- Billing enabled di project
+- Google Cloud Project (create one at [console.cloud.google.com](https://console.cloud.google.com))
+- Billing enabled on the project
 - Google Cloud SDK installed
 
 ## Step 1: Install Google Cloud SDK
 
 ### Windows
 ```powershell
-# Download installer dari:
+# Download the installer from:
 # https://cloud.google.com/sdk/docs/install
 
-# Atau pakai Chocolatey
+# Or use Chocolatey
 choco install gcloudsdk
 ```
 
@@ -27,7 +29,7 @@ gcloud --version
 ## Step 2: Login & Setup Project
 
 ```bash
-# Login ke Google Cloud
+# Log in to Google Cloud
 gcloud auth login
 
 # List projects
@@ -46,7 +48,7 @@ gcloud config get-value project
 # Enable Cloud Storage API
 gcloud services enable storage.googleapis.com
 
-# Enable BigQuery API (untuk dbt nanti)
+# Enable BigQuery API (for dbt later)
 gcloud services enable bigquery.googleapis.com
 
 # Verify enabled services
@@ -79,7 +81,7 @@ gsutil ls -L -b gs://$GCS_BUCKET_NAME
 - Cannot start with "goog" prefix
 - Cannot contain "google"
 
-**Recommended format:** `spotify-data-yourname` atau `spotify-data-yourcompany`
+**Recommended format:** `spotify-data-yourname` or `spotify-data-yourcompany`
 
 ## Step 5: Create Service Account
 
@@ -181,7 +183,7 @@ Expected output:
 
 ## Bucket Structure
 
-Setelah pipeline run, struktur folder di GCS:
+After a pipeline run, the folder structure in GCS is:
 
 ```
 gs://your-bucket-name/
@@ -193,7 +195,7 @@ gs://your-bucket-name/
 │                   ├── spotify_tracks_20240115_020000.jsonl
 │                   ├── spotify_tracks_20240115_020100.jsonl
 │                   └── ...
-└── test/  (untuk testing, bisa dihapus)
+└── test/  (for testing, can be deleted)
 ```
 
 ## Useful Commands
