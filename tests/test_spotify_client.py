@@ -1,4 +1,4 @@
-"""Unit tests untuk Spotify Client"""
+"""Unit tests for the Spotify client"""
 import pytest
 from unittest.mock import Mock, patch
 from utils.spotify_client import SpotifyClient

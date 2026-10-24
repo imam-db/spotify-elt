@@ -1,4 +1,4 @@
-"""Configuration untuk Spotify ELT Pipeline"""
+"""Configuration for the Spotify ELT pipeline"""
 import os
 from dotenv import load_dotenv
 

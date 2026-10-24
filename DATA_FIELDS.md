@@ -1,33 +1,33 @@
 # Spotify Data Fields Documentation
 
-Dokumentasi lengkap semua field data yang ditarik dari Spotify API.
+Complete documentation of every data field pulled from the Spotify API.
 
-## 📊 Data yang Tersedia
+## 📊 Available Data
 
-### 1. Recently Played Tracks (Lengkap)
+### 1. Recently Played Tracks (Full)
 
 **Endpoint:** `GET /v1/me/player/recently-played`
 
 #### Playback Information
-- `played_at` - Timestamp kapan track diputar (ISO 8601)
-- `context_type` - Tipe context (playlist, album, artist, dll)
-- `context_uri` - URI dari context (playlist/album yang sedang diputar)
+- `played_at` - Timestamp when the track was played (ISO 8601)
+- `context_type` - Context type (playlist, album, artist, etc.)
+- `context_uri` - URI of the context (the playlist/album being played)
 
 #### Track Information
-- `track_id` - Spotify ID untuk track
-- `track_name` - Nama track
-- `track_uri` - Spotify URI untuk track
-- `track_number` - Nomor track di album
-- `disc_number` - Nomor disc (untuk multi-disc albums)
-- `duration_ms` - Durasi track dalam milliseconds
+- `track_id` - Spotify ID of the track
+- `track_name` - Track name
+- `track_uri` - Spotify URI of the track
+- `track_number` - Track number on the album
+- `disc_number` - Disc number (for multi-disc albums)
+- `duration_ms` - Track duration in milliseconds
 - `popularity` - Popularity score (0-100)
 - `explicit` - Boolean, apakah track explicit
 - `is_local` - Boolean, apakah track adalah file lokal
-- `preview_url` - URL untuk 30 detik preview
+- `preview_url` - URL of the 30-second preview
 - `isrc` - International Standard Recording Code
 
 #### Artists Information (Multiple Artists)
-- `artists` - Array of all artists dengan:
+- `artists` - Array of all artists with:
   - `id` - Artist ID
   - `name` - Artist name
   - `uri` - Artist URI
@@ -39,21 +39,21 @@ Dokumentasi lengkap semua field data yang ditarik dari Spotify API.
 - `album_name` - Album name
 - `album_uri` - Album URI
 - `album_type` - Type: album, single, compilation
-- `album_release_date` - Release date (YYYY-MM-DD atau YYYY)
+- `album_release_date` - Release date (YYYY-MM-DD or YYYY)
 - `album_release_date_precision` - Precision: year, month, day
-- `album_total_tracks` - Total tracks di album
+- `album_total_tracks` - Total tracks on the album
 - `album_images` - Array of image objects (berbagai ukuran)
 
 #### Availability
-- `available_markets` - Array of country codes dimana track tersedia
+- `available_markets` - Array of country codes where the track is available
 
 #### Audio Features (Optional)
-Jika `include_audio_features=True`:
-- `danceability` - 0.0 to 1.0 (seberapa cocok untuk dancing)
-- `energy` - 0.0 to 1.0 (intensitas dan aktivitas)
+If `include_audio_features=True`:
+- `danceability` - 0.0 to 1.0 (how suitable for dancing)
+- `energy` - 0.0 to 1.0 (intensity and activity)
 - `key` - 0 to 11 (pitch class notation)
 - `loudness` - -60 to 0 dB (overall loudness)
-- `mode` - 0 (minor) atau 1 (major)
+- `mode` - 0 (minor) or 1 (major)
 - `speechiness` - 0.0 to 1.0 (presence of spoken words)
 - `acousticness` - 0.0 to 1.0 (confidence measure)
 - `instrumentalness` - 0.0 to 1.0 (predicts no vocals)
@@ -69,15 +69,15 @@ Jika `include_audio_features=True`:
 **Endpoint:** `GET /v1/me/player`
 
 #### Playback State
-- `timestamp` - Unix timestamp dari server
-- `progress_ms` - Progress dalam milliseconds
-- `is_playing` - Boolean, sedang playing atau paused
+- `timestamp` - Unix timestamp from the server
+- `progress_ms` - Progress in milliseconds
+- `is_playing` - Boolean, playing or paused
 - `currently_playing_type` - track, episode, ad, unknown
 
 #### Device Information
-- `device_id` - ID dari device
-- `device_name` - Nama device (e.g., "iPhone", "Web Player")
-- `device_type` - computer, smartphone, speaker, dll
+- `device_id` - Device ID
+- `device_name` - Device name (e.g., "iPhone", "Web Player")
+- `device_type` - computer, smartphone, speaker, etc.
 - `device_volume` - Volume percentage (0-100)
 
 #### Playback Settings
@@ -86,7 +86,7 @@ Jika `include_audio_features=True`:
 
 #### Context
 - `context_type` - playlist, album, artist, show
-- `context_uri` - URI dari context
+- `context_uri` - URI of the context
 
 #### Track Info (Basic)
 - `track_id`, `track_name`, `artist_name`, `album_name`
@@ -97,7 +97,7 @@ Jika `include_audio_features=True`:
 
 **Endpoint:** `GET /v1/me/top/tracks`
 
-Semua field sama seperti Recently Played, plus:
+Same fields as Recently Played, plus:
 - `time_range` - short_term (4 weeks), medium_term (6 months), long_term (years)
 
 ---
@@ -108,7 +108,7 @@ Semua field sama seperti Recently Played, plus:
 
 #### Artist Information
 - `artist_id` - Spotify ID
-- `artist_name` - Nama artist
+- `artist_name` - Artist name
 - `artist_uri` - Spotify URI
 - `genres` - Array of genre strings
 - `popularity` - Popularity score (0-100)
@@ -122,8 +122,8 @@ Semua field sama seperti Recently Played, plus:
 
 **Endpoint:** `GET /v1/me/tracks`
 
-Semua field sama seperti Recently Played, plus:
-- `added_at` - Timestamp kapan track di-save (ISO 8601)
+Same fields as Recently Played, plus:
+- `added_at` - Timestamp when the track was saved (ISO 8601)
 
 ---
 
@@ -132,7 +132,7 @@ Semua field sama seperti Recently Played, plus:
 **Endpoint:** `GET /v1/artists`
 
 - `artist_id` - Spotify ID
-- `artist_name` - Nama artist
+- `artist_name` - Artist name
 - `artist_uri` - Spotify URI
 - `genres` - Array of genres
 - `popularity` - Popularity score
@@ -146,7 +146,7 @@ Semua field sama seperti Recently Played, plus:
 **Endpoint:** `GET /v1/albums`
 
 - `album_id` - Spotify ID
-- `album_name` - Nama album
+- `album_name` - Album name
 - `album_uri` - Spotify URI
 - `album_type` - album, single, compilation
 - `release_date` - Release date
@@ -167,14 +167,14 @@ Semua field sama seperti Recently Played, plus:
 **Endpoint:** `GET /v1/me/playlists`
 
 - `playlist_id` - Spotify ID
-- `playlist_name` - Nama playlist
+- `playlist_name` - Playlist name
 - `playlist_uri` - Spotify URI
 - `description` - Deskripsi playlist
 - `owner_id` - Owner's Spotify ID
 - `owner_name` - Owner's display name
-- `public` - Boolean, public atau private
+- `public` - Boolean, public or private
 - `collaborative` - Boolean, collaborative playlist
-- `total_tracks` - Total tracks di playlist
+- `total_tracks` - Total tracks in the playlist
 - `snapshot_id` - Version identifier
 - `images` - Array of images
 
@@ -182,13 +182,13 @@ Semua field sama seperti Recently Played, plus:
 
 ## 🎯 Complete Listening Snapshot
 
-Method `get_complete_listening_snapshot()` menggabungkan semua data di atas:
+Method `get_complete_listening_snapshot()` combines all of the data above:
 
 ```python
 {
     'snapshot_timestamp': '2024-01-01T00:00:00',
-    'recently_played': [...],           # 50 tracks dengan audio features
-    'current_playback': {...},          # Currently playing (jika ada)
+    'recently_played': [...],           # 50 tracks with audio features
+    'current_playback': {...},          # Currently playing (if any)
     'top_tracks_short': [...],          # Top 20 tracks (4 weeks)
     'top_tracks_medium': [...],         # Top 20 tracks (6 months)
     'top_artists_short': [...],         # Top 20 artists (4 weeks)
@@ -200,43 +200,27 @@ Method `get_complete_listening_snapshot()` menggabungkan semua data di atas:
 
 ---
 
-## 🚀 Cara Menggunakan
+## 🚀 How to Use
 
-### Mode 1: Recently Played Only (Default)
+### Scheduled pipeline (recently played)
 ```bash
-python flows/spotify_etl.py
-# atau
-python flows/spotify_etl.py recently_played 50
+python -m flows.spotify_etl --limit 50
 ```
 
-Mengambil:
-- 50 recently played tracks
-- Audio features untuk semua tracks
-- Multiple artists per track
-- Album details lengkap
+The pipeline lands recently played tracks (up to 50 per run, the API maximum) as raw JSONL in GCS. This is what Cloud Scheduler → Cloud Run Job runs every hour.
 
-### Mode 2: Complete Snapshot
-```bash
-python flows/spotify_etl.py complete_snapshot 50
-```
-
-Mengambil SEMUA data:
-- Recently played (50 tracks)
-- Current playback
-- Top tracks (short & medium term)
-- Top artists (short & medium term)
-- Saved tracks sample
-- User playlists
+### Other endpoints (ad hoc, from Python)
+Top tracks, top artists, saved tracks, playlists, current playback, and the combined snapshot are available as methods on `SpotifyClient` (see [`examples_usage.py`](examples_usage.py)), for example `get_complete_listening_snapshot()`. They are not part of the scheduled pipeline yet.
 
 ---
 
-## 📈 Analisis yang Bisa Dilakukan
+## 📈 Possible Analyses
 
-Dengan data lengkap ini, kamu bisa analisis:
+With this full data set, you can analyze:
 
 1. **Listening Patterns**
-   - Jam berapa paling sering dengar musik
-   - Genre favorit per waktu
+   - Hours when you listen to music most
+   - Favorite genres by time of day
    - Mood progression (valence, energy)
 
 2. **Music Characteristics**
@@ -279,7 +263,7 @@ Dengan data lengkap ini, kamu bisa analisis:
 
 ## 🔐 Required Scopes
 
-Pastikan scope OAuth sudah include:
+Make sure the OAuth scopes include:
 - `user-read-recently-played` - Recently played tracks
 - `user-top-read` - Top tracks & artists
 - `user-library-read` - Saved tracks

@@ -47,7 +47,7 @@ def build_auth_manager(client_id: str, client_secret: str, refresh_token: str) -
 
 
 class SpotifyClient:
-    """Wrapper untuk Spotify API dengan headless authentication"""
+    """Wrapper for the Spotify API with headless authentication"""
 
     def __init__(self, client_id: str, client_secret: str, refresh_token: str):
         self.sp = spotipy.Spotify(
@@ -56,7 +56,7 @@ class SpotifyClient:
 
     def _make_request(self, endpoint: str, params: dict = None) -> dict:
         """
-        Helper method untuk custom API calls
+        Helper method for custom API calls
         
         Args:
             endpoint: API endpoint path (e.g., 'me/player/recently-played')
@@ -66,7 +66,7 @@ class SpotifyClient:
             API response as dict
         """
         try:
-            # Spotipy punya method internal untuk custom requests
+            # Spotipy has an internal method for custom requests
             response = self.sp._get(endpoint, args=params)
             return response
         except Exception as e:
@@ -75,15 +75,15 @@ class SpotifyClient:
     
     def get_recently_played(self, limit: int = 50, after: str = None) -> List[Dict]:
         """
-        Ambil recently played tracks dari Spotify
+        Fetch recently played tracks from Spotify
         Endpoint: GET https://api.spotify.com/v1/me/player/recently-played
         
         Args:
-            limit: Jumlah tracks (max 50)
-            after: Unix timestamp (milliseconds) atau ISO timestamp untuk incremental load
+            limit: Number of tracks (max 50)
+            after: Unix timestamp (milliseconds) or ISO timestamp for incremental loads
             
         Returns:
-            List of dicts dengan track information lengkap
+            List of dicts with full track information
         """
         try:
             # Convert ISO timestamp to unix milliseconds if needed
@@ -106,14 +106,14 @@ class SpotifyClient:
                 track = item['track']
                 album = track['album']
                 
-                # Extract semua artists (untuk featuring/kolaborasi)
+                # Extract all artists (for features/collaborations)
                 all_artists = [{
                     'id': artist['id'],
                     'name': artist['name'],
                     'uri': artist['uri']
                 } for artist in track['artists']]
                 
-                # Extract data lengkap
+                # Extract full data
                 track_data = {
                     # Playback info
                     'played_at': item['played_at'],
@@ -160,15 +160,15 @@ class SpotifyClient:
     
     def get_top_tracks(self, time_range: str = "medium_term", limit: int = 50) -> List[Dict]:
         """
-        Ambil top tracks user
+        Fetch the user's top tracks
         Endpoint: GET https://api.spotify.com/v1/me/top/tracks
         
         Args:
             time_range: short_term (4 weeks), medium_term (6 months), long_term (years)
-            limit: Jumlah tracks (max 50)
+            limit: Number of tracks (max 50)
             
         Returns:
-            List of dicts dengan track information
+            List of dicts with track information
         """
         try:
             results = self.sp.current_user_top_tracks(time_range=time_range, limit=limit)
@@ -199,14 +199,14 @@ class SpotifyClient:
     
     def get_saved_tracks(self, limit: int = 50) -> List[Dict]:
         """
-        Ambil saved/liked tracks user
+        Fetch the user's saved/liked tracks
         Endpoint: GET https://api.spotify.com/v1/me/tracks
         
         Args:
-            limit: Jumlah tracks (max 50)
+            limit: Number of tracks (max 50)
             
         Returns:
-            List of dicts dengan track information
+            List of dicts with track information
         """
         try:
             results = self.sp.current_user_saved_tracks(limit=limit)
@@ -239,14 +239,14 @@ class SpotifyClient:
     
     def get_audio_features(self, track_ids: List[str]) -> List[Dict]:
         """
-        Ambil audio features untuk tracks (danceability, energy, tempo, dll)
+        Fetch audio features for tracks (danceability, energy, tempo, etc.)
         Endpoint: GET https://api.spotify.com/v1/audio-features
         
         Args:
             track_ids: List of track IDs (max 100)
             
         Returns:
-            List of dicts dengan audio features
+            List of dicts with audio features
         """
         try:
             results = self.sp.audio_features(track_ids)
@@ -281,14 +281,14 @@ class SpotifyClient:
     
     def get_artist_details(self, artist_ids: List[str]) -> List[Dict]:
         """
-        Ambil detail lengkap untuk artists
+        Fetch full details for artists
         Endpoint: GET https://api.spotify.com/v1/artists
         
         Args:
             artist_ids: List of artist IDs (max 50)
             
         Returns:
-            List of dicts dengan artist details
+            List of dicts with artist details
         """
         try:
             # Spotify API allows max 50 artists per request
@@ -318,14 +318,14 @@ class SpotifyClient:
     
     def get_album_details(self, album_ids: List[str]) -> List[Dict]:
         """
-        Ambil detail lengkap untuk albums
+        Fetch full details for albums
         Endpoint: GET https://api.spotify.com/v1/albums
         
         Args:
             album_ids: List of album IDs (max 20)
             
         Returns:
-            List of dicts dengan album details
+            List of dicts with album details
         """
         try:
             # Spotify API allows max 20 albums per request
@@ -366,11 +366,11 @@ class SpotifyClient:
     
     def get_current_playback(self) -> Dict:
         """
-        Ambil informasi playback saat ini (currently playing)
+        Fetch the current playback state (currently playing)
         Endpoint: GET https://api.spotify.com/v1/me/player
         
         Returns:
-            Dict dengan playback information atau None jika tidak ada yang diputar
+            Dict with playback information, or None if nothing is playing
         """
         try:
             playback = self.sp.current_playback()
@@ -421,14 +421,14 @@ class SpotifyClient:
     
     def get_user_playlists(self, limit: int = 50) -> List[Dict]:
         """
-        Ambil playlists user
+        Fetch the user's playlists
         Endpoint: GET https://api.spotify.com/v1/me/playlists
         
         Args:
-            limit: Jumlah playlists (max 50)
+            limit: Number of playlists (max 50)
             
         Returns:
-            List of dicts dengan playlist information
+            List of dicts with playlist information
         """
         try:
             results = self.sp.current_user_playlists(limit=limit)
@@ -460,15 +460,15 @@ class SpotifyClient:
     
     def get_top_artists(self, time_range: str = "medium_term", limit: int = 50) -> List[Dict]:
         """
-        Ambil top artists user dengan detail lengkap
+        Fetch the user's top artists with full details
         Endpoint: GET https://api.spotify.com/v1/me/top/artists
         
         Args:
             time_range: short_term (4 weeks), medium_term (6 months), long_term (years)
-            limit: Jumlah artists (max 50)
+            limit: Number of artists (max 50)
             
         Returns:
-            List of dicts dengan artist information
+            List of dicts with artist information
         """
         try:
             results = self.sp.current_user_top_artists(time_range=time_range, limit=limit)
@@ -497,14 +497,14 @@ class SpotifyClient:
     
     def get_complete_listening_snapshot(self, recently_played_limit: int = 50) -> Dict:
         """
-        Ambil snapshot lengkap dari listening activity user
-        Menggabungkan recently played, current playback, top tracks, dan top artists
+        Fetch a full snapshot of the user's listening activity
+        Combines recently played, current playback, top tracks, and top artists
         
         Args:
-            recently_played_limit: Jumlah recently played tracks
+            recently_played_limit: Number of recently played tracks
             
         Returns:
-            Dict dengan semua data listening activity
+            Dict with all listening activity data
         """
         try:
             logger.info("Fetching complete listening snapshot...")
@@ -521,7 +521,7 @@ class SpotifyClient:
                 'playlists': []
             }
             
-            # Recently played dengan audio features
+            # Recently played with audio features
             logger.info("Fetching recently played tracks...")
             snapshot['recently_played'] = self.get_recently_played(
                 limit=recently_played_limit, 

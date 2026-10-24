@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Pola mendengarkan musik per jam dan hari'
+        description='Listening patterns by hour and day'
     )
 }}
 

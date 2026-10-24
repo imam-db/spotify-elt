@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Dimension table untuk track information'
+        description='Dimension table for track information'
     )
 }}
 

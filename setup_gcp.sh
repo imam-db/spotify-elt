@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Script untuk setup Google Cloud resources
+# Script to set up Google Cloud resources
 
 set -e
 
@@ -94,6 +94,5 @@ echo "   gcloud projects add-iam-policy-binding $GCP_PROJECT_ID \\"
 echo "     --member='serviceAccount:spotify-pipeline@$GCP_PROJECT_ID.iam.gserviceaccount.com' \\"
 echo "     --role='roles/bigquery.admin'"
 echo ""
-echo "3. Create and download key:"
-echo "   gcloud iam service-accounts keys create spotify-sa-key.json \\"
-echo "     --iam-account=spotify-pipeline@$GCP_PROJECT_ID.iam.gserviceaccount.com"
+echo "3. No key file needed: attach this service account to the Cloud Run Job."
+echo "   Locally, use: gcloud auth application-default login"

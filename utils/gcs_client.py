@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 
 class GCSClient:
-    """Wrapper untuk GCS operations"""
+    """Wrapper for GCS operations"""
     
     def __init__(self, bucket_name: str, project: Optional[str] = None):
         if not bucket_name:
@@ -21,23 +21,23 @@ class GCSClient:
     
     def upload_json(self, data, prefix: str = "raw", filename: str = None) -> str:
         """
-        Upload JSON/JSONL data ke GCS dengan partisi tanggal
+        Upload JSON/JSONL data to GCS with date partitioning
         
         Args:
-            data: List of dicts (untuk JSONL) atau Dict (untuk JSON)
-            prefix: Folder prefix di GCS
-            filename: Optional custom filename (untuk state files)
+            data: List of dicts (for JSONL) or Dict (for JSON)
+            prefix: Folder prefix in GCS
+            filename: Optional custom filename (for state files)
             
         Returns:
-            GCS URI dari uploaded file
+            GCS URI of the uploaded file
         """
         try:
             # Generate filename
             if filename:
-                # Custom filename (untuk state files)
+                # Custom filename (for state files)
                 full_path = f"{prefix}/{filename}" if prefix else filename
             else:
-                # Auto-generated dengan timestamp (untuk data files)
+                # Auto-generated with timestamp (for data files)
                 timestamp = datetime.utcnow()
                 date_partition = timestamp.strftime("%Y/%m/%d")
                 filename = f"spotify_tracks_{timestamp.strftime('%Y%m%d_%H%M%S')}.jsonl"
@@ -49,11 +49,11 @@ class GCSClient:
                 content = '\n'.join([json.dumps(record) for record in data])
                 content_type = 'application/x-ndjson'
             else:
-                # Regular JSON (untuk state files)
+                # Regular JSON (for state files)
                 content = json.dumps(data, indent=2)
                 content_type = 'application/json'
             
-            # Upload ke GCS
+            # Upload to GCS
             blob = self.bucket.blob(full_path)
             blob.upload_from_string(content, content_type=content_type)
             
@@ -78,10 +78,10 @@ class GCSClient:
 
     def list_files(self, prefix: str = "raw", max_results: int = 100) -> List[str]:
         """
-        List files di GCS bucket
+        List files in the GCS bucket
         
         Args:
-            prefix: Folder prefix untuk filter
+            prefix: Folder prefix to filter by
             max_results: Maximum number of results
             
         Returns:
@@ -104,13 +104,13 @@ class GCSClient:
     
     def download_json(self, blob_path: str) -> Dict:
         """
-        Download JSON file dari GCS (support both JSONL and regular JSON)
+        Download a JSON file from GCS (support both JSONL and regular JSON)
         
         Args:
-            blob_path: Path di GCS (tanpa gs://bucket/)
+            blob_path: Path in GCS (without gs://bucket/)
             
         Returns:
-            Dict atau List of dicts
+            Dict or List of dicts
         """
         try:
             blob = self.bucket.blob(blob_path)
@@ -135,7 +135,7 @@ class GCSClient:
     
     def delete_file(self, gcs_uri: str) -> bool:
         """
-        Delete file dari GCS
+        Delete a file from GCS
         
         Args:
             gcs_uri: GCS URI (gs://bucket/path/file.jsonl)
@@ -157,13 +157,13 @@ class GCSClient:
     
     def get_file_metadata(self, gcs_uri: str) -> Dict:
         """
-        Get metadata dari file di GCS
+        Get metadata of a file in GCS
         
         Args:
             gcs_uri: GCS URI
             
         Returns:
-            Dict dengan metadata (size, created, updated, dll)
+            Dict with metadata (size, created, updated, etc.)
         """
         try:
             blob_name = gcs_uri.replace(f"gs://{self.bucket.name}/", "")

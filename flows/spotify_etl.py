@@ -1,7 +1,7 @@
 """
-Spotify ELT Pipeline dengan Prefect
-Extract recently played tracks → Load ke GCS
-Transformasi dilakukan oleh dbt
+Spotify ELT pipeline (Prefect flow, no server required)
+Extract recently played tracks → load raw JSONL to GCS
+Transformations are done by dbt
 """
 from prefect import flow, task
 import argparse
@@ -27,20 +27,20 @@ from flows.config import (
 
 @task(
     name="extract_spotify_data",
-    description="Extract recently played tracks dari Spotify API (incremental)",
+    description="Extract recently played tracks from the Spotify API (incremental)",
     retries=3,
     retry_delay_seconds=60
 )
 def extract_spotify_data(limit: int = 50, after_timestamp: str = None) -> list:
     """
-    Extract data dari Spotify API dengan incremental loading
+    Extract data from the Spotify API with incremental loading
     
     Args:
-        limit: Max jumlah tracks per call (max 50)
-        after_timestamp: ISO timestamp untuk incremental load
+        limit: Max number of tracks per call (max 50)
+        after_timestamp: ISO timestamp for incremental loads
         
     Returns:
-        List of tracks (bisa kosong jika tidak ada data baru)
+        List of tracks (may be empty when there is no new data)
     """
     client = SpotifyClient(
         client_id=SPOTIFY_CLIENT_ID,
@@ -54,7 +54,7 @@ def extract_spotify_data(limit: int = 50, after_timestamp: str = None) -> list:
 
 @task(
     name="load_to_gcs",
-    description="Upload JSON data ke Google Cloud Storage",
+    description="Upload JSON data to Google Cloud Storage",
     retries=2,
     retry_delay_seconds=30
 )
@@ -91,16 +91,16 @@ def latest_played_at(tracks: list) -> str:
 
 @flow(
     name="spotify-elt-pipeline",
-    description="ELT pipeline untuk Spotify data: API → GCS (transformasi oleh dbt)",
+    description="ELT pipeline for Spotify data: API → GCS (transformations in dbt)",
     log_prints=True
 )
 def spotify_elt_flow(limit: int = 50):
     """
-    Main ELT flow untuk Spotify data dengan incremental loading
-    Extract dan Load ke GCS, transformasi dilakukan oleh dbt
+    Main ELT flow for Spotify data with incremental loading
+    Extracts and loads to GCS; transformations are done by dbt
     
     Args:
-        limit: Max jumlah tracks per API call (max 50)
+        limit: Max number of tracks per API call (max 50)
     """
     print(f"🎵 Starting Spotify ELT Pipeline (Incremental Mode)...")
     

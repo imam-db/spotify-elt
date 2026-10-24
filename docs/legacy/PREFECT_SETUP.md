@@ -1,26 +1,28 @@
 # Prefect Setup Guide - Local Server
 
-Guide untuk setup Prefect dengan local server (tanpa Prefect Cloud).
+> **Legacy / historical.** This document describes an older setup (Prefect server/worker, service-account key files, `YYYY/MM/DD` raw layout, or menu scripts) that the pipeline no longer uses. The current setup is in the [README](../../README.md): single CLI `python -m flows.spotify_etl`, Cloud Scheduler → Cloud Run Job, Application Default Credentials, Spotify refresh token from env, and `dt=` partitioned raw files read through a BigQuery external table.
+
+Guide for setting up Prefect with a local server (without Prefect Cloud).
 
 ## Prerequisites
 
 - Python 3.12+
-- Dependencies sudah terinstall (`uv sync` atau `pip install -r requirements.txt`)
+- Dependencies installed (`uv sync` or `pip install -r requirements.txt`)
 
 ## Setup Prefect Local Server
 
 ### 1. Start Prefect Server
 
-Buka terminal pertama dan jalankan:
+Open a first terminal and run:
 
 ```bash
 # Start Prefect server
 prefect server start
 ```
 
-Server akan running di `http://127.0.0.1:4200`
+The server will run at `http://127.0.0.1:4200`
 
-**Output yang diharapkan:**
+**Expected output:**
 ```
  ___ ___ ___ ___ ___ ___ _____
 | _ \ _ \ __| __| __/ __|_   _|
@@ -38,53 +40,53 @@ Check out the dashboard at http://127.0.0.1:4200
 
 ### 2. Configure Prefect API URL (Optional)
 
-Jika belum set, jalankan:
+If it is not set yet, run:
 
 ```bash
 prefect config set PREFECT_API_URL=http://127.0.0.1:4200/api
 ```
 
-Cek konfigurasi:
+Check the configuration:
 ```bash
 prefect config view
 ```
 
 ### 3. Create Work Pool
 
-Buka terminal kedua (biarkan server tetap running):
+Open a second terminal (keep the server running):
 
 ```bash
 # Create default work pool
 prefect work-pool create default --type process
 ```
 
-Atau kalau sudah ada, skip step ini.
+Skip this step if it already exists.
 
 ### 4. Deploy Flow
 
 ```bash
-# Deploy flow dari prefect.yaml
+# Deploy the flow from prefect.yaml
 prefect deploy --all
 
-# Atau deploy specific flow
+# Or deploy a specific flow
 prefect deploy flows/spotify_etl.py:spotify_elt_flow -n spotify-etl-daily
 ```
 
-**Output yang diharapkan:**
+**Expected output:**
 ```
 Successfully created/updated deployment 'spotify-elt-flow/spotify-etl-daily'
 ```
 
 ### 5. Start Worker
 
-Buka terminal ketiga:
+Open a third terminal:
 
 ```bash
-# Start worker untuk execute flows
+# Start a worker to execute flows
 prefect worker start --pool default
 ```
 
-**Output yang diharapkan:**
+**Expected output:**
 ```
 Starting worker for work pool 'default'...
 Worker started! Polling for work...
@@ -92,30 +94,30 @@ Worker started! Polling for work...
 
 ## Running Flows
 
-### Option 1: Manual Run (Tanpa Deployment)
+### Option 1: Manual Run (Without a Deployment)
 
 Langsung run Python script:
 
 ```bash
 uv run python flows/spotify_etl.py
-# Atau: python flows/spotify_etl.py
+# Or: python flows/spotify_etl.py
 ```
 
 **Keuntungan:**
 - Simple, langsung run
-- Bagus untuk testing
+- Good for testing
 
 **Kekurangan:**
-- Tidak ada scheduling
-- Tidak ada retry otomatis
-- Tidak ada monitoring di UI
+- No scheduling
+- No automatic retries
+- No monitoring in the UI
 
 ### Option 2: Run via Prefect UI
 
-1. Buka browser: `http://127.0.0.1:4200`
-2. Klik "Deployments"
-3. Pilih "spotify-etl-daily"
-4. Klik "Run" → "Quick Run"
+1. Open the browser: `http://127.0.0.1:4200`
+2. Click "Deployments"
+3. Select "spotify-etl-daily"
+4. Click "Run" → "Quick Run"
 
 ### Option 3: Run via CLI
 
@@ -123,23 +125,23 @@ uv run python flows/spotify_etl.py
 # Run deployment
 prefect deployment run 'spotify-elt-flow/spotify-etl-daily'
 
-# Run dengan custom parameters
+# Run with custom parameters
 prefect deployment run 'spotify-elt-flow/spotify-etl-daily' --param limit=30
 ```
 
 ### Option 4: Scheduled Run
 
-Flow akan otomatis run sesuai schedule di `prefect.yaml`:
-- **Schedule**: Setiap hari jam 2 pagi UTC
+The flow runs automatically on the schedule in `prefect.yaml`:
+- **Schedule**: Every day at 2 AM UTC
 - **Cron**: `0 2 * * *`
 
 ## Monitoring
 
 ### Prefect UI Dashboard
 
-Buka `http://127.0.0.1:4200` untuk melihat:
+Open `http://127.0.0.1:4200` to see:
 
-- **Flow Runs**: History semua runs
+- **Flow Runs**: History of all runs
 - **Deployments**: Deployed flows
 - **Work Pools**: Worker status
 - **Logs**: Real-time logs
@@ -210,8 +212,8 @@ prefect deploy --all
 # Terminal 3: Start worker
 prefect worker start --pool default
 
-# Flow akan run otomatis sesuai schedule
-# Atau trigger manual via UI/CLI
+# The flow runs automatically on schedule
+# Or trigger it manually via the UI/CLI
 ```
 
 ## Configuration Files
@@ -232,7 +234,7 @@ deployments:
 
 ### .env (Optional)
 ```bash
-# Prefect configuration (optional untuk local)
+# Prefect configuration (optional for local)
 PREFECT_API_URL=http://127.0.0.1:4200/api
 ```
 
@@ -240,7 +242,7 @@ PREFECT_API_URL=http://127.0.0.1:4200/api
 
 ### "Connection refused" Error
 ```bash
-# Pastikan server running
+# Make sure the server is running
 prefect server start
 
 # Set API URL
@@ -261,7 +263,7 @@ prefect worker start --pool default
 
 ### Flow Run Failed
 ```bash
-# Check logs di UI atau CLI
+# Check logs in the UI or CLI
 prefect flow-run logs <flow-run-id>
 
 # Check task details
@@ -277,10 +279,10 @@ prefect server database reset -y
 ## Stopping Services
 
 ```bash
-# Stop server: Ctrl+C di terminal server
-# Stop worker: Ctrl+C di terminal worker
+# Stop server: Ctrl+C in the server terminal
+# Stop worker: Ctrl+C in the worker terminal
 
-# Atau kill process
+# Or kill the process
 # Windows
 taskkill /F /IM prefect.exe
 
@@ -292,23 +294,23 @@ pkill -f "prefect worker"
 ## Next Steps
 
 - [ ] Setup monitoring alerts
-- [ ] Add more flows (top tracks, audio features, dll)
+- [ ] Add more flows (top tracks, audio features, etc.)
 - [ ] Configure retry policies
 - [ ] Add data quality checks
 - [ ] Setup backup/restore procedures
 
 ## Prefect Cloud (Optional)
 
-Kalau mau pakai Prefect Cloud (managed service):
+If you want to use Prefect Cloud (managed service):
 
 ```bash
 # Login
 prefect cloud login
 
-# Deploy (sama seperti local)
+# Deploy (same as local)
 prefect deploy --all
 
-# Start worker (bisa di laptop/server manapun)
+# Start worker (on any laptop/server)
 prefect worker start --pool default
 ```
 
@@ -319,4 +321,4 @@ prefect worker start --pool default
 - Automations & webhooks
 - Free tier available
 
-Tapi untuk project ini, **local server sudah cukup**.
+For this project, though, **a local server is enough**.

@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Dimension table untuk artist information'
+        description='Dimension table for artist information'
     )
 }}
 

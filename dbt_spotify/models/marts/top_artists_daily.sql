@@ -1,7 +1,7 @@
 {{
     config(
         materialized='table',
-        description='Top artists per hari berdasarkan jumlah plays'
+        description='Top artists per day by play count'
     )
 }}
 

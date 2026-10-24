@@ -1,4 +1,4 @@
-"""State management untuk tracking last sync timestamp"""
+"""State management for tracking the last sync timestamp"""
 import os
 from datetime import datetime
 from typing import Optional
@@ -8,7 +8,7 @@ logger = logging.getLogger(__name__)
 
 
 class StateManager:
-    """Manage ETL state untuk incremental loading"""
+    """Manage pipeline state for incremental loading"""
     
     def __init__(self, gcs_client, gcs_state_path: str = "state/last_sync.json"):
         """State lives only in GCS so stateless runs (Cloud Run Job) work."""

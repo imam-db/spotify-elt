@@ -1,7 +1,7 @@
 {{
     config(
         materialized='view',
-        description='Staging model untuk clean dan normalize Spotify tracks data'
+        description='Staging model that cleans and normalizes Spotify track data'
     )
 }}
 

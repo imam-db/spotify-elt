@@ -1,6 +1,6 @@
 # Cost Optimization Guide - Target: $0/month
 
-Guide untuk menjaga biaya GCP di **$0** dengan memanfaatkan free tier.
+Guide to keeping GCP costs at **$0** by staying within the free tier.
 
 ## GCP Free Tier Limits (Always Free)
 
@@ -14,13 +14,13 @@ Guide untuk menjaga biaya GCP di **$0** dengan memanfaatkan free tier.
 - ✅ **10 GB** storage/month
 - ✅ **1 TB** query processing/month
 
-### Compute (jika pakai VM untuk Prefect)
+### Compute (legacy: only if you ran Prefect on a VM; not needed with Cloud Run Jobs)
 - ✅ **1 e2-micro** instance/month (US regions only)
 - ✅ **30 GB** standard persistent disk
 
 ## Project Usage Estimation
 
-### Current Setup (Daily Run)
+### Daily Run (for comparison)
 ```
 Data per run:
 - 50 tracks × ~1 KB = 50 KB
@@ -34,7 +34,7 @@ Monthly (30 days):
 Status: ✅ 100% FREE (well within limits)
 ```
 
-### Worst Case (Hourly Run)
+### Current Setup (Hourly Run)
 ```
 Data per run:
 - 50 tracks × ~1 KB = 50 KB
@@ -91,7 +91,7 @@ gsutil lifecycle get gs://your-bucket-name
 
 ### 3. Optimize BigQuery Queries
 
-dbt models sudah optimal, tapi pastikan:
+The dbt models are already lean, but make sure to:
 
 ```sql
 -- ✅ GOOD: Filter by date partition
@@ -104,7 +104,7 @@ SELECT * FROM table
 
 ### 4. Use Partitioned Tables in BigQuery
 
-Update dbt models untuk pakai partitioning:
+Update dbt models to use partitioning:
 
 ```sql
 -- In dbt model config
@@ -120,7 +120,7 @@ Update dbt models untuk pakai partitioning:
 
 ### 5. Compress Data (Optional)
 
-Untuk storage yang lebih efisien:
+For more efficient storage:
 
 ```python
 # In gcs_client.py - add compression
@@ -145,24 +145,23 @@ def upload_json_compressed(self, data: list, prefix: str = "raw") -> str:
 
 **Benefit:** ~70% storage reduction (1.5 MB → 0.5 MB)
 
-### 6. Run Locally (No Compute Costs)
+### 6. Use a Cloud Run Job (No Always-On Compute)
 
 ```bash
-# Run Prefect server locally (FREE)
-prefect server start
-
-# Run pipeline locally (FREE)
-uv run python flows/spotify_etl.py
+# Cloud Scheduler triggers this hourly in a Cloud Run Job; no VM, no Prefect server
+python -m flows.spotify_etl --limit 50
 ```
 
-**Cost:** $0 (no VM needed)
+A run takes seconds, which is far inside the Cloud Run and Cloud Scheduler free tiers (3 free scheduler jobs per billing account). The only likely charge is Artifact Registry storage for the image above 0.5 GB.
+
+**Cost:** ~$0 (set a budget alert anyway)
 
 ### 7. Limit Data Retention
 
 Keep only recent data:
 
 ```python
-# In prefect flow - add cleanup task
+# Optional cleanup task. Prefer a GCS lifecycle rule; note that deleting raw files removes the ability to replay them
 @task
 def cleanup_old_files():
     """Delete files older than 90 days"""
@@ -216,7 +215,7 @@ gcloud billing budgets create \
 
 ## Cost Breakdown (Realistic)
 
-### Scenario 1: Daily Run (Recommended)
+### Scenario 1: Daily Run
 ```
 GCS Storage:     1.5 MB/month    = $0.00 (free tier)
 GCS Operations:  30 ops/month    = $0.00 (free tier)
@@ -255,7 +254,7 @@ TOTAL:                           = $0.17/month ⚠️
 ## Recommendations for $0 Cost
 
 ### ✅ DO:
-1. **Run daily** (not hourly) - 30 runs/month
+1. **Run hourly at most** - 720 runs/month (hourly is needed because the API only returns the last 50 plays)
 2. **Use US region** - free tier only in US
 3. **Run locally** - no compute costs
 4. **Set lifecycle policy** - auto-delete old files
@@ -276,8 +275,8 @@ If you want **absolute zero cost**:
 
 ```bash
 # Store locally instead of GCS
-# Use SQLite instead of BigQuery
-# Use local Prefect server
+# Use DuckDB/SQLite instead of BigQuery
+# Run the CLI from cron on your own machine
 ```
 
 But you lose:
@@ -288,16 +287,16 @@ But you lose:
 
 ## Conclusion
 
-**With current setup (daily run):**
+**With the current setup (hourly Cloud Run Job):**
 - ✅ **Cost: $0/month**
 - ✅ Well within free tier limits
 - ✅ Room to scale 10x before any cost
 - ✅ No credit card charges
 
 **To maintain $0 cost:**
-1. Keep daily schedule (not more frequent)
-2. Set lifecycle policy (delete after 90 days)
-3. Run locally (no VM)
-4. Monitor usage monthly
+1. Keep the hourly schedule (720 runs/month is well within limits)
+2. Use a lifecycle policy to move or expire old raw files if storage grows
+3. Use a Cloud Run Job, not a VM
+4. Set a budget alert and check usage monthly
 
 **You're safe!** 🎉
