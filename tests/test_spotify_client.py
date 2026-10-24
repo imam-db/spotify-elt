@@ -11,7 +11,7 @@ def mock_spotify_client():
         client = SpotifyClient(
             client_id="test_id",
             client_secret="test_secret",
-            redirect_uri="http://127.0.0.1:8888/callback"
+            refresh_token="test_refresh"
         )
         yield client, mock
 
@@ -28,8 +28,9 @@ def test_get_recently_played_success(mock_spotify_client):
                 'track': {
                     'id': 'track1',
                     'name': 'Test Track',
-                    'artists': [{'id': 'artist1', 'name': 'Test Artist'}],
-                    'album': {'id': 'album1', 'name': 'Test Album'},
+                    'uri': 'spotify:track:track1',
+                    'artists': [{'id': 'artist1', 'name': 'Test Artist', 'uri': 'spotify:artist:artist1'}],
+                    'album': {'id': 'album1', 'name': 'Test Album', 'uri': 'spotify:album:album1'},
                     'duration_ms': 180000,
                     'popularity': 75,
                     'explicit': False
@@ -58,3 +59,30 @@ def test_get_recently_played_empty(mock_spotify_client):
     tracks = client.get_recently_played(limit=50)
     
     assert len(tracks) == 0
+
+
+def test_missing_refresh_token_fails_fast():
+    with pytest.raises(RuntimeError):
+        SpotifyClient(client_id="a", client_secret="b", refresh_token=None)
+
+
+def test_auth_is_headless_and_in_memory():
+    from spotipy.cache_handler import MemoryCacheHandler
+    from utils.spotify_client import build_auth_manager
+
+    auth = build_auth_manager("a", "b", "r")
+    assert auth.open_browser is False
+    assert isinstance(auth.cache_handler, MemoryCacheHandler)
+    assert auth.cache_handler.get_cached_token()["refresh_token"] == "r"
+
+
+def test_refresh_uses_refresh_token_without_browser():
+    from utils.spotify_client import build_auth_manager
+
+    auth = build_auth_manager("a", "b", "r")
+    with patch("webbrowser.open") as browser, patch.object(
+        auth, "refresh_access_token", return_value={"access_token": "new", "expires_at": 9999999999, "scope": "user-read-recently-played"}
+    ) as refresh:
+        assert auth.get_access_token(as_dict=False) == "new"
+    refresh.assert_called_once_with("r")
+    browser.assert_not_called()

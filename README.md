@@ -43,6 +43,19 @@ Kode tetap memakai `@flow`/`@task` Prefect, tapi flow dijalankan langsung di pro
 `prefect server start`, worker, atau `prefect deploy`. Penjadwalan dilakukan oleh
 Cloud Scheduler yang memicu Cloud Run Job.
 
+### Auth Spotify tanpa browser
+
+1. Sekali saja di laptop: `SPOTIFY_CLIENT_ID=... SPOTIFY_CLIENT_SECRET=... python scripts/get_refresh_token.py`
+   (login di browser, token dicetak ke terminal, tidak disimpan ke file).
+2. Simpan hasilnya sebagai secret `SPOTIFY_REFRESH_TOKEN` (Secret Manager / env).
+3. Pipeline membaca `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`, `SPOTIFY_REFRESH_TOKEN`
+   dari env, menyimpan access token hanya di memori, dan tidak pernah membuka browser.
+   Tidak ada lagi file `.spotify_cache`.
+
+### Atribusi
+
+Sebagian kode `utils/spotify_client.py` diadaptasi dari: _TODO: isi sumber, penulis, dan lisensi_.
+
 State incremental (`last_played_at`) hanya disimpan di GCS: `state/last_sync.json`.
 Tidak ada file state lokal, jadi aman untuk container stateless.
 
@@ -109,7 +122,7 @@ pip install -r requirements.txt
 ```bash
 export SPOTIFY_CLIENT_ID="your_client_id"
 export SPOTIFY_CLIENT_SECRET="your_client_secret"
-export SPOTIFY_REDIRECT_URI="http://localhost:8888/callback"
+export SPOTIFY_REFRESH_TOKEN="your_refresh_token"  # dari scripts/get_refresh_token.py
 ```
 
 ### 3. Konfigurasi Google Cloud
