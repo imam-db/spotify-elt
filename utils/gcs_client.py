@@ -66,6 +66,16 @@ class GCSClient:
             logger.error(f"Error uploading to GCS: {e}")
             raise
     
+    def upload_jsonl(self, records: List[Dict], path: str) -> str:
+        """Write records as newline-delimited JSON to an exact path. Never overwrites."""
+        content = "\n".join(json.dumps(r) for r in records) + "\n"
+        blob = self.bucket.blob(path)
+        # if_generation_match=0: fail instead of overwriting (raw zone is immutable)
+        blob.upload_from_string(content, content_type="application/x-ndjson", if_generation_match=0)
+        uri = f"gs://{self.bucket.name}/{path}"
+        logger.info(f"Uploaded {len(records)} record(s) to {uri}")
+        return uri
+
     def list_files(self, prefix: str = "raw", max_results: int = 100) -> List[str]:
         """
         List files di GCS bucket
