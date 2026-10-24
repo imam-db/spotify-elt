@@ -40,3 +40,17 @@ def test_flow_runs_without_server_and_saves_max_timestamp():
         result = spotify_etl.spotify_elt_flow.fn(limit=50)
     assert result["status"] == "success"
     assert result["last_timestamp"] == "2024-01-01T12:00:00Z"
+
+
+def test_raw_path_is_hive_partitioned_and_unique():
+    from datetime import datetime, timezone
+    p = spotify_etl.raw_object_path(datetime(2026, 10, 24, 9, 5, 7, tzinfo=timezone.utc), "abc")
+    assert p == "raw/spotify/recently_played/dt=2026-10-24/20261024T090507Z_abc.jsonl"
+
+
+def test_raw_metadata_keeps_record_unchanged():
+    from datetime import datetime, timezone
+    rec = {"played_at": "2026-10-24T09:00:00Z", "track_id": "t1"}
+    out = spotify_etl.add_raw_metadata([rec], "b1", datetime(2026, 10, 24, tzinfo=timezone.utc))
+    assert out[0] == {**rec, "_loaded_at": "2026-10-24T00:00:00+00:00", "_batch_id": "b1"}
+    assert "_batch_id" not in rec

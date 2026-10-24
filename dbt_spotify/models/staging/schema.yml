@@ -2,12 +2,17 @@ version: 2
 
 sources:
   - name: spotify_data
-    description: Raw Spotify data dari ETL pipeline
+    description: Raw layer - BigQuery external table over the immutable GCS landing zone (infra/bigquery/raw_external_table.sql).
     database: "{{ env_var('GCP_PROJECT_ID') }}"
-    schema: spotify_data
+    schema: "{{ env_var('BQ_RAW_DATASET', 'spotify_raw') }}"
     tables:
       - name: raw_recently_played
-        description: Raw recently played tracks dari Spotify API
+        identifier: recently_played
+        description: Raw recently-played tracks, unchanged from the Spotify API, plus _loaded_at/_batch_id. Partitioned by dt.
+        loaded_at_field: "timestamp(_loaded_at)"
+        freshness:
+          warn_after: {count: 6, period: hour}
+          error_after: {count: 24, period: hour}
         columns:
           - name: played_at
             description: Timestamp kapan track dimainkan

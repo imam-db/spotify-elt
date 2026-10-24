@@ -2,6 +2,32 @@
 
 Pipeline data engineering untuk mengambil data lengkap dari Spotify API, menyimpannya ke Google Cloud Storage, memproses di BigQuery dengan dbt, dan visualisasi di Looker Studio.
 
+
+## Architecture (ELT, medallion)
+
+![Architecture](docs/architecture.png)
+
+Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw) (open at excalidraw.com).
+
+### Raw layer (bronze)
+
+Each run lands the API response unchanged in an immutable, hive-partitioned path:
+
+```
+gs://$GCS_BUCKET_NAME/raw/spotify/recently_played/dt=YYYY-MM-DD/<UTC-timestamp>_<batch_id>.jsonl
+```
+
+Every record gets two lineage columns: `_loaded_at` (UTC ISO timestamp) and `_batch_id`. Files are write-once (`if_generation_match=0`), so the raw zone can always be replayed.
+
+BigQuery reads these files through an **external table** (no load job, no copy):
+
+```bash
+export GCP_PROJECT_ID=... GCS_BUCKET_NAME=... BQ_RAW_DATASET=spotify_raw BQ_LOCATION=US
+./infra/bigquery/create_raw_external_table.sh   # uses infra/bigquery/raw_external_table.sql
+```
+
+dbt reads it as `source('spotify_data', 'raw_recently_played')` → `${BQ_RAW_DATASET}.recently_played`, with source freshness on `_loaded_at` (warn 6h, error 24h): `dbt source freshness`.
+
 ## 🎵 What's New in v2.0
 
 **Data yang ditarik sekarang jauh lebih lengkap!**

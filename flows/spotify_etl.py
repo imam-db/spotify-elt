@@ -6,6 +6,8 @@ Transformasi dilakukan oleh dbt
 from prefect import flow, task
 import argparse
 import json
+import uuid
+from datetime import datetime, timezone
 import sys
 import os
 
@@ -57,10 +59,29 @@ def extract_spotify_data(limit: int = 50, after_timestamp: str = None) -> list:
     retry_delay_seconds=30
 )
 def load_to_gcs(tracks: list) -> str:
-    """Load data ke GCS"""
+    """Land the batch unchanged (plus metadata) in the immutable raw zone."""
+    now = datetime.now(timezone.utc)
+    batch_id = uuid.uuid4().hex
+    records = add_raw_metadata(tracks, batch_id=batch_id, loaded_at=now)
     gcs_client = GCSClient(bucket_name=GCS_BUCKET_NAME)
-    gcs_uri = gcs_client.upload_json(tracks, prefix="raw/spotify")
-    return gcs_uri
+    return gcs_client.upload_jsonl(records, raw_object_path(now, batch_id))
+
+
+RAW_PREFIX = "raw/spotify/recently_played"
+
+
+def raw_object_path(loaded_at: datetime, batch_id: str) -> str:
+    """Hive-partitioned, write-once object path: raw/.../dt=YYYY-MM-DD/<ts>_<batch>.jsonl"""
+    return (
+        f"{RAW_PREFIX}/dt={loaded_at:%Y-%m-%d}/"
+        f"{loaded_at:%Y%m%dT%H%M%SZ}_{batch_id}.jsonl"
+    )
+
+
+def add_raw_metadata(tracks: list, batch_id: str, loaded_at: datetime) -> list:
+    """Copy records unchanged and append lineage metadata columns."""
+    ts = loaded_at.isoformat()
+    return [{**t, "_loaded_at": ts, "_batch_id": batch_id} for t in tracks]
 
 
 def latest_played_at(tracks: list) -> str:
@@ -121,7 +142,7 @@ def spotify_elt_flow(limit: int = 50):
     print(f"💾 Updated state: {latest_timestamp}")
     
     print("🎉 Pipeline completed successfully!")
-    print("💡 Run 'dbt run' to transform data in BigQuery")
+    print("💡 Run 'dbt build' to transform data in BigQuery")
     
     return {
         "tracks_extracted": len(tracks),
