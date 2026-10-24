@@ -30,6 +30,22 @@ Pipeline data engineering untuk mengambil data lengkap dari Spotify API, menyimp
 - 🏗️ **[Architecture](ARCHITECTURE.md)** - System architecture
 - 💰 **[Cost Optimization](COST_OPTIMIZATION.md)** - Cost optimization guide
 
+## Menjalankan pipeline (tanpa Prefect server/worker)
+
+Satu entrypoint saja:
+
+```bash
+python -m flows.spotify_etl --limit 50
+```
+
+Kode tetap memakai `@flow`/`@task` Prefect, tapi flow dijalankan langsung di proses
+(Prefect memakai mode ephemeral lokal). **Jangan set `PREFECT_API_URL`**; tidak perlu
+`prefect server start`, worker, atau `prefect deploy`. Penjadwalan dilakukan oleh
+Cloud Scheduler yang memicu Cloud Run Job.
+
+State incremental (`last_played_at`) hanya disimpan di GCS: `state/last_sync.json`.
+Tidak ada file state lokal, jadi aman untuk container stateless.
+
 ## Arsitektur
 
 ```
