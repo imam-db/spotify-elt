@@ -15,6 +15,10 @@ class FakeResponse:
     def json(self) -> dict:
         return self._body
 
+    @property
+    def text(self) -> str:
+        return json.dumps(self._body)
+
     def raise_for_status(self) -> None:
         if self.status_code >= 400:
             raise RuntimeError(f"HTTP {self.status_code}")
@@ -146,9 +150,10 @@ def test_fetch_follows_next_and_stops_on_empty_page():
     assert [u for u, _ in seen] == [extract.RECENTLY_PLAYED_URL, "page2", "page3"]
 
 
-def test_fetch_raises_on_http_error():
-    with pytest.raises(RuntimeError):
-        extract.fetch_recently_played("acc", None, lambda *a, **k: FakeResponse({}, 401))
+def test_fetch_reports_spotify_error_body():
+    body = {"error": {"status": 403, "message": "Forbidden"}}
+    with pytest.raises(SystemExit, match="403.*Forbidden"):
+        extract.fetch_recently_played("acc", None, lambda *a, **k: FakeResponse(body, 403))
 
 
 # --- run ------------------------------------------------------------------
