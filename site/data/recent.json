@@ -1,6 +1,168 @@
 {
   "plays": [
     {
+      "album": "Kulihat, Kudengar, Kurasa",
+      "album_id": "4pzLKNjb0KZBh9KMuwccDU",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-17T13:24:19.219000Z",
+      "track": "Mengejar Matahari",
+      "track_id": "5cGvCQYsh98oklfvH6Dl0n"
+    },
+    {
+      "album": "Cerita Cinta",
+      "album_id": "7fqO7s8kRiS08Cph3rkpOz",
+      "artist": "Kahitna",
+      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
+      "played_at": "2026-12-17T13:21:00.210000Z",
+      "track": "Cerita Cinta",
+      "track_id": "7Ehk7Ml72Hhe4ASO2Wa16j"
+    },
+    {
+      "album": "Keyakinan",
+      "album_id": "0N3BD5YQWBvEbjSYmCMGSF",
+      "artist": "Reza Artamevia",
+      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "played_at": "2026-12-17T13:16:35.724000Z",
+      "track": "Berharap Tak Berpisah",
+      "track_id": "5xKovpSlp7iKLMQTwGhOaD"
+    },
+    {
+      "album": "Album Satu",
+      "album_id": "60OnIH0pqdnbN6OqrY2tJI",
+      "artist": "Dea Mirella",
+      "artist_id": "78i9tlFRGQDDTeWAxzEjbs",
+      "played_at": "2026-12-17T13:12:27.948000Z",
+      "track": "Miliki Aku",
+      "track_id": "5PgVQ3G4C6P4CW2n9Y3Ktc"
+    },
+    {
+      "album": "Bahasa Kalbu",
+      "album_id": "4IQlUwtNfn3rpNSqhOEOLS",
+      "artist": "Titi DJ",
+      "artist_id": "2XHFhl3jenckLAT8SWVegS",
+      "played_at": "2026-12-17T13:07:52.025000Z",
+      "track": "Jangan Berhenti Mencintaiku",
+      "track_id": "3LRWiR47CbjuU7Jb2AcuVc"
+    },
+    {
+      "album": "Sesuatu Yang Tertunda",
+      "album_id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "played_at": "2026-12-17T13:03:13.419000Z",
+      "track": "Semua Tak Sama",
+      "track_id": "4DSOQ3kfCw70iWDswduLGN"
+    },
+    {
+      "album": "A Head Full of Dreams",
+      "album_id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T09:20:14.547000Z",
+      "track": "Up&Up",
+      "track_id": "31L9yLXSj6LpCFupyMV6CR"
+    },
+    {
+      "album": "Flags",
+      "album_id": "4JYjZh7R8F7Na5x1lVqOl9",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T09:14:26.938000Z",
+      "track": "Flags",
+      "track_id": "2RZ8SjEJYJHZ8YCUzls77w"
+    },
+    {
+      "album": "feelslikeimfallinginlove",
+      "album_id": "6RjTapeTvms8jSeIRGc5Ve",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T09:10:49.900000Z",
+      "track": "feelslikeimfallinginlove - Single Version",
+      "track_id": "1YsU8rW2u8z4F0pwOBQ4Ea"
+    },
+    {
+      "album": "A Head Full of Dreams",
+      "album_id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T09:06:51.639000Z",
+      "track": "Birds",
+      "track_id": "3HWDWyIqWuLsTHECx9DvXF"
+    },
+    {
+      "album": "Everyday Life",
+      "album_id": "2FeyIYDDAQqcOJKOKhvHdr",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T09:03:02.003000Z",
+      "track": "Orphans",
+      "track_id": "03T4ttRCiLXST6MZjeMwmR"
+    },
+    {
+      "album": "Mylo Xyloto",
+      "album_id": "2R7iJz5uaHjLEVnMkloO18",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T08:59:44.012000Z",
+      "track": "Princess of China",
+      "track_id": "4HXOBjwv2RnLpGG4xWOO6N"
+    },
+    {
+      "album": "Christmas Lights",
+      "album_id": "06CvxUVwS8h2aJYcCtApgy",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T08:52:24Z",
+      "track": "Christmas Lights",
+      "track_id": "4fzyvSu73BhGvi96p2zwjL"
+    },
+    {
+      "album": "Viva La Vida or Death and All His Friends",
+      "album_id": "1CEODgTmTwLyabvwd7HBty",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T08:48:20.987000Z",
+      "track": "Violet Hill",
+      "track_id": "1ZqHjApl3pfzwjweTfMi0g"
+    },
+    {
+      "album": "Parachutes",
+      "album_id": "6ZG5lRT77aJ3btmArcykra",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-17T08:44:37.813000Z",
+      "track": "Yellow",
+      "track_id": "3AJwUDP919kvQ9QcozQPxg"
+    },
+    {
+      "album": "Potret II",
+      "album_id": "31IoksqFlfWn3P6r5U3o6F",
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "played_at": "2026-12-17T08:36:48.011000Z",
+      "track": "Salah",
+      "track_id": "70JTKMRMXueCMdBmvfCnPY"
+    },
+    {
+      "album": "Maybe You've Been Brainwashed Too",
+      "album_id": "13btXEnBerpA1UjIVtsMAR",
+      "artist": "New Radicals",
+      "artist_id": "0Grjlu7ncIuCaSYvCs9fcd",
+      "played_at": "2026-12-17T08:33:24.396000Z",
+      "track": "Someday We'll Know",
+      "track_id": "5X0zqWSaSnulsbf74CrljV"
+    },
+    {
+      "album": "Fresh Meat",
+      "album_id": "49vpPagMrWaSIbkoxNE2ba",
+      "artist": "Arkarna",
+      "artist_id": "66HrV4IC0VbLmy0vF3sqty",
+      "played_at": "2026-12-17T08:29:46.377000Z",
+      "track": "So Little Time",
+      "track_id": "4zuJ2WhamXtMObfpXtwpFu"
+    },
+    {
       "album": "Dish of the Day",
       "album_id": "3epesmrZX0KYpeImQtcVUa",
       "artist": "Fools Garden",

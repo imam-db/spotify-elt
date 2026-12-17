@@ -1,0 +1,114 @@
+{
+  "albums": 8,
+  "best_chart_rank": 1,
+  "days_played": 1,
+  "first_played_at": "2026-12-17T08:44:37.813000Z",
+  "id": "4gzpq5DPGxSnKTe4SA8HAU",
+  "last_played_at": "2026-12-17T09:20:14.547000Z",
+  "minutes": 37.62,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 9
+    }
+  ],
+  "name": "Coldplay",
+  "peak_week": {
+    "plays": 9,
+    "week": "2026-W51"
+  },
+  "plays": 9,
+  "rank": 1,
+  "schema_version": 1,
+  "top_albums": [
+    {
+      "id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "name": "A Head Full of Dreams",
+      "plays": 2
+    },
+    {
+      "id": "4JYjZh7R8F7Na5x1lVqOl9",
+      "name": "Flags",
+      "plays": 1
+    },
+    {
+      "id": "6RjTapeTvms8jSeIRGc5Ve",
+      "name": "feelslikeimfallinginlove",
+      "plays": 1
+    },
+    {
+      "id": "2FeyIYDDAQqcOJKOKhvHdr",
+      "name": "Everyday Life",
+      "plays": 1
+    },
+    {
+      "id": "2R7iJz5uaHjLEVnMkloO18",
+      "name": "Mylo Xyloto",
+      "plays": 1
+    },
+    {
+      "id": "06CvxUVwS8h2aJYcCtApgy",
+      "name": "Christmas Lights",
+      "plays": 1
+    },
+    {
+      "id": "1CEODgTmTwLyabvwd7HBty",
+      "name": "Viva La Vida or Death and All His Friends",
+      "plays": 1
+    },
+    {
+      "id": "6ZG5lRT77aJ3btmArcykra",
+      "name": "Parachutes",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "31L9yLXSj6LpCFupyMV6CR",
+      "name": "Up&Up",
+      "plays": 1
+    },
+    {
+      "id": "2RZ8SjEJYJHZ8YCUzls77w",
+      "name": "Flags",
+      "plays": 1
+    },
+    {
+      "id": "1YsU8rW2u8z4F0pwOBQ4Ea",
+      "name": "feelslikeimfallinginlove - Single Version",
+      "plays": 1
+    },
+    {
+      "id": "3HWDWyIqWuLsTHECx9DvXF",
+      "name": "Birds",
+      "plays": 1
+    },
+    {
+      "id": "03T4ttRCiLXST6MZjeMwmR",
+      "name": "Orphans",
+      "plays": 1
+    },
+    {
+      "id": "4HXOBjwv2RnLpGG4xWOO6N",
+      "name": "Princess of China",
+      "plays": 1
+    },
+    {
+      "id": "4fzyvSu73BhGvi96p2zwjL",
+      "name": "Christmas Lights",
+      "plays": 1
+    },
+    {
+      "id": "1ZqHjApl3pfzwjweTfMi0g",
+      "name": "Violet Hill",
+      "plays": 1
+    },
+    {
+      "id": "3AJwUDP919kvQ9QcozQPxg",
+      "name": "Yellow",
+      "plays": 1
+    }
+  ],
+  "tracks": 9,
+  "weeks_on_chart": 1
+}

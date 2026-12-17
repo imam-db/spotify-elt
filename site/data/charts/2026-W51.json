@@ -1,15 +1,27 @@
 {
   "albums": [
     {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "movement": "new",
+      "name": "A Head Full of Dreams",
+      "peak_rank": 1,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 1,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "movement": "new",
       "name": "Tirai",
-      "peak_rank": 1,
+      "peak_rank": 2,
       "plays": 2,
       "previous_rank": null,
-      "rank": 1,
+      "rank": 2,
       "weeks_on_chart": 1
     },
     {
@@ -18,10 +30,10 @@
       "id": "0gPs7f2gxGCvPzq1l3s1Wn",
       "movement": "new",
       "name": "BOSSATRONICA",
-      "peak_rank": 2,
+      "peak_rank": 3,
       "plays": 2,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 3,
       "weeks_on_chart": 1
     },
     {
@@ -30,10 +42,10 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "movement": "new",
       "name": "Alexa Special Edition",
-      "peak_rank": 3,
+      "peak_rank": 4,
       "plays": 2,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 4,
       "weeks_on_chart": 1
     },
     {
@@ -42,10 +54,10 @@
       "id": "1WP2z2APltSSXR4GUsLsR0",
       "movement": "new",
       "name": "Mata Roda",
-      "peak_rank": 4,
+      "peak_rank": 5,
       "plays": 2,
       "previous_rank": null,
-      "rank": 4,
+      "rank": 5,
       "weeks_on_chart": 1
     },
     {
@@ -54,10 +66,10 @@
       "id": "7h5xn0Olvx2p0eQcSt1Osy",
       "movement": "new",
       "name": "Metallica (Remastered Deluxe Box Set)",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
       "weeks_on_chart": 1
     },
     {
@@ -66,10 +78,22 @@
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "movement": "new",
       "name": "AkustiChrisye",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "movement": "new",
+      "name": "Sesuatu Yang Tertunda",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +102,10 @@
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "movement": "new",
       "name": "Best Of",
-      "peak_rank": 7,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +114,22 @@
       "id": "3sVQ6BZbUhZWVRQBEvzdt2",
       "movement": "new",
       "name": "Kisah Kehidupan",
-      "peak_rank": 8,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Arkarna",
+      "artist_id": "66HrV4IC0VbLmy0vF3sqty",
+      "id": "49vpPagMrWaSIbkoxNE2ba",
+      "movement": "new",
+      "name": "Fresh Meat",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +138,10 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "movement": "new",
       "name": "Lain Dunia",
-      "peak_rank": 9,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +150,10 @@
       "id": "45CIc1fh2tlP7EdCgp9waS",
       "movement": "new",
       "name": "Kilas Balik",
-      "peak_rank": 10,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +162,10 @@
       "id": "1mfgNdtNyaxHBcg7pJ1PcR",
       "movement": "new",
       "name": "Tutur Hayat",
-      "peak_rank": 11,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +174,10 @@
       "id": "6O2Cda28BvsVwyNU79TXM9",
       "movement": "new",
       "name": "Metanoia",
-      "peak_rank": 12,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +186,10 @@
       "id": "2LU1LtCPsmR9VOs4CokqVX",
       "movement": "new",
       "name": "Protonema",
-      "peak_rank": 13,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +198,10 @@
       "id": "57qz9fO792T8n6ndrprJ5j",
       "movement": "new",
       "name": "Keajaiban",
-      "peak_rank": 14,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -174,10 +210,10 @@
       "id": "1Nb75qknxd4L0P5xnlZDoi",
       "movement": "new",
       "name": "Ideologi, Sikap, Otak",
-      "peak_rank": 15,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -186,10 +222,10 @@
       "id": "0fNR1kZbbC4qOIgOp1zuk3",
       "movement": "new",
       "name": "K.O.",
-      "peak_rank": 16,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -198,42 +234,6 @@
       "id": "0rgrbWLOr4a6mmwHNeAUCC",
       "movement": "new",
       "name": "Wong",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "dr.pm",
-      "artist_id": "6K8PNgfYdYhkfiOrBYaqWq",
-      "id": "5PDkn7agLTyz6ngh7eyQZI",
-      "movement": "new",
-      "name": "Sosok",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Basboi",
-      "artist_id": "0mmlthXmJKSeIhvmXso3z9",
-      "id": "1DbVqDub31P40C9YNCcNVG",
-      "movement": "new",
-      "name": "Adulting For Dummies",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "T A T O",
-      "artist_id": "2IJ8oh3Gh6pX8RSJ4mLo2U",
-      "id": "1xiKjz2L3VRftQd6ITvNhv",
-      "movement": "new",
-      "name": "Hit Bank Terlaris & Terpopuler 97",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -243,19 +243,19 @@
   ],
   "artists": [
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Coldplay",
       "peak_rank": 1,
-      "plays": 2,
+      "plays": 9,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
     },
     {
-      "id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "movement": "new",
-      "name": "Tarrarin",
+      "name": "Padi",
       "peak_rank": 2,
       "plays": 2,
       "previous_rank": null,
@@ -263,9 +263,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Base Jam",
+      "name": "Rafika Duri",
       "peak_rank": 3,
       "plays": 2,
       "previous_rank": null,
@@ -273,9 +273,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "19aDvXqd8iJncnUTcxy4Ge",
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "movement": "new",
-      "name": "Alexa",
+      "name": "Reza Artamevia",
       "peak_rank": 4,
       "plays": 2,
       "previous_rank": null,
@@ -283,9 +283,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1AeEfjFOH9wilAH7eYeETa",
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
       "movement": "new",
-      "name": "Orkes Pensil Alis",
+      "name": "Tarrarin",
       "peak_rank": 5,
       "plays": 2,
       "previous_rank": null,
@@ -293,39 +293,39 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "movement": "new",
-      "name": "Metallica",
+      "name": "Base Jam",
       "peak_rank": 6,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 6,
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "19aDvXqd8iJncnUTcxy4Ge",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Alexa",
       "peak_rank": 7,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 7,
       "weeks_on_chart": 1
     },
     {
-      "id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "1AeEfjFOH9wilAH7eYeETa",
       "movement": "new",
-      "name": "Anggun",
+      "name": "Orkes Pensil Alis",
       "peak_rank": 8,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 8,
       "weeks_on_chart": 1
     },
     {
-      "id": "574Sftrqpo7OKHWPXprSMx",
+      "id": "2ye2Wgw4gimLv2eAKyk1NB",
       "movement": "new",
-      "name": "Al-Ghazali",
+      "name": "Metallica",
       "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Padi",
+      "name": "Chrisye",
       "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "3ahVFszO9ucf8JQLCNQeYA",
       "movement": "new",
-      "name": "Gigi",
+      "name": "Anggun",
       "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "16B3ICSQCPu4C6L5TEHXQe",
+      "id": "574Sftrqpo7OKHWPXprSMx",
       "movement": "new",
-      "name": "Rio Clappy",
+      "name": "Al-Ghazali",
       "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "29sYgtFF2sRAVbzZ64rbkB",
+      "id": "66HrV4IC0VbLmy0vF3sqty",
       "movement": "new",
-      "name": "Skastra",
+      "name": "Arkarna",
       "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5t4mkvV2Yzx8UXFGaFOM2w",
+      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
       "movement": "new",
-      "name": "Protonema",
+      "name": "Gigi",
       "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "16B3ICSQCPu4C6L5TEHXQe",
       "movement": "new",
-      "name": "Reza Artamevia",
+      "name": "Rio Clappy",
       "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "29sYgtFF2sRAVbzZ64rbkB",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Skastra",
       "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "38WNCkKE1yfMPShLzqvSDR",
+      "id": "5t4mkvV2Yzx8UXFGaFOM2w",
       "movement": "new",
-      "name": "Boomerang",
+      "name": "Protonema",
       "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "7v6IIFpLYnp34paTPfFGnV",
+      "id": "5YgSS2wjwdK1AwdWRDBjRa",
       "movement": "new",
-      "name": "Wong",
+      "name": "Ahmad Band",
       "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6K8PNgfYdYhkfiOrBYaqWq",
+      "id": "38WNCkKE1yfMPShLzqvSDR",
       "movement": "new",
-      "name": "dr.pm",
+      "name": "Boomerang",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0mmlthXmJKSeIhvmXso3z9",
+      "id": "7v6IIFpLYnp34paTPfFGnV",
       "movement": "new",
-      "name": "Basboi",
+      "name": "Wong",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -496,15 +496,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "31L9yLXSj6LpCFupyMV6CR",
+      "movement": "new",
+      "name": "Up&Up",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Metallica",
       "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
       "id": "6QAsrXPnMSXIbV0yEJHlEX",
       "movement": "new",
       "name": "Nothing Else Matters - Remastered 2021",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
       "weeks_on_chart": 1
     },
     {
@@ -513,10 +525,22 @@
       "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "movement": "new",
       "name": "Pagi",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "movement": "new",
+      "name": "Semua Tak Sama",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -525,10 +549,10 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "movement": "new",
       "name": "Mimpi",
-      "peak_rank": 7,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -537,10 +561,22 @@
       "id": "1ltqjgdkalJm0ZYtmj4eSP",
       "movement": "new",
       "name": "Kisah Kehidupan",
-      "peak_rank": 8,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Arkarna",
+      "artist_id": "66HrV4IC0VbLmy0vF3sqty",
+      "id": "4zuJ2WhamXtMObfpXtwpFu",
+      "movement": "new",
+      "name": "So Little Time",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -549,10 +585,10 @@
       "id": "0GI6KBji23F1191IABn0FL",
       "movement": "new",
       "name": "Begitu Indah",
-      "peak_rank": 9,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -561,10 +597,10 @@
       "id": "3X14QAmAzGweqpmCHSjkxp",
       "movement": "new",
       "name": "Terbang",
-      "peak_rank": 10,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +609,10 @@
       "id": "2XxZXKf4QpJAlGg8p7xHVe",
       "movement": "new",
       "name": "Belia",
-      "peak_rank": 11,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +621,10 @@
       "id": "6fG1SaZo1nFbcZQRU95rUs",
       "movement": "new",
       "name": "Oh Malam",
-      "peak_rank": 12,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +633,10 @@
       "id": "1awOkg1anPlfYXPLGzi2vW",
       "movement": "new",
       "name": "Kiranya",
-      "peak_rank": 13,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +645,10 @@
       "id": "3ABVIB4QRVutz31C5uGSmP",
       "movement": "new",
       "name": "Pertama",
-      "peak_rank": 14,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +657,10 @@
       "id": "0YXvBsyi6PWxVva36Ducsa",
       "movement": "new",
       "name": "Aku Cinta Kau dan Dia",
-      "peak_rank": 15,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -633,10 +669,10 @@
       "id": "2y9L7Aibzu9wvVUhWYERvg",
       "movement": "new",
       "name": "Kisah",
-      "peak_rank": 16,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -645,42 +681,6 @@
       "id": "2WGMJlGP8tp0hJe2F4heFI",
       "movement": "new",
       "name": "Tak Ingin",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "dr.pm",
-      "artist_id": "6K8PNgfYdYhkfiOrBYaqWq",
-      "id": "2YgCQs02ZXcNR4Kyqxswus",
-      "movement": "new",
-      "name": "Damai Mimpi",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Basboi",
-      "artist_id": "0mmlthXmJKSeIhvmXso3z9",
-      "id": "5jSsYb2otlowbQELi1HHmc",
-      "movement": "new",
-      "name": "Bismillah",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "T A T O",
-      "artist_id": "2IJ8oh3Gh6pX8RSJ4mLo2U",
-      "id": "2QhxrzDmyZZAS4sXl7jNCt",
-      "movement": "new",
-      "name": "Satu Senyum Saja",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

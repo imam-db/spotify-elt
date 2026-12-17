@@ -1,5 +1,11 @@
 {
-  "artists": [],
+  "artists": [
+    {
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
+      "plays": 9
+    }
+  ],
   "periods": [
     "7d",
     "30d",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T08:24:36.811000Z",
+  "as_of": "2026-12-17T13:24:19.219000Z",
   "daily": [
     {
       "date": "2026-12-15",
@@ -13,8 +13,8 @@
     },
     {
       "date": "2026-12-17",
-      "minutes": 91.58,
-      "plays": 20
+      "minutes": 168.09,
+      "plays": 38
     }
   ],
   "hourly": {
@@ -122,12 +122,12 @@
         0,
         1,
         13,
+        13,
+        5,
+        0,
+        0,
+        0,
         6,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0
@@ -216,11 +216,32 @@
   "timezone": "Asia/Jakarta",
   "top_artists": [
     {
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "minutes": 37.63,
+      "name": "Coldplay",
+      "plays": 9,
+      "tracks": 9
+    },
+    {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "minutes": 10.81,
+      "name": "Padi",
+      "plays": 2,
+      "tracks": 2
+    },
+    {
       "id": "3ErcfJwO96HGsKIyGOjvfI",
       "minutes": 9.66,
       "name": "Rafika Duri",
       "plays": 2,
       "tracks": 1
+    },
+    {
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "minutes": 8.93,
+      "name": "Reza Artamevia",
+      "plays": 2,
+      "tracks": 2
     },
     {
       "id": "0KKh5D2k0gvbsSKwDiR00f",
@@ -263,27 +284,6 @@
       "name": "Chrisye",
       "plays": 1,
       "tracks": 1
-    },
-    {
-      "id": "3ahVFszO9ucf8JQLCNQeYA",
-      "minutes": 5.63,
-      "name": "Anggun",
-      "plays": 1,
-      "tracks": 1
-    },
-    {
-      "id": "574Sftrqpo7OKHWPXprSMx",
-      "minutes": 5.57,
-      "name": "Al-Ghazali",
-      "plays": 1,
-      "tracks": 1
-    },
-    {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "minutes": 5.15,
-      "name": "Padi",
-      "plays": 1,
-      "tracks": 1
     }
   ],
   "top_tracks": [
@@ -324,66 +324,66 @@
       "plays": 2
     },
     {
-      "artist": "Fools Garden",
-      "artist_id": "0jRqFvRKCDryHOgrgFqsKG",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
       "days_in_rotation": 0,
-      "id": "2epbL7s3RFV81K5UhTgZje",
-      "last_played_at": "2026-12-17T08:24:36.811000Z",
-      "name": "Lemon Tree",
+      "id": "5cGvCQYsh98oklfvH6Dl0n",
+      "last_played_at": "2026-12-17T13:24:19.219000Z",
+      "name": "Mengejar Matahari",
       "plays": 1
     },
     {
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "artist": "Kahitna",
+      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
       "days_in_rotation": 0,
-      "id": "5bRMHG4XlYlbISP2EjSpx0",
-      "last_played_at": "2026-12-17T08:21:25.311000Z",
-      "name": "Jatuh Cinta",
+      "id": "7Ehk7Ml72Hhe4ASO2Wa16j",
+      "last_played_at": "2026-12-17T13:21:00.210000Z",
+      "name": "Cerita Cinta",
       "plays": 1
     },
     {
-      "artist": "Wong",
-      "artist_id": "7v6IIFpLYnp34paTPfFGnV",
+      "artist": "Reza Artamevia",
+      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "days_in_rotation": 0,
-      "id": "2WGMJlGP8tp0hJe2F4heFI",
-      "last_played_at": "2026-12-17T08:17:15.080000Z",
-      "name": "Tak Ingin",
+      "id": "5xKovpSlp7iKLMQTwGhOaD",
+      "last_played_at": "2026-12-17T13:16:35.724000Z",
+      "name": "Berharap Tak Berpisah",
       "plays": 1
     },
     {
-      "artist": "Bunga",
-      "artist_id": "1pELtwHOyeDM1ecKfux8Tw",
+      "artist": "Dea Mirella",
+      "artist_id": "78i9tlFRGQDDTeWAxzEjbs",
       "days_in_rotation": 0,
-      "id": "2cF7TjJ8gMRNq7bgJFSvKh",
-      "last_played_at": "2026-12-17T08:12:30.062000Z",
-      "name": "Kasih Jangan Pergi",
+      "id": "5PgVQ3G4C6P4CW2n9Y3Ktc",
+      "last_played_at": "2026-12-17T13:12:27.948000Z",
+      "name": "Miliki Aku",
       "plays": 1
     },
     {
-      "artist": "Gigi",
-      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "artist": "Titi DJ",
+      "artist_id": "2XHFhl3jenckLAT8SWVegS",
       "days_in_rotation": 0,
-      "id": "3X14QAmAzGweqpmCHSjkxp",
-      "last_played_at": "2026-12-17T08:08:01.810000Z",
-      "name": "Terbang",
+      "id": "3LRWiR47CbjuU7Jb2AcuVc",
+      "last_played_at": "2026-12-17T13:07:52.025000Z",
+      "name": "Jangan Berhenti Mencintaiku",
       "plays": 1
     },
     {
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
       "days_in_rotation": 0,
-      "id": "62pM3uBfRYhAvJQzvJSFBQ",
-      "last_played_at": "2026-12-17T08:02:53.811000Z",
-      "name": "Pagi",
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "last_played_at": "2026-12-17T13:03:13.419000Z",
+      "name": "Semua Tak Sama",
       "plays": 1
     }
   ],
   "totals": {
-    "artists": 45,
+    "artists": 53,
     "first_day": "2026-12-15",
     "last_day": "2026-12-17",
-    "minutes": 211.47,
-    "plays": 50,
-    "tracks": 46
+    "minutes": 287.98,
+    "plays": 68,
+    "tracks": 64
   }
 }

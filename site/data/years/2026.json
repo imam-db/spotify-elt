@@ -1,12 +1,20 @@
 {
   "albums": [
     {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "name": "A Head Full of Dreams",
+      "plays": 2,
+      "rank": 1
+    },
+    {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "name": "Tirai",
       "plays": 2,
-      "rank": 1
+      "rank": 2
     },
     {
       "artist": "Tarrarin",
@@ -14,7 +22,7 @@
       "id": "0gPs7f2gxGCvPzq1l3s1Wn",
       "name": "BOSSATRONICA",
       "plays": 2,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Alexa",
@@ -22,7 +30,7 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "name": "Alexa Special Edition",
       "plays": 2,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Orkes Pensil Alis",
@@ -30,7 +38,7 @@
       "id": "1WP2z2APltSSXR4GUsLsR0",
       "name": "Mata Roda",
       "plays": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Metallica",
@@ -38,7 +46,7 @@
       "id": "7h5xn0Olvx2p0eQcSt1Osy",
       "name": "Metallica (Remastered Deluxe Box Set)",
       "plays": 1,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Chrisye",
@@ -46,7 +54,15 @@
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "name": "AkustiChrisye",
       "plays": 1,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "name": "Sesuatu Yang Tertunda",
+      "plays": 1,
+      "rank": 8
     },
     {
       "artist": "Anggun",
@@ -54,7 +70,7 @@
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "name": "Best Of",
       "plays": 1,
-      "rank": 7
+      "rank": 9
     },
     {
       "artist": "Al-Ghazali",
@@ -62,90 +78,74 @@
       "id": "3sVQ6BZbUhZWVRQBEvzdt2",
       "name": "Kisah Kehidupan",
       "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0nDCPJisoeMqIPBZu8L2Z1",
-      "name": "Lain Dunia",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Gigi",
-      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
-      "id": "45CIc1fh2tlP7EdCgp9waS",
-      "name": "Kilas Balik",
-      "plays": 1,
       "rank": 10
     }
   ],
   "artists": [
     {
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
+      "plays": 9,
+      "rank": 1
+    },
+    {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "name": "Padi",
+      "plays": 2,
+      "rank": 2
+    },
+    {
       "id": "3ErcfJwO96HGsKIyGOjvfI",
       "name": "Rafika Duri",
       "plays": 2,
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "name": "Reza Artamevia",
+      "plays": 2,
+      "rank": 4
     },
     {
       "id": "0KKh5D2k0gvbsSKwDiR00f",
       "name": "Tarrarin",
       "plays": 2,
-      "rank": 2
+      "rank": 5
     },
     {
       "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "name": "Base Jam",
       "plays": 2,
-      "rank": 3
+      "rank": 6
     },
     {
       "id": "19aDvXqd8iJncnUTcxy4Ge",
       "name": "Alexa",
       "plays": 2,
-      "rank": 4
+      "rank": 7
     },
     {
       "id": "1AeEfjFOH9wilAH7eYeETa",
       "name": "Orkes Pensil Alis",
       "plays": 2,
-      "rank": 5
+      "rank": 8
     },
     {
       "id": "2ye2Wgw4gimLv2eAKyk1NB",
       "name": "Metallica",
       "plays": 1,
-      "rank": 6
+      "rank": 9
     },
     {
       "id": "2NteKKMj3takKR3ABTd279",
       "name": "Chrisye",
       "plays": 1,
-      "rank": 7
-    },
-    {
-      "id": "3ahVFszO9ucf8JQLCNQeYA",
-      "name": "Anggun",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "id": "574Sftrqpo7OKHWPXprSMx",
-      "name": "Al-Ghazali",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "name": "Padi",
-      "plays": 1,
       "rank": 10
     }
   ],
   "busiest_day": {
-    "date": "2026-12-15",
-    "plays": 30
+    "date": "2026-12-17",
+    "plays": 38
   },
   "days_played": 2,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
@@ -165,18 +165,18 @@
     13,
     10,
     13,
+    13,
+    5,
+    0,
+    0,
+    0,
     6,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0
   ],
-  "last_played_at": "2026-12-17T08:24:36.811000Z",
-  "minutes": 211.49,
+  "last_played_at": "2026-12-17T13:24:19.219000Z",
+  "minutes": 287.98,
   "monthly": [
     {
       "month": "2026-01",
@@ -235,11 +235,11 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 45,
-      "plays": 50
+      "new_artists": 53,
+      "plays": 68
     }
   ],
-  "plays": 50,
+  "plays": 68,
   "schema_version": 1,
   "tracks": [
     {
@@ -275,12 +275,20 @@
       "rank": 4
     },
     {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "31L9yLXSj6LpCFupyMV6CR",
+      "name": "Up&Up",
+      "plays": 1,
+      "rank": 5
+    },
+    {
       "artist": "Metallica",
       "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
       "id": "6QAsrXPnMSXIbV0yEJHlEX",
       "name": "Nothing Else Matters - Remastered 2021",
       "plays": 1,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Chrisye",
@@ -288,7 +296,15 @@
       "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "name": "Pagi",
       "plays": 1,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "name": "Semua Tak Sama",
+      "plays": 1,
+      "rank": 8
     },
     {
       "artist": "Anggun",
@@ -296,29 +312,13 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "name": "Mimpi",
       "plays": 1,
-      "rank": 7
+      "rank": 9
     },
     {
       "artist": "Al-Ghazali",
       "artist_id": "574Sftrqpo7OKHWPXprSMx",
       "id": "1ltqjgdkalJm0ZYtmj4eSP",
       "name": "Kisah Kehidupan",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0GI6KBji23F1191IABn0FL",
-      "name": "Begitu Indah",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Gigi",
-      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
-      "id": "3X14QAmAzGweqpmCHSjkxp",
-      "name": "Terbang",
       "plays": 1,
       "rank": 10
     }
