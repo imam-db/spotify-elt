@@ -1,4 +1,4 @@
--- Pola dengar per hari dalam seminggu dan jam (waktu lokal).
+-- Plays by day of week and hour (local time).
 with hourly as (
     select
         day_of_week,

@@ -1,10 +1,10 @@
-"""Sekali jalan di laptop: login ke Spotify dan cetak refresh token.
+"""Run once on your laptop: log in to Spotify and print a refresh token.
 
-    uv run --group dev python scripts/get_refresh_token.py
+    uv run python scripts/get_refresh_token.py
 
-Butuh SPOTIFY_CLIENT_ID dan SPOTIFY_CLIENT_SECRET di .env, dan redirect URI
-`http://127.0.0.1:8888/callback` terdaftar di Spotify Developer Dashboard.
-Simpan hasilnya sebagai secret SPOTIFY_REFRESH_TOKEN di GitHub. Jangan commit.
+Needs SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET in .env, and the redirect URI
+`http://127.0.0.1:8888/callback` registered in the Spotify Developer Dashboard.
+Store the result as the SPOTIFY_REFRESH_TOKEN secret on GitHub. Never commit it.
 """
 
 import os
@@ -20,10 +20,10 @@ oauth = SpotifyOAuth(
     client_secret=os.environ["SPOTIFY_CLIENT_SECRET"],
     redirect_uri=os.getenv("SPOTIFY_REDIRECT_URI", "http://127.0.0.1:8888/callback"),
     scope="user-read-recently-played",
-    cache_handler=MemoryCacheHandler(),  # jangan tulis token ke disk
+    cache_handler=MemoryCacheHandler(),  # never write the token to disk
     open_browser=True,
 )
 token = oauth.get_access_token(as_dict=True, check_cache=False)
 print("\nSPOTIFY_REFRESH_TOKEN:\n")
 print(token["refresh_token"])
-print("\nSimpan ke GitHub:  gh secret set SPOTIFY_REFRESH_TOKEN")
+print("\nStore it on GitHub:  gh secret set SPOTIFY_REFRESH_TOKEN")

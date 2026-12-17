@@ -1,4 +1,4 @@
--- Artis utama per lagu. Nama diambil dari putaran terakhir.
+-- Primary artist per track. Name taken from the latest play.
 select
     artist_id,
     artist_name

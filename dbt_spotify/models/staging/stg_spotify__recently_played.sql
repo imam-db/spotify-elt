@@ -1,5 +1,5 @@
--- Satu baris per putar. Duplikat dibuang di sini juga, supaya model aman
--- walaupun file mentah pernah diedit tangan.
+-- One row per play. Duplicates are dropped here too, so the model stays
+-- correct even if a raw file was edited by hand.
 
 with source as (
     select * from {{ source('spotify_raw', 'recently_played') }}

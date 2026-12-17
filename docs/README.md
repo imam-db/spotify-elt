@@ -1,14 +1,14 @@
-# Dokumentasi
+# Docs
 
-| Dokumen | Isi |
+| Document | Contents |
 | --- | --- |
-| [../CHANGELOG.md](../CHANGELOG.md) | **Apa** yang berubah, terbaru di atas |
-| [adr/](adr/README.md) | **Kenapa** keputusan besar diambil |
-| [specs/](specs/) | Rincian teknis fitur, ditulis sebelum implementasi |
-| [roadmap.md](roadmap.md) | Rencana dan status fitur |
+| [../CHANGELOG.md](../CHANGELOG.md) | **What** changed, newest first |
+| [adr/](adr/README.md) | **Why** the big decisions were made |
+| [specs/](specs/) | Technical specs, written before implementation |
+| [roadmap.md](roadmap.md) | Plans and feature status |
 
-## Alur kerja
+## Workflow
 
-1. Fitur menengah ke atas: tulis spesifikasi di `specs/`, tambahkan barisnya di `roadmap.md`.
-2. Keputusan yang sulit diubah: tulis ADR baru dari `adr/templat.md`.
-3. Setiap commit memperbarui `CHANGELOG.md`.
+1. Medium or larger features: write a spec in `specs/` and add a row to `roadmap.md`.
+2. Decisions that are hard to undo: write a new ADR from `adr/template.md`.
+3. Every commit updates `CHANGELOG.md`.

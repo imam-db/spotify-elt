@@ -1,4 +1,4 @@
--- Popularitas berubah dari waktu ke waktu: ambil nilai dari putaran terakhir.
+-- Popularity changes over time: take the value from the latest play.
 select
     track_id,
     track_name,

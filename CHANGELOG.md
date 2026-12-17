@@ -1,46 +1,45 @@
 # Changelog
 
-Semua perubahan penting pada spotify-elt dicatat di sini. Yang terbaru di atas.
+Notable changes to spotify-elt, newest first.
 
-| Tanggal | PR / Commit | Perubahan | Spesifikasi / ADR |
+| Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
-| 2026-12-17 | branch `fix/portfolio-ready` | Ganti stack ke DuckDB + GitHub Actions tanpa GCP dan Prefect; ingest tiap jam; model dbt dipindah dan diperbaiki; test dan CI | [Spesifikasi](docs/specs/pipeline-duckdb.md), [ADR 0002](docs/adr/0002-duckdb-dan-github-actions.md), [ADR 0003](docs/adr/0003-data-mentah-ndjson-di-repo.md) |
-| 2026-02-10 | `91d42cb` | Data lebih lengkap dari API (semua artis, detail album, audio features), state kursor incremental di GCS, model dimensi dan fakta | [ADR 0001](docs/adr/0001-stack-awal-prefect-gcs-bigquery.md) |
-| 2026-02-10 | `0b9e0ae` | Versi pertama: flow Prefect harian Spotify → GCS, model dbt untuk BigQuery | [ADR 0001](docs/adr/0001-stack-awal-prefect-gcs-bigquery.md) |
+| 2026-12-17 | [#8](https://github.com/imam-db/spotify-elt/pull/8) | Replace Cloud Run, GCS and BigQuery with DuckDB + GitHub Actions; hourly ingest into NDJSON in the repo; dbt models ported and fixed; legacy GCS import; CI | [Spec](docs/specs/duckdb-pipeline.md), [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md), [ADR 0005](docs/adr/0005-raw-ndjson-in-repo.md) |
+| 2026-10-24 | [#7](https://github.com/imam-db/spotify-elt/pull/7) | Docs translated to English and updated to the Cloud Run setup | [ADR 0003](docs/adr/0003-english-only.md) |
+| 2026-10-24 | [#6](https://github.com/imam-db/spotify-elt/pull/6) | Immutable raw landing in GCS behind a BigQuery external table | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#5](https://github.com/imam-db/spotify-elt/pull/5) | GCP auth via Application Default Credentials, no key file | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#4](https://github.com/imam-db/spotify-elt/pull/4) | Headless Spotify auth with a refresh token | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+| 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## 2026-12-17 — DuckDB + GitHub Actions
+## 2026-12-17: DuckDB + GitHub Actions ([#8](https://github.com/imam-db/spotify-elt/pull/8))
 
-### Ditambah
+### Added
 
-- `pipeline/extract.py`: tukar refresh token, ambil `recently-played` setelah kursor (mengikuti `next`), ratakan ke satu baris per putar, gabungkan ke `data/raw/recently_played/YYYY-MM.jsonl` tanpa duplikat. Kursor diambil dari data, tanpa file state.
-- `scripts/get_refresh_token.py`: login sekali di laptop untuk mendapatkan refresh token.
-- Workflow `ingest` (tiap jam, commit data lalu `dbt build` dan source freshness) dan `ci` (ruff, pytest, `dbt build` terhadap fixture).
-- 13 unit test untuk extract; fixture NDJSON untuk dbt.
-- Kolom baru: ISRC, semua artis, tipe dan tanggal rilis album, konteks putar (playlist/album/artis).
-- Test dbt: relasi fakta → dimensi, rentang jam, nilai yang diizinkan, kombinasi unik di mart, source freshness.
-- Dokumentasi: `CHANGELOG.md`, `docs/adr/` (0001–0003), `docs/specs/pipeline-duckdb.md`, `docs/roadmap.md`, `CLAUDE.md`.
+- `pipeline/extract.py`: refresh-token exchange, `recently-played` after the cursor (following `next`), one flat row per play, merged into `data/raw/recently_played/YYYY-MM.jsonl` without duplicates. The cursor comes from the data; no state file.
+- `pipeline/import_legacy.py`: imports JSONL downloaded from the Feb and Oct GCS layouts.
+- `ingest` workflow (hourly: extract, commit data, `dbt build`, source freshness) and `ci` workflow (ruff, pytest, `dbt build` on fixtures).
+- 18 unit tests and NDJSON fixtures for dbt.
+- New fields: all artists, ISRC, album type and release date, play context (playlist/album/artist).
+- dbt tests: fact → dimension relationships, hour range, accepted values, unique combinations in marts, source freshness.
+- ADRs 0001–0005 (0001–0003 recorded from history), spec, roadmap, `CLAUDE.md`.
 
-### Diubah
+### Changed
 
-- Gudang data dari BigQuery ke DuckDB (`dbt-duckdb`); SQL dipindah ke dialek DuckDB.
-- Jadwal dari harian ke tiap jam.
-- Jam dan hari dengar dihitung dalam waktu lokal (var `timezone`, bawaan `Asia/Jakarta`), bukan UTC.
-- Staging dimaterialisasi sebagai table; schema bernama `staging` dan `marts` (macro `generate_schema_name`).
-- `dim_dates` menjadi kalender tanpa celah, termasuk hari tanpa putar.
-- `dbt-core` dipin `<1.12` karena dependensi barunya gagal dibangun di jaringan dengan inspeksi TLS.
+- Warehouse from BigQuery to DuckDB (`dbt-duckdb`), scheduling from Cloud Scheduler + Cloud Run to GitHub Actions.
+- Listening hour and day in local time (`timezone` var, default `Asia/Jakarta`) instead of UTC.
+- Staging materialized as a table; schemas named `staging` and `marts`.
+- `dim_dates` is a gap-free calendar.
+- `dbt-core` pinned `<1.12`: its new dependency fails to build behind TLS-inspecting networks.
 
-### Diperbaiki
+### Fixed
 
-- Lagu ke-51 dan seterusnya per hari hilang karena jadwal harian.
-- Tahap GCS → BigQuery tidak ada di kode; nama dataset sumber (`spotify_data`) tidak cocok dengan yang dibuat script (`spotify_raw`).
-- `prefect.yaml` menunjuk fungsi `spotify_etl_flow` yang tidak ada (seharusnya `spotify_elt_flow`).
-- `dim_tracks` gagal test `unique` begitu satu lagu diputar dengan popularitas berbeda; dimensi kini mengambil versi terbaru per id.
-- Kursor diambil dari item pertama respons dengan anggapan urutan; kini dari nilai terbesar di data.
-- Pesan jelas bila Spotify menolak refresh token (`invalid_grant`).
+- `dim_tracks` failed its `unique` test once a track was played at two popularity values; dimensions now keep the latest attributes per id.
+- Clear error when Spotify rejects the refresh token (`invalid_grant`).
 
-### Dihapus
+### Removed
 
-- Prefect, GCS, BigQuery, dan semua script setup/deploy-nya.
-- Endpoint yang tidak dipakai pipeline: audio features (ditutup Spotify untuk app baru sejak November 2024), top tracks/artists, saved tracks, playlist, playback.
-- Script runner yang argumennya diabaikan flow, `examples_usage.py`, `test_spotify_auth.py`, `test_gcs_connection.py`.
-- Sembilan dokumen tentang stack lama dan `llms-full.txt` (salinan dokumentasi Prefect 4 MB).
+- Prefect, GCS, BigQuery, Cloud Run setup and their scripts, tests and docs, including the architecture diagram of the old stack.
+- Unused Spotify endpoints: audio features (closed to new apps since November 2024), top items, saved tracks, playlists, playback.
+- `llms-full.txt` (a 4 MB copy of the Prefect docs).

@@ -1,4 +1,4 @@
--- Kalender penuh dari hari pertama sampai terakhir ada data, termasuk hari tanpa putar.
+-- Full calendar from the first to the last day with data, including days without plays.
 with bounds as (
     select min(played_date) as first_day, max(played_date) as last_day
     from {{ ref('stg_spotify__recently_played') }}

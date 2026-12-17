@@ -1,4 +1,4 @@
--- 10 artis teratas per hari (waktu lokal).
+-- Top 10 artists per day (local time).
 with daily as (
     select
         played_date,

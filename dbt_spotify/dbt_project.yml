@@ -13,14 +13,14 @@ clean-targets:
   - "dbt_packages"
 
 vars:
-  # Zona waktu untuk jam/hari dengar. Data mentah tetap UTC.
+  # Time zone for listening hour/day. Raw data stays in UTC.
   timezone: 'Asia/Jakarta'
 
 models:
   spotify_analytics:
     staging:
-      # Table, bukan view: view akan menyimpan path relatif file mentah dan
-      # gagal dibaca dari folder lain (misalnya script export di root repo).
+      # Table, not view: a view would keep the relative path to the raw files
+      # and fail when queried from another folder (e.g. the repo root).
       +materialized: table
       +schema: staging
     marts:

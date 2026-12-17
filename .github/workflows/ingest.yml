@@ -2,7 +2,7 @@ name: ingest
 
 on:
   schedule:
-    - cron: "17 * * * *"  # tiap jam; Spotify hanya menyimpan 50 lagu terakhir
+    - cron: "17 * * * *"  # hourly; Spotify only keeps the last 50 plays
   workflow_dispatch:
 
 permissions:
@@ -33,14 +33,14 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
 
-      # Commit data dulu, baru dbt: kegagalan model tidak menghilangkan data (ADR 0003).
+      # Commit data before dbt, so a failing model never loses data (ADR 0005).
       - name: Commit data
         if: steps.extract.outputs.added != '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/raw
-          git commit -m "data: +${{ steps.extract.outputs.added }} lagu"
+          git commit -m "data: +${{ steps.extract.outputs.added }} plays"
           git push
 
       - name: dbt build

@@ -3,6 +3,6 @@ spotify_analytics:
   outputs:
     dev:
       type: duckdb
-      # Relatif terhadap folder tempat dbt dijalankan (dbt_spotify/).
+      # Relative to the folder dbt runs from (dbt_spotify/).
       path: "{{ env_var('DUCKDB_PATH', '../spotify.duckdb') }}"
       threads: 4

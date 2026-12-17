@@ -1,73 +1,72 @@
 # spotify-elt
 
-Riwayat dengar Spotify saya, diambil **tiap jam** oleh GitHub Actions, disimpan sebagai NDJSON di repo ini, lalu dimodelkan dengan **dbt di DuckDB**. Tanpa server, tanpa akun cloud, tanpa biaya.
+My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
 
 ```
-Spotify Web API ──(GitHub Actions, tiap jam)──▶ data/raw/recently_played/YYYY-MM.jsonl ──▶ dbt-duckdb ──▶ spotify.duckdb
-                                                  di-commit ke repo                       staging → dim/fct → mart
+Spotify Web API ──(GitHub Actions, hourly)──▶ data/raw/recently_played/YYYY-MM.jsonl ──▶ dbt-duckdb ──▶ spotify.duckdb
+                                                committed to the repo                    staging → dim/fct → marts
 ```
 
-| Lapisan | Alat | Catatan |
+| Layer | Tool | Notes |
 | --- | --- | --- |
-| Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Kursor diambil dari data yang sudah ada, tanpa file state |
-| Penyimpanan mentah | NDJSON bulanan di `data/raw/` | Idempoten, tanpa duplikat, diff terbaca |
-| Transformasi | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimensi, 2 fakta, 3 mart, 36 test |
-| Jadwal & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` tiap jam, `ci` di setiap push/PR |
+| Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Cursor read from the data itself; no state file |
+| Raw storage | Monthly NDJSON in `data/raw/` | Idempotent, de-duplicated, readable diffs |
+| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimension, 2 fact and 3 mart models; 36 tests |
+| Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` hourly, `ci` on every PR |
 
-Kenapa bukan BigQuery + Prefect seperti versi pertama? Lihat [ADR 0002](docs/adr/0002-duckdb-dan-github-actions.md).
+Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one is simpler: [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md).
 
-## Kenapa tiap jam
+## Why hourly
 
-Endpoint `recently-played` hanya menyimpan **50 lagu terakhir**. Kalau diambil sekali sehari, lagu ke-51 dan seterusnya hilang selamanya. Tiap jam aman sampai sekitar 3 jam musik nonstop di antara dua jalan.
+The `recently-played` endpoint only keeps the **last 50 plays**. Fetch once a day and every play beyond the 50th is gone for good. Hourly runs are safe for about three hours of non-stop music between runs.
 
-## Model
+## Models
 
-| Model | Isi |
+| Model | Contents |
 | --- | --- |
-| `stg_spotify__recently_played` | Satu baris per putar, duplikat dibuang, jam/hari dalam waktu lokal (var `timezone`, bawaan `Asia/Jakarta`) |
-| `dim_tracks`, `dim_artists`, `dim_albums` | Atribut terbaru per id |
-| `dim_dates` | Kalender tanpa celah dari hari pertama sampai terakhir ada data |
-| `fct_listening_history` | Incremental, satu baris per putar |
-| `fct_track_plays` | Ringkasan putar per lagu |
-| `listening_patterns` | Putar per hari-dalam-minggu × jam |
-| `top_artists_daily` | 10 artis teratas per hari |
-| `track_popularity` | Frekuensi putar vs popularitas di Spotify |
+| `stg_spotify__recently_played` | One row per play, de-duplicated, hour and day in local time (`timezone` var, default `Asia/Jakarta`) |
+| `dim_tracks`, `dim_artists`, `dim_albums` | Latest attributes per id |
+| `dim_dates` | Gap-free calendar from the first to the last day with data |
+| `fct_listening_history` | Incremental, one row per play |
+| `fct_track_plays` | Play summary per track |
+| `listening_patterns` | Plays by day of week × hour |
+| `top_artists_daily` | Top 10 artists per day |
+| `track_popularity` | Play frequency next to Spotify popularity |
 
-Test mencakup kunci unik, relasi fakta → dimensi, rentang jam, nilai yang diizinkan, dan freshness sumber (peringatan setelah 6 jam).
+Tests cover unique keys, fact → dimension relationships, hour range, accepted values and source freshness (warns after 6 hours).
 
-## Menjalankan
+## Run it
 
-Butuh [uv](https://docs.astral.sh/uv/).
+Needs [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
 
-# Transformasi saja, dengan data contoh (tanpa akun Spotify)
+# Transformations only, on sample data (no Spotify account needed)
 cd dbt_spotify
 uv run dbt deps
 SPOTIFY_RAW_GLOB=../tests/fixtures/raw/*.jsonl uv run dbt build --profiles-dir .
 ```
 
-Hasilnya ada di `spotify.duckdb` (schema `staging` dan `marts`).
+The result is `spotify.duckdb` with `staging` and `marts` schemas.
 
-### Dengan akun Spotify sendiri
+### With your own Spotify account
 
-1. Buat app di [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), daftarkan redirect URI `http://127.0.0.1:8888/callback`.
-2. Salin `.env.example` ke `.env`, isi `SPOTIFY_CLIENT_ID` dan `SPOTIFY_CLIENT_SECRET`.
-3. Ambil refresh token (membuka browser untuk login):
+1. Create an app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) and register the redirect URI `http://127.0.0.1:8888/callback`.
+2. Copy `.env.example` to `.env` and fill in `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`.
+3. Get a refresh token (opens a browser to log in), then put it in `.env` as `SPOTIFY_REFRESH_TOKEN`:
    ```bash
    uv run python scripts/get_refresh_token.py
    ```
-   Isi `SPOTIFY_REFRESH_TOKEN` di `.env`.
-4. Jalankan:
+4. Run:
    ```bash
    uv run python -m pipeline.extract
    cd dbt_spotify && uv run dbt build --profiles-dir .
    ```
 
-### Menjadwalkan di GitHub
+### Schedule it on GitHub
 
-Simpan tiga secret di repo, lalu jalankan workflow `ingest` sekali secara manual:
+Store three secrets, then run the `ingest` workflow once by hand:
 
 ```bash
 gh secret set SPOTIFY_CLIENT_ID
@@ -76,12 +75,19 @@ gh secret set SPOTIFY_REFRESH_TOKEN
 gh workflow run ingest
 ```
 
-## Test
+### Import history from the old GCS pipeline
+
+```bash
+gcloud storage cp -r gs://<bucket>/raw/spotify ./legacy_raw
+uv run python -m pipeline.import_legacy ./legacy_raw
+```
+
+## Tests
 
 ```bash
 uv run ruff check . && uv run pytest
 ```
 
-## Dokumentasi
+## Docs
 
-[CHANGELOG](CHANGELOG.md) · [ADR](docs/adr/README.md) · [Spesifikasi](docs/specs/pipeline-duckdb.md) · [Roadmap](docs/roadmap.md)
+[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · [Spec](docs/specs/duckdb-pipeline.md) · [Roadmap](docs/roadmap.md)

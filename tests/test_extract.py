@@ -26,12 +26,12 @@ def item(played_at: str, track_id: str | None = "trk1", context: dict | None = N
         "context": context,
         "track": {
             "id": track_id,
-            "name": f"Lagu {track_id}",
+            "name": f"Song {track_id}",
             "duration_ms": 200000,
             "popularity": 50,
             "explicit": False,
             "external_ids": {"isrc": "ID1"},
-            "artists": [{"id": "art1", "name": "Satu"}, {"id": "art2", "name": "Dua"}],
+            "artists": [{"id": "art1", "name": "One"}, {"id": "art2", "name": "Two"}],
             "album": {"id": "alb1", "name": "Album", "album_type": "album", "release_date": "2020"},
         },
     }
@@ -50,7 +50,7 @@ def test_to_row_flattens_item():
     )
     assert row["track_id"] == "trk1"
     assert row["artist_id"] == "art1"
-    assert row["artists"] == [{"id": "art1", "name": "Satu"}, {"id": "art2", "name": "Dua"}]
+    assert row["artists"] == [{"id": "art1", "name": "One"}, {"id": "art2", "name": "Two"}]
     assert row["album_release_date"] == "2020"
     assert row["context_type"] == "playlist"
     assert row["isrc"] == "ID1"
@@ -80,7 +80,7 @@ def test_merge_dedupes_splits_by_month_and_is_idempotent(tmp_path):
             "2026-12-01T10:00:00.000Z",
             "2026-11-30T23:00:00.000Z",
             "2026-12-01T09:00:00.000Z",
-            "2026-12-01T10:00:00.000Z",  # duplikat
+            "2026-12-01T10:00:00.000Z",  # duplicate
         ]
     ]
     assert extract.merge_rows(rows, tmp_path) == 3

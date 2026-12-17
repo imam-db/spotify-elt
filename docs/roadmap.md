@@ -1,9 +1,9 @@
 # Roadmap
 
-| Fitur | Status | Dokumen |
+| Feature | Status | Docs |
 | --- | --- | --- |
-| Pipeline DuckDB + GitHub Actions, tanpa GCP dan Prefect | Dikerjakan | [Spesifikasi](specs/pipeline-duckdb.md) |
-| Isi riwayat lama dari *Extended Streaming History* (ekspor data pribadi Spotify) | Rencana | — |
-| Export mart ke JSON dan dashboard statis di vvizh.com | Rencana | — |
-| Tulisan temuan (pola jam dengar, artis teratas, lagu "heavy rotation") | Rencana | — |
-| Putuskan repo publik vs data di R2 | Rencana | [ADR 0003](adr/0003-data-mentah-ndjson-di-repo.md) |
+| DuckDB + GitHub Actions pipeline, no GCP | In progress | [Spec](specs/duckdb-pipeline.md) |
+| Import history from the old GCS buckets | Ready to run | [Spec](specs/duckdb-pipeline.md#legacy-import-pipelineimport_legacypy) |
+| Backfill from Spotify's *Extended Streaming History* export | Planned | — |
+| Export marts to JSON and a static dashboard on vvizh.com | Planned | — |
+| Write-up of findings (listening hours, top artists, heavy rotation) | Planned | — |

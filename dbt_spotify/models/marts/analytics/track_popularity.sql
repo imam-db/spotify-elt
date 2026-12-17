@@ -1,4 +1,4 @@
--- Seberapa sering tiap lagu diputar, dibandingkan popularitasnya di Spotify.
+-- How often each track is played, next to its Spotify popularity.
 select
     t.track_id,
     t.track_name,

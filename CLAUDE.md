@@ -1,23 +1,24 @@
 # spotify-elt
 
-Riwayat dengar Spotify: GitHub Actions tiap jam → NDJSON bulanan di `data/raw/` → dbt di DuckDB. Lihat `README.md`.
+Spotify listening history: GitHub Actions every hour → monthly NDJSON in `data/raw/` → dbt on DuckDB. See `README.md`.
 
-## Perintah
+## Commands
 
-- `uv sync` — pasang dependensi
-- `uv run ruff check . && uv run ruff format --check . && uv run pytest` — lint dan unit test
-- `cd dbt_spotify && uv run dbt deps && SPOTIFY_RAW_GLOB=../tests/fixtures/raw/*.jsonl uv run dbt build --profiles-dir .` — transformasi dengan fixture
-- `uv run python -m pipeline.extract` — ambil data sungguhan (butuh `.env`)
+- `uv sync` — install dependencies
+- `uv run ruff check . && uv run ruff format --check . && uv run pytest` — lint and unit tests
+- `cd dbt_spotify && uv run dbt deps && SPOTIFY_RAW_GLOB=../tests/fixtures/raw/*.jsonl uv run dbt build --profiles-dir .` — build on fixtures
+- `uv run python -m pipeline.extract` — fetch real data (needs `.env`)
 
-## Aturan
+## Rules
 
-- Jangan tampilkan atau commit isi `.env`, `.spotify_cache`, atau refresh token.
-- `data/raw/` hanya ditulis oleh `pipeline/extract.py`; jangan diedit tangan.
-- Commit data dari workflow memakai awalan `data:`.
+- Never print or commit `.env`, `.spotify_cache` or refresh tokens.
+- Only `pipeline/extract.py` and `pipeline/import_legacy.py` write to `data/raw/`; do not edit it by hand.
+- Data commits from the workflow start with `data:`.
+- Everything is in English (ADR 0003). Public repo: no Claude co-author trailer in commits.
 
-## Aturan dokumentasi
+## Documentation rules
 
-- Setiap perubahan yang di-commit memperbarui `CHANGELOG.md` di commit yang sama.
-- Keputusan yang sulit diubah dicatat sebagai ADR baru di `docs/adr/` (ADR yang diterima tidak diubah; buat yang baru dan tandai yang lama "Digantikan oleh NNNN").
-- Fitur menengah ke atas punya spesifikasi di `docs/specs/` sebelum dikerjakan; status di `docs/roadmap.md`.
-- Bahasa dokumen: Indonesia. Peta dokumen: `docs/README.md`.
+- Every commit updates `CHANGELOG.md` in the same commit.
+- Decisions that are hard to undo get a new ADR in `docs/adr/` (accepted ADRs are not edited; write a new one and mark the old one "Superseded by NNNN").
+- Medium or larger features get a spec in `docs/specs/` first; status in `docs/roadmap.md`.
+- Map of the docs: `docs/README.md`.

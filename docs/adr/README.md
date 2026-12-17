@@ -1,9 +1,11 @@
 # Architecture Decision Records
 
-Catatan **kenapa** keputusan besar diambil. ADR yang sudah diterima tidak diubah isinya; bila keputusan berubah, tulis ADR baru dan tandai yang lama "Digantikan oleh NNNN". Gunakan [templat.md](templat.md).
+Why the big decisions were made. Accepted ADRs are not edited; when a decision changes, write a new ADR and mark the old one "Superseded by NNNN". Start from [template.md](template.md).
 
-| No | Judul | Status | Tanggal |
+| No | Title | Status | Date |
 | --- | --- | --- | --- |
-| [0001](0001-stack-awal-prefect-gcs-bigquery.md) | Stack awal: Prefect, GCS, BigQuery, dbt, Looker Studio | Digantikan oleh 0002 | 2026-02-10 |
-| [0002](0002-duckdb-dan-github-actions.md) | DuckDB dan GitHub Actions menggantikan BigQuery dan Prefect | Diterima | 2026-12-17 |
-| [0003](0003-data-mentah-ndjson-di-repo.md) | Data mentah NDJSON bulanan di repo, kursor diambil dari data | Diterima | 2026-12-17 |
+| [0001](0001-prefect-gcs-bigquery.md) | First stack: Prefect, GCS, BigQuery, dbt, Looker Studio | Superseded by 0002 | 2026-02-10 |
+| [0002](0002-cloud-run-and-external-table.md) | Cloud Run Job on an hourly Cloud Scheduler, raw GCS behind a BigQuery external table | Superseded by 0004 | 2026-10-24 |
+| [0003](0003-english-only.md) | Code, docs and commit messages in English | Accepted | 2026-10-24 |
+| [0004](0004-duckdb-and-github-actions.md) | DuckDB and GitHub Actions replace BigQuery and Cloud Run | Accepted | 2026-12-17 |
+| [0005](0005-raw-ndjson-in-repo.md) | Raw data as monthly NDJSON in the repo; the cursor comes from the data | Accepted | 2026-12-17 |

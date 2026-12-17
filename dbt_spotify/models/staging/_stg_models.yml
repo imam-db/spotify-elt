@@ -2,7 +2,7 @@ version: 2
 
 models:
   - name: stg_spotify__recently_played
-    description: Riwayat putar yang sudah bersih, satu baris per putar, dengan waktu lokal.
+    description: Clean play history, one row per play, with local-time fields.
     columns:
       - name: played_at
         data_tests: [unique, not_null]
@@ -15,12 +15,12 @@ models:
           - dbt_utils.accepted_range:
               arguments: {min_value: 0, max_value: 23}
       - name: day_of_week
-        description: ISO, 1 = Senin sampai 7 = Minggu.
+        description: ISO, 1 = Monday to 7 = Sunday.
         data_tests:
           - accepted_values:
               arguments: {values: [1, 2, 3, 4, 5, 6, 7], quote: false}
       - name: context_type
-        description: Dari mana lagu diputar; kosong bila Spotify tidak mengirimnya.
+        description: Where the play started from; null when Spotify does not send it.
         data_tests:
           - accepted_values:
               arguments:

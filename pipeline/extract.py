@@ -1,10 +1,10 @@
-"""Ambil lagu yang baru diputar dari Spotify dan gabungkan ke file NDJSON bulanan.
+"""Fetch recently played tracks from Spotify and merge them into monthly NDJSON files.
 
-Kursor incremental diambil dari data yang sudah ada (ADR 0003), jadi tidak ada
-file state yang bisa tidak sinkron dengan data.
+The incremental cursor comes from the data already on disk (ADR 0005), so there
+is no state file that can drift out of sync with the data.
 
-Jalankan:  uv run python -m pipeline.extract
-Butuh env: SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN
+Run:   uv run python -m pipeline.extract
+Needs: SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET, SPOTIFY_REFRESH_TOKEN
 """
 
 from __future__ import annotations
@@ -34,7 +34,7 @@ Row = dict[str, Any]
 def refresh_access_token(
     client_id: str, client_secret: str, refresh_token: str, post: Callable = requests.post
 ) -> str:
-    """Tukar refresh token dengan access token baru."""
+    """Exchange the refresh token for a new access token."""
     resp = post(
         TOKEN_URL,
         data={"grant_type": "refresh_token", "refresh_token": refresh_token},
@@ -42,25 +42,26 @@ def refresh_access_token(
         timeout=TIMEOUT,
     )
     if resp.status_code == 400:
-        # Biasanya invalid_grant: token dicabut. Pesan Spotify tidak memuat rahasia.
+        # Usually invalid_grant (token revoked). Spotify's message holds no secrets.
         err = resp.json()
         raise SystemExit(
-            f"Spotify menolak refresh token: {err.get('error')}: {err.get('error_description')}. "
-            "Buat ulang dengan scripts/get_refresh_token.py lalu perbarui secret-nya."
+            "Spotify rejected the refresh token: "
+            f"{err.get('error')}: {err.get('error_description')}. "
+            "Create a new one with scripts/get_refresh_token.py and update the secret."
         )
     resp.raise_for_status()
     body = resp.json()
     if body.get("refresh_token") and body["refresh_token"] != refresh_token:
-        # Spotify kadang merotasi refresh token; yang lama biasanya tetap berlaku,
-        # tapi beri tahu supaya secret bisa diperbarui.
-        log.warning("Spotify mengirim refresh token baru; perbarui SPOTIFY_REFRESH_TOKEN.")
+        # Spotify sometimes rotates refresh tokens. The old one usually keeps working,
+        # but say so, so the secret can be updated.
+        log.warning("Spotify returned a new refresh token; update SPOTIFY_REFRESH_TOKEN.")
     return body["access_token"]
 
 
 def fetch_recently_played(
     access_token: str, after_ms: int | None, get: Callable = requests.get
 ) -> list[dict]:
-    """Ambil item recently-played setelah `after_ms`, mengikuti `next` bila ada."""
+    """Fetch recently-played items after `after_ms`, following `next` links."""
     params: dict[str, Any] | None = {"limit": 50}
     if after_ms is not None:
         params["after"] = after_ms
@@ -80,12 +81,12 @@ def fetch_recently_played(
         page = body.get("items") or []
         items.extend(page)
         url = body.get("next") if page else None
-        params = None  # URL `next` sudah membawa parameternya
+        params = None  # the `next` URL already carries its parameters
     return items
 
 
 def to_row(item: dict, ingested_at: str) -> Row | None:
-    """Ratakan satu item API menjadi satu baris. Lagu lokal tanpa id dilewati."""
+    """Flatten one API item into one row. Local files without a track id are skipped."""
     track = item.get("track") or {}
     if not track.get("id"):
         return None
@@ -125,9 +126,9 @@ def _read_jsonl(path: Path) -> list[Row]:
 
 
 def latest_played_at(raw_dir: Path = RAW_DIR) -> str | None:
-    """`played_at` terbesar di semua file mentah, atau None bila belum ada data."""
+    """Largest `played_at` across the raw files, or None when there is no data yet."""
     files = sorted(raw_dir.glob("*.jsonl"))
-    for path in reversed(files):  # file bulan terbaru dulu
+    for path in reversed(files):  # newest month first
         rows = _read_jsonl(path)
         if rows:
             return max(r["played_at"] for r in rows)
@@ -140,9 +141,9 @@ def to_epoch_ms(iso: str) -> int:
 
 
 def merge_rows(rows: Iterable[Row], raw_dir: Path = RAW_DIR) -> int:
-    """Gabungkan baris ke file bulanan, buang duplikat (kunci `played_at`).
+    """Merge rows into monthly files, dropping duplicates (key: `played_at`).
 
-    Mengembalikan jumlah baris yang benar-benar baru. Idempoten.
+    Returns the number of genuinely new rows. Idempotent.
     """
     by_month: dict[str, list[Row]] = {}
     for row in rows:
@@ -180,20 +181,20 @@ def run(
         if not env.get(k)
     ]
     if missing:
-        raise SystemExit(f"Env belum diisi: {', '.join(missing)}")
+        raise SystemExit(f"Missing env: {', '.join(missing)}")
 
     token = refresh_access_token(
         env["SPOTIFY_CLIENT_ID"], env["SPOTIFY_CLIENT_SECRET"], env["SPOTIFY_REFRESH_TOKEN"], post
     )
     cursor = latest_played_at(raw_dir)
     after_ms = to_epoch_ms(cursor) if cursor else None
-    log.info("Kursor: %s", cursor or "(belum ada data, ambil 50 terakhir)")
+    log.info("Cursor: %s", cursor or "(no data yet, fetching the latest 50)")
 
     items = fetch_recently_played(token, after_ms, get)
     ingested_at = now().isoformat(timespec="seconds")
     rows = [r for r in (to_row(i, ingested_at) for i in items) if r]
     added = merge_rows(rows, raw_dir)
-    log.info("Item dari API: %d, baris baru: %d", len(items), added)
+    log.info("Items from API: %d, new rows: %d", len(items), added)
     return added
 
 
@@ -206,7 +207,7 @@ def main() -> None:
     except ImportError:
         pass
     added = run()
-    # Dipakai workflow untuk menulis pesan commit.
+    # Used by the workflow for the commit message.
     if gh_output := os.environ.get("GITHUB_OUTPUT"):
         with open(gh_output, "a", encoding="utf-8") as f:
             f.write(f"added={added}\n")

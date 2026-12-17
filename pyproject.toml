@@ -1,15 +1,15 @@
 [project]
 name = "spotify-elt"
 version = "0.2.0"
-description = "Riwayat dengar Spotify tiap jam ke NDJSON, dimodelkan dengan dbt di DuckDB, dijadwalkan GitHub Actions"
+description = "Hourly Spotify listening history to NDJSON, modelled with dbt on DuckDB, scheduled by GitHub Actions"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "requests>=2.31",
     "python-dotenv>=1.0",
     "dbt-duckdb>=1.9",
-    # dbt-core 1.12 menarik dbt-core-experimental-parser, yang saat build mengunduh
-    # wheel dari GitHub; gagal di jaringan dengan inspeksi TLS. Lepas pin ini nanti.
+    # dbt-core 1.12 pulls in dbt-core-experimental-parser, whose build downloads a
+    # wheel from GitHub and fails behind TLS-inspecting networks. Lift this later.
     "dbt-core>=1.10,<1.12",
 ]
 
