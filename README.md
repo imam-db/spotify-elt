@@ -2,10 +2,9 @@
 
 My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
 
-```
-Spotify Web API ──(GitHub Actions, hourly)──▶ data/raw/recently_played/YYYY-MM.jsonl ──▶ dbt-duckdb ──▶ spotify.duckdb
-                                                committed to the repo                    staging → dim/fct → marts
-```
+![Architecture: GitHub Actions fetches Spotify plays every hour, commits monthly NDJSON to this repo, and dbt builds staging, dimension, fact and mart models in DuckDB](docs/architecture.svg)
+
+Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it at excalidraw.com, edit, and export SVG over `docs/architecture.svg`.
 
 | Layer | Tool | Notes |
 | --- | --- | --- |
