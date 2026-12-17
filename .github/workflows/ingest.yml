@@ -54,9 +54,7 @@ jobs:
       # The site reads these files; commit them only when they changed (ADR 0006).
       - name: Export site data
         if: hashFiles('data/raw/recently_played/*.jsonl') != ''
-        run: |
-          uv run python -m pipeline.export_site
-          uv run python -m pipeline.export_stats
+        run: uv run python -m pipeline.export_stats
 
       # status, not diff: new page files (a new week, artist or year) are untracked.
       - name: Commit site data

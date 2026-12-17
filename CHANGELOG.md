@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#21](https://github.com/imam-db/spotify-elt/pull/21) | Removes the unused `dashboard.json` and the export that wrote it | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#20](https://github.com/imam-db/spotify-elt/pull/20) | Adds the stats site files that #19 left out (styles, scripts and four pages), which broke listening.vvizh.com for a few minutes | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#19](https://github.com/imam-db/spotify-elt/pull/19) | listening.vvizh.com rebuilt as a Last.fm-style stats site to the agreed mock-ups: overview with period tabs, weekly charts, artist index and pages, year in review | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#18](https://github.com/imam-db/spotify-elt/pull/18) | Stats marts (period rankings, weekly charts with movement, artist, streak, discovery and year models) on a new `int_plays`, and a stats export that writes one JSON file per page; the hourly job runs it | [Spec](docs/specs/listening-stats.md) |
@@ -24,6 +25,15 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: drop dashboard.json ([#21](https://github.com/imam-db/spotify-elt/pull/21))
+
+### Removed
+- `site/data/dashboard.json`: no page has read it since the stats site (#19).
+- `pipeline/export_site.py` and `tests/test_export_site.py`, together with their steps in the hourly job and in CI. The marts they read (`daily_listening`, `listening_patterns`, `artist_totals`, `track_popularity`) stay.
+
+### Changed
+- `export_stats.py` keeps its own `TIMEZONE`, `_iso_utc` and `_iso_day`, which it used to import from `export_site`.
 
 ## 2026-12-17: missing stats site files ([#20](https://github.com/imam-db/spotify-elt/pull/20))
 

@@ -2,7 +2,7 @@
 
 The host was `spotify.vvizh.com` until ADR 0007; that name now redirects.
 
-- Status: Replaced by the [listening stats site](listening-stats.md) (phase 4, #19). `dashboard.json` is still exported, but no page reads it.
+- Status: Replaced by the [listening stats site](listening-stats.md) (phase 4, #19). `dashboard.json`, `pipeline/export_site.py` and its tests were removed in #21; the marts below stay.
 - Date: 2026-12-17
 - Decision: [ADR 0006](../adr/0006-static-dashboard-on-cloudflare.md)
 

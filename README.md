@@ -100,7 +100,6 @@ Only an allowlist of fields is written to `data/raw/streaming_history/`: no IP a
 
 ```bash
 uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/
-uv run python -m pipeline.export_site   # site/data/dashboard.json (the old one-page format; no page reads it now)
 ```
 
 and commits the files that changed. Cloudflare Workers Builds deploys `site/` ([wrangler.jsonc](wrangler.jsonc)). To look at it locally, with the same clean URLs (`/artist?id=…`) as production:

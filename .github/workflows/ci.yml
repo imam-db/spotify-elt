@@ -39,8 +39,5 @@ jobs:
           DUCKDB_PATH: ../ci.duckdb
         run: uv run dbt build --profiles-dir .
 
-      - name: Export dashboard data (fixture)
-        run: uv run python -m pipeline.export_site --db ci.duckdb --out ci-dashboard.json && python -m json.tool ci-dashboard.json > /dev/null
-
       - name: Export stats pages (fixture)
         run: uv run python -m pipeline.export_stats --db ci.duckdb --out-dir ci-stats && ls -R ci-stats
