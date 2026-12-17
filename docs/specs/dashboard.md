@@ -1,4 +1,6 @@
-# Spec: dashboard at spotify.vvizh.com
+# Spec: dashboard at listening.vvizh.com
+
+The host was `spotify.vvizh.com` until ADR 0007; that name now redirects.
 
 - Status: In progress
 - Date: 2026-12-17
@@ -13,7 +15,7 @@ One public page that shows what the pipeline produces, so a visitor can see the 
 ```
 ingest.yml: extract → commit raw → dbt build → export_site.py → commit site/data/dashboard.json (if changed)
                                                                     │
-Cloudflare Workers Builds (watch site/**) ◀──────────────────────┘ → spotify.vvizh.com
+Cloudflare Workers Builds (watch site/**) ◀──────────────────────┘ → listening.vvizh.com
 ```
 
 ### New marts
@@ -72,4 +74,5 @@ No raw rows, no `ingested_at`, no wall-clock time. A missing database or zero pl
 - [ ] Ingest commits `site/data/dashboard.json` after a run with new plays.
 - [x] `spotify.vvizh.com` serves the site (first deploy by hand, 2026-12-17).
 - [x] Workers Builds connected to this repo (2026-12-17): branch `main`, no build command, `npx wrangler deploy`, watch paths `site/**` and `wrangler.jsonc`, its own build token.
-- [ ] Page shows real data on `spotify.vvizh.com`.
+- [x] Page shows real data (first ingest 2026-12-17, 50 plays).
+- [ ] `listening.vvizh.com` serves the site, `spotify.vvizh.com` answers 301 to it, names link to Spotify and the logo is shown (ADR 0007).

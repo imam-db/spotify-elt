@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>What I listen to — Spotify listening pipeline</title>
+    <title>What I listen to · vvizh.</title>
     <meta
       name="description"
       content="My Spotify listening history, collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions."
     />
     <meta name="theme-color" content="#060D0A" />
-    <link rel="canonical" href="https://spotify.vvizh.com/" />
+    <link rel="canonical" href="https://listening.vvizh.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://spotify.vvizh.com/" />
-    <meta property="og:title" content="What I listen to — Spotify listening pipeline" />
+    <meta property="og:url" content="https://listening.vvizh.com/" />
+    <meta property="og:title" content="What I listen to · vvizh." />
     <meta
       property="og:description"
       content="My Spotify listening history, collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions."
@@ -31,7 +31,7 @@
   <body>
     <main class="page">
       <header class="masthead">
-        <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / spotify</p>
+        <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / listening</p>
         <h1>What I listen to</h1>
         <p class="lede">
           My Spotify listening history, collected every hour by a small data pipeline: Python pulls new plays,
@@ -42,6 +42,12 @@
           <a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a>
           <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a>
         </p>
+        <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
+        <div class="attribution">
+          <span>Listening data from</span>
+          <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
+          <a class="open-spotify" href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+        </div>
       </header>
 
       <section class="empty" id="empty" hidden>
@@ -81,14 +87,14 @@
 
         <section class="card" aria-labelledby="h-artists">
           <h2 id="h-artists">Top artists</h2>
-          <p class="note">All time, by number of plays.</p>
+          <p class="note">All time, by number of plays. Names open the artist on Spotify.</p>
           <div class="chart" id="c-artists"></div>
           <details><summary>Show as table</summary><div class="table-wrap" id="tb-artists"></div></details>
         </section>
 
         <section class="card" aria-labelledby="h-tracks">
           <h2 id="h-tracks">Top tracks</h2>
-          <p class="note">All time. "Days in rotation" is the time between the first and the last play.</p>
+          <p class="note">All time. "Days in rotation" is the time between the first and the last play. Names open on Spotify.</p>
           <div class="table-wrap" id="tb-tracks"></div>
         </section>
       </div>
