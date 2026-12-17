@@ -22,6 +22,12 @@ Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one i
 
 The `recently-played` endpoint only keeps the **last 50 plays**. Fetch once a day and every play beyond the 50th is gone for good. Hourly runs are safe for about three hours of non-stop music between runs.
 
+GitHub runs scheduled workflows on a best-effort basis, so a slot can start late or not at all. The site's Worker therefore has a backup cron at :47 ([ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md)): if `ingest.yml` has not run in the last 50 minutes, it starts it with `workflow_dispatch`. It needs one Worker secret, a fine-grained token for this repo with only "Actions: read and write":
+
+```bash
+npx wrangler secret put GH_DISPATCH_TOKEN
+```
+
 ## Models
 
 | Model | Contents |

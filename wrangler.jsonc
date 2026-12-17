@@ -2,6 +2,7 @@
 // No build step: ./site is deployed as it is in the repo by Workers Builds (or by hand with `npx wrangler deploy`).
 // Workers Builds watches only site/** and wrangler.jsonc, so raw-data commits do not trigger a deploy.
 // site/_worker.js runs first only to send the old host, spotify.vvizh.com, to the new one; it is not served as a file.
+// Its scheduled handler is the backup trigger for the hourly ingest (ADR 0009); it needs the secret GH_DISPATCH_TOKEN.
 {
   "name": "spotify-dashboard",
   "main": "site/_worker.js",
@@ -13,6 +14,8 @@
   "workers_dev": false,
   // Needed by `wrangler preview`, which Workers Builds runs for pull requests.
   "previews": {},
+  // 30 minutes after the GitHub schedule (:17); starts ingest only if GitHub skipped it.
+  "triggers": { "crons": ["47 * * * *"] },
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",

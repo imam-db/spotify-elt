@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#22](https://github.com/imam-db/spotify-elt/pull/22) | A Cloudflare cron starts the ingest when GitHub skips its hourly slot | [ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md) |
 | 2026-12-17 | [#21](https://github.com/imam-db/spotify-elt/pull/21) | Removes the unused `dashboard.json` and the export that wrote it | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#20](https://github.com/imam-db/spotify-elt/pull/20) | Adds the stats site files that #19 left out (styles, scripts and four pages), which broke listening.vvizh.com for a few minutes | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#19](https://github.com/imam-db/spotify-elt/pull/19) | listening.vvizh.com rebuilt as a Last.fm-style stats site to the agreed mock-ups: overview with period tabs, weekly charts, artist index and pages, year in review | [Spec](docs/specs/listening-stats.md) |
@@ -25,6 +26,12 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: backup trigger for the hourly ingest ([#22](https://github.com/imam-db/spotify-elt/pull/22))
+
+### Added
+- `scheduled` handler in `site/_worker.js` with the cron `47 * * * *` in `wrangler.jsonc`. It starts `ingest.yml` with `workflow_dispatch` when the newest run is finished and is 50 minutes old or more, and does nothing while a run is queued or running. It reads the secret `GH_DISPATCH_TOKEN`; without it, it only logs.
+- [ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md) and a note in the README on how to set the secret.
 
 ## 2026-12-17: drop dashboard.json ([#21](https://github.com/imam-db/spotify-elt/pull/21))
 
