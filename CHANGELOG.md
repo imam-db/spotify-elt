@@ -32,6 +32,7 @@ Notable changes to spotify-elt, newest first.
 - Staging materialized as a table; schemas named `staging` and `marts`.
 - `dim_dates` is a gap-free calendar.
 - `dbt-core` pinned `<1.12`: its new dependency fails to build behind TLS-inspecting networks.
+- Python pinned to 3.12 (`.python-version`, `requires-python <3.14`): dbt 1.11 does not run on Python 3.14, which uv picked on the CI runner.
 
 ### Fixed
 
