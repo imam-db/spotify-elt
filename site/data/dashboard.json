@@ -1,6 +1,22 @@
 {
-  "as_of": null,
-  "daily": [],
+  "as_of": "2026-12-17T08:24:36.811000Z",
+  "daily": [
+    {
+      "date": "2026-12-15",
+      "minutes": 119.89,
+      "plays": 30
+    },
+    {
+      "date": "2026-12-16",
+      "minutes": 0.0,
+      "plays": 0
+    },
+    {
+      "date": "2026-12-17",
+      "minutes": 91.58,
+      "plays": 20
+    }
+  ],
   "hourly": {
     "days": [
       "Monday",
@@ -50,35 +66,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        8,
+        13,
+        9,
         0,
         0,
         0,
@@ -107,6 +97,32 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        13,
+        6,
         0,
         0,
         0,
@@ -198,14 +214,146 @@
   },
   "schema_version": 1,
   "timezone": "Asia/Jakarta",
-  "top_artists": [],
-  "top_tracks": [],
+  "top_artists": [
+    {
+      "minutes": 9.66,
+      "name": "Rafika Duri",
+      "plays": 2,
+      "tracks": 1
+    },
+    {
+      "minutes": 8.72,
+      "name": "Tarrarin",
+      "plays": 2,
+      "tracks": 1
+    },
+    {
+      "minutes": 8.27,
+      "name": "Base Jam",
+      "plays": 2,
+      "tracks": 2
+    },
+    {
+      "minutes": 7.0,
+      "name": "Alexa",
+      "plays": 2,
+      "tracks": 1
+    },
+    {
+      "minutes": 6.42,
+      "name": "Orkes Pensil Alis",
+      "plays": 2,
+      "tracks": 1
+    },
+    {
+      "minutes": 6.48,
+      "name": "Metallica",
+      "plays": 1,
+      "tracks": 1
+    },
+    {
+      "minutes": 5.72,
+      "name": "Chrisye",
+      "plays": 1,
+      "tracks": 1
+    },
+    {
+      "minutes": 5.63,
+      "name": "Anggun",
+      "plays": 1,
+      "tracks": 1
+    },
+    {
+      "minutes": 5.57,
+      "name": "Al-Ghazali",
+      "plays": 1,
+      "tracks": 1
+    },
+    {
+      "minutes": 5.15,
+      "name": "Padi",
+      "plays": 1,
+      "tracks": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "artist": "Rafika Duri",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-15T06:32:46.206000Z",
+      "name": "Semesra Pesona",
+      "plays": 2
+    },
+    {
+      "artist": "Tarrarin",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-15T06:28:17.566000Z",
+      "name": "Wanita",
+      "plays": 2
+    },
+    {
+      "artist": "Orkes Pensil Alis",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-15T06:23:04.299000Z",
+      "name": "Mata Roda",
+      "plays": 2
+    },
+    {
+      "artist": "Alexa",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-15T06:19:51.400000Z",
+      "name": "Sampai Kapan",
+      "plays": 2
+    },
+    {
+      "artist": "Fools Garden",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:24:36.811000Z",
+      "name": "Lemon Tree",
+      "plays": 1
+    },
+    {
+      "artist": "Base Jam",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:21:25.311000Z",
+      "name": "Jatuh Cinta",
+      "plays": 1
+    },
+    {
+      "artist": "Wong",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:17:15.080000Z",
+      "name": "Tak Ingin",
+      "plays": 1
+    },
+    {
+      "artist": "Bunga",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:12:30.062000Z",
+      "name": "Kasih Jangan Pergi",
+      "plays": 1
+    },
+    {
+      "artist": "Gigi",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:08:01.810000Z",
+      "name": "Terbang",
+      "plays": 1
+    },
+    {
+      "artist": "Chrisye",
+      "days_in_rotation": 0,
+      "last_played_at": "2026-12-17T08:02:53.811000Z",
+      "name": "Pagi",
+      "plays": 1
+    }
+  ],
   "totals": {
-    "artists": 0,
-    "first_day": null,
-    "last_day": null,
-    "minutes": 0.0,
-    "plays": 0,
-    "tracks": 0
+    "artists": 45,
+    "first_day": "2026-12-15",
+    "last_day": "2026-12-17",
+    "minutes": 211.47,
+    "plays": 50,
+    "tracks": 46
   }
 }
