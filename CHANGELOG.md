@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | branch `feat/listening-stats-spec` | Spec for Last.fm-style listening stats; importer for Spotify's Extended Streaming History that keeps only an allowlist of fields | [Spec](docs/specs/listening-stats.md), [ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md) |
 | 2026-12-17 | [#16](https://github.com/imam-db/spotify-elt/pull/16) | Dashboard follows Spotify's design guidelines: moves to `listening.vvizh.com` (old host redirects), shows the official Spotify logo, and links every artist and track name to Spotify | [ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md) |
 | 2026-12-17 | [#15](https://github.com/imam-db/spotify-elt/pull/15) | Plays-per-day bars capped at 16 px, with a centred label under each day while there are few days of data | [Spec](docs/specs/dashboard.md) |
 | 2026-12-17 | [#14](https://github.com/imam-db/spotify-elt/pull/14) | Canonical URL and link-preview tags on the dashboard; the Cloudflare GitHub app now has access to this repo, so Workers Builds receives pushes; `previews: {}` in `wrangler.jsonc`, which preview builds for pull requests require | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
@@ -20,6 +21,14 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: listening stats spec and full-history importer (branch `feat/listening-stats-spec`)
+
+### Added
+- `docs/specs/listening-stats.md`: the plan for a Last.fm-style site in four phases (full history, stats marts and a split export, visual design, site).
+- ADR 0008: how the Extended Streaming History is imported. It covers the field allowlist, the 30-second play rule, the cut-off at the first API play, and a track catalog for IDs and artwork.
+- `pipeline/import_history.py`: reads `Streaming_History_Audio_*.json` and writes `data/raw/streaming_history/YYYY-MM.jsonl`. It drops private fields, episodes, audiobooks, local files and incognito streams, and its merge is idempotent on `(played_at, track_id)`. Six tests in `tests/test_import_history.py`.
+- README section on requesting and importing the export.
 
 ## 2026-12-17: Spotify's design guidelines ([#16](https://github.com/imam-db/spotify-elt/pull/16))
 

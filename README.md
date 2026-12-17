@@ -84,6 +84,16 @@ gcloud storage cp -r gs://<bucket>/raw/spotify ./legacy_raw
 uv run python -m pipeline.import_legacy ./legacy_raw
 ```
 
+### Import your full history (Extended Streaming History)
+
+Request it on spotify.com: Account, Privacy settings, tick *Extended streaming history*. Spotify emails a link, usually within days. Unzip it **outside** the repo, then:
+
+```bash
+uv run python -m pipeline.import_history ~/Downloads/my_spotify_data/Spotify\ Extended\ Streaming\ History
+```
+
+Only an allowlist of fields is written to `data/raw/streaming_history/`: no IP address, country, platform or user name. Episodes, audiobooks, local files and incognito streams are dropped ([ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md)). The dbt models do not read these files yet; see the [listening stats spec](docs/specs/listening-stats.md).
+
 ## Dashboard
 
 `site/` is plain HTML, CSS and JavaScript; there is no build step. After `dbt build`, the ingest job runs
