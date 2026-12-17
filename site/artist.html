@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Artist · vvizh.</title>
+    <meta name="description" content="Plays, top tracks and albums for one artist in my Spotify listening." />
+    <meta name="theme-color" content="#060D0A" />
+    <link rel="canonical" href="https://listening.vvizh.com/artist" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://listening.vvizh.com/artist" />
+    <meta property="og:title" content="Artist · vvizh." />
+    <meta property="og:description" content="Plays, top tracks and albums for one artist in my Spotify listening." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/js/common.js" defer></script>
+    <script src="/js/artist.js" defer></script>
+  </head>
+  <body>
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / <a href="/">listening</a> / <a href="/artists">artists</a></p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/">Overview</a>
+        <a href="/chart">Charts</a>
+        <a href="/artists" aria-current="page">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <section class="divider" style="padding-block: 48px 40px">
+        <p class="kicker" id="rank"></p>
+        <div class="head" style="align-items: flex-end; margin: 0">
+          <h1 class="name" id="name">Artist</h1>
+          <a class="more" id="open" href="https://open.spotify.com" target="_blank" rel="noopener" style="padding: 12px 20px; border: 1px solid rgba(138, 138, 138, 0.35); border-radius: 999px; color: var(--text)">Open Spotify ↗</a>
+        </div>
+        <p class="lede" id="dates" style="max-width: none"></p>
+        <dl class="stats" id="stats" style="--n: 6; margin-top: 40px"></dl>
+      </section>
+      <section class="section">
+        <div class="head"><h2>Plays by month</h2><span class="note" id="peak"></span></div>
+        <div id="monthly"></div>
+      </section>
+      <section class="cols">
+        <div><div class="head"><h2>Top tracks</h2></div><div id="tracks"></div></div>
+        <div><div class="head"><h2>Albums</h2></div><ol class="covers" id="albums" style="--cols: 3"></ol></div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a></span>
+    </footer>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
+  </body>
+</html>

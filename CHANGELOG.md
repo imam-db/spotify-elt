@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#20](https://github.com/imam-db/spotify-elt/pull/20) | Adds the stats site files that #19 left out (styles, scripts and four pages), which broke listening.vvizh.com for a few minutes | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#19](https://github.com/imam-db/spotify-elt/pull/19) | listening.vvizh.com rebuilt as a Last.fm-style stats site to the agreed mock-ups: overview with period tabs, weekly charts, artist index and pages, year in review | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#18](https://github.com/imam-db/spotify-elt/pull/18) | Stats marts (period rankings, weekly charts with movement, artist, streak, discovery and year models) on a new `int_plays`, and a stats export that writes one JSON file per page; the hourly job runs it | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#17](https://github.com/imam-db/spotify-elt/pull/17) | Spec for Last.fm-style listening stats; importer for Spotify's Extended Streaming History that keeps only an allowlist of fields | [Spec](docs/specs/listening-stats.md), [ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md) |
@@ -23,6 +24,11 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: missing stats site files ([#20](https://github.com/imam-db/spotify-elt/pull/20))
+
+### Fixed
+- `site/styles.css`, `site/js/` and `chart.html`, `artists.html`, `artist.html` and `year.html` were never committed in #19. Its first commit was made after a failed lint step had skipped `git add`, and the second used `commit -a`, which leaves new files out. Production served the new `index.html` without its stylesheet and scripts until this fix.
 
 ## 2026-12-17: stats site ([#19](https://github.com/imam-db/spotify-elt/pull/19))
 
