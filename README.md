@@ -2,7 +2,7 @@
 
 My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
 
-**Dashboard: [listening.vvizh.com](https://listening.vvizh.com)**, a static page that reads a JSON export of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
+**Site: [listening.vvizh.com](https://listening.vvizh.com)**, a static, Last.fm-style stats site: rankings by period, weekly charts with movement, a page per artist and a year in review. It reads JSON exports of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
 
 ![Architecture: GitHub Actions fetches Spotify plays every hour, commits monthly NDJSON to this repo, and dbt builds staging, dimension, fact and mart models in DuckDB](docs/architecture.svg)
 
@@ -13,7 +13,7 @@ Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it 
 | Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Cursor read from the data itself; no state file |
 | Raw storage | Monthly NDJSON in `data/raw/` | Idempotent, de-duplicated, readable diffs |
 | Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimension, 2 fact and 5 mart models; 43 tests |
-| Serve | JSON export ([pipeline/export_site.py](pipeline/export_site.py)) + static site ([site/](site/)) on Cloudflare | Aggregates only; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
+| Serve | JSON export per page ([pipeline/export_stats.py](pipeline/export_stats.py)) + static site ([site/](site/)) on Cloudflare | Aggregates only; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
 | Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` hourly, `ci` on every PR |
 
 Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one is simpler: [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md).
@@ -94,18 +94,19 @@ uv run python -m pipeline.import_history ~/Downloads/my_spotify_data/Spotify\ Ex
 
 Only an allowlist of fields is written to `data/raw/streaming_history/`: no IP address, country, platform or user name. Episodes, audiobooks, local files and incognito streams are dropped ([ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md)). The dbt models do not read these files yet; see the [listening stats spec](docs/specs/listening-stats.md).
 
-## Dashboard
+## Site
 
-`site/` is plain HTML, CSS and JavaScript; there is no build step. After `dbt build`, the ingest job runs
+`site/` is plain HTML, CSS and JavaScript; there is no build step. Five pages (`index`, `chart`, `artists`, `artist`, `year`) share `styles.css` and `js/common.js`. After `dbt build`, the ingest job runs
 
 ```bash
-uv run python -m pipeline.export_site   # spotify.duckdb -> site/data/dashboard.json
+uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/
+uv run python -m pipeline.export_site   # site/data/dashboard.json (the old one-page format; no page reads it now)
 ```
 
-and commits the JSON when it changed. Cloudflare Workers Builds deploys `site/` ([wrangler.jsonc](wrangler.jsonc)). To look at it locally:
+and commits the files that changed. Cloudflare Workers Builds deploys `site/` ([wrangler.jsonc](wrangler.jsonc)). To look at it locally, with the same clean URLs (`/artist?id=…`) as production:
 
 ```bash
-python -m http.server 8000 -d site
+npx wrangler dev
 ```
 
 ## Tests
@@ -116,4 +117,4 @@ uv run ruff check . && uv run pytest
 
 ## Docs
 
-[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md) · [Roadmap](docs/roadmap.md)
+[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md), [listening stats](docs/specs/listening-stats.md) · [Roadmap](docs/roadmap.md)

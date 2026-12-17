@@ -270,7 +270,9 @@ def _year_page(con, row: dict) -> dict:
             for m in range(1, 13)
         ],
         **{
-            key: [{**_item(t, kind), "rank": int(t["rank"])} for t in tops if t["kind"] == kind]
+            f"top_{key}": [
+                {**_item(t, kind), "rank": int(t["rank"])} for t in tops if t["kind"] == kind
+            ]
             for kind, key in KINDS.items()
         },
     }

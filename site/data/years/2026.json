@@ -1,148 +1,6 @@
 {
-  "albums": [
-    {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "3cfAM8b8KqJRoIzt3zLKqw",
-      "name": "A Head Full of Dreams",
-      "plays": 2,
-      "rank": 1
-    },
-    {
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-      "name": "Tirai",
-      "plays": 2,
-      "rank": 2
-    },
-    {
-      "artist": "Tarrarin",
-      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-      "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-      "name": "BOSSATRONICA",
-      "plays": 2,
-      "rank": 3
-    },
-    {
-      "artist": "Alexa",
-      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-      "id": "7BXEn7MbcnB0KUEyaiVUUz",
-      "name": "Alexa Special Edition",
-      "plays": 2,
-      "rank": 4
-    },
-    {
-      "artist": "Orkes Pensil Alis",
-      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-      "id": "1WP2z2APltSSXR4GUsLsR0",
-      "name": "Mata Roda",
-      "plays": 2,
-      "rank": 5
-    },
-    {
-      "artist": "Metallica",
-      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "id": "7h5xn0Olvx2p0eQcSt1Osy",
-      "name": "Metallica (Remastered Deluxe Box Set)",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "id": "6iIf3xZaCirFK8OD8YZ2T1",
-      "name": "AkustiChrisye",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "6mkU1z9nlxjLcmFHz7TsX1",
-      "name": "Sesuatu Yang Tertunda",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Anggun",
-      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-      "id": "1ZaJ0s1WB4e0OlwmQu332v",
-      "name": "Best Of",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Al-Ghazali",
-      "artist_id": "574Sftrqpo7OKHWPXprSMx",
-      "id": "3sVQ6BZbUhZWVRQBEvzdt2",
-      "name": "Kisah Kehidupan",
-      "plays": 1,
-      "rank": 10
-    }
-  ],
-  "artists": [
-    {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "name": "Coldplay",
-      "plays": 9,
-      "rank": 1
-    },
-    {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "name": "Padi",
-      "plays": 2,
-      "rank": 2
-    },
-    {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
-      "name": "Rafika Duri",
-      "plays": 2,
-      "rank": 3
-    },
-    {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "name": "Reza Artamevia",
-      "plays": 2,
-      "rank": 4
-    },
-    {
-      "id": "0KKh5D2k0gvbsSKwDiR00f",
-      "name": "Tarrarin",
-      "plays": 2,
-      "rank": 5
-    },
-    {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "name": "Base Jam",
-      "plays": 2,
-      "rank": 6
-    },
-    {
-      "id": "19aDvXqd8iJncnUTcxy4Ge",
-      "name": "Alexa",
-      "plays": 2,
-      "rank": 7
-    },
-    {
-      "id": "1AeEfjFOH9wilAH7eYeETa",
-      "name": "Orkes Pensil Alis",
-      "plays": 2,
-      "rank": 8
-    },
-    {
-      "id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "name": "Metallica",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
-      "plays": 1,
-      "rank": 10
-    }
-  ],
+  "albums": 63,
+  "artists": 53,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 38
@@ -241,7 +99,151 @@
   ],
   "plays": 68,
   "schema_version": 1,
-  "tracks": [
+  "top_albums": [
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "name": "A Head Full of Dreams",
+      "plays": 2,
+      "rank": 1
+    },
+    {
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "5IUP0Ux9OyVBlF7txqDS2Z",
+      "name": "Tirai",
+      "plays": 2,
+      "rank": 2
+    },
+    {
+      "artist": "Tarrarin",
+      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "0gPs7f2gxGCvPzq1l3s1Wn",
+      "name": "BOSSATRONICA",
+      "plays": 2,
+      "rank": 3
+    },
+    {
+      "artist": "Alexa",
+      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
+      "id": "7BXEn7MbcnB0KUEyaiVUUz",
+      "name": "Alexa Special Edition",
+      "plays": 2,
+      "rank": 4
+    },
+    {
+      "artist": "Orkes Pensil Alis",
+      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
+      "id": "1WP2z2APltSSXR4GUsLsR0",
+      "name": "Mata Roda",
+      "plays": 2,
+      "rank": 5
+    },
+    {
+      "artist": "Metallica",
+      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "id": "7h5xn0Olvx2p0eQcSt1Osy",
+      "name": "Metallica (Remastered Deluxe Box Set)",
+      "plays": 1,
+      "rank": 6
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "name": "AkustiChrisye",
+      "plays": 1,
+      "rank": 7
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "name": "Sesuatu Yang Tertunda",
+      "plays": 1,
+      "rank": 8
+    },
+    {
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "name": "Best Of",
+      "plays": 1,
+      "rank": 9
+    },
+    {
+      "artist": "Al-Ghazali",
+      "artist_id": "574Sftrqpo7OKHWPXprSMx",
+      "id": "3sVQ6BZbUhZWVRQBEvzdt2",
+      "name": "Kisah Kehidupan",
+      "plays": 1,
+      "rank": 10
+    }
+  ],
+  "top_artists": [
+    {
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
+      "plays": 9,
+      "rank": 1
+    },
+    {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "name": "Padi",
+      "plays": 2,
+      "rank": 2
+    },
+    {
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "name": "Rafika Duri",
+      "plays": 2,
+      "rank": 3
+    },
+    {
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "name": "Reza Artamevia",
+      "plays": 2,
+      "rank": 4
+    },
+    {
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
+      "name": "Tarrarin",
+      "plays": 2,
+      "rank": 5
+    },
+    {
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "name": "Base Jam",
+      "plays": 2,
+      "rank": 6
+    },
+    {
+      "id": "19aDvXqd8iJncnUTcxy4Ge",
+      "name": "Alexa",
+      "plays": 2,
+      "rank": 7
+    },
+    {
+      "id": "1AeEfjFOH9wilAH7eYeETa",
+      "name": "Orkes Pensil Alis",
+      "plays": 2,
+      "rank": 8
+    },
+    {
+      "id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "name": "Metallica",
+      "plays": 1,
+      "rank": 9
+    },
+    {
+      "id": "2NteKKMj3takKR3ABTd279",
+      "name": "Chrisye",
+      "plays": 1,
+      "rank": 10
+    }
+  ],
+  "top_tracks": [
     {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -323,5 +325,6 @@
       "rank": 10
     }
   ],
+  "tracks": 64,
   "year": 2026
 }

@@ -89,6 +89,8 @@ Every file is written only when its content changes, as `write()` does today. Th
 
 ## 3. Visual design
 
+Status: mock-ups agreed on 17 December 2026 (a design canvas with the overview, an artist page and a year page on desktop, and the overview at 390 px, all drawn from the real export). The site follows them; the mobile artist and year pages use the same stacking as the mobile overview.
+
 Mock-ups come first, for approval. The direction:
 
 - **Album art as the visual anchor.** The overview opens with a grid of the period's top albums. Artwork is shown whole, with 8 px corners (4 px on mobile), never cropped, overlaid or blurred, and each cover links to the album on Spotify (ADR 0007). Artists have no art in the data, so their ranks use type and numbers, not photos.
@@ -115,5 +117,14 @@ Mock-ups come first, for approval. The direction:
 - [ ] Catalog filled for every imported track, or the track marked missing.
 - [ ] `int_plays` in place, marts read it, and dbt builds with the new tests.
 - [x] Stats marts and the split export merged (#18).
-- [ ] Mock-ups agreed.
-- [ ] Site rebuilt to the mock-ups and live on listening.vvizh.com.
+- [x] Mock-ups agreed (17 Dec 2026).
+- [x] Site rebuilt to the mock-ups (#19). Live on listening.vvizh.com once merged.
+
+## 4. Site (built in #19)
+
+- Pages: `/` (overview), `/chart?week=YYYY-Www`, `/artists`, `/artist?id=<id>`, `/year?y=YYYY`. Cloudflare serves `artist.html` at `/artist`.
+- `js/common.js` holds the helpers: links, covers, movement markers, sparklines, ranking tables and bar charts with hover tooltips and a table view. Each page has one small script. All JS and CSS together is about 33 KB before compression.
+- Links: an artist with a page links to it, and every other name opens on Spotify, as do all albums and tracks (ADR 0007).
+- Album art shows a tinted square with the album's first letter until the catalog adds `image` URLs. Covers then render as `<img>` at their rendered size, lazy-loaded, never cropped.
+- Period tabs follow the ARIA tabs pattern (arrow keys, Home, End), and the period is kept in `?period=`.
+- The year page's top lists are `top_artists`, `top_albums` and `top_tracks` in `years/YYYY.json`. The plain `artists`, `albums` and `tracks` keys are counts. The first version of the export reused the same keys, and the lists overwrote the counts.
