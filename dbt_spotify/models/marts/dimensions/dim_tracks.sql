@@ -1,26 +1,13 @@
-{{
-    config(
-        materialized='table',
-        description='Dimension table for track information'
-    )
-}}
-
-with tracks as (
-    select distinct
-        track_id,
-        track_name,
-        duration_ms,
-        popularity,
-        explicit
-    from {{ ref('stg_spotify_tracks') }}
-)
-
+-- Popularity changes over time: take the value from the latest play.
 select
     track_id,
     track_name,
+    artist_id,
+    album_id,
     duration_ms,
-    round(duration_ms / 1000.0 / 60, 2) as duration_minutes,
-    popularity,
+    duration_minutes,
     explicit,
-    current_timestamp() as updated_at
-from tracks
+    isrc,
+    popularity as latest_popularity
+from {{ ref('stg_spotify__recently_played') }}
+qualify row_number() over (partition by track_id order by played_at desc) = 1

@@ -1,0 +1,46 @@
+# Changelog
+
+Notable changes to spotify-elt, newest first.
+
+| Date | PR / commit | Change | Spec / ADR |
+| --- | --- | --- | --- |
+| 2026-12-17 | [#8](https://github.com/imam-db/spotify-elt/pull/8) | Replace Cloud Run, GCS and BigQuery with DuckDB + GitHub Actions; hourly ingest into NDJSON in the repo; dbt models ported and fixed; legacy GCS import; CI | [Spec](docs/specs/duckdb-pipeline.md), [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md), [ADR 0005](docs/adr/0005-raw-ndjson-in-repo.md) |
+| 2026-10-24 | [#7](https://github.com/imam-db/spotify-elt/pull/7) | Docs translated to English and updated to the Cloud Run setup | [ADR 0003](docs/adr/0003-english-only.md) |
+| 2026-10-24 | [#6](https://github.com/imam-db/spotify-elt/pull/6) | Immutable raw landing in GCS behind a BigQuery external table | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#5](https://github.com/imam-db/spotify-elt/pull/5) | GCP auth via Application Default Credentials, no key file | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#4](https://github.com/imam-db/spotify-elt/pull/4) | Headless Spotify auth with a refresh token | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
+| 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+| 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: DuckDB + GitHub Actions ([#8](https://github.com/imam-db/spotify-elt/pull/8))
+
+### Added
+
+- `pipeline/extract.py`: refresh-token exchange, `recently-played` after the cursor (following `next`), one flat row per play, merged into `data/raw/recently_played/YYYY-MM.jsonl` without duplicates. The cursor comes from the data; no state file.
+- `pipeline/import_legacy.py`: imports JSONL downloaded from the Feb and Oct GCS layouts.
+- `ingest` workflow (hourly: extract, commit data, `dbt build`, source freshness) and `ci` workflow (ruff, pytest, `dbt build` on fixtures).
+- 18 unit tests and NDJSON fixtures for dbt.
+- New fields: all artists, ISRC, album type and release date, play context (playlist/album/artist).
+- dbt tests: fact → dimension relationships, hour range, accepted values, unique combinations in marts, source freshness.
+- ADRs 0001–0005 (0001–0003 recorded from history), spec, roadmap, `CLAUDE.md`.
+
+### Changed
+
+- Warehouse from BigQuery to DuckDB (`dbt-duckdb`), scheduling from Cloud Scheduler + Cloud Run to GitHub Actions.
+- Listening hour and day in local time (`timezone` var, default `Asia/Jakarta`) instead of UTC.
+- Staging materialized as a table; schemas named `staging` and `marts`.
+- `dim_dates` is a gap-free calendar.
+- `dbt-core` pinned `<1.12`: its new dependency fails to build behind TLS-inspecting networks.
+- Python pinned to 3.12 (`.python-version`, `requires-python <3.14`): dbt 1.11 does not run on Python 3.14, which uv picked on the CI runner.
+
+### Fixed
+
+- `dim_tracks` failed its `unique` test once a track was played at two popularity values; dimensions now keep the latest attributes per id.
+- Clear error when Spotify rejects the refresh token (`invalid_grant`).
+
+### Removed
+
+- Prefect, GCS, BigQuery, Cloud Run setup and their scripts, tests and docs, including the architecture diagram of the old stack.
+- Unused Spotify endpoints: audio features (closed to new apps since November 2024), top items, saved tracks, playlists, playback.
+- `llms-full.txt` (a 4 MB copy of the Prefect docs).

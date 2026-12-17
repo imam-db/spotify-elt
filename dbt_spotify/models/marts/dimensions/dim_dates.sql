@@ -1,28 +1,23 @@
-{{
-    config(
-        materialized='table',
-        description='Date dimension table for time-based analysis'
-    )
-}}
+-- Full calendar from the first to the last day with data, including days without plays.
+with bounds as (
+    select min(played_date) as first_day, max(played_date) as last_day
+    from {{ ref('stg_spotify__recently_played') }}
+),
 
-with dates as (
-    select distinct
-        date(played_at) as date_day
-    from {{ ref('stg_spotify_tracks') }}
+days as (
+    select cast(unnest(generate_series(first_day, last_day, interval 1 day)) as date) as date_day
+    from bounds
 )
 
 select
     date_day,
-    extract(year from date_day) as year,
-    extract(month from date_day) as month,
-    extract(day from date_day) as day,
-    extract(dayofweek from date_day) as day_of_week,
-    format_date('%A', date_day) as day_name,
-    format_date('%B', date_day) as month_name,
-    extract(quarter from date_day) as quarter,
-    extract(week from date_day) as week_of_year,
-    case 
-        when extract(dayofweek from date_day) in (1, 7) then true 
-        else false 
-    end as is_weekend
-from dates
+    year(date_day) as year,
+    month(date_day) as month,
+    day(date_day) as day,
+    quarter(date_day) as quarter,
+    isodow(date_day) as day_of_week,
+    dayname(date_day) as day_name,
+    monthname(date_day) as month_name,
+    weekofyear(date_day) as week_of_year,
+    isodow(date_day) in (6, 7) as is_weekend
+from days

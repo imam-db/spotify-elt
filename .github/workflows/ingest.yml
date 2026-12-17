@@ -1,0 +1,52 @@
+name: ingest
+
+on:
+  schedule:
+    - cron: "17 * * * *"  # hourly; Spotify only keeps the last 50 plays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - run: uv sync --frozen --no-dev
+
+      - name: Extract
+        id: extract
+        run: uv run python -m pipeline.extract
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+
+      # Commit data before dbt, so a failing model never loses data (ADR 0005).
+      - name: Commit data
+        if: steps.extract.outputs.added != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw
+          git commit -m "data: +${{ steps.extract.outputs.added }} plays"
+          git push
+
+      - name: dbt build
+        if: hashFiles('data/raw/recently_played/*.jsonl') != ''
+        working-directory: dbt_spotify
+        run: |
+          uv run dbt deps
+          uv run dbt build --profiles-dir .
+          uv run dbt source freshness --profiles-dir .

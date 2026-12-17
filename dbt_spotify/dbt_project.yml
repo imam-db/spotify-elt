@@ -1,31 +1,28 @@
 name: 'spotify_analytics'
-version: '1.0.0'
+version: '2.0.0'
 config-version: 2
 
 profile: 'spotify_analytics'
 
 model-paths: ["models"]
-analysis-paths: ["analyses"]
-test-paths: ["tests"]
-seed-paths: ["seeds"]
 macro-paths: ["macros"]
-snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
 
 clean-targets:
   - "target"
   - "dbt_packages"
 
+vars:
+  # Time zone for listening hour/day. Raw data stays in UTC.
+  timezone: 'Asia/Jakarta'
+
 models:
   spotify_analytics:
     staging:
-      +materialized: view
+      # Table, not view: a view would keep the relative path to the raw files
+      # and fail when queried from another folder (e.g. the repo root).
+      +materialized: table
       +schema: staging
     marts:
       +materialized: table
       +schema: marts
-      facts:
-        +materialized: table
-        +schema: marts
-      dimensions:
-        +materialized: table
-        +schema: marts

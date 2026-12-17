@@ -1,24 +1,8 @@
-# Auth via Application Default Credentials (no key file):
-#   local:     gcloud auth application-default login
-#   Cloud Run: the job's service account
 spotify_analytics:
-  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  target: dev
   outputs:
     dev:
-      type: bigquery
-      method: oauth
-      project: "{{ env_var('GCP_PROJECT_ID') }}"
-      dataset: spotify_staging
+      type: duckdb
+      # Relative to the folder dbt runs from (dbt_spotify/).
+      path: "{{ env_var('DUCKDB_PATH', '../spotify.duckdb') }}"
       threads: 4
-      location: "{{ env_var('BQ_LOCATION', 'us-central1') }}"
-      priority: interactive
-      timeout_seconds: 300
-    prod:
-      type: bigquery
-      method: oauth
-      project: "{{ env_var('GCP_PROJECT_ID') }}"
-      dataset: spotify_staging
-      threads: 8
-      location: "{{ env_var('BQ_LOCATION', 'us-central1') }}"
-      priority: interactive
-      timeout_seconds: 300

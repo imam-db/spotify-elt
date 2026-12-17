@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - run: uv sync --frozen
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Unit test
+        run: uv run pytest -q
+
+      - name: dbt build (fixture)
+        working-directory: dbt_spotify
+        env:
+          SPOTIFY_RAW_GLOB: ../tests/fixtures/raw/*.jsonl
+          DUCKDB_PATH: ../ci.duckdb
+        run: |
+          uv run dbt deps
+          uv run dbt build --profiles-dir .

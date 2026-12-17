@@ -1,0 +1,42 @@
+version: 2
+
+sources:
+  - name: spotify_raw
+    description: Monthly NDJSON files written by pipeline/extract.py (see ADR 0005).
+    tables:
+      - name: recently_played
+        description: One row per play, keyed on `played_at` (UTC).
+        meta:
+          # SPOTIFY_RAW_GLOB is relative to dbt_spotify/; CI points it at the fixtures.
+          # Columns use struct_pack, not {...}: dbt-duckdb calls str.format() on
+          # this location, so curly braces cannot be used.
+          external_location: >-
+            read_json('{{ env_var("SPOTIFY_RAW_GLOB", "../data/raw/recently_played/*.jsonl") }}',
+              format = 'newline_delimited',
+              columns = struct_pack(
+                played_at := 'TIMESTAMPTZ',
+                track_id := 'VARCHAR',
+                track_name := 'VARCHAR',
+                duration_ms := 'INTEGER',
+                popularity := 'INTEGER',
+                explicit := 'BOOLEAN',
+                isrc := 'VARCHAR',
+                artist_id := 'VARCHAR',
+                artist_name := 'VARCHAR',
+                artists := 'STRUCT(id VARCHAR, name VARCHAR)[]',
+                album_id := 'VARCHAR',
+                album_name := 'VARCHAR',
+                album_type := 'VARCHAR',
+                album_release_date := 'VARCHAR',
+                context_type := 'VARCHAR',
+                context_uri := 'VARCHAR',
+                ingested_at := 'TIMESTAMPTZ'
+              ))
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after: {count: 6, period: hour}
+        columns:
+          - name: played_at
+            data_tests: [not_null, unique]
+          - name: track_id
+            data_tests: [not_null]
