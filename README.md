@@ -2,6 +2,8 @@
 
 My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
 
+**Dashboard: [spotify.vvizh.com](https://spotify.vvizh.com)**, a static page that reads a JSON export of the marts.
+
 ![Architecture: GitHub Actions fetches Spotify plays every hour, commits monthly NDJSON to this repo, and dbt builds staging, dimension, fact and mart models in DuckDB](docs/architecture.svg)
 
 Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it at excalidraw.com, edit, and export SVG over `docs/architecture.svg`.
@@ -10,7 +12,8 @@ Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it 
 | --- | --- | --- |
 | Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Cursor read from the data itself; no state file |
 | Raw storage | Monthly NDJSON in `data/raw/` | Idempotent, de-duplicated, readable diffs |
-| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimension, 2 fact and 3 mart models; 36 tests |
+| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimension, 2 fact and 5 mart models; 43 tests |
+| Serve | JSON export ([pipeline/export_site.py](pipeline/export_site.py)) + static site ([site/](site/)) on Cloudflare | Aggregates only; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
 | Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` hourly, `ci` on every PR |
 
 Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one is simpler: [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md).
@@ -81,6 +84,20 @@ gcloud storage cp -r gs://<bucket>/raw/spotify ./legacy_raw
 uv run python -m pipeline.import_legacy ./legacy_raw
 ```
 
+## Dashboard
+
+`site/` is plain HTML, CSS and JavaScript; there is no build step. After `dbt build`, the ingest job runs
+
+```bash
+uv run python -m pipeline.export_site   # spotify.duckdb -> site/data/dashboard.json
+```
+
+and commits the JSON when it changed. Cloudflare Workers Builds deploys `site/` ([wrangler.jsonc](wrangler.jsonc)). To look at it locally:
+
+```bash
+python -m http.server 8000 -d site
+```
+
 ## Tests
 
 ```bash
@@ -89,4 +106,4 @@ uv run ruff check . && uv run pytest
 
 ## Docs
 
-[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · [Spec](docs/specs/duckdb-pipeline.md) · [Roadmap](docs/roadmap.md)
+[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md) · [Roadmap](docs/roadmap.md)

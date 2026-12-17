@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What I listen to — Spotify listening pipeline</title>
+    <meta
+      name="description"
+      content="My Spotify listening history, collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions."
+    />
+    <meta name="theme-color" content="#060D0A" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / spotify</p>
+        <h1>What I listen to</h1>
+        <p class="lede">
+          My Spotify listening history, collected every hour by a small data pipeline: Python pulls new plays,
+          GitHub Actions commits them, dbt models them in DuckDB, and this page reads the result.
+        </p>
+        <p class="meta" id="as-of">Loading…</p>
+        <p class="links">
+          <a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a>
+          <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a>
+        </p>
+      </header>
+
+      <section class="empty" id="empty" hidden>
+        <h2>No plays collected yet</h2>
+        <p>
+          The hourly job is set up, but it has not stored any plays so far. This page fills itself in after the
+          first run that does. Every run is public:
+          <a href="https://github.com/imam-db/spotify-elt/actions/workflows/ingest.yml">see the ingest runs</a>.
+        </p>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section aria-label="Totals">
+          <dl class="tiles">
+            <div class="tile"><dt>Plays</dt><dd id="t-plays"></dd></div>
+            <div class="tile"><dt>Hours listened</dt><dd id="t-hours"></dd></div>
+            <div class="tile"><dt>Artists</dt><dd id="t-artists"></dd></div>
+            <div class="tile"><dt>Tracks</dt><dd id="t-tracks"></dd></div>
+          </dl>
+          <p class="note" id="t-range"></p>
+        </section>
+
+        <section class="card" aria-labelledby="h-daily">
+          <h2 id="h-daily">Plays per day</h2>
+          <p class="note">Last 90 days. Days without plays count as zero.</p>
+          <div class="chart" id="c-daily"></div>
+          <details><summary>Show as table</summary><div class="table-wrap" id="tb-daily"></div></details>
+        </section>
+
+        <section class="card" aria-labelledby="h-hourly">
+          <h2 id="h-hourly">When I listen</h2>
+          <p class="note">All plays by weekday and hour, in WIB (UTC+7). Brighter means more plays.</p>
+          <div class="chart" id="c-hourly"></div>
+          <div class="ramp" id="ramp" aria-hidden="true"></div>
+          <details><summary>Show as table</summary><div class="table-wrap" id="tb-hourly"></div></details>
+        </section>
+
+        <section class="card" aria-labelledby="h-artists">
+          <h2 id="h-artists">Top artists</h2>
+          <p class="note">All time, by number of plays.</p>
+          <div class="chart" id="c-artists"></div>
+          <details><summary>Show as table</summary><div class="table-wrap" id="tb-artists"></div></details>
+        </section>
+
+        <section class="card" aria-labelledby="h-tracks">
+          <h2 id="h-tracks">Top tracks</h2>
+          <p class="note">All time. "Days in rotation" is the time between the first and the last play.</p>
+          <div class="table-wrap" id="tb-tracks"></div>
+        </section>
+      </div>
+
+      <footer class="foot">
+        <p>
+          Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions. No
+          servers: this page is a static file and one JSON export.
+        </p>
+      </footer>
+    </main>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
+  </body>
+</html>
