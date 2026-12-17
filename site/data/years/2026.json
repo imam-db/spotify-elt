@@ -1,9 +1,9 @@
 {
-  "albums": 63,
-  "artists": 53,
+  "albums": 75,
+  "artists": 65,
   "busiest_day": {
     "date": "2026-12-17",
-    "plays": 38
+    "plays": 50
   },
   "days_played": 2,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
@@ -28,13 +28,13 @@
     0,
     0,
     0,
-    6,
-    0,
+    14,
+    4,
     0,
     0
   ],
-  "last_played_at": "2026-12-17T13:24:19.219000Z",
-  "minutes": 287.98,
+  "last_played_at": "2026-12-17T14:20:39.613000Z",
+  "minutes": 343.6,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,11 +93,11 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 53,
-      "plays": 68
+      "new_artists": 65,
+      "plays": 80
     }
   ],
-  "plays": 68,
+  "plays": 80,
   "schema_version": 1,
   "top_albums": [
     {
@@ -149,12 +149,20 @@
       "rank": 6
     },
     {
+      "artist": "Dato' Sri Siti Nurhaliza",
+      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
+      "id": "4r8AyN6dqNmi3i9Kf8U83E",
+      "name": "Betapa Ku Cinta Padamu",
+      "plays": 1,
+      "rank": 7
+    },
+    {
       "artist": "Chrisye",
       "artist_id": "2NteKKMj3takKR3ABTd279",
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "name": "AkustiChrisye",
       "plays": 1,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Padi",
@@ -162,21 +170,13 @@
       "id": "6mkU1z9nlxjLcmFHz7TsX1",
       "name": "Sesuatu Yang Tertunda",
       "plays": 1,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Anggun",
       "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "name": "Best Of",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Al-Ghazali",
-      "artist_id": "574Sftrqpo7OKHWPXprSMx",
-      "id": "3sVQ6BZbUhZWVRQBEvzdt2",
-      "name": "Kisah Kehidupan",
       "plays": 1,
       "rank": 10
     }
@@ -237,8 +237,8 @@
       "rank": 9
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
+      "id": "5d0bxRte3J74ZXyEGRL8uU",
+      "name": "Dato' Sri Siti Nurhaliza",
       "plays": 1,
       "rank": 10
     }
@@ -293,12 +293,20 @@
       "rank": 6
     },
     {
+      "artist": "Dato' Sri Siti Nurhaliza",
+      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
+      "id": "3rqpxF2ZSnlRIdb85ecaId",
+      "name": "Betapa Ku Cinta Padamu",
+      "plays": 1,
+      "rank": 7
+    },
+    {
       "artist": "Chrisye",
       "artist_id": "2NteKKMj3takKR3ABTd279",
       "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "name": "Pagi",
       "plays": 1,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Padi",
@@ -306,7 +314,7 @@
       "id": "4DSOQ3kfCw70iWDswduLGN",
       "name": "Semua Tak Sama",
       "plays": 1,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Anggun",
@@ -314,17 +322,9 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "name": "Mimpi",
       "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Al-Ghazali",
-      "artist_id": "574Sftrqpo7OKHWPXprSMx",
-      "id": "1ltqjgdkalJm0ZYtmj4eSP",
-      "name": "Kisah Kehidupan",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 64,
+  "tracks": 76,
   "year": 2026
 }

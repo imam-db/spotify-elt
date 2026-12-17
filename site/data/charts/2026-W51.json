@@ -73,15 +73,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Dato' Sri Siti Nurhaliza",
+      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
+      "id": "4r8AyN6dqNmi3i9Kf8U83E",
+      "movement": "new",
+      "name": "Betapa Ku Cinta Padamu",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Chrisye",
       "artist_id": "2NteKKMj3takKR3ABTd279",
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "movement": "new",
       "name": "AkustiChrisye",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +102,10 @@
       "id": "6mkU1z9nlxjLcmFHz7TsX1",
       "movement": "new",
       "name": "Sesuatu Yang Tertunda",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +114,10 @@
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "movement": "new",
       "name": "Best Of",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +126,34 @@
       "id": "3sVQ6BZbUhZWVRQBEvzdt2",
       "movement": "new",
       "name": "Kisah Kehidupan",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Keenan Nasution & His Gank",
+      "artist_id": "1bA79z6y0GLpJGDUxGWRXS",
+      "id": "4zQx4McYXURGPfuwDyrJGb",
+      "movement": "new",
+      "name": "Bunga Asmara",
+      "peak_rank": 12,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "id": "2NF9NZQfpgEVtslQ8AA9U0",
+      "movement": "new",
+      "name": "SATU",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +162,10 @@
       "id": "49vpPagMrWaSIbkoxNE2ba",
       "movement": "new",
       "name": "Fresh Meat",
-      "peak_rank": 11,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +174,10 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "movement": "new",
       "name": "Lain Dunia",
-      "peak_rank": 12,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +186,22 @@
       "id": "45CIc1fh2tlP7EdCgp9waS",
       "movement": "new",
       "name": "Kilas Balik",
-      "peak_rank": 13,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "4IG85ecdfWPeECMX8N35xR",
+      "movement": "new",
+      "name": "Best Cuts",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +210,10 @@
       "id": "1mfgNdtNyaxHBcg7pJ1PcR",
       "movement": "new",
       "name": "Tutur Hayat",
-      "peak_rank": 14,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -174,10 +222,10 @@
       "id": "6O2Cda28BvsVwyNU79TXM9",
       "movement": "new",
       "name": "Metanoia",
-      "peak_rank": 15,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -186,54 +234,6 @@
       "id": "2LU1LtCPsmR9VOs4CokqVX",
       "movement": "new",
       "name": "Protonema",
-      "peak_rank": 16,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 16,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Reza Artamevia",
-      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "id": "57qz9fO792T8n6ndrprJ5j",
-      "movement": "new",
-      "name": "Keajaiban",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Ahmad Band",
-      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "id": "1Nb75qknxd4L0P5xnlZDoi",
-      "movement": "new",
-      "name": "Ideologi, Sikap, Otak",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "id": "0fNR1kZbbC4qOIgOp1zuk3",
-      "movement": "new",
-      "name": "K.O.",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Wong",
-      "artist_id": "7v6IIFpLYnp34paTPfFGnV",
-      "id": "0rgrbWLOr4a6mmwHNeAUCC",
-      "movement": "new",
-      "name": "Wong",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "5d0bxRte3J74ZXyEGRL8uU",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Dato' Sri Siti Nurhaliza",
       "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Anggun",
+      "name": "Chrisye",
       "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "574Sftrqpo7OKHWPXprSMx",
+      "id": "3ahVFszO9ucf8JQLCNQeYA",
       "movement": "new",
-      "name": "Al-Ghazali",
+      "name": "Anggun",
       "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "66HrV4IC0VbLmy0vF3sqty",
+      "id": "574Sftrqpo7OKHWPXprSMx",
       "movement": "new",
-      "name": "Arkarna",
+      "name": "Al-Ghazali",
       "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "1bA79z6y0GLpJGDUxGWRXS",
       "movement": "new",
-      "name": "Gigi",
+      "name": "Keenan Nasution & His Gank",
       "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "16B3ICSQCPu4C6L5TEHXQe",
+      "id": "31aMmlq8isIAgojvmIwiS4",
       "movement": "new",
-      "name": "Rio Clappy",
+      "name": "Noah",
       "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "29sYgtFF2sRAVbzZ64rbkB",
+      "id": "66HrV4IC0VbLmy0vF3sqty",
       "movement": "new",
-      "name": "Skastra",
+      "name": "Arkarna",
       "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5t4mkvV2Yzx8UXFGaFOM2w",
+      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
       "movement": "new",
-      "name": "Protonema",
+      "name": "Gigi",
       "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Kla Project",
       "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "38WNCkKE1yfMPShLzqvSDR",
+      "id": "16B3ICSQCPu4C6L5TEHXQe",
       "movement": "new",
-      "name": "Boomerang",
+      "name": "Rio Clappy",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "7v6IIFpLYnp34paTPfFGnV",
+      "id": "29sYgtFF2sRAVbzZ64rbkB",
       "movement": "new",
-      "name": "Wong",
+      "name": "Skastra",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -520,15 +520,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Dato' Sri Siti Nurhaliza",
+      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
+      "id": "3rqpxF2ZSnlRIdb85ecaId",
+      "movement": "new",
+      "name": "Betapa Ku Cinta Padamu",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Chrisye",
       "artist_id": "2NteKKMj3takKR3ABTd279",
       "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "movement": "new",
       "name": "Pagi",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -537,10 +549,10 @@
       "id": "4DSOQ3kfCw70iWDswduLGN",
       "movement": "new",
       "name": "Semua Tak Sama",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -549,10 +561,10 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "movement": "new",
       "name": "Mimpi",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -561,10 +573,34 @@
       "id": "1ltqjgdkalJm0ZYtmj4eSP",
       "movement": "new",
       "name": "Kisah Kehidupan",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Keenan Nasution & His Gank",
+      "artist_id": "1bA79z6y0GLpJGDUxGWRXS",
+      "id": "0LMn25FEPgSBslmq2GDcjh",
+      "movement": "new",
+      "name": "Nuansa Bening",
+      "peak_rank": 12,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "id": "0lfIelUJKd6KktxK21o3FT",
+      "movement": "new",
+      "name": "Kemesraan",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +609,10 @@
       "id": "4zuJ2WhamXtMObfpXtwpFu",
       "movement": "new",
       "name": "So Little Time",
-      "peak_rank": 11,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +621,10 @@
       "id": "0GI6KBji23F1191IABn0FL",
       "movement": "new",
       "name": "Begitu Indah",
-      "peak_rank": 12,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +633,22 @@
       "id": "3X14QAmAzGweqpmCHSjkxp",
       "movement": "new",
       "name": "Terbang",
-      "peak_rank": 13,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "4Guc4Epn4ZzeJlfEobL7wi",
+      "movement": "new",
+      "name": "Yogyakarta",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +657,10 @@
       "id": "2XxZXKf4QpJAlGg8p7xHVe",
       "movement": "new",
       "name": "Belia",
-      "peak_rank": 14,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +669,10 @@
       "id": "6fG1SaZo1nFbcZQRU95rUs",
       "movement": "new",
       "name": "Oh Malam",
-      "peak_rank": 15,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -633,54 +681,6 @@
       "id": "1awOkg1anPlfYXPLGzi2vW",
       "movement": "new",
       "name": "Kiranya",
-      "peak_rank": 16,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 16,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Reza Artamevia",
-      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "id": "3ABVIB4QRVutz31C5uGSmP",
-      "movement": "new",
-      "name": "Pertama",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Ahmad Band",
-      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "id": "0YXvBsyi6PWxVva36Ducsa",
-      "movement": "new",
-      "name": "Aku Cinta Kau dan Dia",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "id": "2y9L7Aibzu9wvVUhWYERvg",
-      "movement": "new",
-      "name": "Kisah",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Wong",
-      "artist_id": "7v6IIFpLYnp34paTPfFGnV",
-      "id": "2WGMJlGP8tp0hJe2F4heFI",
-      "movement": "new",
-      "name": "Tak Ingin",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
