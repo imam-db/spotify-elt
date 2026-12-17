@@ -168,7 +168,7 @@ def test_write_is_deterministic_and_removes_stale_pages(files, tmp_path):
     stale = tmp_path / "charts" / "2020-W01.json"
     stale.parent.mkdir(parents=True)
     stale.write_text("{}", encoding="utf-8")
-    other = tmp_path / "dashboard.json"
+    other = tmp_path / "notes.json"
     other.write_text("{}", encoding="utf-8")
 
     written, removed = export_stats.write_all(files, tmp_path)

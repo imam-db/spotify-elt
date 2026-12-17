@@ -10,7 +10,7 @@ Writes under site/data/:
 - years/YYYY.json: one per local calendar year;
 - index.json: the weeks, artists and years that have a file.
 
-Like export_site, the output has no wall-clock time and a file is rewritten only
+The output has no wall-clock time and a file is rewritten only
 when its content changes. Files in charts/, artists/ and years/ that the marts no
 longer produce are deleted, so the folder always matches the marts.
 """
@@ -21,14 +21,13 @@ import argparse
 import json
 import os
 import re
-from datetime import date, timedelta
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import duckdb
 
-from pipeline.export_site import TIMEZONE, _iso_day, _iso_utc
-
 SCHEMA_VERSION = 1
+TIMEZONE = "Asia/Jakarta"
 DEFAULT_OUT_DIR = Path("site/data")
 PERIODS = ["7d", "30d", "90d", "365d", "all"]
 KINDS = {"artist": "artists", "album": "albums", "track": "tracks"}
@@ -42,6 +41,18 @@ ARTIST_TOP = 10
 PAGE_DIRS = ("charts", "artists", "years")
 # Spotify IDs are base62; anything else never becomes a file name.
 SAFE_ID = re.compile(r"^[0-9A-Za-z]{1,64}$")
+
+
+def _iso_utc(value: datetime | None) -> str | None:
+    if value is None:
+        return None
+    if value.tzinfo is None:
+        value = value.replace(tzinfo=UTC)
+    return value.astimezone(UTC).isoformat().replace("+00:00", "Z")
+
+
+def _iso_day(value: date | None) -> str | None:
+    return value.isoformat() if value else None
 
 
 def _rows(con: duckdb.DuckDBPyConnection, sql: str, params: list | None = None) -> list[dict]:
