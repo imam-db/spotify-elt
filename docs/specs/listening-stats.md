@@ -56,6 +56,15 @@ Each phase is one or more PRs, and each phase ships on its own.
 
 Periods are `7d`, `30d`, `90d`, `365d` and `all`. Each one ends at the latest play, not the current time, so exports stay deterministic (as in the dashboard spec).
 
+Status: built in #18 on the API plays. `int_plays` was created here, ahead of phase 1, with the API branch only, so phase 1 only adds the history branch. Decisions made while building:
+
+- `top_by_period` also has one period per local calendar year (`period = '2026'`, `period_type = 'year'`); the year pages read their top lists from it.
+- Weeks are ISO weeks that start on Monday, in local time. Ties in every ranking are broken by minutes, then the latest play, then the ID, so ranks are stable.
+- Movement compares with the calendar week before. An item that charted earlier but not last week is a `re-entry`.
+- Three intermediate models sit under the marts: `int_plays`, `int_play_items` (each play once per kind) and `int_weekly_item_plays` (plays per week per item, also used for the 12-week sparklines).
+- Artist pages carry `top_tracks` and `top_albums` (10 each) and a monthly series without gaps, starting from the artist's first month.
+- The export reads the marts and the intermediate models. `recent.json` lists individual plays, which are public in the raw files already.
+
 | Mart | Grain | Feeds |
 | --- | --- | --- |
 | `top_by_period` | period × kind (artist, album, track) × rank, top 50 | Overview rankings |
@@ -105,6 +114,6 @@ Mock-ups come first, for approval. The direction:
 - [ ] Importer and its tests merged; the real export imported and committed with no private fields (checked with `jq 'keys'` over every file).
 - [ ] Catalog filled for every imported track, or the track marked missing.
 - [ ] `int_plays` in place, marts read it, and dbt builds with the new tests.
-- [ ] Stats marts and the split export merged.
+- [x] Stats marts and the split export merged (#18).
 - [ ] Mock-ups agreed.
 - [ ] Site rebuilt to the mock-ups and live on listening.vvizh.com.

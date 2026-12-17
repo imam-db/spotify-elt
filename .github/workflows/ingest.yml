@@ -51,14 +51,17 @@ jobs:
           uv run dbt build --profiles-dir .
           uv run dbt source freshness --profiles-dir .
 
-      # The dashboard reads this file; commit it only when it changed (ADR 0006).
-      - name: Export dashboard data
+      # The site reads these files; commit them only when they changed (ADR 0006).
+      - name: Export site data
         if: hashFiles('data/raw/recently_played/*.jsonl') != ''
-        run: uv run python -m pipeline.export_site
-
-      - name: Commit dashboard data
         run: |
-          if git diff --quiet -- site/data; then echo "dashboard data unchanged"; exit 0; fi
+          uv run python -m pipeline.export_site
+          uv run python -m pipeline.export_stats
+
+      # status, not diff: new page files (a new week, artist or year) are untracked.
+      - name: Commit site data
+        run: |
+          if [ -z "$(git status --porcelain -- site/data)" ]; then echo "site data unchanged"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data

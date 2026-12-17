@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#18](https://github.com/imam-db/spotify-elt/pull/18) | Stats marts (period rankings, weekly charts with movement, artist, streak, discovery and year models) on a new `int_plays`, and a stats export that writes one JSON file per page; the hourly job runs it | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#17](https://github.com/imam-db/spotify-elt/pull/17) | Spec for Last.fm-style listening stats; importer for Spotify's Extended Streaming History that keeps only an allowlist of fields | [Spec](docs/specs/listening-stats.md), [ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md) |
 | 2026-12-17 | [#16](https://github.com/imam-db/spotify-elt/pull/16) | Dashboard follows Spotify's design guidelines: moves to `listening.vvizh.com` (old host redirects), shows the official Spotify logo, and links every artist and track name to Spotify | [ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md) |
 | 2026-12-17 | [#15](https://github.com/imam-db/spotify-elt/pull/15) | Plays-per-day bars capped at 16 px, with a centred label under each day while there are few days of data | [Spec](docs/specs/dashboard.md) |
@@ -21,6 +22,26 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: stats marts and split export ([#18](https://github.com/imam-db/spotify-elt/pull/18))
+
+Phase 2 of the [listening stats spec](docs/specs/listening-stats.md), built on the hourly API plays while the Extended Streaming History export is on its way.
+
+### Added
+- Intermediate models (schema `intermediate`):
+  - `int_plays`: one row per play, the single input for the stats marts. For now it holds API plays only; phase 1 adds history rows.
+  - `int_play_items`: each play once per kind (artist, album, track).
+  - `int_weekly_item_plays`: plays per ISO week per item, used for charts and sparklines.
+- Stats marts in `marts/stats/`, with dbt tests:
+  - `top_by_period`: top 50 per kind for `7d`, `30d`, `90d`, `365d`, `all` and each calendar year;
+  - `weekly_charts` and `chart_movement`: top 20 per ISO week, with previous rank, weeks on chart, peak and `new` / `re-entry` / `up` / `down` / `same`;
+  - `artist_stats`, `artist_monthly`, `listening_streaks`, `discoveries_monthly`, `year_summary`.
+- `pipeline/export_stats.py`: writes `overview.json`, `recent.json`, `index.json`, `charts/YYYY-Www.json`, `artists/<id>.json` and `years/YYYY.json` under `site/data/`. A file is rewritten only when it changes, and stale page files are deleted. Six tests in `tests/test_export_stats.py`, which build the real dbt models on synthetic plays.
+
+### Changed
+- The hourly `ingest` job runs the stats export after the dashboard export and commits new files too (it checks `git status`, not `git diff`, so untracked pages are caught).
+- CI runs `dbt deps` before pytest and exports the stats pages from the fixture build.
+- The hourly schedule had not fired once since the workflow was added (only manual runs on 17 Dec). Merging this change to `ingest.yml` registers the schedule again.
 
 ## 2026-12-17: listening stats spec and full-history importer ([#17](https://github.com/imam-db/spotify-elt/pull/17))
 

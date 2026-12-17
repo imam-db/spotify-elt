@@ -1,0 +1,192 @@
+"""Stats export, checked end to end: dbt builds the real models on synthetic plays."""
+
+import json
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import duckdb
+import pytest
+
+from pipeline import export_stats
+
+DBT_DIR = Path(__file__).resolve().parent.parent / "dbt_spotify"
+
+# (ISO-week Monday, artist id, track id, plays). Times are 05:00 UTC, midday in
+# Jakarta, so each play stays on the same local day.
+PLAN = [
+    ("2026-11-02", "artA", "tA1", 2),  # W45: artA 3, artB 1
+    ("2026-11-02", "artA", "tA2", 1),
+    ("2026-11-03", "artB", "tB1", 1),
+    ("2026-11-09", "artB", "tB1", 3),  # W46: artB up to 1, artA down to 2
+    ("2026-11-10", "artA", "tA1", 1),
+    ("2026-11-23", "artA", "tA1", 2),  # W48 after an empty week: artA re-enters
+    ("2026-11-24", "bad-id!", "tX1", 5),  # 5 plays but an unsafe id: no page
+]
+
+
+def _raw_rows():
+    rows, seen = [], {}
+    for day, artist, track, n in PLAN:
+        start = datetime.fromisoformat(f"{day}T05:00:00+00:00")
+        for _ in range(n):
+            seen[day] = seen.get(day, 0) + 1
+            played = start + timedelta(minutes=5 * seen[day])
+            rows.append(
+                {
+                    "played_at": played.isoformat().replace("+00:00", "Z"),
+                    "track_id": track,
+                    "track_name": f"Song {track}",
+                    "duration_ms": 180000,
+                    "popularity": 10,
+                    "explicit": False,
+                    "isrc": None,
+                    "artist_id": artist,
+                    "artist_name": f"Artist {artist}",
+                    "artists": [{"id": artist, "name": f"Artist {artist}"}],
+                    "album_id": f"al{track}",
+                    "album_name": f"Album {track}",
+                    "album_type": "album",
+                    "album_release_date": "2020",
+                    "context_type": None,
+                    "context_uri": None,
+                    "ingested_at": (played + timedelta(hours=1)).isoformat(),
+                }
+            )
+    return rows
+
+
+@pytest.fixture(scope="module")
+def db(tmp_path_factory):
+    dbt = pytest.importorskip("dbt.cli.main")
+    if not (DBT_DIR / "dbt_packages").exists():
+        pytest.skip("run `dbt deps` in dbt_spotify first")
+    tmp = tmp_path_factory.mktemp("stats")
+    raw = tmp / "2026-11.jsonl"
+    raw.write_text("".join(json.dumps(r) + "\n" for r in _raw_rows()), encoding="utf-8")
+    path = tmp / "stats.duckdb"
+    mp = pytest.MonkeyPatch()
+    mp.setenv("SPOTIFY_RAW_GLOB", raw.as_posix())
+    mp.setenv("DUCKDB_PATH", path.as_posix())
+    try:
+        result = dbt.dbtRunner().invoke(
+            [
+                "run",
+                "--project-dir", str(DBT_DIR),
+                "--profiles-dir", str(DBT_DIR),
+                "--target-path", str(tmp / "target"),
+                "--no-partial-parse",
+                "--quiet",
+            ]
+        )  # fmt: skip
+    finally:
+        mp.undo()
+    assert result.success, result.exception
+    return path
+
+
+@pytest.fixture(scope="module")
+def files(db):
+    # dbt keeps its own connection open in this process, so match its config.
+    with duckdb.connect(str(db)) as con:
+        return export_stats.build(con)
+
+
+def test_one_file_per_page(files):
+    assert sorted(files) == [
+        "artists/artA.json",
+        "charts/2026-W45.json",
+        "charts/2026-W46.json",
+        "charts/2026-W48.json",
+        "index.json",
+        "overview.json",
+        "recent.json",
+        "years/2026.json",
+    ]
+    index = files["index.json"]
+    assert index["weeks"] == ["2026-W48", "2026-W46", "2026-W45"]
+    assert index["artists"] == [{"id": "artA", "name": "Artist artA", "plays": 6}]
+    assert index["years"] == [2026]
+
+
+def test_chart_movement(files):
+    def artists(week):
+        return {a["id"]: a for a in files[f"charts/{week}.json"]["artists"]}
+
+    w45, w46, w48 = artists("2026-W45"), artists("2026-W46"), artists("2026-W48")
+    assert (w45["artA"]["rank"], w45["artA"]["movement"]) == (1, "new")
+    assert (w46["artB"]["rank"], w46["artB"]["previous_rank"], w46["artB"]["movement"]) == (
+        1,
+        2,
+        "up",
+    )
+    assert (w46["artA"]["movement"], w46["artA"]["peak_rank"]) == ("down", 1)
+    # Off the chart in W47, back in W48.
+    assert w48["artA"]["movement"] == "re-entry"
+    assert w48["artA"]["previous_rank"] is None
+    assert w48["artA"]["weeks_on_chart"] == 3
+    chart = files["charts/2026-W46.json"]
+    assert (chart["newer_week"], chart["older_week"]) == ("2026-W48", "2026-W45")
+
+
+def test_overview_periods_end_at_the_latest_play(files):
+    overview = files["overview.json"]
+    assert overview["totals"]["plays"] == 15
+    seven = overview["periods"]["7d"]["artists"]
+    assert [(a["id"], a["plays"]) for a in seven] == [("bad-id!", 5), ("artA", 2)]
+    everything = overview["periods"]["all"]["artists"]
+    assert [a["id"] for a in everything] == ["artA", "bad-id!", "artB"]
+    spark = everything[0]["spark"]
+    assert len(spark) == 12 and spark[-4:] == [3, 1, 0, 2]
+    assert overview["sparkline_weeks"][-1] == "2026-W48"
+    assert overview["chart"]["week"] == "2026-W48"
+    assert overview["streaks"]["longest"]["days"] == 2
+    assert overview["streaks"]["current"]["end"] == "2026-11-24"
+    assert len(overview["recent"]) == 10
+    assert files["recent.json"]["plays"][0]["artist_id"] == "bad-id!"
+
+
+def test_artist_and_year_pages(files):
+    artist = files["artists/artA.json"]
+    assert (artist["plays"], artist["tracks"], artist["best_chart_rank"]) == (6, 2, 1)
+    assert artist["peak_week"] == {"week": "2026-W45", "plays": 3}
+    assert artist["monthly"] == [{"month": "2026-11", "plays": 6}]
+    assert artist["albums"] == 2
+    assert [(t["id"], t["plays"]) for t in artist["top_tracks"]] == [("tA1", 5), ("tA2", 1)]
+    assert [a["id"] for a in artist["top_albums"]] == ["altA1", "altA2"]
+
+    year = files["years/2026.json"]
+    assert year["plays"] == 15
+    assert year["busiest_day"] == {"date": "2026-11-24", "plays": 5}
+    assert len(year["hourly_plays"]) == 24 and year["hourly_plays"][12] == 15
+    assert year["monthly"][10] == {"month": "2026-11", "plays": 15, "new_artists": 3}
+
+
+def test_write_is_deterministic_and_removes_stale_pages(files, tmp_path):
+    stale = tmp_path / "charts" / "2020-W01.json"
+    stale.parent.mkdir(parents=True)
+    stale.write_text("{}", encoding="utf-8")
+    other = tmp_path / "dashboard.json"
+    other.write_text("{}", encoding="utf-8")
+
+    written, removed = export_stats.write_all(files, tmp_path)
+    assert len(written) == len(files)
+    assert removed == ["charts/2020-W01.json"]
+    assert other.exists()  # only page folders are cleaned
+
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*.json")}
+    assert export_stats.write_all(files, tmp_path) == ([], [])
+    assert {p: p.read_bytes() for p in tmp_path.rglob("*.json")} == before
+    assert all(b"\r\n" not in b for b in before.values())
+
+
+def test_no_plays_gives_the_empty_shape():
+    con = duckdb.connect()
+    con.execute("create schema intermediate")
+    con.execute(
+        """
+        create table intermediate.int_plays (
+            played_at timestamptz, played_date date, week_start date, minutes double,
+            artist_id varchar, album_id varchar, track_id varchar)
+        """
+    )
+    assert export_stats.build(con) == export_stats.empty()

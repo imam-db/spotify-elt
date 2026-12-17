@@ -1,0 +1,121 @@
+version: 2
+
+# Stats marts for the Last.fm-style site (docs/specs/listening-stats.md, phase 2).
+
+models:
+  - name: top_by_period
+    description: >-
+      Top 50 artists, albums and tracks per period. Rolling periods (7d, 30d, 90d,
+      365d, all) end at the latest play; each local calendar year is a period too.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [period, kind, rank]
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [period, kind, item_id]
+    columns:
+      - name: period_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['rolling', 'year']}
+      - name: kind
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['artist', 'album', 'track']}
+      - name: rank
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1, max_value: 50}
+      - name: plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+
+  - name: weekly_charts
+    description: Top 20 artists, albums and tracks per ISO week (Monday start, local time).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [week_start, kind, rank]
+    columns:
+      - name: rank
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1, max_value: 20}
+
+  - name: chart_movement
+    description: Weekly chart entries with previous rank, weeks on chart, peak and movement.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [week_start, kind, item_id]
+    columns:
+      - name: movement
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments: {values: ['new', 're-entry', 'up', 'down', 'same']}
+      - name: weeks_on_chart
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+      - name: peak_rank
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1, max_value: 20}
+
+  - name: artist_stats
+    description: One row per artist with totals, all-time rank, peak week and chart history.
+    columns:
+      - name: artist_id
+        data_tests: [unique, not_null]
+      - name: all_time_rank
+        data_tests: [unique, not_null]
+      - name: plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+
+  - name: artist_monthly
+    description: Plays per artist per local month (sparse).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [artist_id, month_start]
+
+  - name: listening_streaks
+    description: Runs of consecutive local days with plays; at most one is current.
+    columns:
+      - name: streak_start
+        data_tests: [unique, not_null]
+      - name: length_rank
+        data_tests: [unique, not_null]
+      - name: days
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "streak_end >= streak_start"
+
+  - name: discoveries_monthly
+    description: New artists and tracks per local month, months gap-free.
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+      - name: new_artists
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0}
+
+  - name: year_summary
+    description: One row per local calendar year for the year-in-review page.
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "len(hourly_plays) = 24"
+    columns:
+      - name: year
+        data_tests: [unique, not_null]

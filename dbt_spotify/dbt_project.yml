@@ -23,6 +23,9 @@ models:
       # and fail when queried from another folder (e.g. the repo root).
       +materialized: table
       +schema: staging
+    intermediate:
+      +materialized: table
+      +schema: intermediate
     marts:
       +materialized: table
       +schema: marts
