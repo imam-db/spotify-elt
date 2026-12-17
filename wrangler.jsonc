@@ -1,0 +1,11 @@
+// Cloudflare Workers static assets for spotify.vvizh.com (ADR 0006).
+// No build step: Workers Builds deploys ./site as it is in the repo.
+// Set the build watch path to site/* so raw-data commits do not trigger a deploy.
+{
+  "name": "spotify-dashboard",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}

@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | branch `feat/dashboard` | Dashboard for spotify.vvizh.com: two new marts, a JSON export run by the hourly job, and a build-free static site with SVG charts, deployed by Cloudflare Workers Builds | [Spec](docs/specs/dashboard.md), [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#10](https://github.com/imam-db/spotify-elt/pull/10) | Architecture diagram for the DuckDB pipeline (Excalidraw source + SVG) in the README, replacing the text sketch | [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md) |
 | 2026-12-17 | [#9](https://github.com/imam-db/spotify-elt/pull/9) | Spotify API errors in extract show Spotify's own message instead of a bare HTTP status | — |
 | 2026-12-17 | [#8](https://github.com/imam-db/spotify-elt/pull/8) | Replace Cloud Run, GCS and BigQuery with DuckDB + GitHub Actions; hourly ingest into NDJSON in the repo; dbt models ported and fixed; legacy GCS import; CI | [Spec](docs/specs/duckdb-pipeline.md), [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md), [ADR 0005](docs/adr/0005-raw-ndjson-in-repo.md) |
@@ -14,6 +15,22 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: dashboard at spotify.vvizh.com
+
+### Added
+
+- Marts `daily_listening` (gap-free days, zero-play days included) and `artist_totals`, with 7 tests.
+- `pipeline/export_site.py`: reads the marts and writes `site/data/dashboard.json` (totals, last 90 days, the weekday × hour grid, top 10 artists and tracks). Aggregates only, sorted keys, and no wall-clock time, so the file only changes when plays change. 6 tests.
+- `site/`: plain HTML, CSS and JavaScript with SVG charts (plays per day, a weekday × hour heatmap, top artists), hover tooltips and a table view for each chart, in vvizh.com colours. Chart colours were checked with a palette validator against the card surface.
+- An honest empty state: while no plays are stored, the committed JSON has zero plays and the page says so, with a link to the ingest runs.
+- `wrangler.jsonc` for Cloudflare Workers static assets (`./site`).
+
+### Changed
+
+- `ingest` workflow: after `dbt build`, export the dashboard data and commit `site/data/` when it changed.
+- `ci` workflow: export from the fixture database and check the JSON parses.
+- README: dashboard link and how to run the site locally.
 
 ## 2026-12-17: DuckDB + GitHub Actions ([#8](https://github.com/imam-db/spotify-elt/pull/8))
 

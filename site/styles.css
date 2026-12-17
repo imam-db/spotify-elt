@@ -1,0 +1,92 @@
+/* Colours follow vvizh.com. Chart colours were checked with a palette validator on --surface:
+   --series sits in the dark lightness band at >= 3:1; the --ramp steps are one hue, monotone,
+   and the darkest clears 2:1. --accent is too light for a fill and is kept for links and hover. */
+:root {
+  color-scheme: dark;
+  --bg: #060d0a;
+  --surface: #0d1a14;
+  --cell-empty: #16271e;
+  --border: rgba(138, 138, 138, 0.25);
+  --grid: rgba(138, 138, 138, 0.16);
+  --text: #e8e8e8;
+  --text-2: #a3a3a3;
+  --muted: #8a8a8a;
+  --accent: #39ff8f;
+  --series: #2bb565;
+  --ramp-1: #1f5c3d;
+  --ramp-2: #22834f;
+  --ramp-3: #2bb565;
+  --ramp-4: #39ff8f;
+  --ramp-5: #b8ffd6;
+  --serif: "DM Serif Display", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+  --mono: "DM Mono", "Courier New", monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); }
+a { color: var(--accent); text-decoration-color: rgba(57, 255, 143, 0.4); text-underline-offset: 4px; }
+a:hover { text-decoration-color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+[hidden] { display: none !important; }
+
+.page { max-width: 960px; margin: 0 auto; padding: 48px 24px 64px; }
+.crumb { margin: 0 0 24px; font: 13px var(--mono); color: var(--muted); }
+.crumb a { color: var(--text); text-decoration: none; }
+h1 { margin: 0 0 16px; font: 400 clamp(2.5rem, 6vw, 3.5rem)/1.1 var(--serif); }
+h2 { margin: 0 0 4px; font: 400 1.5rem/1.3 var(--serif); }
+.lede { max-width: 640px; margin: 0 0 16px; color: var(--text-2); }
+.meta, .note { margin: 0; font: 13px/1.6 var(--mono); color: var(--muted); }
+.links { display: flex; gap: 20px; margin: 16px 0 0; font-size: 14px; }
+.masthead { margin-bottom: 40px; }
+
+.empty { padding: 24px; border: 1px dashed var(--border); border-radius: 8px; background: var(--surface); }
+.empty p { margin: 8px 0 0; color: var(--text-2); }
+
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 8px; }
+.tile { padding: 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+.tile dt { font: 12px var(--mono); color: var(--muted); }
+.tile dd { margin: 4px 0 0; font: 400 2rem/1.2 var(--serif); font-variant-numeric: tabular-nums; }
+
+.card { margin-top: 24px; padding: 24px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+.chart { position: relative; margin-top: 16px; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { fill: var(--muted); font: 11px var(--mono); }
+.chart text.label { fill: var(--text); font: 13px var(--sans); }
+.chart text.value { fill: var(--text-2); font: 12px var(--mono); }
+.chart .gridline { stroke: var(--grid); stroke-width: 1; }
+.chart .baseline { stroke: rgba(138, 138, 138, 0.45); stroke-width: 1; }
+.chart .bar { fill: var(--series); }
+.chart .bar.on { fill: var(--accent); }
+.chart .hit { fill: transparent; }
+.chart .cell { stroke: var(--surface); stroke-width: 2; }
+.chart .cell.on { stroke: var(--text); }
+
+.ramp { display: flex; align-items: center; gap: 4px; margin-top: 12px; font: 11px var(--mono); color: var(--muted); }
+.ramp i { display: inline-block; width: 18px; height: 10px; border-radius: 2px; }
+.ramp span { margin: 0 4px; }
+
+details { margin-top: 16px; }
+summary { cursor: pointer; font: 13px var(--mono); color: var(--text-2); }
+.table-wrap { overflow-x: auto; margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 6px 12px 6px 0; border-bottom: 1px solid var(--grid); text-align: left; vertical-align: top; }
+th { font: 500 12px var(--mono); color: var(--muted); }
+td.num, th.num { width: 1%; padding-left: 16px; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+th.num { white-space: normal; }
+td .sub { display: block; color: var(--muted); font-size: 13px; }
+
+.tooltip {
+  position: fixed; z-index: 10; pointer-events: none; max-width: 260px; padding: 8px 10px;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text);
+  font: 13px/1.4 var(--sans); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+.tooltip b { display: block; font: 500 12px var(--mono); color: var(--muted); }
+
+.foot { margin-top: 48px; font-size: 14px; color: var(--muted); }
+
+@media (max-width: 640px) {
+  .page { padding: 32px 16px 48px; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .card { padding: 16px; }
+}

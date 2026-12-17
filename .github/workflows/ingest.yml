@@ -50,3 +50,18 @@ jobs:
           uv run dbt deps
           uv run dbt build --profiles-dir .
           uv run dbt source freshness --profiles-dir .
+
+      # The dashboard reads this file; commit it only when it changed (ADR 0006).
+      - name: Export dashboard data
+        if: hashFiles('data/raw/recently_played/*.jsonl') != ''
+        run: uv run python -m pipeline.export_site
+
+      - name: Commit dashboard data
+        run: |
+          if git diff --quiet -- site/data; then echo "dashboard data unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git commit -m "site: refresh dashboard data"
+          git pull --rebase
+          git push

@@ -35,3 +35,6 @@ jobs:
         run: |
           uv run dbt deps
           uv run dbt build --profiles-dir .
+
+      - name: Export dashboard data (fixture)
+        run: uv run python -m pipeline.export_site --db ci.duckdb --out ci-dashboard.json && python -m json.tool ci-dashboard.json > /dev/null
