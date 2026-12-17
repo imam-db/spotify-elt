@@ -35,8 +35,8 @@ def con():
     con.execute(
         """
         create table marts.track_popularity (
-            track_id varchar, track_name varchar, artist_name varchar, total_plays bigint,
-            days_in_rotation bigint, last_played_at timestamptz)
+            track_id varchar, track_name varchar, artist_id varchar, artist_name varchar,
+            total_plays bigint, days_in_rotation bigint, last_played_at timestamptz)
         """
     )
     yield con
@@ -64,9 +64,9 @@ def seed(con):
     con.execute(
         """
         insert into marts.track_popularity values
-          ('t1', 'Lagu', 'Bravo', 12, 30, '2026-12-09 13:00+00'),
-          ('t2', 'Song', 'Alpha', 12, 10, '2026-12-01 01:00+00'),
-          ('t3', 'Tune', 'Ceria', 3, 2, '2026-11-01 01:00+00')
+          ('t1', 'Lagu', 'a1', 'Bravo', 12, 30, '2026-12-09 13:00+00'),
+          ('t2', 'Song', 'a2', 'Alpha', 12, 10, '2026-12-01 01:00+00'),
+          ('t3', 'Tune', 'a3', 'Ceria', 3, 2, '2026-11-01 01:00+00')
         """
     )
 
@@ -119,6 +119,9 @@ def test_top_lists_are_ordered_with_ties_broken(con):
     # Same plays: most recently played first.
     assert [t["name"] for t in data["top_tracks"]] == ["Lagu", "Song", "Tune"]
     assert data["top_tracks"][0]["last_played_at"] == "2026-12-09T13:00:00Z"
+    # Spotify IDs travel with the names, so the page can link back to Spotify.
+    assert data["top_artists"][0]["id"] == "a2"
+    assert (data["top_tracks"][0]["id"], data["top_tracks"][0]["artist_id"]) == ("t1", "a1")
 
 
 def test_write_is_deterministic(con, tmp_path):

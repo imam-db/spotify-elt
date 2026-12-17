@@ -1,0 +1,3 @@
+# Not public files: the Worker script and this list.
+_worker.js
+.assetsignore

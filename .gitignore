@@ -35,3 +35,6 @@ logs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local state from `wrangler dev`
+.wrangler/

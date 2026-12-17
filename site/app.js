@@ -94,6 +94,12 @@ function hover(hit, mark, html) {
   });
 }
 
+// Spotify's design guidelines: names from Spotify link back to Spotify.
+const SPOTIFY = "https://open.spotify.com";
+const spotifyUrl = (kind, id) => `${SPOTIFY}/${kind}/${encodeURIComponent(id)}`;
+const spotifyLink = (kind, id, text) =>
+  id ? `<a href="${spotifyUrl(kind, id)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text);
+
 function table(headers, rows) {
   const head = headers.map(([label, num]) => `<th${num ? ' class="num"' : ""} scope="col">${label}</th>`).join("");
   const body = rows
@@ -215,12 +221,17 @@ function drawArtists(container, artists) {
     el("text", { class: "value", x: labelW + x(a.plays) + 6, y: y + row / 2 + 4 }, svg).textContent = fmtInt.format(
       a.plays,
     );
-    const hit = el("rect", { class: "hit", x: 0, y, width: W, height: row }, svg);
+    // The whole row opens the artist on Spotify; the table view has the same links.
+    const link = a.id
+      ? el("a", { href: spotifyUrl("artist", a.id), target: "_blank", rel: "noopener", "aria-label": `${a.name} on Spotify` }, svg)
+      : svg;
+    const hit = el("rect", { class: "hit", x: 0, y, width: W, height: row }, link);
     hover(
       hit,
       bar,
       `<b>${esc(a.name)}</b>${plural(a.plays, "play")} · ${fmtInt.format(Math.round(a.minutes))} min · ` +
-        plural(a.tracks, "track"),
+        plural(a.tracks, "track") +
+        (a.id ? "<br>Click to open on Spotify" : ""),
     );
   });
 }
@@ -257,7 +268,7 @@ function render(data) {
     [["#", true], ["Artist"], ["Plays", true], ["Minutes", true], ["Tracks", true]],
     data.top_artists.map((a, i) => [
       [i + 1, true],
-      [esc(a.name)],
+      [spotifyLink("artist", a.id, a.name)],
       [fmtInt.format(a.plays), true],
       [fmtInt.format(Math.round(a.minutes)), true],
       [fmtInt.format(a.tracks), true],
@@ -267,7 +278,7 @@ function render(data) {
     [["#", true], ["Track"], ["Plays", true], ["Days in rotation", true]],
     data.top_tracks.map((s, i) => [
       [i + 1, true],
-      [`${esc(s.name)}<span class="sub">${esc(s.artist)}</span>`],
+      [`${spotifyLink("track", s.id, s.name)}<span class="sub">${spotifyLink("artist", s.artist_id, s.artist)}</span>`],
       [fmtInt.format(s.plays), true],
       [fmtInt.format(s.days_in_rotation), true],
     ]),

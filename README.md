@@ -2,7 +2,7 @@
 
 My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
 
-**Dashboard: [spotify.vvizh.com](https://spotify.vvizh.com)**, a static page that reads a JSON export of the marts.
+**Dashboard: [listening.vvizh.com](https://listening.vvizh.com)**, a static page that reads a JSON export of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
 
 ![Architecture: GitHub Actions fetches Spotify plays every hour, commits monthly NDJSON to this repo, and dbt builds staging, dimension, fact and mart models in DuckDB](docs/architecture.svg)
 

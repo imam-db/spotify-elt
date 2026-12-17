@@ -110,11 +110,11 @@ def build(con: duckdb.DuckDBPyConnection) -> dict:
     data["hourly"]["plays"] = grid
 
     data["top_artists"] = [
-        {"name": name, "plays": int(n), "minutes": round(float(m), 2), "tracks": int(t)}
-        for name, n, m, t in _rows(
+        {"id": aid, "name": name, "plays": int(n), "minutes": round(float(m), 2), "tracks": int(t)}
+        for aid, name, n, m, t in _rows(
             con,
             f"""
-            select artist_name, play_count, total_minutes, unique_tracks
+            select artist_id, artist_name, play_count, total_minutes, unique_tracks
             from marts.artist_totals
             order by play_count desc, total_minutes desc, artist_name
             limit {TOP_N}
@@ -124,16 +124,19 @@ def build(con: duckdb.DuckDBPyConnection) -> dict:
 
     data["top_tracks"] = [
         {
+            "id": tid,
             "name": name,
+            "artist_id": aid,
             "artist": artist,
             "plays": int(n),
             "days_in_rotation": int(days),
             "last_played_at": _iso_utc(last),
         }
-        for name, artist, n, days, last in _rows(
+        for tid, name, aid, artist, n, days, last in _rows(
             con,
             f"""
-            select track_name, artist_name, total_plays, days_in_rotation, last_played_at
+            select track_id, track_name, artist_id, artist_name,
+                total_plays, days_in_rotation, last_played_at
             from marts.track_popularity
             order by total_plays desc, last_played_at desc, track_name
             limit {TOP_N}

@@ -2,6 +2,7 @@
 select
     t.track_id,
     t.track_name,
+    t.artist_id,
     a.artist_name,
     al.album_name,
     p.total_plays,

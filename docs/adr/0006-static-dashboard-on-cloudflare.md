@@ -1,6 +1,6 @@
 # 0006. Static dashboard at spotify.vvizh.com, fed by a JSON export committed by the ingest job
 
-- Status: Accepted
+- Status: Accepted; host name superseded by 0007 (`listening.vvizh.com`)
 - Date: 2026-12-17
 
 ## Context

@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#16](https://github.com/imam-db/spotify-elt/pull/16) | Dashboard follows Spotify's design guidelines: moves to `listening.vvizh.com` (old host redirects), shows the official Spotify logo, and links every artist and track name to Spotify | [ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md) |
 | 2026-12-17 | [#15](https://github.com/imam-db/spotify-elt/pull/15) | Plays-per-day bars capped at 16 px, with a centred label under each day while there are few days of data | [Spec](docs/specs/dashboard.md) |
 | 2026-12-17 | [#14](https://github.com/imam-db/spotify-elt/pull/14) | Canonical URL and link-preview tags on the dashboard; the Cloudflare GitHub app now has access to this repo, so Workers Builds receives pushes; `previews: {}` in `wrangler.jsonc`, which preview builds for pull requests require | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#13](https://github.com/imam-db/spotify-elt/pull/13) | Workers Builds connected to the repo (watch paths `site/**` and `wrangler.jsonc`), so new dashboard data deploys itself | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
@@ -19,6 +20,20 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: Spotify's design guidelines ([#16](https://github.com/imam-db/spotify-elt/pull/16))
+
+### Added
+- The full Spotify logo (official white RGB file, unmodified) in the header with "Listening data from" and an "Open Spotify" link.
+- Spotify IDs in the export: `id` on top artists and tracks, `artist_id` on tracks. `track_popularity` gains an `artist_id` column.
+- `site/_worker.js`: answers `301` from `spotify.vvizh.com` to the same path on `listening.vvizh.com`; kept out of the public files by `site/.assetsignore`.
+- ADR 0007.
+
+### Changed
+- Host is `listening.vvizh.com`; `wrangler.jsonc` routes both host names to the Worker, with `run_worker_first`.
+- Title and crumb no longer use the Spotify name ("What I listen to · vvizh.", "vvizh. / listening").
+- Artist and track names in the tables, and each row of the top-artists chart, open the item on `open.spotify.com`.
+- README, spec, roadmap and the architecture diagram name the new host.
 
 ## 2026-12-17: dashboard at spotify.vvizh.com ([#11](https://github.com/imam-db/spotify-elt/pull/11))
 

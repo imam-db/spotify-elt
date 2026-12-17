@@ -216,60 +216,70 @@
   "timezone": "Asia/Jakarta",
   "top_artists": [
     {
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "minutes": 9.66,
       "name": "Rafika Duri",
       "plays": 2,
       "tracks": 1
     },
     {
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
       "minutes": 8.72,
       "name": "Tarrarin",
       "plays": 2,
       "tracks": 1
     },
     {
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "minutes": 8.27,
       "name": "Base Jam",
       "plays": 2,
       "tracks": 2
     },
     {
+      "id": "19aDvXqd8iJncnUTcxy4Ge",
       "minutes": 7.0,
       "name": "Alexa",
       "plays": 2,
       "tracks": 1
     },
     {
+      "id": "1AeEfjFOH9wilAH7eYeETa",
       "minutes": 6.42,
       "name": "Orkes Pensil Alis",
       "plays": 2,
       "tracks": 1
     },
     {
+      "id": "2ye2Wgw4gimLv2eAKyk1NB",
       "minutes": 6.48,
       "name": "Metallica",
       "plays": 1,
       "tracks": 1
     },
     {
+      "id": "2NteKKMj3takKR3ABTd279",
       "minutes": 5.72,
       "name": "Chrisye",
       "plays": 1,
       "tracks": 1
     },
     {
+      "id": "3ahVFszO9ucf8JQLCNQeYA",
       "minutes": 5.63,
       "name": "Anggun",
       "plays": 1,
       "tracks": 1
     },
     {
+      "id": "574Sftrqpo7OKHWPXprSMx",
       "minutes": 5.57,
       "name": "Al-Ghazali",
       "plays": 1,
       "tracks": 1
     },
     {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "minutes": 5.15,
       "name": "Padi",
       "plays": 1,
@@ -279,70 +289,90 @@
   "top_tracks": [
     {
       "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
       "days_in_rotation": 0,
+      "id": "0BunGQl83pcs99Gx6YgGNX",
       "last_played_at": "2026-12-15T06:32:46.206000Z",
       "name": "Semesra Pesona",
       "plays": 2
     },
     {
       "artist": "Tarrarin",
+      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
       "days_in_rotation": 0,
+      "id": "5p1DHBFL8o3NZRJFsnE4c1",
       "last_played_at": "2026-12-15T06:28:17.566000Z",
       "name": "Wanita",
       "plays": 2
     },
     {
       "artist": "Orkes Pensil Alis",
+      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
       "days_in_rotation": 0,
+      "id": "0UymVZCHlAqzoX66OC0Qx8",
       "last_played_at": "2026-12-15T06:23:04.299000Z",
       "name": "Mata Roda",
       "plays": 2
     },
     {
       "artist": "Alexa",
+      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
       "days_in_rotation": 0,
+      "id": "2A0O5BDYaSrrEcDKvF9Aoo",
       "last_played_at": "2026-12-15T06:19:51.400000Z",
       "name": "Sampai Kapan",
       "plays": 2
     },
     {
       "artist": "Fools Garden",
+      "artist_id": "0jRqFvRKCDryHOgrgFqsKG",
       "days_in_rotation": 0,
+      "id": "2epbL7s3RFV81K5UhTgZje",
       "last_played_at": "2026-12-17T08:24:36.811000Z",
       "name": "Lemon Tree",
       "plays": 1
     },
     {
       "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
       "days_in_rotation": 0,
+      "id": "5bRMHG4XlYlbISP2EjSpx0",
       "last_played_at": "2026-12-17T08:21:25.311000Z",
       "name": "Jatuh Cinta",
       "plays": 1
     },
     {
       "artist": "Wong",
+      "artist_id": "7v6IIFpLYnp34paTPfFGnV",
       "days_in_rotation": 0,
+      "id": "2WGMJlGP8tp0hJe2F4heFI",
       "last_played_at": "2026-12-17T08:17:15.080000Z",
       "name": "Tak Ingin",
       "plays": 1
     },
     {
       "artist": "Bunga",
+      "artist_id": "1pELtwHOyeDM1ecKfux8Tw",
       "days_in_rotation": 0,
+      "id": "2cF7TjJ8gMRNq7bgJFSvKh",
       "last_played_at": "2026-12-17T08:12:30.062000Z",
       "name": "Kasih Jangan Pergi",
       "plays": 1
     },
     {
       "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
       "days_in_rotation": 0,
+      "id": "3X14QAmAzGweqpmCHSjkxp",
       "last_played_at": "2026-12-17T08:08:01.810000Z",
       "name": "Terbang",
       "plays": 1
     },
     {
       "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
       "days_in_rotation": 0,
+      "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "last_played_at": "2026-12-17T08:02:53.811000Z",
       "name": "Pagi",
       "plays": 1
