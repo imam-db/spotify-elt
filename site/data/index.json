@@ -1,0 +1,17 @@
+{
+  "artists": [],
+  "periods": [
+    "7d",
+    "30d",
+    "90d",
+    "365d",
+    "all"
+  ],
+  "schema_version": 1,
+  "weeks": [
+    "2026-W51"
+  ],
+  "years": [
+    2026
+  ]
+}

@@ -24,6 +24,11 @@ jobs:
           uv run ruff check .
           uv run ruff format --check .
 
+      # Before pytest: the stats export test builds the dbt models on synthetic plays.
+      - name: dbt deps
+        working-directory: dbt_spotify
+        run: uv run dbt deps
+
       - name: Unit test
         run: uv run pytest -q
 
@@ -32,9 +37,10 @@ jobs:
         env:
           SPOTIFY_RAW_GLOB: ../tests/fixtures/raw/*.jsonl
           DUCKDB_PATH: ../ci.duckdb
-        run: |
-          uv run dbt deps
-          uv run dbt build --profiles-dir .
+        run: uv run dbt build --profiles-dir .
 
       - name: Export dashboard data (fixture)
         run: uv run python -m pipeline.export_site --db ci.duckdb --out ci-dashboard.json && python -m json.tool ci-dashboard.json > /dev/null
+
+      - name: Export stats pages (fixture)
+        run: uv run python -m pipeline.export_stats --db ci.duckdb --out-dir ci-stats && ls -R ci-stats

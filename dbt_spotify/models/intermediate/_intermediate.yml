@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: int_plays
+    description: >-
+      One row per play, the input for the stats marts. API plays only for now;
+      phase 1 of the listening-stats spec adds Extended Streaming History rows.
+    columns:
+      - name: played_at
+        data_tests: [unique, not_null]
+      - name: track_id
+        data_tests: [not_null]
+      - name: artist_id
+        data_tests: [not_null]
+      - name: source
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['api', 'history']}
+
+  - name: int_play_items
+    description: Each play once per kind (artist, album, track).
+
+  - name: int_weekly_item_plays
+    description: Plays per ISO week per item, all items.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [week_start, kind, item_id]
