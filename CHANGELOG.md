@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#12](https://github.com/imam-db/spotify-elt/pull/12) | `spotify.vvizh.com` as a custom domain in `wrangler.jsonc`; first deploy done by hand with `wrangler deploy` (empty state). Auto-deploy from GitHub is not connected yet | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#11](https://github.com/imam-db/spotify-elt/pull/11) | Dashboard for spotify.vvizh.com: two new marts, a JSON export run by the hourly job, and a build-free static site with SVG charts, deployed by Cloudflare Workers Builds | [Spec](docs/specs/dashboard.md), [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#10](https://github.com/imam-db/spotify-elt/pull/10) | Architecture diagram for the DuckDB pipeline (Excalidraw source + SVG) in the README, replacing the text sketch | [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md) |
 | 2026-12-17 | [#9](https://github.com/imam-db/spotify-elt/pull/9) | Spotify API errors in extract show Spotify's own message instead of a bare HTTP status | — |

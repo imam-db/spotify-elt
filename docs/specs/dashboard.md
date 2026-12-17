@@ -70,5 +70,6 @@ No raw rows, no `ingested_at`, no wall-clock time. A missing database or zero pl
 
 - [ ] Marts, export and tests merged; CI green.
 - [ ] Ingest commits `site/data/dashboard.json` after a run with new plays.
-- [ ] Owner connects the repo in Cloudflare Workers Builds and adds `spotify.vvizh.com`.
+- [x] `spotify.vvizh.com` serves the site (first deploy by hand, 2026-12-17).
+- [ ] Owner connects the repo in Cloudflare Workers Builds, so new data deploys itself.
 - [ ] Page shows real data on `spotify.vvizh.com`.
