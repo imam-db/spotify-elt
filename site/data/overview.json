@@ -1,17 +1,41 @@
 {
-  "as_of": "2026-12-17T14:20:39.613000Z",
+  "as_of": "2026-12-17T15:54:26.423000Z",
   "chart": {
     "albums": [
+      {
+        "artist": "Andra & The Backbone",
+        "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "4wbSuyTH7N2J9bEcQICdw3",
+        "movement": "new",
+        "name": "Season 2",
+        "peak_rank": 1,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
       {
         "artist": "Coldplay",
         "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
         "id": "3cfAM8b8KqJRoIzt3zLKqw",
         "movement": "new",
         "name": "A Head Full of Dreams",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Padi",
+        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "0nDCPJisoeMqIPBZu8L2Z1",
+        "movement": "new",
+        "name": "Lain Dunia",
+        "peak_rank": 3,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -20,10 +44,22 @@
         "id": "5IUP0Ux9OyVBlF7txqDS2Z",
         "movement": "new",
         "name": "Tirai",
-        "peak_rank": 2,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Ahmad Band",
+        "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+        "id": "1Nb75qknxd4L0P5xnlZDoi",
+        "movement": "new",
+        "name": "Ideologi, Sikap, Otak",
+        "peak_rank": 5,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -32,10 +68,22 @@
         "id": "0gPs7f2gxGCvPzq1l3s1Wn",
         "movement": "new",
         "name": "BOSSATRONICA",
-        "peak_rank": 3,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Ari Lasso",
+        "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "id": "4pzLKNjb0KZBh9KMuwccDU",
+        "movement": "new",
+        "name": "Kulihat, Kudengar, Kurasa",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -44,10 +92,22 @@
         "id": "7BXEn7MbcnB0KUEyaiVUUz",
         "movement": "new",
         "name": "Alexa Special Edition",
-        "peak_rank": 4,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "POTRET",
+        "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+        "id": "31IoksqFlfWn3P6r5U3o6F",
+        "movement": "new",
+        "name": "Potret II",
+        "peak_rank": 9,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -56,68 +116,8 @@
         "id": "1WP2z2APltSSXR4GUsLsR0",
         "movement": "new",
         "name": "Mata Roda",
-        "peak_rank": 5,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 5,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Metallica",
-        "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-        "id": "7h5xn0Olvx2p0eQcSt1Osy",
-        "movement": "new",
-        "name": "Metallica (Remastered Deluxe Box Set)",
-        "peak_rank": 6,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Dato' Sri Siti Nurhaliza",
-        "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-        "id": "4r8AyN6dqNmi3i9Kf8U83E",
-        "movement": "new",
-        "name": "Betapa Ku Cinta Padamu",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Chrisye",
-        "artist_id": "2NteKKMj3takKR3ABTd279",
-        "id": "6iIf3xZaCirFK8OD8YZ2T1",
-        "movement": "new",
-        "name": "AkustiChrisye",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Padi",
-        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "id": "6mkU1z9nlxjLcmFHz7TsX1",
-        "movement": "new",
-        "name": "Sesuatu Yang Tertunda",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Anggun",
-        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-        "id": "1ZaJ0s1WB4e0OlwmQu332v",
-        "movement": "new",
-        "name": "Best Of",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -139,55 +139,55 @@
         "movement": "new",
         "name": "Padi",
         "peak_rank": 2,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Rafika Duri",
+        "name": "Once Mekel",
         "peak_rank": 3,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+        "id": "4ucwey7FxkHXkLK7jSfevU",
         "movement": "new",
-        "name": "Reza Artamevia",
+        "name": "Andra & The Backbone",
         "peak_rank": 4,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "id": "0KKh5D2k0gvbsSKwDiR00f",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Tarrarin",
+        "name": "Dewa 19",
         "peak_rank": 5,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "movement": "new",
-        "name": "Base Jam",
+        "name": "Ari Lasso",
         "peak_rank": 6,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "id": "19aDvXqd8iJncnUTcxy4Ge",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Alexa",
+        "name": "Kla Project",
         "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
@@ -195,9 +195,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1AeEfjFOH9wilAH7eYeETa",
+        "id": "2NteKKMj3takKR3ABTd279",
         "movement": "new",
-        "name": "Orkes Pensil Alis",
+        "name": "Chrisye",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -205,21 +205,21 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2ye2Wgw4gimLv2eAKyk1NB",
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
         "movement": "new",
-        "name": "Metallica",
+        "name": "Rafika Duri",
         "peak_rank": 9,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "id": "5d0bxRte3J74ZXyEGRL8uU",
+        "id": "5YgSS2wjwdK1AwdWRDBjRa",
         "movement": "new",
-        "name": "Dato' Sri Siti Nurhaliza",
+        "name": "Ahmad Band",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -227,15 +227,39 @@
     ],
     "tracks": [
       {
+        "artist": "Padi",
+        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "0GI6KBji23F1191IABn0FL",
+        "movement": "new",
+        "name": "Begitu Indah",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Rafika Duri",
         "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
         "id": "0BunGQl83pcs99Gx6YgGNX",
         "movement": "new",
         "name": "Semesra Pesona",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Ahmad Band",
+        "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+        "id": "0YXvBsyi6PWxVva36Ducsa",
+        "movement": "new",
+        "name": "Aku Cinta Kau dan Dia",
+        "peak_rank": 3,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -244,10 +268,10 @@
         "id": "5p1DHBFL8o3NZRJFsnE4c1",
         "movement": "new",
         "name": "Wanita",
-        "peak_rank": 2,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -256,10 +280,22 @@
         "id": "2A0O5BDYaSrrEcDKvF9Aoo",
         "movement": "new",
         "name": "Sampai Kapan",
-        "peak_rank": 3,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "POTRET",
+        "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+        "id": "70JTKMRMXueCMdBmvfCnPY",
+        "movement": "new",
+        "name": "Salah",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -268,10 +304,10 @@
         "id": "0UymVZCHlAqzoX66OC0Qx8",
         "movement": "new",
         "name": "Mata Roda",
-        "peak_rank": 4,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -280,10 +316,10 @@
         "id": "31L9yLXSj6LpCFupyMV6CR",
         "movement": "new",
         "name": "Up&Up",
-        "peak_rank": 5,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -292,10 +328,10 @@
         "id": "6QAsrXPnMSXIbV0yEJHlEX",
         "movement": "new",
         "name": "Nothing Else Matters - Remastered 2021",
-        "peak_rank": 6,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -304,42 +340,6 @@
         "id": "3rqpxF2ZSnlRIdb85ecaId",
         "movement": "new",
         "name": "Betapa Ku Cinta Padamu",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Chrisye",
-        "artist_id": "2NteKKMj3takKR3ABTd279",
-        "id": "62pM3uBfRYhAvJQzvJSFBQ",
-        "movement": "new",
-        "name": "Pagi",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Padi",
-        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "id": "4DSOQ3kfCw70iWDswduLGN",
-        "movement": "new",
-        "name": "Semua Tak Sama",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Anggun",
-        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-        "id": "3OBfA30SZZcnxvunS4NtOU",
-        "movement": "new",
-        "name": "Mimpi",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -355,13 +355,59 @@
     "30d": {
       "albums": [
         {
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
+          "plays": 3,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 10.29,
+          "name": "Lain Dunia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -384,7 +430,30 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 9.62,
+          "name": "Ideologi, Sikap, Otak",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -407,7 +476,30 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ari Lasso",
+          "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "id": "4pzLKNjb0KZBh9KMuwccDU",
+          "minutes": 7.49,
+          "name": "Kulihat, Kudengar, Kurasa",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -430,7 +522,30 @@
           "minutes": 7.0,
           "name": "Alexa Special Edition",
           "plays": 2,
-          "rank": 4,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "31IoksqFlfWn3P6r5U3o6F",
+          "minutes": 6.77,
+          "name": "Potret II",
+          "plays": 2,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -453,121 +568,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "7h5xn0Olvx2p0eQcSt1Osy",
-          "minutes": 6.48,
-          "name": "Metallica (Remastered Deluxe Box Set)",
-          "plays": 1,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Dato' Sri Siti Nurhaliza",
-          "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-          "id": "4r8AyN6dqNmi3i9Kf8U83E",
-          "minutes": 6.11,
-          "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "6iIf3xZaCirFK8OD8YZ2T1",
-          "minutes": 5.72,
-          "name": "AkustiChrisye",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 5.66,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 5.63,
-          "name": "Best Of",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -581,7 +581,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
@@ -609,10 +609,136 @@
         },
         {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 10.8,
+          "minutes": 15.95,
           "name": "Padi",
-          "plays": 2,
+          "plays": 3,
           "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "57rIw0vk3eEuJlVblR4CrE",
+          "minutes": 14.5,
+          "name": "Once Mekel",
+          "plays": 3,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "4ucwey7FxkHXkLK7jSfevU",
+          "minutes": 13.44,
+          "name": "Andra & The Backbone",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 13.39,
+          "name": "Dewa 19",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 10.99,
+          "name": "Ari Lasso",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 10.78,
+          "name": "Kla Project",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 10.43,
+          "name": "Chrisye",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -633,132 +759,6 @@
           "minutes": 9.66,
           "name": "Rafika Duri",
           "plays": 2,
-          "rank": 3,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-          "minutes": 8.94,
-          "name": "Reza Artamevia",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "0KKh5D2k0gvbsSKwDiR00f",
-          "minutes": 8.72,
-          "name": "Tarrarin",
-          "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 8.28,
-          "name": "Base Jam",
-          "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "19aDvXqd8iJncnUTcxy4Ge",
-          "minutes": 7.0,
-          "name": "Alexa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1AeEfjFOH9wilAH7eYeETa",
-          "minutes": 6.43,
-          "name": "Orkes Pensil Alis",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "minutes": 6.48,
-          "name": "Metallica",
-          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -772,14 +772,14 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "id": "5d0bxRte3J74ZXyEGRL8uU",
-          "minutes": 6.11,
-          "name": "Dato' Sri Siti Nurhaliza",
-          "plays": 1,
+          "id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "minutes": 9.62,
+          "name": "Ahmad Band",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -793,11 +793,34 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
       "tracks": [
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0GI6KBji23F1191IABn0FL",
+          "minutes": 10.29,
+          "name": "Begitu Indah",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
         {
           "artist": "Rafika Duri",
           "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -805,7 +828,30 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "0YXvBsyi6PWxVva36Ducsa",
+          "minutes": 9.62,
+          "name": "Aku Cinta Kau dan Dia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -828,7 +874,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -851,7 +897,30 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -874,7 +943,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 4,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -897,7 +966,7 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 5,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -920,7 +989,7 @@
           "minutes": 6.48,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
-          "rank": 6,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -942,75 +1011,6 @@
           "id": "3rqpxF2ZSnlRIdb85ecaId",
           "minutes": 6.11,
           "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "62pM3uBfRYhAvJQzvJSFBQ",
-          "minutes": 5.72,
-          "name": "Pagi",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "4DSOQ3kfCw70iWDswduLGN",
-          "minutes": 5.66,
-          "name": "Semua Tak Sama",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "3OBfA30SZZcnxvunS4NtOU",
-          "minutes": 5.63,
-          "name": "Mimpi",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -1033,13 +1033,59 @@
     "365d": {
       "albums": [
         {
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
+          "plays": 3,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 10.29,
+          "name": "Lain Dunia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1062,7 +1108,30 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 9.62,
+          "name": "Ideologi, Sikap, Otak",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1085,7 +1154,30 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ari Lasso",
+          "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "id": "4pzLKNjb0KZBh9KMuwccDU",
+          "minutes": 7.49,
+          "name": "Kulihat, Kudengar, Kurasa",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1108,7 +1200,30 @@
           "minutes": 7.0,
           "name": "Alexa Special Edition",
           "plays": 2,
-          "rank": 4,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "31IoksqFlfWn3P6r5U3o6F",
+          "minutes": 6.77,
+          "name": "Potret II",
+          "plays": 2,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1131,121 +1246,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "7h5xn0Olvx2p0eQcSt1Osy",
-          "minutes": 6.48,
-          "name": "Metallica (Remastered Deluxe Box Set)",
-          "plays": 1,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Dato' Sri Siti Nurhaliza",
-          "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-          "id": "4r8AyN6dqNmi3i9Kf8U83E",
-          "minutes": 6.11,
-          "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "6iIf3xZaCirFK8OD8YZ2T1",
-          "minutes": 5.72,
-          "name": "AkustiChrisye",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 5.66,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 5.63,
-          "name": "Best Of",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -1259,7 +1259,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
@@ -1287,10 +1287,136 @@
         },
         {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 10.8,
+          "minutes": 15.95,
           "name": "Padi",
-          "plays": 2,
+          "plays": 3,
           "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "57rIw0vk3eEuJlVblR4CrE",
+          "minutes": 14.5,
+          "name": "Once Mekel",
+          "plays": 3,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "4ucwey7FxkHXkLK7jSfevU",
+          "minutes": 13.44,
+          "name": "Andra & The Backbone",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 13.39,
+          "name": "Dewa 19",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 10.99,
+          "name": "Ari Lasso",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 10.78,
+          "name": "Kla Project",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 10.43,
+          "name": "Chrisye",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1311,132 +1437,6 @@
           "minutes": 9.66,
           "name": "Rafika Duri",
           "plays": 2,
-          "rank": 3,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-          "minutes": 8.94,
-          "name": "Reza Artamevia",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "0KKh5D2k0gvbsSKwDiR00f",
-          "minutes": 8.72,
-          "name": "Tarrarin",
-          "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 8.28,
-          "name": "Base Jam",
-          "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "19aDvXqd8iJncnUTcxy4Ge",
-          "minutes": 7.0,
-          "name": "Alexa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1AeEfjFOH9wilAH7eYeETa",
-          "minutes": 6.43,
-          "name": "Orkes Pensil Alis",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "minutes": 6.48,
-          "name": "Metallica",
-          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -1450,14 +1450,14 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "id": "5d0bxRte3J74ZXyEGRL8uU",
-          "minutes": 6.11,
-          "name": "Dato' Sri Siti Nurhaliza",
-          "plays": 1,
+          "id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "minutes": 9.62,
+          "name": "Ahmad Band",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1471,11 +1471,34 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
       "tracks": [
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0GI6KBji23F1191IABn0FL",
+          "minutes": 10.29,
+          "name": "Begitu Indah",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
         {
           "artist": "Rafika Duri",
           "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -1483,7 +1506,30 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "0YXvBsyi6PWxVva36Ducsa",
+          "minutes": 9.62,
+          "name": "Aku Cinta Kau dan Dia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1506,7 +1552,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1529,7 +1575,30 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1552,7 +1621,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 4,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1575,7 +1644,7 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 5,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1598,7 +1667,7 @@
           "minutes": 6.48,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
-          "rank": 6,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1620,75 +1689,6 @@
           "id": "3rqpxF2ZSnlRIdb85ecaId",
           "minutes": 6.11,
           "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "62pM3uBfRYhAvJQzvJSFBQ",
-          "minutes": 5.72,
-          "name": "Pagi",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "4DSOQ3kfCw70iWDswduLGN",
-          "minutes": 5.66,
-          "name": "Semua Tak Sama",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "3OBfA30SZZcnxvunS4NtOU",
-          "minutes": 5.63,
-          "name": "Mimpi",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -1711,13 +1711,59 @@
     "7d": {
       "albums": [
         {
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
+          "plays": 3,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 10.29,
+          "name": "Lain Dunia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1740,7 +1786,30 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 9.62,
+          "name": "Ideologi, Sikap, Otak",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1763,7 +1832,30 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ari Lasso",
+          "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "id": "4pzLKNjb0KZBh9KMuwccDU",
+          "minutes": 7.49,
+          "name": "Kulihat, Kudengar, Kurasa",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1786,7 +1878,30 @@
           "minutes": 7.0,
           "name": "Alexa Special Edition",
           "plays": 2,
-          "rank": 4,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "31IoksqFlfWn3P6r5U3o6F",
+          "minutes": 6.77,
+          "name": "Potret II",
+          "plays": 2,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1809,121 +1924,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "7h5xn0Olvx2p0eQcSt1Osy",
-          "minutes": 6.48,
-          "name": "Metallica (Remastered Deluxe Box Set)",
-          "plays": 1,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Dato' Sri Siti Nurhaliza",
-          "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-          "id": "4r8AyN6dqNmi3i9Kf8U83E",
-          "minutes": 6.11,
-          "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "6iIf3xZaCirFK8OD8YZ2T1",
-          "minutes": 5.72,
-          "name": "AkustiChrisye",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 5.66,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 5.63,
-          "name": "Best Of",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -1937,7 +1937,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
@@ -1965,10 +1965,136 @@
         },
         {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 10.8,
+          "minutes": 15.95,
           "name": "Padi",
-          "plays": 2,
+          "plays": 3,
           "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "57rIw0vk3eEuJlVblR4CrE",
+          "minutes": 14.5,
+          "name": "Once Mekel",
+          "plays": 3,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "4ucwey7FxkHXkLK7jSfevU",
+          "minutes": 13.44,
+          "name": "Andra & The Backbone",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 13.39,
+          "name": "Dewa 19",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 10.99,
+          "name": "Ari Lasso",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 10.78,
+          "name": "Kla Project",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 10.43,
+          "name": "Chrisye",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1989,132 +2115,6 @@
           "minutes": 9.66,
           "name": "Rafika Duri",
           "plays": 2,
-          "rank": 3,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-          "minutes": 8.94,
-          "name": "Reza Artamevia",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "0KKh5D2k0gvbsSKwDiR00f",
-          "minutes": 8.72,
-          "name": "Tarrarin",
-          "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 8.28,
-          "name": "Base Jam",
-          "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "19aDvXqd8iJncnUTcxy4Ge",
-          "minutes": 7.0,
-          "name": "Alexa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1AeEfjFOH9wilAH7eYeETa",
-          "minutes": 6.43,
-          "name": "Orkes Pensil Alis",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "minutes": 6.48,
-          "name": "Metallica",
-          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -2128,14 +2128,14 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "id": "5d0bxRte3J74ZXyEGRL8uU",
-          "minutes": 6.11,
-          "name": "Dato' Sri Siti Nurhaliza",
-          "plays": 1,
+          "id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "minutes": 9.62,
+          "name": "Ahmad Band",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2149,11 +2149,34 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
       "tracks": [
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0GI6KBji23F1191IABn0FL",
+          "minutes": 10.29,
+          "name": "Begitu Indah",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
         {
           "artist": "Rafika Duri",
           "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -2161,7 +2184,30 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "0YXvBsyi6PWxVva36Ducsa",
+          "minutes": 9.62,
+          "name": "Aku Cinta Kau dan Dia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2184,7 +2230,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2207,7 +2253,30 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2230,7 +2299,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 4,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2253,7 +2322,7 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 5,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2276,7 +2345,7 @@
           "minutes": 6.48,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
-          "rank": 6,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2298,75 +2367,6 @@
           "id": "3rqpxF2ZSnlRIdb85ecaId",
           "minutes": 6.11,
           "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "62pM3uBfRYhAvJQzvJSFBQ",
-          "minutes": 5.72,
-          "name": "Pagi",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "4DSOQ3kfCw70iWDswduLGN",
-          "minutes": 5.66,
-          "name": "Semua Tak Sama",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "3OBfA30SZZcnxvunS4NtOU",
-          "minutes": 5.63,
-          "name": "Mimpi",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -2389,13 +2389,59 @@
     "90d": {
       "albums": [
         {
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
+          "plays": 3,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 10.29,
+          "name": "Lain Dunia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2418,7 +2464,30 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 9.62,
+          "name": "Ideologi, Sikap, Otak",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2441,7 +2510,30 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ari Lasso",
+          "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "id": "4pzLKNjb0KZBh9KMuwccDU",
+          "minutes": 7.49,
+          "name": "Kulihat, Kudengar, Kurasa",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2464,7 +2556,30 @@
           "minutes": 7.0,
           "name": "Alexa Special Edition",
           "plays": 2,
-          "rank": 4,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "31IoksqFlfWn3P6r5U3o6F",
+          "minutes": 6.77,
+          "name": "Potret II",
+          "plays": 2,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2487,121 +2602,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "7h5xn0Olvx2p0eQcSt1Osy",
-          "minutes": 6.48,
-          "name": "Metallica (Remastered Deluxe Box Set)",
-          "plays": 1,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Dato' Sri Siti Nurhaliza",
-          "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-          "id": "4r8AyN6dqNmi3i9Kf8U83E",
-          "minutes": 6.11,
-          "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "6iIf3xZaCirFK8OD8YZ2T1",
-          "minutes": 5.72,
-          "name": "AkustiChrisye",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 5.66,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 5.63,
-          "name": "Best Of",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -2615,7 +2615,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
@@ -2643,10 +2643,136 @@
         },
         {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 10.8,
+          "minutes": 15.95,
           "name": "Padi",
-          "plays": 2,
+          "plays": 3,
           "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "57rIw0vk3eEuJlVblR4CrE",
+          "minutes": 14.5,
+          "name": "Once Mekel",
+          "plays": 3,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "4ucwey7FxkHXkLK7jSfevU",
+          "minutes": 13.44,
+          "name": "Andra & The Backbone",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 13.39,
+          "name": "Dewa 19",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 10.99,
+          "name": "Ari Lasso",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 10.78,
+          "name": "Kla Project",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 10.43,
+          "name": "Chrisye",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2667,132 +2793,6 @@
           "minutes": 9.66,
           "name": "Rafika Duri",
           "plays": 2,
-          "rank": 3,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-          "minutes": 8.94,
-          "name": "Reza Artamevia",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "0KKh5D2k0gvbsSKwDiR00f",
-          "minutes": 8.72,
-          "name": "Tarrarin",
-          "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 8.28,
-          "name": "Base Jam",
-          "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "19aDvXqd8iJncnUTcxy4Ge",
-          "minutes": 7.0,
-          "name": "Alexa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1AeEfjFOH9wilAH7eYeETa",
-          "minutes": 6.43,
-          "name": "Orkes Pensil Alis",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "minutes": 6.48,
-          "name": "Metallica",
-          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -2806,14 +2806,14 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "id": "5d0bxRte3J74ZXyEGRL8uU",
-          "minutes": 6.11,
-          "name": "Dato' Sri Siti Nurhaliza",
-          "plays": 1,
+          "id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "minutes": 9.62,
+          "name": "Ahmad Band",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2827,11 +2827,34 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
       "tracks": [
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0GI6KBji23F1191IABn0FL",
+          "minutes": 10.29,
+          "name": "Begitu Indah",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
         {
           "artist": "Rafika Duri",
           "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -2839,7 +2862,30 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "0YXvBsyi6PWxVva36Ducsa",
+          "minutes": 9.62,
+          "name": "Aku Cinta Kau dan Dia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2862,7 +2908,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2885,7 +2931,30 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2908,7 +2977,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 4,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2931,7 +3000,7 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 5,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2954,7 +3023,7 @@
           "minutes": 6.48,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
-          "rank": 6,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2976,75 +3045,6 @@
           "id": "3rqpxF2ZSnlRIdb85ecaId",
           "minutes": 6.11,
           "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "62pM3uBfRYhAvJQzvJSFBQ",
-          "minutes": 5.72,
-          "name": "Pagi",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "4DSOQ3kfCw70iWDswduLGN",
-          "minutes": 5.66,
-          "name": "Semua Tak Sama",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "3OBfA30SZZcnxvunS4NtOU",
-          "minutes": 5.63,
-          "name": "Mimpi",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -3067,13 +3067,59 @@
     "all": {
       "albums": [
         {
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
+          "plays": 3,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 10.29,
+          "name": "Lain Dunia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3096,7 +3142,30 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 9.62,
+          "name": "Ideologi, Sikap, Otak",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3119,7 +3188,30 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ari Lasso",
+          "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "id": "4pzLKNjb0KZBh9KMuwccDU",
+          "minutes": 7.49,
+          "name": "Kulihat, Kudengar, Kurasa",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3142,7 +3234,30 @@
           "minutes": 7.0,
           "name": "Alexa Special Edition",
           "plays": 2,
-          "rank": 4,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "31IoksqFlfWn3P6r5U3o6F",
+          "minutes": 6.77,
+          "name": "Potret II",
+          "plays": 2,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3165,121 +3280,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "7h5xn0Olvx2p0eQcSt1Osy",
-          "minutes": 6.48,
-          "name": "Metallica (Remastered Deluxe Box Set)",
-          "plays": 1,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Dato' Sri Siti Nurhaliza",
-          "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-          "id": "4r8AyN6dqNmi3i9Kf8U83E",
-          "minutes": 6.11,
-          "name": "Betapa Ku Cinta Padamu",
-          "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "6iIf3xZaCirFK8OD8YZ2T1",
-          "minutes": 5.72,
-          "name": "AkustiChrisye",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 5.66,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 5.63,
-          "name": "Best Of",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -3293,7 +3293,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
@@ -3321,10 +3321,136 @@
         },
         {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 10.8,
+          "minutes": 15.95,
           "name": "Padi",
-          "plays": 2,
+          "plays": 3,
           "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "57rIw0vk3eEuJlVblR4CrE",
+          "minutes": 14.5,
+          "name": "Once Mekel",
+          "plays": 3,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "4ucwey7FxkHXkLK7jSfevU",
+          "minutes": 13.44,
+          "name": "Andra & The Backbone",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 13.39,
+          "name": "Dewa 19",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 10.99,
+          "name": "Ari Lasso",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 10.78,
+          "name": "Kla Project",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 10.43,
+          "name": "Chrisye",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3345,132 +3471,6 @@
           "minutes": 9.66,
           "name": "Rafika Duri",
           "plays": 2,
-          "rank": 3,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-          "minutes": 8.94,
-          "name": "Reza Artamevia",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "0KKh5D2k0gvbsSKwDiR00f",
-          "minutes": 8.72,
-          "name": "Tarrarin",
-          "plays": 2,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 8.28,
-          "name": "Base Jam",
-          "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "19aDvXqd8iJncnUTcxy4Ge",
-          "minutes": 7.0,
-          "name": "Alexa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "1AeEfjFOH9wilAH7eYeETa",
-          "minutes": 6.43,
-          "name": "Orkes Pensil Alis",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "minutes": 6.48,
-          "name": "Metallica",
-          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -3484,14 +3484,14 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "id": "5d0bxRte3J74ZXyEGRL8uU",
-          "minutes": 6.11,
-          "name": "Dato' Sri Siti Nurhaliza",
-          "plays": 1,
+          "id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "minutes": 9.62,
+          "name": "Ahmad Band",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3505,11 +3505,34 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ],
       "tracks": [
+        {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0GI6KBji23F1191IABn0FL",
+          "minutes": 10.29,
+          "name": "Begitu Indah",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
         {
           "artist": "Rafika Duri",
           "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -3517,7 +3540,30 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "0YXvBsyi6PWxVva36Ducsa",
+          "minutes": 9.62,
+          "name": "Aku Cinta Kau dan Dia",
+          "plays": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3540,7 +3586,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3563,7 +3609,30 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3586,7 +3655,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 4,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3609,7 +3678,7 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 5,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3632,7 +3701,7 @@
           "minutes": 6.48,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
-          "rank": 6,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3655,75 +3724,6 @@
           "minutes": 6.11,
           "name": "Betapa Ku Cinta Padamu",
           "plays": 1,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "62pM3uBfRYhAvJQzvJSFBQ",
-          "minutes": 5.72,
-          "name": "Pagi",
-          "plays": 1,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "4DSOQ3kfCw70iWDswduLGN",
-          "minutes": 5.66,
-          "name": "Semua Tak Sama",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "3OBfA30SZZcnxvunS4NtOU",
-          "minutes": 5.63,
-          "name": "Mimpi",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -3745,94 +3745,94 @@
   },
   "recent": [
     {
-      "album": "Betapa Ku Cinta Padamu",
-      "album_id": "4r8AyN6dqNmi3i9Kf8U83E",
-      "artist": "Dato' Sri Siti Nurhaliza",
-      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-      "played_at": "2026-12-17T14:20:39.613000Z",
-      "track": "Betapa Ku Cinta Padamu",
-      "track_id": "3rqpxF2ZSnlRIdb85ecaId"
+      "album": "Cintailah Cinta",
+      "album_id": "6ifjItwHx7S2mhoX6tWSlK",
+      "artist": "Dewa",
+      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "played_at": "2026-12-17T15:54:26.423000Z",
+      "track": "Kosong",
+      "track_id": "3qTMi0kMvqMHiZ0vZD9Q6G"
+    },
+    {
+      "album": "Symphoni Yang Indah (Remastered 2026)",
+      "album_id": "3TicgRNsgQBzjIzSHaunil",
+      "artist": "Once Mekel",
+      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
+      "played_at": "2026-12-17T15:50:50.555000Z",
+      "track": "Symphoni Yang Indah - Remastered 2026",
+      "track_id": "0wSoLJv6R8yrJF88iyii0z"
+    },
+    {
+      "album": "Tak Kan Ada Cinta Yang Lain",
+      "album_id": "28xoY5tybWGhCujex9PLUl",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-17T15:45:46.214000Z",
+      "track": "Tak Kan Ada Cinta Yang Lain",
+      "track_id": "7yBLhTjRstDTodjeNiij6i"
+    },
+    {
+      "album": "Ideologi, Sikap, Otak",
+      "album_id": "1Nb75qknxd4L0P5xnlZDoi",
+      "artist": "Ahmad Band",
+      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "played_at": "2026-12-17T15:40:08.324000Z",
+      "track": "Aku Cinta Kau dan Dia",
+      "track_id": "0YXvBsyi6PWxVva36Ducsa"
+    },
+    {
+      "album": "Yang Ngehits 2000an",
+      "album_id": "7Kbl3JiRQntVq3WtJMEqmm",
+      "artist": "Iwan Fals",
+      "artist_id": "7LkkXDrBNVODZKIJlWGwbX",
+      "played_at": "2026-12-17T15:35:19.116000Z",
+      "track": "Yang Terlupakan",
+      "track_id": "0VEi2YozjoLjpxJkSyUXxj"
+    },
+    {
+      "album": "Keseimbangan",
+      "album_id": "2NHhFC00ygRbtB3BeO8bKo",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-17T15:31:08.024000Z",
+      "track": "Rahasia Perempuan",
+      "track_id": "2x7FNOlOS0ZYn0Bsv8S3FG"
+    },
+    {
+      "album": "Pasti Bisa",
+      "album_id": "16mIxL7K6Xb8lGW4qIsNMW",
+      "artist": "Citra Scholastika",
+      "artist_id": "1jWIP5sLhDZttQeR0mPffn",
+      "played_at": "2026-12-17T15:27:31.485000Z",
+      "track": "Everybody Knew",
+      "track_id": "3MMnLUF9wFCRBCMmQIBNXM"
+    },
+    {
+      "album": "Lagi Terluka",
+      "album_id": "7KAm6VOA3YWUUDIZFuFWqt",
+      "artist": "Juliette",
+      "artist_id": "3D8nTpWtMvOKTU0ovYthOj",
+      "played_at": "2026-12-17T15:23:47.863000Z",
+      "track": "Bukannya Aku Takut",
+      "track_id": "15hkZfdl2cQYQfNwqfFlpS"
     },
     {
       "album": "Season 2",
       "album_id": "4wbSuyTH7N2J9bEcQICdw3",
       "artist": "Andra & The Backbone",
       "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-      "played_at": "2026-12-17T14:14:32.824000Z",
-      "track": "Hitamku",
-      "track_id": "6y80ayvbK3OIi2pLvRY0tn"
+      "played_at": "2026-12-17T15:19:08.725000Z",
+      "track": "Tak Ada Yang Bisa",
+      "track_id": "4GTl1yGggDLDtbjd8icOYI"
     },
     {
-      "album": "The Singer-Songwriter",
-      "album_id": "3v8wT0Wg9KJVRsVJAO1Rbp",
-      "artist": "Bebi Romeo",
-      "artist_id": "4zUazOJyoPHwJcwFDL6mtJ",
-      "played_at": "2026-12-17T14:10:05.424000Z",
-      "track": "Bunga Terakhir",
-      "track_id": "0Sc9gR17FPe35uRtVe1rD3"
-    },
-    {
-      "album": "SATU",
-      "album_id": "2NF9NZQfpgEVtslQ8AA9U0",
-      "artist": "Noah",
-      "artist_id": "31aMmlq8isIAgojvmIwiS4",
-      "played_at": "2026-12-17T14:05:14.902000Z",
-      "track": "Kemesraan",
-      "track_id": "0lfIelUJKd6KktxK21o3FT"
-    },
-    {
-      "album": "Winning 11",
-      "album_id": "6nFdenkFLOxjD5eYaD6pZc",
-      "artist": "Yovie & Nuno",
-      "artist_id": "3DHOtJqv0Bw65ENlK4FiSF",
-      "played_at": "2026-12-17T13:59:55.223000Z",
-      "track": "Tak Setampan Romeo",
-      "track_id": "54aLrbeFF2z98O4sbkdny1"
-    },
-    {
-      "album": "Bersama",
-      "album_id": "7C0YJ8nBCeViW2agixbokz",
-      "artist": "Ratu",
-      "artist_id": "44XAmn8OQeCCeigsJuju7D",
-      "played_at": "2026-12-17T13:55:59.203000Z",
-      "track": "Salahkah Aku Terlalu Mencintaimu",
-      "track_id": "47ZMWI1QLORF4wGMd9YpZa"
-    },
-    {
-      "album": "Sabda Alam",
-      "album_id": "1AyNTu4yw9aJM9ningYjsL",
-      "artist": "Once Mekel",
-      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
-      "played_at": "2026-12-17T13:51:13.525000Z",
-      "track": "Sabda Alam",
-      "track_id": "3v8trqA4NUcQhZLBk6jRWa"
-    },
-    {
-      "album": "Pandawa Lima",
-      "album_id": "1aYiNBH11asv0vNU653O44",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-17T13:46:33.784000Z",
-      "track": "Kamulah Satu - Satunya",
-      "track_id": "51UJt6m37i6zpHEsASEdi7"
-    },
-    {
-      "album": "Best Cuts",
-      "album_id": "4IG85ecdfWPeECMX8N35xR",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-17T13:42:34.126000Z",
-      "track": "Yogyakarta",
-      "track_id": "4Guc4Epn4ZzeJlfEobL7wi"
-    },
-    {
-      "album": "The Best",
-      "album_id": "2kFxReqreHFoL6kvgXUAGE",
-      "artist": "Naif",
-      "artist_id": "69kihYAcQNLmqq6uJWulyP",
-      "played_at": "2026-12-17T13:37:26.824000Z",
-      "track": "Air & Api",
-      "track_id": "0Z3E3USDNRILRhQBwy0ljP"
+      "album": "Potret II",
+      "album_id": "31IoksqFlfWn3P6r5U3o6F",
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "played_at": "2026-12-17T15:14:07.573000Z",
+      "track": "Salah",
+      "track_id": "70JTKMRMXueCMdBmvfCnPY"
     }
   ],
   "schema_version": 1,
@@ -3854,25 +3854,25 @@
     "current": {
       "days": 1,
       "end": "2026-12-17",
-      "plays": 50,
+      "plays": 71,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 1,
       "end": "2026-12-17",
-      "plays": 50,
+      "plays": 71,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 75,
-    "artists": 65,
+    "albums": 90,
+    "artists": 71,
     "days_played": 2,
     "first_day": "2026-12-15",
     "last_day": "2026-12-17",
-    "minutes": 343.6,
-    "plays": 80,
-    "tracks": 76
+    "minutes": 437.11,
+    "plays": 101,
+    "tracks": 94
   }
 }
