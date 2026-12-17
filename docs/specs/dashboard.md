@@ -13,7 +13,7 @@ One public page that shows what the pipeline produces, so a visitor can see the 
 ```
 ingest.yml: extract → commit raw → dbt build → export_site.py → commit site/data/dashboard.json (if changed)
                                                                     │
-Cloudflare Workers Builds (watch path site/*) ◀─────────────────────┘ → spotify.vvizh.com
+Cloudflare Workers Builds (watch site/**) ◀──────────────────────┘ → spotify.vvizh.com
 ```
 
 ### New marts
@@ -71,5 +71,5 @@ No raw rows, no `ingested_at`, no wall-clock time. A missing database or zero pl
 - [ ] Marts, export and tests merged; CI green.
 - [ ] Ingest commits `site/data/dashboard.json` after a run with new plays.
 - [x] `spotify.vvizh.com` serves the site (first deploy by hand, 2026-12-17).
-- [ ] Owner connects the repo in Cloudflare Workers Builds, so new data deploys itself.
+- [x] Workers Builds connected to this repo (2026-12-17): branch `main`, no build command, `npx wrangler deploy`, watch paths `site/**` and `wrangler.jsonc`, its own build token.
 - [ ] Page shows real data on `spotify.vvizh.com`.
