@@ -76,7 +76,9 @@ def fetch_recently_played(
             headers={"Authorization": f"Bearer {access_token}"},
             timeout=TIMEOUT,
         )
-        resp.raise_for_status()
+        if resp.status_code >= 400:
+            # Spotify's error body says why (e.g. app not allowed for this user); no secrets.
+            raise SystemExit(f"Spotify API {resp.status_code}: {resp.text[:500]}")
         body = resp.json()
         page = body.get("items") or []
         items.extend(page)
