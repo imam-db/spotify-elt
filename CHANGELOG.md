@@ -4,7 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
-| 2026-12-17 | branch `feat/dashboard` | Dashboard for spotify.vvizh.com: two new marts, a JSON export run by the hourly job, and a build-free static site with SVG charts, deployed by Cloudflare Workers Builds | [Spec](docs/specs/dashboard.md), [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
+| 2026-12-17 | [#11](https://github.com/imam-db/spotify-elt/pull/11) | Dashboard for spotify.vvizh.com: two new marts, a JSON export run by the hourly job, and a build-free static site with SVG charts, deployed by Cloudflare Workers Builds | [Spec](docs/specs/dashboard.md), [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#10](https://github.com/imam-db/spotify-elt/pull/10) | Architecture diagram for the DuckDB pipeline (Excalidraw source + SVG) in the README, replacing the text sketch | [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md) |
 | 2026-12-17 | [#9](https://github.com/imam-db/spotify-elt/pull/9) | Spotify API errors in extract show Spotify's own message instead of a bare HTTP status | — |
 | 2026-12-17 | [#8](https://github.com/imam-db/spotify-elt/pull/8) | Replace Cloud Run, GCS and BigQuery with DuckDB + GitHub Actions; hourly ingest into NDJSON in the repo; dbt models ported and fixed; legacy GCS import; CI | [Spec](docs/specs/duckdb-pipeline.md), [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md), [ADR 0005](docs/adr/0005-raw-ndjson-in-repo.md) |
@@ -16,7 +16,7 @@ Notable changes to spotify-elt, newest first.
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## 2026-12-17: dashboard at spotify.vvizh.com
+## 2026-12-17: dashboard at spotify.vvizh.com ([#11](https://github.com/imam-db/spotify-elt/pull/11))
 
 ### Added
 
