@@ -112,7 +112,8 @@ function drawDaily(container, daily) {
   const max = niceMax(Math.max(...daily.map((d) => d.plays), 1));
   const y = (v) => m.top + ih - (v / max) * ih;
   const band = iw / daily.length;
-  const bw = Math.max(1, band - 2);
+  // Thin marks: at most 16 px wide, so a few days of data do not draw slabs.
+  const bw = Math.min(16, Math.max(1, band - 2));
 
   const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-labelledby": "h-daily" }, container);
   for (let i = 0; i <= 4; i++) {
@@ -129,9 +130,12 @@ function drawDaily(container, daily) {
   daily.forEach((d, i) => {
     const x = m.left + i * band + (band - bw) / 2;
     const lx = m.left + i * band;
-    const wanted = i === 0 ? labelFirst || firstMonth === 0 : d.date.endsWith("-01");
+    // With room for a label under every day (few days of data), label each one.
+    const wanted = band >= 56 || (i === 0 ? labelFirst || firstMonth === 0 : d.date.endsWith("-01"));
     if (wanted && lx - lastLabel >= 56) {
-      el("text", { x: lx, y: H - 6 }, svg).textContent = fmtDay(d.date, { day: "numeric", month: "short" });
+      const centred = band >= 56;
+      el("text", { x: centred ? lx + band / 2 : lx, y: H - 6, "text-anchor": centred ? "middle" : "start" }, svg).textContent =
+        fmtDay(d.date, { day: "numeric", month: "short" });
       lastLabel = lx;
     }
     const h = y(0) - y(d.plays);
