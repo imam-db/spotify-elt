@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#15](https://github.com/imam-db/spotify-elt/pull/15) | Plays-per-day bars capped at 16 px, with a centred label under each day while there are few days of data | [Spec](docs/specs/dashboard.md) |
 | 2026-12-17 | [#14](https://github.com/imam-db/spotify-elt/pull/14) | Canonical URL and link-preview tags on the dashboard; the Cloudflare GitHub app now has access to this repo, so Workers Builds receives pushes; `previews: {}` in `wrangler.jsonc`, which preview builds for pull requests require | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#13](https://github.com/imam-db/spotify-elt/pull/13) | Workers Builds connected to the repo (watch paths `site/**` and `wrangler.jsonc`), so new dashboard data deploys itself | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
 | 2026-12-17 | [#12](https://github.com/imam-db/spotify-elt/pull/12) | `spotify.vvizh.com` as a custom domain in `wrangler.jsonc`; first deploy done by hand with `wrangler deploy` (empty state). Auto-deploy from GitHub is not connected yet | [ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md) |
