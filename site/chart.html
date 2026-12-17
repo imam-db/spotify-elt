@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weekly charts · vvizh.</title>
+    <meta name="description" content="My most played artists, albums and tracks each week, with movement from the week before." />
+    <meta name="theme-color" content="#060D0A" />
+    <link rel="canonical" href="https://listening.vvizh.com/chart" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://listening.vvizh.com/chart" />
+    <meta property="og:title" content="Weekly charts · vvizh." />
+    <meta property="og:description" content="My most played artists, albums and tracks each week, with movement from the week before." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/js/common.js" defer></script>
+    <script src="/js/chart.js" defer></script>
+  </head>
+  <body>
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / <a href="/">listening</a> / charts</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/">Overview</a>
+        <a href="/chart" aria-current="page">Charts</a>
+        <a href="/artists">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <section class="hero divider" style="display: block">
+        <p class="kicker">Weekly chart · weeks start on Monday, WIB</p>
+        <h1 id="title">Weekly chart</h1>
+      </section>
+      <nav class="pager" aria-label="Weeks" id="pager" style="margin-top: 32px"></nav>
+      <div id="body">
+        <section class="section" style="padding-top: 0">
+          <div class="head"><h2>Artists</h2></div>
+          <div id="artists"></div>
+        </section>
+        <section class="cols">
+          <div><div class="head"><h2>Albums</h2></div><div id="albums"></div></div>
+          <div><div class="head"><h2>Tracks</h2></div><div id="tracks"></div></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="wrap foot">
+      <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a></span>
+    </footer>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
+  </body>
+</html>
