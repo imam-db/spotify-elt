@@ -1,19 +1,6 @@
-{{
-    config(
-        materialized='table',
-        description='Dimension table untuk artist information'
-    )
-}}
-
-with artists as (
-    select distinct
-        artist_id,
-        artist_name
-    from {{ ref('stg_spotify_tracks') }}
-)
-
+-- Artis utama per lagu. Nama diambil dari putaran terakhir.
 select
     artist_id,
-    artist_name,
-    current_timestamp() as updated_at
-from artists
+    artist_name
+from {{ ref('stg_spotify__recently_played') }}
+qualify row_number() over (partition by artist_id order by played_at desc) = 1

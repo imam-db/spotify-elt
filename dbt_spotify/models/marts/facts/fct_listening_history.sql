@@ -1,37 +1,19 @@
-{{
-    config(
-        materialized='incremental',
-        unique_key='play_id',
-        description='Fact table untuk listening history - one row per play event'
-    )
-}}
-
-with listening_events as (
-    select
-        {{ dbt_utils.generate_surrogate_key(['played_at', 'track_id']) }} as play_id,
-        played_at,
-        date(played_at) as play_date,
-        extract(hour from played_at) as play_hour,
-        track_id,
-        artist_id,
-        album_id,
-        duration_ms,
-        ingestion_timestamp
-    from {{ ref('stg_spotify_tracks') }}
-    
-    {% if is_incremental() %}
-        where ingestion_timestamp > (select max(ingestion_timestamp) from {{ this }})
-    {% endif %}
-)
+{{ config(materialized='incremental', unique_key='play_id') }}
 
 select
-    play_id,
+    {{ dbt_utils.generate_surrogate_key(['played_at']) }} as play_id,
     played_at,
-    play_date,
-    play_hour,
+    played_at_local,
+    played_date,
+    played_hour,
     track_id,
     artist_id,
     album_id,
     duration_ms,
-    ingestion_timestamp
-from listening_events
+    context_type,
+    ingested_at
+from {{ ref('stg_spotify__recently_played') }}
+
+{% if is_incremental() %}
+where played_at > (select coalesce(max(played_at), '1970-01-01'::timestamptz) from {{ this }})
+{% endif %}

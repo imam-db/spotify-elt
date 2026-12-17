@@ -1,269 +1,87 @@
-# Spotify Data Pipeline - End to End Data Engineering
+# spotify-elt
 
-Pipeline data engineering untuk mengambil data lengkap dari Spotify API, menyimpannya ke Google Cloud Storage, memproses di BigQuery dengan dbt, dan visualisasi di Looker Studio.
-
-## 🎵 What's New in v2.0
-
-**Data yang ditarik sekarang jauh lebih lengkap!**
+Riwayat dengar Spotify saya, diambil **tiap jam** oleh GitHub Actions, disimpan sebagai NDJSON di repo ini, lalu dimodelkan dengan **dbt di DuckDB**. Tanpa server, tanpa akun cloud, tanpa biaya.
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│  BEFORE (v1.0)          →        AFTER (v2.0)              │
-├─────────────────────────────────────────────────────────────┤
-│  ❌ Basic track info    →   ✅ 25+ track fields            │
-│  ❌ Single artist       →   ✅ Multiple artists            │
-│  ❌ No audio features   →   ✅ 13 audio features           │
-│  ❌ No playback context →   ✅ Full playback info          │
-│  ❌ No top tracks       →   ✅ Top tracks & artists        │
-│  ❌ No playlists        →   ✅ User playlists              │
-│  ❌ No current playing  →   ✅ Real-time playback          │
-└─────────────────────────────────────────────────────────────┘
+Spotify Web API ──(GitHub Actions, tiap jam)──▶ data/raw/recently_played/YYYY-MM.jsonl ──▶ dbt-duckdb ──▶ spotify.duckdb
+                                                  di-commit ke repo                       staging → dim/fct → mart
 ```
 
-📖 **[See CHANGELOG_DATA_ENHANCEMENT.md for full details](CHANGELOG_DATA_ENHANCEMENT.md)**
+| Lapisan | Alat | Catatan |
+| --- | --- | --- |
+| Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Kursor diambil dari data yang sudah ada, tanpa file state |
+| Penyimpanan mentah | NDJSON bulanan di `data/raw/` | Idempoten, tanpa duplikat, diff terbaca |
+| Transformasi | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimensi, 2 fakta, 3 mart, 36 test |
+| Jadwal & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` tiap jam, `ci` di setiap push/PR |
 
-## 📚 Quick Links
+Kenapa bukan BigQuery + Prefect seperti versi pertama? Lihat [ADR 0002](docs/adr/0002-duckdb-dan-github-actions.md).
 
-- 🚀 **[Quick Reference](QUICK_REFERENCE.md)** - Quick start & common commands
-- 📊 **[Data Fields](DATA_FIELDS.md)** - Complete field documentation
-- 💡 **[Examples](examples_usage.py)** - Code examples for all features
-- 🏗️ **[Architecture](ARCHITECTURE.md)** - System architecture
-- 💰 **[Cost Optimization](COST_OPTIMIZATION.md)** - Cost optimization guide
+## Kenapa tiap jam
 
-## Arsitektur
+Endpoint `recently-played` hanya menyimpan **50 lagu terakhir**. Kalau diambil sekali sehari, lagu ke-51 dan seterusnya hilang selamanya. Tiap jam aman sampai sekitar 3 jam musik nonstop di antara dua jalan.
 
-```
-Spotify API → Prefect → GCS → BigQuery → dbt → Looker Studio
-```
+## Model
 
-## Tech Stack
+| Model | Isi |
+| --- | --- |
+| `stg_spotify__recently_played` | Satu baris per putar, duplikat dibuang, jam/hari dalam waktu lokal (var `timezone`, bawaan `Asia/Jakarta`) |
+| `dim_tracks`, `dim_artists`, `dim_albums` | Atribut terbaru per id |
+| `dim_dates` | Kalender tanpa celah dari hari pertama sampai terakhir ada data |
+| `fct_listening_history` | Incremental, satu baris per putar |
+| `fct_track_plays` | Ringkasan putar per lagu |
+| `listening_patterns` | Putar per hari-dalam-minggu × jam |
+| `top_artists_daily` | 10 artis teratas per hari |
+| `track_popularity` | Frekuensi putar vs popularitas di Spotify |
 
-- **Orchestration**: Prefect 3.x
-- **Storage**: Google Cloud Storage (GCS)
-- **Data Warehouse**: BigQuery
-- **Transformation**: dbt
-- **Visualization**: Looker Studio
-- **Language**: Python 3.12+
+Test mencakup kunci unik, relasi fakta → dimensi, rentang jam, nilai yang diizinkan, dan freshness sumber (peringatan setelah 6 jam).
 
-## Prerequisites
+## Menjalankan
 
-- Python 3.12+
-- Google Cloud Project dengan billing enabled
-- Spotify Developer Account
-- Service Account GCP dengan permissions:
-  - Storage Admin (untuk GCS)
-  - BigQuery Admin
-  - BigQuery Data Editor
-
-## Setup
-
-### 1. Install Dependencies
-
-#### Option A: Menggunakan uv (Recommended - Super Cepat!)
+Butuh [uv](https://docs.astral.sh/uv/).
 
 ```bash
-# Install uv (jika belum)
-# Windows (PowerShell)
-powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
-
-# Sync dependencies (otomatis create venv + install)
 uv sync
 
-# Activate virtual environment
-.venv\Scripts\activate
-```
-
-#### Option B: Menggunakan pip (Traditional)
-
-```bash
-# Create virtual environment
-python -m venv venv
-venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-```
-
-### 2. Konfigurasi Spotify API
-
-1. Buat aplikasi di [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
-2. Copy Client ID dan Client Secret
-3. Set environment variables:
-
-```bash
-export SPOTIFY_CLIENT_ID="your_client_id"
-export SPOTIFY_CLIENT_SECRET="your_client_secret"
-export SPOTIFY_REDIRECT_URI="http://localhost:8888/callback"
-```
-
-### 3. Konfigurasi Google Cloud
-
-1. Buat service account di GCP Console
-2. Download JSON key file
-3. Set environment variable:
-
-```bash
-export GOOGLE_APPLICATION_CREDENTIALS="path/to/service-account-key.json"
-export GCP_PROJECT_ID="your-project-id"
-export GCS_BUCKET_NAME="your-bucket-name"
-export BQ_DATASET="spotify_data"
-```
-
-### 4. Setup dbt
-
-```bash
+# Transformasi saja, dengan data contoh (tanpa akun Spotify)
 cd dbt_spotify
-dbt deps
-dbt debug
+uv run dbt deps
+SPOTIFY_RAW_GLOB=../tests/fixtures/raw/*.jsonl uv run dbt build --profiles-dir .
 ```
 
-## Struktur Project
+Hasilnya ada di `spotify.duckdb` (schema `staging` dan `marts`).
 
-```
-.
-├── flows/                      # Prefect flows
-│   ├── spotify_etl.py         # Main ETL flow
-│   └── config.py              # Configuration
-├── dbt_spotify/               # dbt project
-│   ├── models/
-│   │   ├── staging/          # Raw data models
-│   │   └── marts/            # Business logic models
-│   └── dbt_project.yml
-├── utils/                     # Helper functions
-│   ├── spotify_client.py     # Spotify API wrapper
-│   └── gcs_client.py         # GCS operations
-├── requirements.txt
-└── README.md
-```
+### Dengan akun Spotify sendiri
 
-## Running the Pipeline
+1. Buat app di [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), daftarkan redirect URI `http://127.0.0.1:8888/callback`.
+2. Salin `.env.example` ke `.env`, isi `SPOTIFY_CLIENT_ID` dan `SPOTIFY_CLIENT_SECRET`.
+3. Ambil refresh token (membuka browser untuk login):
+   ```bash
+   uv run python scripts/get_refresh_token.py
+   ```
+   Isi `SPOTIFY_REFRESH_TOKEN` di `.env`.
+4. Jalankan:
+   ```bash
+   uv run python -m pipeline.extract
+   cd dbt_spotify && uv run dbt build --profiles-dir .
+   ```
 
-### Manual Run
+### Menjadwalkan di GitHub
 
-#### Mode 1: Recently Played Only (Default)
-Mengambil 50 recently played tracks dengan audio features lengkap:
+Simpan tiga secret di repo, lalu jalankan workflow `ingest` sekali secara manual:
 
 ```bash
-# Dengan uv
-uv run python flows/spotify_etl.py
-
-# Atau dengan python biasa (pastikan venv aktif)
-python flows/spotify_etl.py
-
-# Dengan custom limit
-python flows/spotify_etl.py recently_played 30
+gh secret set SPOTIFY_CLIENT_ID
+gh secret set SPOTIFY_CLIENT_SECRET
+gh secret set SPOTIFY_REFRESH_TOKEN
+gh workflow run ingest
 ```
 
-#### Mode 2: Complete Snapshot
-Mengambil SEMUA data listening activity (recently played, top tracks, top artists, playlists, dll):
+## Test
 
 ```bash
-# Complete snapshot
-python flows/spotify_etl.py complete_snapshot
-
-# Dengan custom limit untuk recently played
-python flows/spotify_etl.py complete_snapshot 50
+uv run ruff check . && uv run pytest
 ```
 
-**Data yang ditarik di Complete Snapshot:**
-- Recently played tracks (50) dengan audio features
-- Current playback (jika sedang playing)
-- Top tracks (short & medium term)
-- Top artists (short & medium term)
-- Saved tracks sample
-- User playlists
+## Dokumentasi
 
-Lihat [DATA_FIELDS.md](DATA_FIELDS.md) untuk detail lengkap semua field yang tersedia.
-
-### Deploy dengan Prefect
-
-```bash
-# Deploy flow
-prefect deploy flows/spotify_etl.py:spotify_etl_flow
-
-# Start worker
-prefect worker start --pool default
-```
-
-### Schedule
-
-Pipeline bisa dijadwalkan untuk run setiap hari:
-
-```python
-# Dalam deployment
-schedule={"cron": "0 2 * * *"}  # Run setiap hari jam 2 pagi
-```
-
-## Data Flow
-
-1. **Extract**: Ambil data dari Spotify API
-   - **Recently Played Mode**: 50 tracks terakhir dengan audio features
-   - **Complete Snapshot Mode**: Recently played + top tracks + top artists + playlists + current playback
-2. **Load to GCS**: Simpan raw JSON ke GCS dengan partisi tanggal
-3. **Load to BigQuery**: Load data dari GCS ke BigQuery raw table
-4. **Transform (dbt)**: 
-   - Staging: Clean dan normalize data
-   - Marts: Agregasi untuk analytics (top artists, listening patterns, dll)
-5. **Visualize**: Connect Looker Studio ke BigQuery marts
-
-### Data yang Tersedia
-
-Pipeline ini mengambil data lengkap dari Spotify:
-
-**Track Information:**
-- Basic: name, duration, popularity, explicit
-- Audio Features: danceability, energy, tempo, valence, acousticness, dll
-- Multiple artists per track
-- Album details: release date, type, label, total tracks
-- ISRC code, preview URL, available markets
-
-**Artist Information:**
-- Genres, popularity, follower count
-- Top artists (short & medium term)
-
-**Listening Context:**
-- Playback context (playlist/album yang sedang diputar)
-- Device information
-- Shuffle/repeat state
-- Current playback status
-
-**User Data:**
-- Playlists (public & private)
-- Saved/liked tracks
-- Top tracks by time range
-
-Lihat [DATA_FIELDS.md](DATA_FIELDS.md) untuk dokumentasi lengkap semua field.
-
-## dbt Models
-
-- `staging/stg_spotify_tracks.sql`: Clean raw data
-- `marts/top_artists_daily.sql`: Top artists per hari
-- `marts/listening_patterns.sql`: Pola mendengarkan per jam/hari
-- `marts/track_popularity.sql`: Popularitas track
-
-## Monitoring
-
-Prefect UI menyediakan:
-- Flow run history
-- Error tracking
-- Execution time metrics
-- Retry logic
-
-## Troubleshooting
-
-### Spotify Token Expired
-Refresh token otomatis di-handle oleh `spotify_client.py`
-
-### GCS Permission Error
-Pastikan service account punya role Storage Admin
-
-### BigQuery Load Failed
-Check schema compatibility di `flows/config.py`
-
-## Next Steps
-
-- [ ] Add data quality checks dengan Great Expectations
-- [ ] Implement incremental loading
-- [ ] Add alerting via Slack/Email
-- [ ] Setup CI/CD untuk dbt models
-- [ ] Add more transformations untuk deeper insights
+[CHANGELOG](CHANGELOG.md) · [ADR](docs/adr/README.md) · [Spesifikasi](docs/specs/pipeline-duckdb.md) · [Roadmap](docs/roadmap.md)

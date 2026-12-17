@@ -1,71 +1,37 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual Environment
-venv/
-env/
-ENV/
 .venv/
-.env/
+.pytest_cache/
+.ruff_cache/
 
-# uv
-.uv/
-uv.lock
-
-# Environment variables
+# Secret dan token lokal
 .env
-.env.local
-
-# Spotify cache
+.env.*
+!.env.example
 .cache
-.spotify_caches/
 .spotify_cache
 .spotify_state.json
-
-# GCP credentials
-*.json
 *-key.json
 *-sa-key.json
 service-account*.json
-!dbt_spotify/profiles.yml
+
+# DuckDB (dibangun ulang dari data/raw)
+*.duckdb
+*.duckdb.wal
 
 # dbt
 dbt_spotify/target/
 dbt_spotify/dbt_packages/
 dbt_spotify/logs/
+dbt_spotify/.user.yml
+logs/
 
-# Prefect
-.prefect/
+# Sementara
+*.jsonl.tmp
 
-# IDE
+# IDE / OS
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-
-# OS
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log

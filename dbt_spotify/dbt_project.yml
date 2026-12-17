@@ -1,31 +1,28 @@
 name: 'spotify_analytics'
-version: '1.0.0'
+version: '2.0.0'
 config-version: 2
 
 profile: 'spotify_analytics'
 
 model-paths: ["models"]
-analysis-paths: ["analyses"]
-test-paths: ["tests"]
-seed-paths: ["seeds"]
 macro-paths: ["macros"]
-snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
 
 clean-targets:
   - "target"
   - "dbt_packages"
 
+vars:
+  # Zona waktu untuk jam/hari dengar. Data mentah tetap UTC.
+  timezone: 'Asia/Jakarta'
+
 models:
   spotify_analytics:
     staging:
-      +materialized: view
+      # Table, bukan view: view akan menyimpan path relatif file mentah dan
+      # gagal dibaca dari folder lain (misalnya script export di root repo).
+      +materialized: table
       +schema: staging
     marts:
       +materialized: table
       +schema: marts
-      facts:
-        +materialized: table
-        +schema: marts
-      dimensions:
-        +materialized: table
-        +schema: marts

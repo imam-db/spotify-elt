@@ -2,23 +2,7 @@ spotify_analytics:
   target: dev
   outputs:
     dev:
-      type: bigquery
-      method: service-account
-      project: spotify-data-pipeline-447607
-      dataset: spotify_staging  # dbt akan transform data di staging
+      type: duckdb
+      # Relatif terhadap folder tempat dbt dijalankan (dbt_spotify/).
+      path: "{{ env_var('DUCKDB_PATH', '../spotify.duckdb') }}"
       threads: 4
-      keyfile: ../spotify-sa-key.json
-      location: us-central1
-      priority: interactive
-      timeout_seconds: 300
-    
-    prod:
-      type: bigquery
-      method: service-account
-      project: spotify-data-pipeline-447607
-      dataset: spotify_staging
-      threads: 8
-      keyfile: ../spotify-sa-key.json
-      location: us-central1
-      priority: interactive
-      timeout_seconds: 300

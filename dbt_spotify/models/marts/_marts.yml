@@ -1,0 +1,95 @@
+version: 2
+
+models:
+  - name: dim_tracks
+    description: Satu baris per lagu, atribut dari putaran terakhir.
+    columns:
+      - name: track_id
+        data_tests: [unique, not_null]
+      - name: artist_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_artists'), field: artist_id}
+
+  - name: dim_artists
+    description: Satu baris per artis utama.
+    columns:
+      - name: artist_id
+        data_tests: [unique, not_null]
+
+  - name: dim_albums
+    description: Satu baris per album.
+    columns:
+      - name: album_id
+        data_tests: [unique, not_null]
+
+  - name: dim_dates
+    description: Kalender lokal tanpa celah dari hari pertama sampai terakhir ada data.
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]
+
+  - name: fct_listening_history
+    description: Satu baris per putar (incremental).
+    columns:
+      - name: play_id
+        data_tests: [unique, not_null]
+      - name: played_at
+        data_tests: [not_null]
+      - name: track_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_tracks'), field: track_id}
+      - name: artist_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_artists'), field: artist_id}
+      - name: album_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_albums'), field: album_id}
+      - name: played_date
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_dates'), field: date_day}
+
+  - name: fct_track_plays
+    description: Ringkasan putar per lagu.
+    columns:
+      - name: track_id
+        data_tests: [unique, not_null]
+      - name: total_plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+
+  - name: listening_patterns
+    description: Jumlah putar per hari dalam seminggu dan jam (lokal).
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [day_of_week, played_hour]
+
+  - name: top_artists_daily
+    description: 10 artis teratas per hari.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [played_date, daily_rank]
+    columns:
+      - name: daily_rank
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1, max_value: 10}
+
+  - name: track_popularity
+    description: Frekuensi putar per lagu dibanding popularitas Spotify.
+    columns:
+      - name: track_id
+        data_tests: [unique, not_null]
+      - name: play_frequency_category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Heavy Rotation', 'Regular Play', 'Occasional', 'One-time']
