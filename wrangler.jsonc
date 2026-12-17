@@ -6,6 +6,8 @@
   "compatibility_date": "2026-12-17",
   "routes": [{ "pattern": "spotify.vvizh.com", "custom_domain": true }],
   "workers_dev": false,
+  // Needed by `wrangler preview`, which Workers Builds runs for pull requests.
+  "previews": {},
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
