@@ -159,6 +159,9 @@ def test_artist_and_year_pages(files):
     assert year["busiest_day"] == {"date": "2026-11-24", "plays": 5}
     assert len(year["hourly_plays"]) == 24 and year["hourly_plays"][12] == 15
     assert year["monthly"][10] == {"month": "2026-11", "plays": 15, "new_artists": 3}
+    # Counts and top lists sit under different keys.
+    assert (year["artists"], year["tracks"]) == (3, 4)
+    assert [a["id"] for a in year["top_artists"]] == ["artA", "bad-id!", "artB"]
 
 
 def test_write_is_deterministic_and_removes_stale_pages(files, tmp_path):

@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-17 | [#19](https://github.com/imam-db/spotify-elt/pull/19) | listening.vvizh.com rebuilt as a Last.fm-style stats site to the agreed mock-ups: overview with period tabs, weekly charts, artist index and pages, year in review | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#18](https://github.com/imam-db/spotify-elt/pull/18) | Stats marts (period rankings, weekly charts with movement, artist, streak, discovery and year models) on a new `int_plays`, and a stats export that writes one JSON file per page; the hourly job runs it | [Spec](docs/specs/listening-stats.md) |
 | 2026-12-17 | [#17](https://github.com/imam-db/spotify-elt/pull/17) | Spec for Last.fm-style listening stats; importer for Spotify's Extended Streaming History that keeps only an allowlist of fields | [Spec](docs/specs/listening-stats.md), [ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md) |
 | 2026-12-17 | [#16](https://github.com/imam-db/spotify-elt/pull/16) | Dashboard follows Spotify's design guidelines: moves to `listening.vvizh.com` (old host redirects), shows the official Spotify logo, and links every artist and track name to Spotify | [ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md) |
@@ -22,6 +23,27 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-17: stats site ([#19](https://github.com/imam-db/spotify-elt/pull/19))
+
+Phases 3 and 4 of the [listening stats spec](docs/specs/listening-stats.md).
+
+### Added
+- Pages `chart.html`, `artists.html`, `artist.html` and `year.html` next to a new `index.html`. They share `styles.css` and `js/common.js`, and each page has one small script under `site/js/`.
+- Overview:
+  - totals;
+  - period tabs (7 days to all time; arrow keys work, and the choice is kept in `?period=`);
+  - top five albums, then top artists and tracks with this week's movement and 12-week sparklines;
+  - the current weekly chart, recent plays and the listening streak.
+- Weekly chart pages with older/newer navigation, movement, peak and weeks on chart.
+- Artist pages: rank, six stats, plays by month, top tracks and albums. An artist index lists every artist with a page.
+- Year page: a one-sentence summary, the top artist, album and track, plays by hour and by month, and top artists and albums.
+
+### Changed
+- `site/app.js` (the one-page dashboard) is removed. `dashboard.json` is still exported, but no page reads it.
+- `years/YYYY.json` holds its top lists under `top_artists`, `top_albums` and `top_tracks`. Before, they used the same keys as the counts and overwrote them, which showed "NaN artists".
+- 404 page restyled.
+- README: the site section, and `npx wrangler dev` for a local look with the production URLs.
 
 ## 2026-12-17: stats marts and split export ([#18](https://github.com/imam-db/spotify-elt/pull/18))
 

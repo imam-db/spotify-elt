@@ -4,108 +4,97 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>What I listen to · vvizh.</title>
-    <meta
-      name="description"
-      content="My Spotify listening history, collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions."
-    />
+    <meta name="description" content="My Spotify listening, ranked by week, month and year. Collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions." />
     <meta name="theme-color" content="#060D0A" />
     <link rel="canonical" href="https://listening.vvizh.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://listening.vvizh.com/" />
     <meta property="og:title" content="What I listen to · vvizh." />
-    <meta
-      property="og:description"
-      content="My Spotify listening history, collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions."
-    />
+    <meta property="og:description" content="My Spotify listening, ranked by week, month and year. Collected every hour by a small data pipeline: Python, dbt and DuckDB on GitHub Actions." />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
-    <script src="/app.js" defer></script>
+    <script src="/js/common.js" defer></script>
+    <script src="/js/overview.js" defer></script>
   </head>
   <body>
-    <main class="page">
-      <header class="masthead">
-        <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / listening</p>
-        <h1>What I listen to</h1>
-        <p class="lede">
-          My Spotify listening history, collected every hour by a small data pipeline: Python pulls new plays,
-          GitHub Actions commits them, dbt models them in DuckDB, and this page reads the result.
-        </p>
-        <p class="meta" id="as-of">Loading…</p>
-        <p class="links">
-          <a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a>
-          <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a>
-        </p>
-        <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
-        <div class="attribution">
-          <span>Listening data from</span>
-          <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
-          <a class="open-spotify" href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
-        </div>
-      </header>
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / listening</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/chart">Charts</a>
+        <a href="/artists">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
 
-      <section class="empty" id="empty" hidden>
-        <h2>No plays collected yet</h2>
-        <p>
-          The hourly job is set up, but it has not stored any plays so far. This page fills itself in after the
-          first run that does. Every run is public:
-          <a href="https://github.com/imam-db/spotify-elt/actions/workflows/ingest.yml">see the ingest runs</a>.
-        </p>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <p class="kicker" id="as-of">Updated hourly</p>
+          <h1>What I listen to</h1>
+          <p class="lede">
+            Every play from my Spotify account, ranked by week, month and year. Built with DuckDB and dbt, refreshed by
+            an hourly GitHub Actions job.
+          </p>
+        </div>
+        <dl class="stats" id="totals" aria-label="Totals"></dl>
       </section>
 
-      <div id="dashboard" hidden>
-        <section aria-label="Totals">
-          <dl class="tiles">
-            <div class="tile"><dt>Plays</dt><dd id="t-plays"></dd></div>
-            <div class="tile"><dt>Hours listened</dt><dd id="t-hours"></dd></div>
-            <div class="tile"><dt>Artists</dt><dd id="t-artists"></dd></div>
-            <div class="tile"><dt>Tracks</dt><dd id="t-tracks"></dd></div>
-          </dl>
-          <p class="note" id="t-range"></p>
-        </section>
-
-        <section class="card" aria-labelledby="h-daily">
-          <h2 id="h-daily">Plays per day</h2>
-          <p class="note">Last 90 days. Days without plays count as zero.</p>
-          <div class="chart" id="c-daily"></div>
-          <details><summary>Show as table</summary><div class="table-wrap" id="tb-daily"></div></details>
-        </section>
-
-        <section class="card" aria-labelledby="h-hourly">
-          <h2 id="h-hourly">When I listen</h2>
-          <p class="note">All plays by weekday and hour, in WIB (UTC+7). Brighter means more plays.</p>
-          <div class="chart" id="c-hourly"></div>
-          <div class="ramp" id="ramp" aria-hidden="true"></div>
-          <details><summary>Show as table</summary><div class="table-wrap" id="tb-hourly"></div></details>
-        </section>
-
-        <section class="card" aria-labelledby="h-artists">
-          <h2 id="h-artists">Top artists</h2>
-          <p class="note">All time, by number of plays. Names open the artist on Spotify.</p>
-          <div class="chart" id="c-artists"></div>
-          <details><summary>Show as table</summary><div class="table-wrap" id="tb-artists"></div></details>
-        </section>
-
-        <section class="card" aria-labelledby="h-tracks">
-          <h2 id="h-tracks">Top tracks</h2>
-          <p class="note">All time. "Days in rotation" is the time between the first and the last play. Names open on Spotify.</p>
-          <div class="table-wrap" id="tb-tracks"></div>
-        </section>
+      <div id="empty" class="empty" hidden>
+        No plays collected yet. This page fills itself in after the first hourly run that stores some.
       </div>
 
-      <footer class="foot">
-        <p>
-          Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions. No
-          servers: this page is a static file and one JSON export.
-        </p>
-      </footer>
+      <div id="content" hidden>
+        <div class="tabs" role="tablist" aria-label="Period" id="tabs"></div>
+
+        <section class="section" aria-labelledby="h-albums">
+          <div class="head"><h2 id="h-albums">Top albums</h2><span class="note" id="n-albums"></span></div>
+          <ol class="covers" id="albums"></ol>
+        </section>
+
+        <section class="cols" aria-label="Rankings">
+          <div>
+            <div class="head"><h2>Top artists</h2><a class="more" href="/artists">All artists →</a></div>
+            <div id="artists"></div>
+          </div>
+          <div>
+            <div class="head"><h2>Top tracks</h2><span class="note" id="n-tracks"></span></div>
+            <div id="tracks"></div>
+          </div>
+        </section>
+
+        <section class="cols section">
+          <div class="card fill">
+            <p class="label">Weekly chart</p>
+            <h2 id="chart-title" style="margin: 8px 0 24px"></h2>
+            <ol class="chartlist" id="chart"></ol>
+            <p class="note" style="margin-top: 24px">
+              ▲ up · ▼ down · NEW first week · RE back after a gap · <a class="more" href="/chart">Full chart →</a>
+            </p>
+          </div>
+          <div class="card">
+            <p class="label">Recently played</p>
+            <ul class="recent" id="recent"></ul>
+            <p class="note" style="margin-top: 24px" id="streak"></p>
+          </div>
+        </section>
+      </div>
     </main>
+
+    <footer class="wrap foot">
+      <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a></span>
+    </footer>
     <div class="tooltip" id="tooltip" role="status" hidden></div>
   </body>
 </html>
