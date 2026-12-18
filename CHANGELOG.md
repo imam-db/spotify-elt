@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-18 | [#24](https://github.com/imam-db/spotify-elt/pull/24) | Spec for three new views: local vs abroad, time machine, data kitchen | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#23](https://github.com/imam-db/spotify-elt/pull/23) | The backup cron checks every 10 minutes instead of once an hour at :47 | [ADR 0010](docs/adr/0010-backup-cron-every-ten-minutes.md) |
 | 2026-12-17 | [#22](https://github.com/imam-db/spotify-elt/pull/22) | A Cloudflare cron starts the ingest when GitHub skips its hourly slot | [ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md) |
 | 2026-12-17 | [#21](https://github.com/imam-db/spotify-elt/pull/21) | Removes the unused `dashboard.json` and the export that wrote it | [Spec](docs/specs/listening-stats.md) |
@@ -27,6 +28,13 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-18: spec for local vs abroad, time machine and data kitchen ([#24](https://github.com/imam-db/spotify-elt/pull/24))
+
+### Added
+- [docs/specs/listening-angles.md](docs/specs/listening-angles.md): the share of Indonesian music, the age of the music played, and a `/pipeline` page about the pipeline itself (skipped and made-up runs, freshness, dbt test results). Five phases, from the origin seed to the site.
+- [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md): artist origin comes from a seed kept by hand, because the ISRC prefix names the registrant (`FR` for Anggun, Mahalini and Dewa 19) and would undercount local music.
+- Roadmap row.
 
 ## 2026-12-18: backup cron every 10 minutes ([#23](https://github.com/imam-db/spotify-elt/pull/23))
 

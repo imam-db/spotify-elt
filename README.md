@@ -122,4 +122,4 @@ uv run ruff check . && uv run pytest
 
 ## Docs
 
-[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md), [listening stats](docs/specs/listening-stats.md) · [Roadmap](docs/roadmap.md)
+[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md), [listening stats](docs/specs/listening-stats.md), [local, time machine, pipeline](docs/specs/listening-angles.md) · [Roadmap](docs/roadmap.md)

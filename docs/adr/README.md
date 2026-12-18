@@ -14,3 +14,4 @@ Why the big decisions were made. Accepted ADRs are not edited; when a decision c
 | [0008](0008-extended-streaming-history-backfill.md) | Backfill from Spotify's Extended Streaming History, stripped and enriched | Accepted | 2026-12-17 |
 | [0009](0009-cloudflare-cron-backup-trigger.md) | A Cloudflare cron backs up GitHub's hourly schedule | Accepted; schedule superseded by 0010 | 2026-12-17 |
 | [0010](0010-backup-cron-every-ten-minutes.md) | The backup cron checks every 10 minutes, with a 70-minute threshold | Accepted | 2026-12-18 |
+| [0011](0011-artist-origin-from-a-seed.md) | Artist origin comes from a seed kept by hand; ISRC is only a default | Accepted | 2026-12-18 |
