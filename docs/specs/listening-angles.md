@@ -1,6 +1,6 @@
 # Spec: local vs abroad, the time machine, and the data kitchen
 
-Status: Draft, 2026-12-18. Builds on the [listening stats spec](listening-stats.md) and ADRs [0006](../adr/0006-static-dashboard-on-cloudflare.md), [0009](../adr/0009-cloudflare-cron-backup-trigger.md), [0010](../adr/0010-backup-cron-every-ten-minutes.md) and [0011](../adr/0011-artist-origin-from-a-seed.md).
+Status: Built, 2026-12-18 (phases 1–5: #25, #26, #27, #29). Builds on the [listening stats spec](listening-stats.md) and ADRs [0006](../adr/0006-static-dashboard-on-cloudflare.md), [0009](../adr/0009-cloudflare-cron-backup-trigger.md), [0010](../adr/0010-backup-cron-every-ten-minutes.md) and [0011](../adr/0011-artist-origin-from-a-seed.md).
 
 ## Goal
 
@@ -82,11 +82,11 @@ Coverage check: a dbt test with `severity: warn` when `unknown` is above 10% of 
 
 ### Runs: read live in the browser
 
-The page reads `https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml/runs?per_page=100` from the visitor's browser. The repo is public, so no token is needed. The limit of 60 calls an hour per visitor IP is plenty for one call per page view. Nothing about runs is committed, so a run with no new plays still makes no commit and no deploy.
+The page reads `https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml/runs?per_page=100&created=>=…` from the visitor's browser, for the last 8 days, in at most two pages: with backup and manual runs a week can pass 100 runs. The repo is public, so no token is needed. The limit of 60 calls an hour per visitor IP is plenty for two calls per page view. Nothing about runs is committed, so a run with no new plays still makes no commit and no deploy.
 
 From the runs the page shows, for the last 7 days:
 
-- **Slots:** every hour at :17 UTC is a slot. A slot is *on time* when a `schedule` run started within 70 minutes after it, *made up* when only a `backup` or manual run did, and *missed* otherwise. Shown as a strip of 168 small cells, one per hour, with a table view.
+- **Slots:** every hour at :17 UTC is a slot, and a run fills the slot of the hour it started in (from :17 to the next :17). A slot is *on time* when a `schedule` run filled it, *made up* when only a `backup` or manual run did, *failed* when only failed runs started in it, and *missed* otherwise. Shown as a strip of 168 small cells, one per hour, with a table view. (The first draft said "within 70 minutes after it"; that let one run fill two slots, so phase 5 changed it.)
 - **Counts:** runs by trigger, failures, and the longest gap between two successful runs.
 - **Freshness:** time since the last successful run and since the last play (`overview.json`), in the visitor's clock.
 
@@ -141,13 +141,13 @@ Charts follow the existing bar chart and tooltip helpers in `js/common.js`, with
 1. **Origin:** seed, `suggest_origins.py`, `int_artist_origin` and the origin marts, export (#25). The owner fills the seed for the current artists.
 2. **Time machine:** the `int_plays` columns and the age marts, export (#26).
 3. **Pipeline facts:** `run-name` and the Worker input, `pipeline.json` (#27).
-4. **Design:** add the three views to the design canvas and agree them.
-5. **Site:** overview figures, year sections, `/pipeline`.
+4. **Design:** add the three views to the design canvas and agree them (done 2026-12-18).
+5. **Site:** overview figures, year sections, `/pipeline` (#29). The slot rules are pure functions in `site/js/slots.js`, tested by `tests/site/slots.test.cjs`.
 
 ## Done when
 
 - [ ] `unknown` is under 10% of all plays after the owner fills the seed.
-- [ ] Overview and year pages show the local share and music age for every period, each with a table view.
-- [ ] `/pipeline` shows the 7-day slot strip from live runs, and backup runs are labelled as such.
+- [x] Overview and year pages show the local share and music age for every period, each with a table view.
+- [x] `/pipeline` shows the 7-day slot strip from live runs, and backup runs are labelled as such.
 - [ ] `pipeline.json` does not change between two hourly runs that add no plays.
 - [ ] CI green; ruff and pytest pass; README and CHANGELOG updated.
