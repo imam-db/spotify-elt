@@ -266,7 +266,68 @@ def _top_local(con, period: str) -> list[dict]:
     ]
 
 
-def _year_page(con, row: dict, origins: dict[str, dict]) -> dict:
+def _ages(con) -> dict[str, dict]:
+    """Per period: the age of the music played and the oldest track."""
+    return {
+        r["period"]: {
+            "dated_plays": int(r["dated_plays"]),
+            "median_age_years": _num(r["median_age_years"]),
+            "mean_age_years": _num(r["mean_age_years"]),
+            "new_music_share": _num(r["new_music_share"]),
+            "reissue_share": _num(r["reissue_share"]),
+            "oldest_track": {
+                "id": r["oldest_track_id"],
+                "name": r["oldest_track_name"],
+                "artist_id": r["oldest_artist_id"],
+                "artist": r["oldest_artist_name"],
+                "release_year": int(r["oldest_release_year"]),
+                "is_reissue": bool(r["oldest_is_reissue"]),
+                "plays": int(r["oldest_plays"]),
+            },
+        }
+        for r in _rows(con, "select * from marts.age_by_period")
+    }
+
+
+def _time_machine(con, year: int, ages: dict[str, dict]) -> dict | None:
+    age = ages.get(str(year))
+    if age is None:
+        return None
+    months = {
+        r["month_start"].month: r
+        for r in _rows(con, "select * from marts.age_monthly where year(month_start) = ?", [year])
+    }
+    return {
+        **age,
+        "decades": [
+            {
+                "decade": int(r["release_decade"]),
+                "plays": int(r["plays"]),
+                "share": _num(r["share"]),
+            }
+            for r in _rows(
+                con,
+                "select * from marts.decades_by_period where period = ? order by release_decade",
+                [str(year)],
+            )
+        ],
+        "monthly": [
+            {
+                "month": f"{year}-{m:02d}",
+                "dated_plays": int(months[m]["dated_plays"]) if m in months else 0,
+                "median_age_years": (
+                    _num(months[m]["median_age_years"])
+                    if m in months and months[m]["median_age_years"] is not None
+                    else None
+                ),
+                "low_sample": bool(months[m]["low_sample"]) if m in months else True,
+            }
+            for m in range(1, 13)
+        ],
+    }
+
+
+def _year_page(con, row: dict, origins: dict[str, dict], ages: dict[str, dict]) -> dict:
     year = int(row["year"])
     tops = _rows(
         con,
@@ -323,6 +384,7 @@ def _year_page(con, row: dict, origins: dict[str, dict]) -> dict:
         },
         "hourly_plays": [int(n) for n in row["hourly_plays"]],
         "origin": origin,
+        "time_machine": _time_machine(con, year, ages),
         "monthly": [
             {
                 "month": f"{year}-{m:02d}",
@@ -360,6 +422,7 @@ def empty() -> dict[str, dict]:
             "sparkline_weeks": [],
             "periods": {p: {key: [] for key in KINDS.values()} for p in PERIODS},
             "origin": {},
+            "age": {},
             "chart": None,
             "recent": [],
         },
@@ -435,6 +498,12 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
 
     origins = _origins(con)
     overview["origin"] = {p: origins[p] for p in PERIODS if p in origins}
+    ages = _ages(con)
+    overview["age"] = {
+        p: {k: ages[p][k] for k in ("dated_plays", "median_age_years", "new_music_share")}
+        for p in PERIODS
+        if p in ages
+    }
 
     plays = [
         _play(r)
@@ -472,7 +541,7 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
 
     years = _rows(con, "select * from marts.year_summary order by year desc")
     for row in years:
-        files[f"years/{int(row['year'])}.json"] = _year_page(con, row, origins)
+        files[f"years/{int(row['year'])}.json"] = _year_page(con, row, origins, ages)
 
     files["index.json"].update(
         {

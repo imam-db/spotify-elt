@@ -24,6 +24,10 @@ PLAN = [
 ]
 
 
+# Album release dates: an old remaster, a recent album, one with a day, one unknown.
+RELEASES = {"tA1": "2020-05-01", "tA2": "2026-10-15", "tB1": "1991", "tX1": "0000"}
+
+
 def _raw_rows():
     rows, seen = [], {}
     for day, artist, track, n in PLAN:
@@ -44,9 +48,10 @@ def _raw_rows():
                     "artist_name": f"Artist {artist}",
                     "artists": [{"id": artist, "name": f"Artist {artist}"}],
                     "album_id": f"al{track}",
-                    "album_name": f"Album {track}",
+                    "album_name": f"Album {track}"
+                    + (" (Remastered 2021)" if track == "tB1" else ""),
                     "album_type": "album",
-                    "album_release_date": "2020",
+                    "album_release_date": RELEASES[track],
                     "context_type": None,
                     "context_uri": None,
                     "ingested_at": (played + timedelta(hours=1)).isoformat(),
@@ -192,6 +197,42 @@ def test_origin_shares(files):
     assert year["top_local_artists"] == [
         {"rank": 1, "id": "artA", "name": "Artist artA", "plays": 6}
     ]
+
+
+def test_time_machine(files):
+    # Dated plays: tA1 (2020) x5, tA2 (2026) x1, tB1 (1991, remastered) x4; tX1 has
+    # the placeholder 0000, so its 5 plays have no age.
+    age = files["overview.json"]["age"]["all"]
+    assert age == {"dated_plays": 10, "median_age_years": 6.0, "new_music_share": 0.1}
+
+    tm = files["years/2026.json"]["time_machine"]
+    assert (tm["median_age_years"], tm["mean_age_years"]) == (6.0, 17.0)
+    assert tm["reissue_share"] == 0.4
+    assert tm["oldest_track"] == {
+        "id": "tB1",
+        "name": "Song tB1",
+        "artist_id": "artB",
+        "artist": "Artist artB",
+        "release_year": 1991,
+        "is_reissue": True,
+        "plays": 4,
+    }
+    assert tm["decades"] == [
+        {"decade": 1990, "plays": 4, "share": 0.4},
+        {"decade": 2020, "plays": 6, "share": 0.6},
+    ]
+    assert tm["monthly"][10] == {
+        "month": "2026-11",
+        "dated_plays": 10,
+        "median_age_years": 6.0,
+        "low_sample": False,
+    }
+    assert tm["monthly"][0] == {
+        "month": "2026-01",
+        "dated_plays": 0,
+        "median_age_years": None,
+        "low_sample": True,
+    }
 
 
 def test_write_is_deterministic_and_removes_stale_pages(files, tmp_path):

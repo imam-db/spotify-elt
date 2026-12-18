@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-18 | [#26](https://github.com/imam-db/spotify-elt/pull/26) | Time machine: release year and music age per play, age and decade marts, export | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#25](https://github.com/imam-db/spotify-elt/pull/25) | Artist origin: seed kept by hand, suggestions script, origin marts and export (local vs abroad, phase 1) | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#24](https://github.com/imam-db/spotify-elt/pull/24) | Spec for three new views: local vs abroad, time machine, data kitchen | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#23](https://github.com/imam-db/spotify-elt/pull/23) | The backup cron checks every 10 minutes instead of once an hour at :47 | [ADR 0010](docs/adr/0010-backup-cron-every-ten-minutes.md) |
@@ -29,6 +30,20 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-18: time machine, phase 2 ([#26](https://github.com/imam-db/spotify-elt/pull/26))
+
+### Added
+- `int_plays` columns `album_release_date`, `album_release_year`, `release_precision`, `album_release_day`, `music_age_years`, `release_decade` and `is_reissue`, with the dbt unit test `release_dates` (8 cases).
+- Marts `age_by_period` (median and mean age, new music and reissue shares, oldest track), `decades_by_period` and `age_monthly`, with tests and a singular test that decade shares sum to 1.
+- Export: `overview.json` gets `age` per rolling period (median age, new music share); `years/YYYY.json` gets `time_machine` (ages, decades, monthly medians with `low_sample`, oldest track). Not shown on the site yet (phase 5).
+- README model table lists the stats, origin and age models.
+
+### Fixed (before release)
+- DuckDB's `greatest()` skips nulls, so a play without a release year got age 0; the unit test caught it.
+- "Live" alone flagged the album *Live to Love* as a reissue; it now has to be a release marker.
+
+On the current 116 plays: median age 18 years, 9% new music, oldest track *Semesra Pesona* by Rafika Duri (1983), 32% from the 2020s and 28% from the 1990s.
 
 ## 2026-12-18: artist origin, phase 1 ([#25](https://github.com/imam-db/spotify-elt/pull/25))
 

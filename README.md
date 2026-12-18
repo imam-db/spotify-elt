@@ -40,6 +40,11 @@ npx wrangler secret put GH_DISPATCH_TOKEN
 | `listening_patterns` | Plays by day of week × hour |
 | `top_artists_daily` | Top 10 artists per day |
 | `track_popularity` | Play frequency next to Spotify popularity |
+| `int_plays` | One row per play for the stats marts, with the album's release year, the age of the music at the play and a reissue flag |
+| `int_artist_origin` | Each artist as local, abroad or unknown ([Artist origin](#artist-origin)) |
+| `top_by_period`, `weekly_charts`, `chart_movement`, `artist_stats`, `year_summary`, … | Rankings and pages of the site ([spec](docs/specs/listening-stats.md)) |
+| `origin_by_period`, `origin_monthly`, `top_local_artists` | Share of Indonesian music per period and month |
+| `age_by_period`, `decades_by_period`, `age_monthly` | Time machine: median age of the music, new music and reissue shares, oldest track, plays per release decade |
 
 Tests cover unique keys, fact → dimension relationships, hour range, accepted values and source freshness (warns after 6 hours).
 

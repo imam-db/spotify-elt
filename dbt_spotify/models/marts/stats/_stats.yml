@@ -154,3 +154,48 @@ models:
       - dbt_utils.unique_combination_of_columns:
           arguments:
             combination_of_columns: [period, artist_id]
+
+  - name: age_by_period
+    description: >-
+      Median and mean age of the music played per period (release year of the
+      album), the share of new music and of reissues, and the oldest track.
+    columns:
+      - name: period
+        data_tests: [unique, not_null]
+      - name: dated_plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+      - name: median_age_years
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0}
+      - name: new_music_share
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0, max_value: 1}
+      - name: reissue_share
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0, max_value: 1}
+      - name: oldest_track_id
+        data_tests: [not_null]
+
+  - name: decades_by_period
+    description: Plays and share of dated plays per release decade per period.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [period, release_decade]
+    columns:
+      - name: share
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0, max_value: 1}
+
+  - name: age_monthly
+    description: Median music age per local month, gap-free, low_sample under 10 dated plays.
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
