@@ -33,7 +33,7 @@ Notable changes to spotify-elt, newest first.
 ## 2026-12-18: artist origin, phase 1 ([#25](https://github.com/imam-db/spotify-elt/pull/25))
 
 ### Added
-- `dbt_spotify/seeds/artist_origin.csv`: the 83 artists played so far, origin still empty for the owner to fill.
+- `dbt_spotify/seeds/artist_origin.csv`: the 83 artists played so far. The owner confirmed an origin for 28 of them whose ISRC does not start with `ID` (17 Indonesian, among them Anggun, Mahalini and Skastra; 11 from abroad). Six stay empty until checked. Result on 115 plays: 77% local, 17% abroad, 6% unknown.
 - `pipeline/suggest_origins.py`: lists artists without an origin, most played first, with ISRC prefixes and the default guess; `--append` adds them to the seed with an empty origin. Tests in `tests/test_suggest_origins.py`.
 - `int_artist_origin`: seed first, then an `ID` ISRC, else unknown, with the dbt unit test `origin_rules`.
 - Marts `origin_by_period`, `origin_monthly` and `top_local_artists`, with tests; singular tests that the shares of a period sum to 1, and a warning when unknown passes 10% of all plays.
