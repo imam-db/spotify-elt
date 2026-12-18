@@ -64,7 +64,9 @@ Coverage check: a dbt test with `severity: warn` when `unknown` is above 10% of 
 - `release_precision`: `day`, `month` or `year`, from the length of the string.
 - `music_age_years` (integer): `played_year - album_release_year`; null with the year. Never negative: a play of a pre-release single dated next year is clamped to 0 (test: `>= 0`).
 - `release_decade` (integer): `album_release_year // 10 * 10`.
-- `is_reissue` (boolean): the track or album name contains "Remaster", "Remastered", "Deluxe", "Anniversary" or "Live" (case ignored). Shown as a note; ages are not corrected, because the original year is not in the data.
+- `album_release_day` (date): the earliest day the release can be (1 January for a year, the 1st for a month), used for "new music".
+- `is_reissue` (boolean): the track or album name contains "Remaster", "Deluxe" or "Anniversary", or "Live" as a release marker: "(Live", "- Live", "Live at/in/from" (case ignored). A bare "live" would also catch an album named "Live to Love". Shown as a note; ages are not corrected, because the original year is not in the data.
+- Release years before 1900 (placeholders like `0000`) count as unknown.
 
 ### Marts
 
@@ -129,6 +131,7 @@ Charts follow the existing bar chart and tooltip helpers in `js/common.js`, with
 
 - dbt: the tests named above, plus `accepted_values` on `origin_group` and `release_precision`, and `not_null` on `release_decade` where `album_release_year` is not null.
 - dbt unit test `origin_rules` on `int_artist_origin`: the three rules (seed wins over ISRC, `ID` ISRC, anything else unknown), lower-case `id`, a missing ISRC, an artist with both `FR` and `ID` ISRCs, and an artist in the seed with an empty origin.
+- dbt unit test `release_dates` on `int_plays`: year, month and day precision, a placeholder year, a missing date, a release after the play, remaster, deluxe and live markers, and "Live to Love".
 - `tests/test_export_stats.py`: shares sum to 1; the year-only release date; a remaster gets `is_reissue`; `pipeline.json` is byte-identical across two exports of the same build.
 - `tests/test_suggest_origins.py`: ordering by plays, `--append` keeps existing rows and adds new ones with an empty origin.
 - Site: the slot logic as a pure function checked on a fixed list of runs (on time, made up, missed, a failed run, a gap across midnight).
@@ -136,7 +139,7 @@ Charts follow the existing bar chart and tooltip helpers in `js/common.js`, with
 ## Phases
 
 1. **Origin:** seed, `suggest_origins.py`, `int_artist_origin` and the origin marts, export (#25). The owner fills the seed for the current artists.
-2. **Time machine:** the `int_plays` columns and the age marts, export.
+2. **Time machine:** the `int_plays` columns and the age marts, export (#26).
 3. **Pipeline facts:** `run-name` and the Worker input, `pipeline.json`.
 4. **Design:** add the three views to the design canvas and agree them.
 5. **Site:** overview figures, year sections, `/pipeline`.

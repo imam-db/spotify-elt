@@ -16,6 +16,21 @@ models:
         data_tests:
           - accepted_values:
               arguments: {values: ['api', 'history']}
+      - name: release_precision
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['year', 'month', 'day']}
+      - name: music_age_years
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0}
+      - name: is_reissue
+        data_tests: [not_null]
+    data_tests:
+      # Model level: at column level dbt_utils puts the column name in front.
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "(album_release_year is null) = (release_decade is null) and (album_release_year is null) = (album_release_day is null)"
 
   - name: int_play_items
     description: Each play once per kind (artist, album, track).
@@ -80,3 +95,32 @@ unit_tests:
         - {artist_id: abroad_isrc, origin: unknown, origin_source: none, origin_group: unknown}
         - {artist_id: no_isrc, origin: unknown, origin_source: none, origin_group: unknown}
         - {artist_id: seeded_local, origin: ID, origin_source: seed, origin_group: local}
+
+  - name: release_dates
+    description: >-
+      Release year and precision from YYYY, YYYY-MM and YYYY-MM-DD; placeholders and
+      junk give nulls; a release dated after the play gives age 0; remasters,
+      deluxe and live releases are flagged as reissues, but not an album named
+      "Live to Love".
+    model: int_plays
+    given:
+      - input: ref('stg_spotify__recently_played')
+        rows:
+          - {played_at: "2026-12-01 05:00:00+00", played_date: "2026-12-01", album_release_date: "2020-05-01", track_name: Song, album_name: Album}
+          - {played_at: "2026-12-01 05:05:00+00", played_date: "2026-12-01", album_release_date: "1991", track_name: Nothing Else Matters - Remastered 2021, album_name: Album}
+          - {played_at: "2026-12-01 05:10:00+00", played_date: "2026-12-01", album_release_date: "2026-03", track_name: Song, album_name: Unplugged Live at Home}
+          - {played_at: "2026-12-01 05:15:00+00", played_date: "2026-12-01", album_release_date: "2027-01-09", track_name: Song, album_name: Deliverance}
+          - {played_at: "2026-12-01 05:20:00+00", played_date: "2026-12-01", album_release_date: "0000", track_name: Song, album_name: Album}
+          - {played_at: "2026-12-01 05:25:00+00", played_date: "2026-12-01", album_release_date: null, track_name: Song, album_name: null}
+          - {played_at: "2026-12-01 05:30:00+00", played_date: "2026-12-01", album_release_date: "2011-01-01", track_name: Jodoh Pasti Bertemu, album_name: Live to Love}
+          - {played_at: "2026-12-01 05:35:00+00", played_date: "2026-12-01", album_release_date: "2004-06-01", track_name: Song (Live), album_name: Album}
+    expect:
+      rows:
+        - {played_at: "2026-12-01 05:00:00+00", album_release_year: 2020, release_precision: day, album_release_day: "2020-05-01", music_age_years: 6, release_decade: 2020, is_reissue: false}
+        - {played_at: "2026-12-01 05:05:00+00", album_release_year: 1991, release_precision: year, album_release_day: "1991-01-01", music_age_years: 35, release_decade: 1990, is_reissue: true}
+        - {played_at: "2026-12-01 05:10:00+00", album_release_year: 2026, release_precision: month, album_release_day: "2026-03-01", music_age_years: 0, release_decade: 2020, is_reissue: true}
+        - {played_at: "2026-12-01 05:15:00+00", album_release_year: 2027, release_precision: day, album_release_day: "2027-01-09", music_age_years: 0, release_decade: 2020, is_reissue: false}
+        - {played_at: "2026-12-01 05:20:00+00", album_release_year: null, release_precision: null, album_release_day: null, music_age_years: null, release_decade: null, is_reissue: false}
+        - {played_at: "2026-12-01 05:25:00+00", album_release_year: null, release_precision: null, album_release_day: null, music_age_years: null, release_decade: null, is_reissue: false}
+        - {played_at: "2026-12-01 05:30:00+00", album_release_year: 2011, release_precision: day, album_release_day: "2011-01-01", music_age_years: 15, release_decade: 2010, is_reissue: false}
+        - {played_at: "2026-12-01 05:35:00+00", album_release_year: 2004, release_precision: day, album_release_day: "2004-06-01", music_age_years: 22, release_decade: 2000, is_reissue: true}
