@@ -1,11 +1,11 @@
 {
-  "albums": 90,
-  "artists": 71,
+  "albums": 103,
+  "artists": 83,
   "busiest_day": {
     "date": "2026-12-17",
-    "plays": 71
+    "plays": 72
   },
-  "days_played": 2,
+  "days_played": 3,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -21,20 +21,20 @@
     0,
     8,
     13,
-    10,
-    13,
-    13,
+    11,
+    23,
+    15,
     5,
     0,
     0,
     0,
     14,
     12,
-    13,
+    14,
     0
   ],
-  "last_played_at": "2026-12-17T15:54:26.423000Z",
-  "minutes": 437.11,
+  "last_played_at": "2026-12-18T08:07:31.363000Z",
+  "minutes": 489.66,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,11 +93,11 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 71,
-      "plays": 101
+      "new_artists": 83,
+      "plays": 115
     }
   ],
-  "plays": 101,
+  "plays": 115,
   "schema_version": 1,
   "top_albums": [
     {
@@ -149,12 +149,20 @@
       "rank": 6
     },
     {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7HR1fm1dJEryGWTo2pTDTA",
+      "name": "Last Chapter",
+      "plays": 2,
+      "rank": 7
+    },
+    {
       "artist": "Ari Lasso",
       "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
       "id": "4pzLKNjb0KZBh9KMuwccDU",
       "name": "Kulihat, Kudengar, Kurasa",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Alexa",
@@ -162,21 +170,13 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "name": "Alexa Special Edition",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "POTRET",
       "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
       "id": "31IoksqFlfWn3P6r5U3o6F",
       "name": "Potret II",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Orkes Pensil Alis",
-      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-      "id": "1WP2z2APltSSXR4GUsLsR0",
-      "name": "Mata Roda",
       "plays": 2,
       "rank": 10
     }
@@ -189,26 +189,26 @@
       "rank": 1
     },
     {
+      "id": "48bKH1ugFBhERC1rdojP9d",
+      "name": "Dewa 19",
+      "plays": 4,
+      "rank": 2
+    },
+    {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 3,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "57rIw0vk3eEuJlVblR4CrE",
       "name": "Once Mekel",
       "plays": 3,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "4ucwey7FxkHXkLK7jSfevU",
       "name": "Andra & The Backbone",
-      "plays": 3,
-      "rank": 4
-    },
-    {
-      "id": "48bKH1ugFBhERC1rdojP9d",
-      "name": "Dewa 19",
       "plays": 3,
       "rank": 5
     },
@@ -277,12 +277,20 @@
       "rank": 4
     },
     {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7GboXuQoFbERuCVdujXuHP",
+      "name": "Back to Reality",
+      "plays": 2,
+      "rank": 5
+    },
+    {
       "artist": "Alexa",
       "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
       "id": "2A0O5BDYaSrrEcDKvF9Aoo",
       "name": "Sampai Kapan",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "POTRET",
@@ -290,7 +298,7 @@
       "id": "70JTKMRMXueCMdBmvfCnPY",
       "name": "Salah",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Orkes Pensil Alis",
@@ -298,7 +306,7 @@
       "id": "0UymVZCHlAqzoX66OC0Qx8",
       "name": "Mata Roda",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Coldplay",
@@ -306,7 +314,7 @@
       "id": "31L9yLXSj6LpCFupyMV6CR",
       "name": "Up&Up",
       "plays": 1,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Metallica",
@@ -314,17 +322,9 @@
       "id": "6QAsrXPnMSXIbV0yEJHlEX",
       "name": "Nothing Else Matters - Remastered 2021",
       "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Dato' Sri Siti Nurhaliza",
-      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-      "id": "3rqpxF2ZSnlRIdb85ecaId",
-      "name": "Betapa Ku Cinta Padamu",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 94,
+  "tracks": 107,
   "year": 2026
 }

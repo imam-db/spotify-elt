@@ -1,6 +1,132 @@
 {
   "plays": [
     {
+      "album": "in & out of spite",
+      "album_id": "6HID3xQnn3Rs0l7SenK0fx",
+      "artist": "MISTER TWO FIVE",
+      "artist_id": "3ktfXasHfUIS1KgXvjkg1o",
+      "played_at": "2026-12-18T08:07:31.363000Z",
+      "track": "mister kawasaki",
+      "track_id": "72SRtu3qWReFJhSGq0EroC"
+    },
+    {
+      "album": "Blinded By Yellow",
+      "album_id": "4ysTgWvw6rLxZzhtS7gkoQ",
+      "artist": "WONHO",
+      "artist_id": "6pC3vnUgNVITdYMMXefi6D",
+      "played_at": "2026-12-18T08:04:21.682000Z",
+      "track": "Blinded By Yellow",
+      "track_id": "0ohwDadM2JJ7AmAtFUv89W"
+    },
+    {
+      "album": "Dandelion",
+      "album_id": "1JPDfEuqZBdfZirwBq8SYd",
+      "artist": "Monita Tahalea",
+      "artist_id": "1xQXTnhREkLm14Wvrogo1g",
+      "played_at": "2026-12-18T07:44:39.821000Z",
+      "track": "Memulai Kembali",
+      "track_id": "7hUIyCWlieYBICMoa3SynY"
+    },
+    {
+      "album": "Riot On An Empty Street",
+      "album_id": "2AlmzyF5aM1A1Mq9QkwTEI",
+      "artist": "Kings of Convenience",
+      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
+      "played_at": "2026-12-18T07:32:10.755000Z",
+      "track": "Cayman Islands",
+      "track_id": "6R8agdKCfA4Poo0vnRKQKo"
+    },
+    {
+      "album": "Daur Hidup",
+      "album_id": "6LVBF7LOvsD1vpacxXS1VI",
+      "artist": "Donne Maula",
+      "artist_id": "5DKFj8QL05LWzVG82W29CG",
+      "played_at": "2026-12-18T07:29:07.283000Z",
+      "track": "Bercinta Lewat Kata - From \"Jatuh Cinta Seperti di Film-Film\"",
+      "track_id": "4snIhdHJ9q2ZNR7egVpG5v"
+    },
+    {
+      "album": "OK Computer",
+      "album_id": "6dVIqQ8qmQ5GBnJ9shOYGE",
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "played_at": "2026-12-18T07:26:17.788000Z",
+      "track": "No Surprises",
+      "track_id": "10nyNJ6zNy2YVYLrcwLccB"
+    },
+    {
+      "album": "Live to Love",
+      "album_id": "1FkKLER6tPVDdYUSZOWeyN",
+      "artist": "Afgan",
+      "artist_id": "4cgBCGxtlfap2g6jveB7du",
+      "played_at": "2026-12-18T07:22:28.183000Z",
+      "track": "Jodoh Pasti Bertemu",
+      "track_id": "4csPgl0UlCya7pFqxEwoes"
+    },
+    {
+      "album": "Past To Present",
+      "album_id": "6zwqYwsDUrq5jPGH2cou9s",
+      "artist": "MahadewA",
+      "artist_id": "62iHk6QVt1QjJ1hsYMb5Zm",
+      "played_at": "2026-12-18T07:18:22.402000Z",
+      "track": "Immortal Love Song",
+      "track_id": "7fVE7nYoeQl4Eciml52QHt"
+    },
+    {
+      "album": "Kau Rumahku",
+      "album_id": "7vPQboGZn7eLlwwyOeCTQO",
+      "artist": "raissa anggiani",
+      "artist_id": "11k3Y6uyixbyGfgPl8qZTZ",
+      "played_at": "2026-12-18T07:14:09.518000Z",
+      "track": "Kau Rumahku",
+      "track_id": "7nQoDLkzCcoIpKPQt3eCdN"
+    },
+    {
+      "album": "fábula",
+      "album_id": "1vva4fJyjXaJ2RDsGmIbCv",
+      "artist": "Mahalini",
+      "artist_id": "3wOsYKZM0zcKNasi3I7fP4",
+      "played_at": "2026-12-18T07:09:33.584000Z",
+      "track": "Melawan Restu",
+      "track_id": "6H7lvP0NgAF39Rn3qve4Og"
+    },
+    {
+      "album": "A Star Is Born Soundtrack (Without Dialogue)",
+      "album_id": "3edjzMAVB9RYRd4UcZBchx",
+      "artist": "Lady Gaga",
+      "artist_id": "1HY2Jd0NmPuamShAr6KMms",
+      "played_at": "2026-12-18T07:05:53.085000Z",
+      "track": "Always Remember Us This Way",
+      "track_id": "2rbDhOo9Fh61Bbu23T2qCk"
+    },
+    {
+      "album": "Menari Dengan Bayangan",
+      "album_id": "1DAuVHMlBvIjzWZALSUXbn",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-18T07:02:22.385000Z",
+      "track": "Secukupnya",
+      "track_id": "5drW6PGRxkE6MxttzVLNk5"
+    },
+    {
+      "album": "Last Chapter",
+      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "played_at": "2026-12-18T06:58:56.405000Z",
+      "track": "Back to Reality",
+      "track_id": "7GboXuQoFbERuCVdujXuHP"
+    },
+    {
+      "album": "Satu",
+      "album_id": "1tuhzRxF6AC6vf4KAVZyo2",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-17T15:57:35.698000Z",
+      "track": "Satu",
+      "track_id": "1b2jYMszVkouMDrlw8f1SA"
+    },
+    {
       "album": "Cintailah Cinta",
       "album_id": "6ifjItwHx7S2mhoX6tWSlK",
       "artist": "Dewa",
@@ -773,132 +899,6 @@
       "played_at": "2026-12-15T05:35:35.269000Z",
       "track": "Aku Mencoba",
       "track_id": "5qFH6WnA0oPNDZlva0U2pO"
-    },
-    {
-      "album": "KONTRADILSKI +",
-      "album_id": "0a6q01riAfrARGGzhyhKJT",
-      "artist": "DEABDIL",
-      "artist_id": "0DdKmEBoSQuTWY9Mo2EQm2",
-      "played_at": "2026-12-15T05:31:24.592000Z",
-      "track": "( bukan ) pandangan pertama",
-      "track_id": "2OWqiT4J3WDvd5gTirnXm3"
-    },
-    {
-      "album": "A Portrait Of Yovie",
-      "album_id": "3tqFD0rkjl4GNerGRfAA5q",
-      "artist": "Yovie Widianto",
-      "artist_id": "7Ln5yumFjHCkeZ8bAzHUcp",
-      "played_at": "2026-12-15T05:27:12.780000Z",
-      "track": "Janji Di Atas Ingkar (Mendua)",
-      "track_id": "2csojibYw7PNHidPfgiZ3K"
-    },
-    {
-      "album": "Untuk Apa?",
-      "album_id": "56YSUgCYl9A1vEj5lU7URq",
-      "artist": "Traffic Jam",
-      "artist_id": "1CNVTPOO0uV2uXIILfHMPM",
-      "played_at": "2026-12-15T05:22:08.687000Z",
-      "track": "Untuk Apa?",
-      "track_id": "4Z4yvYpa8Ek9KkHzGyzFo1"
-    },
-    {
-      "album": "Episode 25",
-      "album_id": "6P9lUI450arzYqRQvWZ2Fk",
-      "artist": "Gabriella Fernaldi",
-      "artist_id": "5zGnoscN1lVq4vWNExbDZO",
-      "played_at": "2026-12-15T05:18:31.857000Z",
-      "track": "Jemariku",
-      "track_id": "05IKmQI4vHtPYOyE1ohc78"
-    },
-    {
-      "album": "HOP3",
-      "album_id": "1AMOQsKTRd4Orrp3xrQKlj",
-      "artist": "RAN",
-      "artist_id": "5DSVjHy2YWufmRUHBM3PLX",
-      "played_at": "2026-12-15T05:13:40.300000Z",
-      "track": "Kulakukan Semua Untukmu",
-      "track_id": "7D4owue92VTPPMG0nNc4b5"
-    },
-    {
-      "album": "Last Chapter",
-      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "played_at": "2026-12-15T05:09:43.637000Z",
-      "track": "Back to Reality",
-      "track_id": "7GboXuQoFbERuCVdujXuHP"
-    },
-    {
-      "album": "Tirai",
-      "album_id": "5IUP0Ux9OyVBlF7txqDS2Z",
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "played_at": "2026-12-15T05:04:24.809000Z",
-      "track": "Semesra Pesona",
-      "track_id": "0BunGQl83pcs99Gx6YgGNX"
-    },
-    {
-      "album": "BOSSATRONICA",
-      "album_id": "0gPs7f2gxGCvPzq1l3s1Wn",
-      "artist": "Tarrarin",
-      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-      "played_at": "2026-12-15T04:59:35.044000Z",
-      "track": "Wanita",
-      "track_id": "5p1DHBFL8o3NZRJFsnE4c1"
-    },
-    {
-      "album": "Mata Roda",
-      "album_id": "1WP2z2APltSSXR4GUsLsR0",
-      "artist": "Orkes Pensil Alis",
-      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-      "played_at": "2026-12-15T04:53:19.075000Z",
-      "track": "Mata Roda",
-      "track_id": "0UymVZCHlAqzoX66OC0Qx8"
-    },
-    {
-      "album": "Alexa Special Edition",
-      "album_id": "7BXEn7MbcnB0KUEyaiVUUz",
-      "artist": "Alexa",
-      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-      "played_at": "2026-12-15T04:50:06.144000Z",
-      "track": "Sampai Kapan",
-      "track_id": "2A0O5BDYaSrrEcDKvF9Aoo"
-    },
-    {
-      "album": "Tutur Hayat",
-      "album_id": "1mfgNdtNyaxHBcg7pJ1PcR",
-      "artist": "Rio Clappy",
-      "artist_id": "16B3ICSQCPu4C6L5TEHXQe",
-      "played_at": "2026-12-15T04:45:55.023000Z",
-      "track": "Belia",
-      "track_id": "2XxZXKf4QpJAlGg8p7xHVe"
-    },
-    {
-      "album": "Kita Ke Sana (NFT Remix)",
-      "album_id": "6br78lFxs3kbGJXBznqBfp",
-      "artist": "Neo Funk Therapy",
-      "artist_id": "1cc0WUSacEoEBKgJagvZq9",
-      "played_at": "2026-12-15T04:40:49.379000Z",
-      "track": "Kita Ke Sana - NFT Remix",
-      "track_id": "1azkTvPUSLkS7V22torHx6"
-    },
-    {
-      "album": "Metanoia",
-      "album_id": "6O2Cda28BvsVwyNU79TXM9",
-      "artist": "Skastra",
-      "artist_id": "29sYgtFF2sRAVbzZ64rbkB",
-      "played_at": "2026-12-15T04:36:28.335000Z",
-      "track": "Oh Malam",
-      "track_id": "6fG1SaZo1nFbcZQRU95rUs"
-    },
-    {
-      "album": "Kemanakah Cinta",
-      "album_id": "66tvze7d9skLd1IsJHycxZ",
-      "artist": "Tatjana Saphira",
-      "artist_id": "3HOa5hXtbHiiWZmMVmRatl",
-      "played_at": "2026-12-15T04:31:28.785000Z",
-      "track": "Kemanakah Cinta",
-      "track_id": "71clx8rX1OPSHUpdaH5Bwa"
     }
   ],
   "schema_version": 1
