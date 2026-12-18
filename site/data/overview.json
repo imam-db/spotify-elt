@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 122,
+      "dated_plays": 123,
       "median_age_years": 18.0,
       "new_music_share": 0.09
     },
     "365d": {
-      "dated_plays": 122,
+      "dated_plays": 123,
       "median_age_years": 18.0,
       "new_music_share": 0.09
     },
     "7d": {
-      "dated_plays": 122,
+      "dated_plays": 123,
       "median_age_years": 18.0,
       "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 122,
+      "dated_plays": 123,
       "median_age_years": 18.0,
       "new_music_share": 0.09
     },
     "all": {
-      "dated_plays": 122,
+      "dated_plays": 123,
       "median_age_years": 18.0,
       "new_music_share": 0.09
     }
   },
-  "as_of": "2026-12-18T13:52:47.614000Z",
+  "as_of": "2026-12-18T13:58:18.816000Z",
   "chart": {
     "albums": [
       {
@@ -172,19 +172,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
         "movement": "new",
-        "name": "Padi",
+        "name": "Norah Jones",
         "peak_rank": 3,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Padi",
         "peak_rank": 4,
         "plays": 3,
         "previous_rank": null,
@@ -192,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Andra & The Backbone",
+        "name": "Once Mekel",
         "peak_rank": 5,
         "plays": 3,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "id": "4ucwey7FxkHXkLK7jSfevU",
         "movement": "new",
-        "name": "Ari Lasso",
+        "name": "Andra & The Backbone",
         "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Ari Lasso",
         "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     },
     "365d": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     },
     "7d": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     },
     "90d": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     },
     "all": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     }
   },
@@ -728,11 +728,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 14.33,
+          "name": "Norah Jones",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -753,7 +774,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -774,7 +795,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -794,27 +815,6 @@
           "id": "1sqYIwXAmhrcSTsYmsTFAr",
           "minutes": 10.99,
           "name": "Ari Lasso",
-          "plays": 3,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 8.82,
-          "name": "Norah Jones",
           "plays": 3,
           "rank": 7,
           "spark": [
@@ -1406,11 +1406,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 14.33,
+          "name": "Norah Jones",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1431,7 +1452,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1452,7 +1473,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1472,27 +1493,6 @@
           "id": "1sqYIwXAmhrcSTsYmsTFAr",
           "minutes": 10.99,
           "name": "Ari Lasso",
-          "plays": 3,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 8.82,
-          "name": "Norah Jones",
           "plays": 3,
           "rank": 7,
           "spark": [
@@ -2084,11 +2084,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 14.33,
+          "name": "Norah Jones",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2109,7 +2130,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2130,7 +2151,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2150,27 +2171,6 @@
           "id": "1sqYIwXAmhrcSTsYmsTFAr",
           "minutes": 10.99,
           "name": "Ari Lasso",
-          "plays": 3,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 8.82,
-          "name": "Norah Jones",
           "plays": 3,
           "rank": 7,
           "spark": [
@@ -2762,11 +2762,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 14.33,
+          "name": "Norah Jones",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2787,7 +2808,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2808,7 +2829,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2828,27 +2849,6 @@
           "id": "1sqYIwXAmhrcSTsYmsTFAr",
           "minutes": 10.99,
           "name": "Ari Lasso",
-          "plays": 3,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 8.82,
-          "name": "Norah Jones",
           "plays": 3,
           "rank": 7,
           "spark": [
@@ -3440,11 +3440,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 14.33,
+          "name": "Norah Jones",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3465,7 +3486,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3486,7 +3507,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3506,27 +3527,6 @@
           "id": "1sqYIwXAmhrcSTsYmsTFAr",
           "minutes": 10.99,
           "name": "Ari Lasso",
-          "plays": 3,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 8.82,
-          "name": "Norah Jones",
           "plays": 3,
           "rank": 7,
           "spark": [
@@ -3844,6 +3844,15 @@
   },
   "recent": [
     {
+      "album": "Begin Again",
+      "album_id": "0iDASlJ6faB4ZDVkKlqbHj",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T13:58:18.816000Z",
+      "track": "It Was You",
+      "track_id": "11F7j5xGRbsajmUPrwkqDP"
+    },
+    {
       "album": "Little Broken Hearts",
       "album_id": "3N9ECfsk4OUDKhmhPT3OPX",
       "artist": "Norah Jones",
@@ -3923,15 +3932,6 @@
       "played_at": "2026-12-18T08:04:21.682000Z",
       "track": "Blinded By Yellow",
       "track_id": "0ohwDadM2JJ7AmAtFUv89W"
-    },
-    {
-      "album": "Dandelion",
-      "album_id": "1JPDfEuqZBdfZirwBq8SYd",
-      "artist": "Monita Tahalea",
-      "artist_id": "1xQXTnhREkLm14Wvrogo1g",
-      "played_at": "2026-12-18T07:44:39.821000Z",
-      "track": "Memulai Kembali",
-      "track_id": "7hUIyCWlieYBICMoa3SynY"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 92,
+      "plays": 93,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 92,
+      "plays": 93,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 109,
+    "albums": 110,
     "artists": 88,
     "days_played": 3,
     "first_day": "2026-12-15",
     "last_day": "2026-12-18",
-    "minutes": 516.8,
-    "plays": 122,
-    "tracks": 114
+    "minutes": 522.31,
+    "plays": 123,
+    "tracks": 115
   }
 }

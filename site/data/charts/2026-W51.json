@@ -263,19 +263,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
       "movement": "new",
-      "name": "Padi",
+      "name": "Norah Jones",
       "peak_rank": 3,
-      "plays": 3,
+      "plays": 4,
       "previous_rank": null,
       "rank": 3,
       "weeks_on_chart": 1
     },
     {
-      "id": "57rIw0vk3eEuJlVblR4CrE",
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "movement": "new",
-      "name": "Once Mekel",
+      "name": "Padi",
       "peak_rank": 4,
       "plays": 3,
       "previous_rank": null,
@@ -283,9 +283,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "57rIw0vk3eEuJlVblR4CrE",
       "movement": "new",
-      "name": "Andra & The Backbone",
+      "name": "Once Mekel",
       "peak_rank": 5,
       "plays": 3,
       "previous_rank": null,
@@ -293,9 +293,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "4ucwey7FxkHXkLK7jSfevU",
       "movement": "new",
-      "name": "Ari Lasso",
+      "name": "Andra & The Backbone",
       "peak_rank": 6,
       "plays": 3,
       "previous_rank": null,
@@ -303,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "movement": "new",
-      "name": "Norah Jones",
+      "name": "Ari Lasso",
       "peak_rank": 7,
       "plays": 3,
       "previous_rank": null,
@@ -652,15 +652,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "11F7j5xGRbsajmUPrwkqDP",
+      "movement": "new",
+      "name": "It Was You",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Keenan Nasution & His Gank",
       "artist_id": "1bA79z6y0GLpJGDUxGWRXS",
       "id": "0LMn25FEPgSBslmq2GDcjh",
       "movement": "new",
       "name": "Nuansa Bening",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -669,18 +681,6 @@
       "id": "6O4i4aMjDM7JVexa5hA3sk",
       "movement": "new",
       "name": "If Only For One Night",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "id": "1b2jYMszVkouMDrlw8f1SA",
-      "movement": "new",
-      "name": "Satu",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

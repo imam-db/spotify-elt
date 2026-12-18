@@ -1,6 +1,15 @@
 {
   "plays": [
     {
+      "album": "Begin Again",
+      "album_id": "0iDASlJ6faB4ZDVkKlqbHj",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T13:58:18.816000Z",
+      "track": "It Was You",
+      "track_id": "11F7j5xGRbsajmUPrwkqDP"
+    },
+    {
       "album": "Little Broken Hearts",
       "album_id": "3N9ECfsk4OUDKhmhPT3OPX",
       "artist": "Norah Jones",
@@ -890,15 +899,6 @@
       "played_at": "2026-12-15T06:11:25.165000Z",
       "track": "Money Honey (Count Me In)",
       "track_id": "5gpFiRxXwNTt88wOMyJVHa"
-    },
-    {
-      "album": "Cerita Kita",
-      "album_id": "1t5QgJytF9KWu4VVFgw23d",
-      "artist": "Fatin",
-      "artist_id": "4HeEXMr62GWTKpnqEiFOkC",
-      "played_at": "2026-12-15T06:07:22.459000Z",
-      "track": "Jingga",
-      "track_id": "0s1Y8BSLYknO0TXShpQgfj"
     }
   ],
   "schema_version": 2

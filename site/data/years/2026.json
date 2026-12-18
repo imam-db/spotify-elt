@@ -1,5 +1,5 @@
 {
-  "albums": 109,
+  "albums": 110,
   "artists": 88,
   "busiest_day": {
     "date": "2026-12-17",
@@ -28,13 +28,13 @@
     0,
     0,
     0,
-    20,
+    21,
     12,
     14,
     0
   ],
-  "last_played_at": "2026-12-18T13:52:47.614000Z",
-  "minutes": 516.8,
+  "last_played_at": "2026-12-18T13:58:18.816000Z",
+  "minutes": 522.31,
   "monthly": [
     {
       "month": "2026-01",
@@ -94,22 +94,22 @@
     {
       "month": "2026-12",
       "new_artists": 88,
-      "plays": 122
+      "plays": 123
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 19,
-        "share": 0.16
+        "plays": 26,
+        "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.73
+        "share": 0.72
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.11
+        "plays": 8,
+        "share": 0.07
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 19,
+        "abroad": 26,
         "local": 89,
         "month": "2026-12",
-        "unknown": 14
+        "unknown": 8
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 122,
+  "plays": 123,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 122,
+    "dated_plays": 123,
     "decades": [
       {
         "decade": 1980,
@@ -271,8 +271,8 @@
       },
       {
         "decade": 2010,
-        "plays": 21,
-        "share": 0.17
+        "plays": 22,
+        "share": 0.18
       },
       {
         "decade": 2020,
@@ -280,7 +280,7 @@
         "share": 0.31
       }
     ],
-    "mean_age_years": 16.2,
+    "mean_age_years": 16.1,
     "median_age_years": 18.0,
     "monthly": [
       {
@@ -350,7 +350,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 122,
+        "dated_plays": 123,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
@@ -464,32 +464,32 @@
       "rank": 2
     },
     {
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 4,
+      "rank": 3
+    },
+    {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 3,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "57rIw0vk3eEuJlVblR4CrE",
       "name": "Once Mekel",
       "plays": 3,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "4ucwey7FxkHXkLK7jSfevU",
       "name": "Andra & The Backbone",
       "plays": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "name": "Ari Lasso",
-      "plays": 3,
-      "rank": 6
-    },
-    {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
-      "name": "Norah Jones",
       "plays": 3,
       "rank": 7
     },
@@ -594,6 +594,6 @@
       "rank": 10
     }
   ],
-  "tracks": 114,
+  "tracks": 115,
   "year": 2026
 }
