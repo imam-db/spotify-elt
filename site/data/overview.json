@@ -1,5 +1,32 @@
 {
-  "as_of": "2026-12-18T08:30:15.055000Z",
+  "age": {
+    "30d": {
+      "dated_plays": 122,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
+    },
+    "365d": {
+      "dated_plays": 122,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
+    },
+    "7d": {
+      "dated_plays": 122,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
+    },
+    "90d": {
+      "dated_plays": 122,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
+    },
+    "all": {
+      "dated_plays": 122,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
+    }
+  },
+  "as_of": "2026-12-18T13:52:47.614000Z",
   "chart": {
     "albums": [
       {
@@ -185,19 +212,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Norah Jones",
         "peak_rank": 7,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "id": "2NteKKMj3takKR3ABTd279",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Chrisye",
+        "name": "Kla Project",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -205,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "2NteKKMj3takKR3ABTd279",
         "movement": "new",
-        "name": "Rafika Duri",
+        "name": "Chrisye",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -215,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5YgSS2wjwdK1AwdWRDBjRa",
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
         "movement": "new",
-        "name": "Ahmad Band",
+        "name": "Rafika Duri",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -359,11 +386,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     },
     "365d": {
@@ -373,11 +400,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     },
     "7d": {
@@ -387,11 +414,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     },
     "90d": {
@@ -401,11 +428,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     },
     "all": {
@@ -415,11 +442,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     }
   },
@@ -785,11 +812,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 8.82,
+          "name": "Norah Jones",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -810,7 +858,7 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -830,27 +878,6 @@
           "id": "3ErcfJwO96HGsKIyGOjvfI",
           "minutes": 9.66,
           "name": "Rafika Duri",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "minutes": 9.62,
-          "name": "Ahmad Band",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1463,11 +1490,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 8.82,
+          "name": "Norah Jones",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1488,7 +1536,7 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1508,27 +1556,6 @@
           "id": "3ErcfJwO96HGsKIyGOjvfI",
           "minutes": 9.66,
           "name": "Rafika Duri",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "minutes": 9.62,
-          "name": "Ahmad Band",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2141,11 +2168,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 8.82,
+          "name": "Norah Jones",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2166,7 +2214,7 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2186,27 +2234,6 @@
           "id": "3ErcfJwO96HGsKIyGOjvfI",
           "minutes": 9.66,
           "name": "Rafika Duri",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "minutes": 9.62,
-          "name": "Ahmad Band",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2819,11 +2846,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 8.82,
+          "name": "Norah Jones",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2844,7 +2892,7 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2864,27 +2912,6 @@
           "id": "3ErcfJwO96HGsKIyGOjvfI",
           "minutes": 9.66,
           "name": "Rafika Duri",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "minutes": 9.62,
-          "name": "Ahmad Band",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3497,11 +3524,32 @@
           ]
         },
         {
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 8.82,
+          "name": "Norah Jones",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3522,7 +3570,7 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3542,27 +3590,6 @@
           "id": "3ErcfJwO96HGsKIyGOjvfI",
           "minutes": 9.66,
           "name": "Rafika Duri",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "minutes": 9.62,
-          "name": "Ahmad Band",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3817,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Little Broken Hearts",
+      "album_id": "3N9ECfsk4OUDKhmhPT3OPX",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T13:52:47.614000Z",
+      "track": "Good Morning",
+      "track_id": "1SqwLblPWSihJlNC1AK0mz"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T13:49:29.398000Z",
+      "track": "Seven Years",
+      "track_id": "3oBsEd0mQKKge4HSSt5yV8"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T13:47:03.415000Z",
+      "track": "Don't Know Why",
+      "track_id": "1zNXF2svmdlNxfS5XeNUgr"
+    },
+    {
+      "album": "Forever, For Always, For Luther",
+      "album_id": "2yRAGKnGPPdigTqe3qsYeN",
+      "artist": "Dave Koz",
+      "artist_id": "0ZcJXldoq09BRIMl0Qh1Vm",
+      "played_at": "2026-12-18T13:40:15.417000Z",
+      "track": "If Only For One Night",
+      "track_id": "6O4i4aMjDM7JVexa5hA3sk"
+    },
+    {
+      "album": "Send One Your Love",
+      "album_id": "7g5WWkH9quZp6S3lxDBCV6",
+      "artist": "Boney James",
+      "artist_id": "1sBRcMH8DDR8Nsk2RoJmjS",
+      "played_at": "2026-12-18T13:34:58.914000Z",
+      "track": "Hold On Tight",
+      "track_id": "5qsm0eGh4vPXOOEKNrH6cX"
+    },
+    {
+      "album": "Find Someone Like You",
+      "album_id": "63okbbo4mM33XJt2DmYRgS",
+      "artist": "Jonas Wall",
+      "artist_id": "2Fawi4h6lz8tvYaHRkq7fo",
+      "played_at": "2026-12-18T13:29:53.716000Z",
+      "track": "Find Someone Like You",
+      "track_id": "0Y2ILiQA9YbWev5YpkzOu9"
+    },
+    {
       "album": "Sinting",
       "album_id": "1BSAoIN24X3k6KpY6WXasg",
       "artist": "Semora",
@@ -3851,60 +3932,6 @@
       "played_at": "2026-12-18T07:44:39.821000Z",
       "track": "Memulai Kembali",
       "track_id": "7hUIyCWlieYBICMoa3SynY"
-    },
-    {
-      "album": "Riot On An Empty Street",
-      "album_id": "2AlmzyF5aM1A1Mq9QkwTEI",
-      "artist": "Kings of Convenience",
-      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
-      "played_at": "2026-12-18T07:32:10.755000Z",
-      "track": "Cayman Islands",
-      "track_id": "6R8agdKCfA4Poo0vnRKQKo"
-    },
-    {
-      "album": "Daur Hidup",
-      "album_id": "6LVBF7LOvsD1vpacxXS1VI",
-      "artist": "Donne Maula",
-      "artist_id": "5DKFj8QL05LWzVG82W29CG",
-      "played_at": "2026-12-18T07:29:07.283000Z",
-      "track": "Bercinta Lewat Kata - From \"Jatuh Cinta Seperti di Film-Film\"",
-      "track_id": "4snIhdHJ9q2ZNR7egVpG5v"
-    },
-    {
-      "album": "OK Computer",
-      "album_id": "6dVIqQ8qmQ5GBnJ9shOYGE",
-      "artist": "Radiohead",
-      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "played_at": "2026-12-18T07:26:17.788000Z",
-      "track": "No Surprises",
-      "track_id": "10nyNJ6zNy2YVYLrcwLccB"
-    },
-    {
-      "album": "Live to Love",
-      "album_id": "1FkKLER6tPVDdYUSZOWeyN",
-      "artist": "Afgan",
-      "artist_id": "4cgBCGxtlfap2g6jveB7du",
-      "played_at": "2026-12-18T07:22:28.183000Z",
-      "track": "Jodoh Pasti Bertemu",
-      "track_id": "4csPgl0UlCya7pFqxEwoes"
-    },
-    {
-      "album": "Past To Present",
-      "album_id": "6zwqYwsDUrq5jPGH2cou9s",
-      "artist": "MahadewA",
-      "artist_id": "62iHk6QVt1QjJ1hsYMb5Zm",
-      "played_at": "2026-12-18T07:18:22.402000Z",
-      "track": "Immortal Love Song",
-      "track_id": "7fVE7nYoeQl4Eciml52QHt"
-    },
-    {
-      "album": "Kau Rumahku",
-      "album_id": "7vPQboGZn7eLlwwyOeCTQO",
-      "artist": "raissa anggiani",
-      "artist_id": "11k3Y6uyixbyGfgPl8qZTZ",
-      "played_at": "2026-12-18T07:14:09.518000Z",
-      "track": "Kau Rumahku",
-      "track_id": "7nQoDLkzCcoIpKPQt3eCdN"
     }
   ],
   "schema_version": 2,
@@ -3926,25 +3953,25 @@
     "current": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 86,
+      "plays": 92,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 86,
+      "plays": 92,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 104,
-    "artists": 84,
+    "albums": 109,
+    "artists": 88,
     "days_played": 3,
     "first_day": "2026-12-15",
     "last_day": "2026-12-18",
-    "minutes": 493.48,
-    "plays": 116,
-    "tracks": 108
+    "minutes": 516.8,
+    "plays": 122,
+    "tracks": 114
   }
 }

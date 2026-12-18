@@ -1,6 +1,6 @@
 {
-  "albums": 104,
-  "artists": 84,
+  "albums": 109,
+  "artists": 88,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -28,13 +28,13 @@
     0,
     0,
     0,
-    14,
+    20,
     12,
     14,
     0
   ],
-  "last_played_at": "2026-12-18T08:30:15.055000Z",
-  "minutes": 493.48,
+  "last_played_at": "2026-12-18T13:52:47.614000Z",
+  "minutes": 516.8,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 84,
-      "plays": 116
+      "new_artists": 88,
+      "plays": 122
     }
   ],
   "origin": {
@@ -105,11 +105,11 @@
       },
       "local": {
         "plays": 89,
-        "share": 0.77
+        "share": 0.73
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 14,
+        "share": 0.11
       }
     },
     "monthly": [
@@ -183,7 +183,7 @@
         "abroad": 19,
         "local": 89,
         "month": "2026-12",
-        "unknown": 8
+        "unknown": 14
       }
     ],
     "top_local_artists": [
@@ -249,8 +249,125 @@
       }
     ]
   },
-  "plays": 116,
+  "plays": 122,
   "schema_version": 2,
+  "time_machine": {
+    "dated_plays": 122,
+    "decades": [
+      {
+        "decade": 1980,
+        "plays": 2,
+        "share": 0.02
+      },
+      {
+        "decade": 1990,
+        "plays": 32,
+        "share": 0.26
+      },
+      {
+        "decade": 2000,
+        "plays": 29,
+        "share": 0.24
+      },
+      {
+        "decade": 2010,
+        "plays": 21,
+        "share": 0.17
+      },
+      {
+        "decade": 2020,
+        "plays": 38,
+        "share": 0.31
+      }
+    ],
+    "mean_age_years": 16.2,
+    "median_age_years": 18.0,
+    "monthly": [
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-01"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-02"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-03"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-04"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-05"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-06"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-07"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-08"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-09"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-10"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2026-11"
+      },
+      {
+        "dated_plays": 122,
+        "low_sample": false,
+        "median_age_years": 18.0,
+        "month": "2026-12"
+      }
+    ],
+    "new_music_share": 0.09,
+    "oldest_track": {
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "0BunGQl83pcs99Gx6YgGNX",
+      "is_reissue": false,
+      "name": "Semesra Pesona",
+      "plays": 2,
+      "release_year": 1983
+    },
+    "reissue_share": 0.03
+  },
   "top_albums": [
     {
       "artist": "Andra & The Backbone",
@@ -371,26 +488,26 @@
       "rank": 6
     },
     {
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 3,
+      "rank": 7
+    },
+    {
       "id": "14kOlzXpWXGqpmhb05NcyU",
       "name": "Kla Project",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "2NteKKMj3takKR3ABTd279",
       "name": "Chrisye",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "3ErcfJwO96HGsKIyGOjvfI",
       "name": "Rafika Duri",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "name": "Ahmad Band",
       "plays": 2,
       "rank": 10
     }
@@ -477,6 +594,6 @@
       "rank": 10
     }
   ],
-  "tracks": 108,
+  "tracks": 114,
   "year": 2026
 }

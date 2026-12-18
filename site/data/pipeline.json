@@ -1,0 +1,1213 @@
+{
+  "counts": {
+    "data_tests": 116,
+    "models": {
+      "intermediate": 4,
+      "marts": 25,
+      "staging": 1
+    },
+    "seeds": 1,
+    "sources": 1,
+    "unit_tests": 2
+  },
+  "dbt_version": "1.11.17",
+  "freshness": [
+    {
+      "error_after": null,
+      "loaded_at_field": "ingested_at",
+      "source": "spotify_raw.recently_played",
+      "warn_after": "6 hour"
+    }
+  ],
+  "last_build": {
+    "error": 0,
+    "fail": 0,
+    "not run": 0,
+    "pass": 117,
+    "skipped": 0,
+    "warn": 1
+  },
+  "schema_version": 1,
+  "tests": [
+    {
+      "check": "accepted_values",
+      "column": "movement",
+      "id": "test.spotify_analytics.accepted_values_chart_movement_movement__new__re_entry__up__down__same.078ed4aaad",
+      "kind": "data",
+      "model": "chart_movement",
+      "name": "accepted_values_chart_movement_movement__new__re_entry__up__down__same",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "origin_group",
+      "id": "test.spotify_analytics.accepted_values_int_artist_origin_origin_group__local__abroad__unknown.794449ef0f",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "accepted_values_int_artist_origin_origin_group__local__abroad__unknown",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "origin_source",
+      "id": "test.spotify_analytics.accepted_values_int_artist_origin_origin_source__seed__isrc__none.4d1c3cc897",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "accepted_values_int_artist_origin_origin_source__seed__isrc__none",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "release_precision",
+      "id": "test.spotify_analytics.accepted_values_int_plays_release_precision__year__month__day.bed27a1df0",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "accepted_values_int_plays_release_precision__year__month__day",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "source",
+      "id": "test.spotify_analytics.accepted_values_int_plays_source__api__history.99c3f01833",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "accepted_values_int_plays_source__api__history",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "origin_group",
+      "id": "test.spotify_analytics.accepted_values_origin_by_period_origin_group__local__abroad__unknown.4d629545e0",
+      "kind": "data",
+      "model": "origin_by_period",
+      "name": "accepted_values_origin_by_period_origin_group__local__abroad__unknown",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "context_type",
+      "id": "test.spotify_analytics.accepted_values_stg_spotify__recently_played_context_type__playlist__album__artist__show__collection.78a1a91550",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "accepted_values_stg_spotify__recently_played_context_type__playlist__album__artist__show__collection",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "day_of_week",
+      "id": "test.spotify_analytics.accepted_values_stg_spotify__recently_played_day_of_week__False__1__2__3__4__5__6__7.5ff67006c0",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "accepted_values_stg_spotify__recently_played_day_of_week__False__1__2__3__4__5__6__7",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "kind",
+      "id": "test.spotify_analytics.accepted_values_top_by_period_kind__artist__album__track.d2a81af104",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "accepted_values_top_by_period_kind__artist__album__track",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "period_type",
+      "id": "test.spotify_analytics.accepted_values_top_by_period_period_type__rolling__year.834e305a18",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "accepted_values_top_by_period_period_type__rolling__year",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_values",
+      "column": "play_frequency_category",
+      "id": "test.spotify_analytics.accepted_values_track_popularity_play_frequency_category__Heavy_Rotation__Regular_Play__Occasional__One_time.a9e6dc9f75",
+      "kind": "data",
+      "model": "track_popularity",
+      "name": "accepted_values_track_popularity_play_frequency_category__Heavy_Rotation__Regular_Play__Occasional__One_time",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "dated_plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_age_by_period_dated_plays__1.5707dc78b5",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "dbt_utils_accepted_range_age_by_period_dated_plays__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "median_age_years",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_age_by_period_median_age_years__0.9712a97188",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "dbt_utils_accepted_range_age_by_period_median_age_years__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "new_music_share",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_age_by_period_new_music_share__1__0.a380d1b4b0",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "dbt_utils_accepted_range_age_by_period_new_music_share__1__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "reissue_share",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_age_by_period_reissue_share__1__0.2ed8d06bb2",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "dbt_utils_accepted_range_age_by_period_reissue_share__1__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_artist_stats_plays__1.9b6a577edf",
+      "kind": "data",
+      "model": "artist_stats",
+      "name": "dbt_utils_accepted_range_artist_stats_plays__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "play_count",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_artist_totals_play_count__1.85fd2cb983",
+      "kind": "data",
+      "model": "artist_totals",
+      "name": "dbt_utils_accepted_range_artist_totals_play_count__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "peak_rank",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_chart_movement_peak_rank__20__1.64f6ae2766",
+      "kind": "data",
+      "model": "chart_movement",
+      "name": "dbt_utils_accepted_range_chart_movement_peak_rank__20__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "weeks_on_chart",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_chart_movement_weeks_on_chart__1.2907ef6d34",
+      "kind": "data",
+      "model": "chart_movement",
+      "name": "dbt_utils_accepted_range_chart_movement_weeks_on_chart__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "play_count",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_daily_listening_play_count__0.94bf12d34a",
+      "kind": "data",
+      "model": "daily_listening",
+      "name": "dbt_utils_accepted_range_daily_listening_play_count__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "share",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_decades_by_period_share__1__0.e9dfeadef2",
+      "kind": "data",
+      "model": "decades_by_period",
+      "name": "dbt_utils_accepted_range_decades_by_period_share__1__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "new_artists",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_discoveries_monthly_new_artists__0.ce4fa270e0",
+      "kind": "data",
+      "model": "discoveries_monthly",
+      "name": "dbt_utils_accepted_range_discoveries_monthly_new_artists__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "total_plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_fct_track_plays_total_plays__1.ad4b2f959b",
+      "kind": "data",
+      "model": "fct_track_plays",
+      "name": "dbt_utils_accepted_range_fct_track_plays_total_plays__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "music_age_years",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_int_plays_music_age_years__0.e2c5eff648",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "dbt_utils_accepted_range_int_plays_music_age_years__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "days",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_listening_streaks_days__1.da7f9f933b",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "dbt_utils_accepted_range_listening_streaks_days__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "share",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_origin_by_period_share__1__0.28ac573171",
+      "kind": "data",
+      "model": "origin_by_period",
+      "name": "dbt_utils_accepted_range_origin_by_period_share__1__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "played_hour",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_stg_spotify__recently_played_played_hour__23__0.d3747d2e6e",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "dbt_utils_accepted_range_stg_spotify__recently_played_played_hour__23__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "daily_rank",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_top_artists_daily_daily_rank__10__1.2be0e1d035",
+      "kind": "data",
+      "model": "top_artists_daily",
+      "name": "dbt_utils_accepted_range_top_artists_daily_daily_rank__10__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_top_by_period_plays__1.1653380a5d",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "dbt_utils_accepted_range_top_by_period_plays__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "rank",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_top_by_period_rank__50__1.ed47780a94",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "dbt_utils_accepted_range_top_by_period_rank__50__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "rank",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_weekly_charts_rank__20__1.b3c7b7ffbb",
+      "kind": "data",
+      "model": "weekly_charts",
+      "name": "dbt_utils_accepted_range_weekly_charts_rank__20__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_artist_origin_origin_is_null_or_trim_origin_or_regexp_full_match_upper_trim_origin_A_Z_2_.be2a9b4c2f",
+      "kind": "data",
+      "model": "artist_origin",
+      "name": "dbt_utils_expression_is_true_artist_origin_origin_is_null_or_trim_origin_or_regexp_full_match_upper_trim_origin_A_Z_2_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/seeds/_seeds.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_int_artist_origin_regexp_full_match_origin_A_Z_2_or_origin_unknown_.a133822e16",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "dbt_utils_expression_is_true_int_artist_origin_regexp_full_match_origin_A_Z_2_or_origin_unknown_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_int_plays__album_release_year_is_null_release_decade_is_null_and_album_release_year_is_null_album_release_day_is_null_.8bc19631bb",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "dbt_utils_expression_is_true_int_plays__album_release_year_is_null_release_decade_is_null_and_album_release_year_is_null_album_release_day_is_null_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_listening_streaks_streak_end_streak_start.91ebd9d23d",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "dbt_utils_expression_is_true_listening_streaks_streak_end_streak_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_year_summary_len_hourly_plays_24.7bef8b0ba9",
+      "kind": "data",
+      "model": "year_summary",
+      "name": "dbt_utils_expression_is_true_year_summary_len_hourly_plays_24",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_artist_monthly_artist_id__month_start.8aae57b6d2",
+      "kind": "data",
+      "model": "artist_monthly",
+      "name": "dbt_utils_unique_combination_of_columns_artist_monthly_artist_id__month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_chart_movement_week_start__kind__item_id.783c7e6d30",
+      "kind": "data",
+      "model": "chart_movement",
+      "name": "dbt_utils_unique_combination_of_columns_chart_movement_week_start__kind__item_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_decades_by_period_period__release_decade.6ba18975d6",
+      "kind": "data",
+      "model": "decades_by_period",
+      "name": "dbt_utils_unique_combination_of_columns_decades_by_period_period__release_decade",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_int_weekly_item_plays_week_start__kind__item_id.3e6c194a8a",
+      "kind": "data",
+      "model": "int_weekly_item_plays",
+      "name": "dbt_utils_unique_combination_of_columns_int_weekly_item_plays_week_start__kind__item_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_listening_patterns_day_of_week__played_hour.5da829f8e8",
+      "kind": "data",
+      "model": "listening_patterns",
+      "name": "dbt_utils_unique_combination_of_columns_listening_patterns_day_of_week__played_hour",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_origin_by_period_period__origin_group.ec2d5fa298",
+      "kind": "data",
+      "model": "origin_by_period",
+      "name": "dbt_utils_unique_combination_of_columns_origin_by_period_period__origin_group",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_top_artists_daily_played_date__daily_rank.6035f68ee7",
+      "kind": "data",
+      "model": "top_artists_daily",
+      "name": "dbt_utils_unique_combination_of_columns_top_artists_daily_played_date__daily_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_top_by_period_period__kind__item_id.a65d00b139",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "dbt_utils_unique_combination_of_columns_top_by_period_period__kind__item_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_top_by_period_period__kind__rank.e4e158cf2f",
+      "kind": "data",
+      "model": "top_by_period",
+      "name": "dbt_utils_unique_combination_of_columns_top_by_period_period__kind__rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_top_local_artists_period__artist_id.d5e6ead422",
+      "kind": "data",
+      "model": "top_local_artists",
+      "name": "dbt_utils_unique_combination_of_columns_top_local_artists_period__artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_top_local_artists_period__rank.4a8e40b47f",
+      "kind": "data",
+      "model": "top_local_artists",
+      "name": "dbt_utils_unique_combination_of_columns_top_local_artists_period__rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_weekly_charts_week_start__kind__rank.90d9ad880b",
+      "kind": "data",
+      "model": "weekly_charts",
+      "name": "dbt_utils_unique_combination_of_columns_weekly_charts_week_start__kind__rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "singular",
+      "column": null,
+      "id": "test.spotify_analytics.decade_shares_sum_to_one",
+      "kind": "data",
+      "model": null,
+      "name": "decade_shares_sum_to_one",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/tests/decade_shares_sum_to_one.sql"
+    },
+    {
+      "check": "not_null",
+      "column": "median_age_years",
+      "id": "test.spotify_analytics.not_null_age_by_period_median_age_years.feae1cdedb",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "not_null_age_by_period_median_age_years",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "oldest_track_id",
+      "id": "test.spotify_analytics.not_null_age_by_period_oldest_track_id.6353c397d2",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "not_null_age_by_period_oldest_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "period",
+      "id": "test.spotify_analytics.not_null_age_by_period_period.7c0ee7a118",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "not_null_age_by_period_period",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "month_start",
+      "id": "test.spotify_analytics.not_null_age_monthly_month_start.cd100c8590",
+      "kind": "data",
+      "model": "age_monthly",
+      "name": "not_null_age_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_artist_origin_artist_id.c15e9991f9",
+      "kind": "data",
+      "model": "artist_origin",
+      "name": "not_null_artist_origin_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/seeds/_seeds.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "all_time_rank",
+      "id": "test.spotify_analytics.not_null_artist_stats_all_time_rank.3b487f425a",
+      "kind": "data",
+      "model": "artist_stats",
+      "name": "not_null_artist_stats_all_time_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_artist_stats_artist_id.770284f3c7",
+      "kind": "data",
+      "model": "artist_stats",
+      "name": "not_null_artist_stats_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_artist_totals_artist_id.89318ada5a",
+      "kind": "data",
+      "model": "artist_totals",
+      "name": "not_null_artist_totals_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "movement",
+      "id": "test.spotify_analytics.not_null_chart_movement_movement.e9609d71ff",
+      "kind": "data",
+      "model": "chart_movement",
+      "name": "not_null_chart_movement_movement",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "date_day",
+      "id": "test.spotify_analytics.not_null_daily_listening_date_day.757871d8e2",
+      "kind": "data",
+      "model": "daily_listening",
+      "name": "not_null_daily_listening_date_day",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "play_count",
+      "id": "test.spotify_analytics.not_null_daily_listening_play_count.480832fb14",
+      "kind": "data",
+      "model": "daily_listening",
+      "name": "not_null_daily_listening_play_count",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "album_id",
+      "id": "test.spotify_analytics.not_null_dim_albums_album_id.0d51c5dd91",
+      "kind": "data",
+      "model": "dim_albums",
+      "name": "not_null_dim_albums_album_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_dim_artists_artist_id.53f5a0d348",
+      "kind": "data",
+      "model": "dim_artists",
+      "name": "not_null_dim_artists_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "date_day",
+      "id": "test.spotify_analytics.not_null_dim_dates_date_day.1717af99fb",
+      "kind": "data",
+      "model": "dim_dates",
+      "name": "not_null_dim_dates_date_day",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_dim_tracks_track_id.6e8a1f4a46",
+      "kind": "data",
+      "model": "dim_tracks",
+      "name": "not_null_dim_tracks_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "month_start",
+      "id": "test.spotify_analytics.not_null_discoveries_monthly_month_start.d5b8abf7b6",
+      "kind": "data",
+      "model": "discoveries_monthly",
+      "name": "not_null_discoveries_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "play_id",
+      "id": "test.spotify_analytics.not_null_fct_listening_history_play_id.785f8250f9",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "not_null_fct_listening_history_play_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "played_at",
+      "id": "test.spotify_analytics.not_null_fct_listening_history_played_at.7da89c14d5",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "not_null_fct_listening_history_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_fct_listening_history_track_id.31b2f73ccd",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "not_null_fct_listening_history_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_fct_track_plays_track_id.89ba3ee2dc",
+      "kind": "data",
+      "model": "fct_track_plays",
+      "name": "not_null_fct_track_plays_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_int_artist_origin_artist_id.e0979246fa",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "not_null_int_artist_origin_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "origin",
+      "id": "test.spotify_analytics.not_null_int_artist_origin_origin.f83ab9e620",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "not_null_int_artist_origin_origin",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_int_plays_artist_id.13f68871bb",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "not_null_int_plays_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "is_reissue",
+      "id": "test.spotify_analytics.not_null_int_plays_is_reissue.176818fba3",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "not_null_int_plays_is_reissue",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "played_at",
+      "id": "test.spotify_analytics.not_null_int_plays_played_at.e6e5470882",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "not_null_int_plays_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_int_plays_track_id.6b62e80a9c",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "not_null_int_plays_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "length_rank",
+      "id": "test.spotify_analytics.not_null_listening_streaks_length_rank.be68e9ed81",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "not_null_listening_streaks_length_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "streak_start",
+      "id": "test.spotify_analytics.not_null_listening_streaks_streak_start.5cfcdc2b4c",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "not_null_listening_streaks_streak_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "share",
+      "id": "test.spotify_analytics.not_null_origin_by_period_share.a6e1f12b2b",
+      "kind": "data",
+      "model": "origin_by_period",
+      "name": "not_null_origin_by_period_share",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "month_start",
+      "id": "test.spotify_analytics.not_null_origin_monthly_month_start.b640858be1",
+      "kind": "data",
+      "model": "origin_monthly",
+      "name": "not_null_origin_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.not_null_stg_spotify__recently_played_artist_id.706c5e600d",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "not_null_stg_spotify__recently_played_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "played_at",
+      "id": "test.spotify_analytics.not_null_stg_spotify__recently_played_played_at.4709f38b8d",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "not_null_stg_spotify__recently_played_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_stg_spotify__recently_played_track_id.390b2782ad",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "not_null_stg_spotify__recently_played_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.not_null_track_popularity_track_id.0b3f20a5f3",
+      "kind": "data",
+      "model": "track_popularity",
+      "name": "not_null_track_popularity_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "year",
+      "id": "test.spotify_analytics.not_null_year_summary_year.5ab4f21be2",
+      "kind": "data",
+      "model": "year_summary",
+      "name": "not_null_year_summary_year",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "singular",
+      "column": null,
+      "id": "test.spotify_analytics.origin_shares_sum_to_one",
+      "kind": "data",
+      "model": null,
+      "name": "origin_shares_sum_to_one",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/tests/origin_shares_sum_to_one.sql"
+    },
+    {
+      "check": "singular",
+      "column": null,
+      "id": "test.spotify_analytics.origin_unknown_under_ten_percent",
+      "kind": "data",
+      "model": null,
+      "name": "origin_unknown_under_ten_percent",
+      "status": "warn",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/tests/origin_unknown_under_ten_percent.sql"
+    },
+    {
+      "check": "relationships",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.relationships_dim_tracks_artist_id__artist_id__ref_dim_artists_.597c61830a",
+      "kind": "data",
+      "model": "dim_tracks",
+      "name": "relationships_dim_tracks_artist_id__artist_id__ref_dim_artists_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "relationships",
+      "column": "album_id",
+      "id": "test.spotify_analytics.relationships_fct_listening_history_album_id__album_id__ref_dim_albums_.1faf47fd47",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "relationships_fct_listening_history_album_id__album_id__ref_dim_albums_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "relationships",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.relationships_fct_listening_history_artist_id__artist_id__ref_dim_artists_.cad0cd7796",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "relationships_fct_listening_history_artist_id__artist_id__ref_dim_artists_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "relationships",
+      "column": "played_date",
+      "id": "test.spotify_analytics.relationships_fct_listening_history_played_date__date_day__ref_dim_dates_.83db2ebe56",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "relationships_fct_listening_history_played_date__date_day__ref_dim_dates_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "relationships",
+      "column": "track_id",
+      "id": "test.spotify_analytics.relationships_fct_listening_history_track_id__track_id__ref_dim_tracks_.bb715d2884",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "relationships_fct_listening_history_track_id__track_id__ref_dim_tracks_",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "played_at",
+      "id": "test.spotify_analytics.source_not_null_spotify_raw_recently_played_played_at.351b7503e7",
+      "kind": "data",
+      "model": null,
+      "name": "source_not_null_spotify_raw_recently_played_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_sources.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "track_id",
+      "id": "test.spotify_analytics.source_not_null_spotify_raw_recently_played_track_id.e8c93b5234",
+      "kind": "data",
+      "model": null,
+      "name": "source_not_null_spotify_raw_recently_played_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_sources.yml"
+    },
+    {
+      "check": "unique",
+      "column": "played_at",
+      "id": "test.spotify_analytics.source_unique_spotify_raw_recently_played_played_at.71382e31e8",
+      "kind": "data",
+      "model": null,
+      "name": "source_unique_spotify_raw_recently_played_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_sources.yml"
+    },
+    {
+      "check": "unique",
+      "column": "period",
+      "id": "test.spotify_analytics.unique_age_by_period_period.bbfdfe47fa",
+      "kind": "data",
+      "model": "age_by_period",
+      "name": "unique_age_by_period_period",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "month_start",
+      "id": "test.spotify_analytics.unique_age_monthly_month_start.4dbd6eb0d8",
+      "kind": "data",
+      "model": "age_monthly",
+      "name": "unique_age_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.unique_artist_origin_artist_id.88db79f20b",
+      "kind": "data",
+      "model": "artist_origin",
+      "name": "unique_artist_origin_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/seeds/_seeds.yml"
+    },
+    {
+      "check": "unique",
+      "column": "all_time_rank",
+      "id": "test.spotify_analytics.unique_artist_stats_all_time_rank.7aa3619aa4",
+      "kind": "data",
+      "model": "artist_stats",
+      "name": "unique_artist_stats_all_time_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.unique_artist_stats_artist_id.2ee7f5a331",
+      "kind": "data",
+      "model": "artist_stats",
+      "name": "unique_artist_stats_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.unique_artist_totals_artist_id.5f9121b637",
+      "kind": "data",
+      "model": "artist_totals",
+      "name": "unique_artist_totals_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "date_day",
+      "id": "test.spotify_analytics.unique_daily_listening_date_day.999824157f",
+      "kind": "data",
+      "model": "daily_listening",
+      "name": "unique_daily_listening_date_day",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "album_id",
+      "id": "test.spotify_analytics.unique_dim_albums_album_id.265f901b1a",
+      "kind": "data",
+      "model": "dim_albums",
+      "name": "unique_dim_albums_album_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.unique_dim_artists_artist_id.73b124aa40",
+      "kind": "data",
+      "model": "dim_artists",
+      "name": "unique_dim_artists_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "date_day",
+      "id": "test.spotify_analytics.unique_dim_dates_date_day.5e9dfa95c7",
+      "kind": "data",
+      "model": "dim_dates",
+      "name": "unique_dim_dates_date_day",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "track_id",
+      "id": "test.spotify_analytics.unique_dim_tracks_track_id.d002244df5",
+      "kind": "data",
+      "model": "dim_tracks",
+      "name": "unique_dim_tracks_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "month_start",
+      "id": "test.spotify_analytics.unique_discoveries_monthly_month_start.8e57d528f1",
+      "kind": "data",
+      "model": "discoveries_monthly",
+      "name": "unique_discoveries_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "play_id",
+      "id": "test.spotify_analytics.unique_fct_listening_history_play_id.8c47346a53",
+      "kind": "data",
+      "model": "fct_listening_history",
+      "name": "unique_fct_listening_history_play_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "track_id",
+      "id": "test.spotify_analytics.unique_fct_track_plays_track_id.9da84894f9",
+      "kind": "data",
+      "model": "fct_track_plays",
+      "name": "unique_fct_track_plays_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "artist_id",
+      "id": "test.spotify_analytics.unique_int_artist_origin_artist_id.d26e96024a",
+      "kind": "data",
+      "model": "int_artist_origin",
+      "name": "unique_int_artist_origin_artist_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "unique",
+      "column": "played_at",
+      "id": "test.spotify_analytics.unique_int_plays_played_at.081ce299bb",
+      "kind": "data",
+      "model": "int_plays",
+      "name": "unique_int_plays_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "unique",
+      "column": "length_rank",
+      "id": "test.spotify_analytics.unique_listening_streaks_length_rank.46f49550a6",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "unique_listening_streaks_length_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "streak_start",
+      "id": "test.spotify_analytics.unique_listening_streaks_streak_start.d2993159f2",
+      "kind": "data",
+      "model": "listening_streaks",
+      "name": "unique_listening_streaks_streak_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "month_start",
+      "id": "test.spotify_analytics.unique_origin_monthly_month_start.f6cf7faff3",
+      "kind": "data",
+      "model": "origin_monthly",
+      "name": "unique_origin_monthly_month_start",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "played_at",
+      "id": "test.spotify_analytics.unique_stg_spotify__recently_played_played_at.81ac1a3d16",
+      "kind": "data",
+      "model": "stg_spotify__recently_played",
+      "name": "unique_stg_spotify__recently_played_played_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/staging/_stg_models.yml"
+    },
+    {
+      "check": "unique",
+      "column": "track_id",
+      "id": "test.spotify_analytics.unique_track_popularity_track_id.bb394718d8",
+      "kind": "data",
+      "model": "track_popularity",
+      "name": "unique_track_popularity_track_id",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "unique",
+      "column": "year",
+      "id": "test.spotify_analytics.unique_year_summary_year.1edad9dde4",
+      "kind": "data",
+      "model": "year_summary",
+      "name": "unique_year_summary_year",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "origin_rules",
+      "column": null,
+      "id": "unit_test.spotify_analytics.int_artist_origin.origin_rules",
+      "kind": "unit",
+      "model": "int_artist_origin",
+      "name": "origin_rules",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "release_dates",
+      "column": null,
+      "id": "unit_test.spotify_analytics.int_plays.release_dates",
+      "kind": "unit",
+      "model": "int_plays",
+      "name": "release_dates",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    }
+  ]
+}
