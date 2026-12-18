@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T08:07:31.363000Z",
+  "as_of": "2026-12-18T08:30:15.055000Z",
   "chart": {
     "albums": [
       {
@@ -350,6 +350,78 @@
     "week": "2026-W51",
     "week_end": "2026-12-20",
     "week_start": "2026-12-14"
+  },
+  "origin": {
+    "30d": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    },
+    "365d": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    },
+    "7d": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    },
+    "90d": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    },
+    "all": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    }
   },
   "periods": {
     "30d": {
@@ -3745,6 +3817,15 @@
   },
   "recent": [
     {
+      "album": "Sinting",
+      "album_id": "1BSAoIN24X3k6KpY6WXasg",
+      "artist": "Semora",
+      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
+      "played_at": "2026-12-18T08:30:15.055000Z",
+      "track": "Sinting",
+      "track_id": "6AwLOdadRBnVUre8IeBinh"
+    },
+    {
       "album": "in & out of spite",
       "album_id": "6HID3xQnn3Rs0l7SenK0fx",
       "artist": "MISTER TWO FIVE",
@@ -3824,18 +3905,9 @@
       "played_at": "2026-12-18T07:14:09.518000Z",
       "track": "Kau Rumahku",
       "track_id": "7nQoDLkzCcoIpKPQt3eCdN"
-    },
-    {
-      "album": "fábula",
-      "album_id": "1vva4fJyjXaJ2RDsGmIbCv",
-      "artist": "Mahalini",
-      "artist_id": "3wOsYKZM0zcKNasi3I7fP4",
-      "played_at": "2026-12-18T07:09:33.584000Z",
-      "track": "Melawan Restu",
-      "track_id": "6H7lvP0NgAF39Rn3qve4Og"
     }
   ],
-  "schema_version": 1,
+  "schema_version": 2,
   "sparkline_weeks": [
     "2026-W40",
     "2026-W41",
@@ -3854,25 +3926,25 @@
     "current": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 85,
+      "plays": 86,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 2,
       "end": "2026-12-18",
-      "plays": 85,
+      "plays": 86,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 103,
-    "artists": 83,
+    "albums": 104,
+    "artists": 84,
     "days_played": 3,
     "first_day": "2026-12-15",
     "last_day": "2026-12-18",
-    "minutes": 489.66,
-    "plays": 115,
-    "tracks": 107
+    "minutes": 493.48,
+    "plays": 116,
+    "tracks": 108
   }
 }

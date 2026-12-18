@@ -1,6 +1,6 @@
 {
-  "albums": 103,
-  "artists": 83,
+  "albums": 104,
+  "artists": 84,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -23,7 +23,7 @@
     13,
     11,
     23,
-    15,
+    16,
     5,
     0,
     0,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-18T08:07:31.363000Z",
-  "minutes": 489.66,
+  "last_played_at": "2026-12-18T08:30:15.055000Z",
+  "minutes": 493.48,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,12 +93,164 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 83,
-      "plays": 115
+      "new_artists": 84,
+      "plays": 116
     }
   ],
-  "plays": 115,
-  "schema_version": 1,
+  "origin": {
+    "groups": {
+      "abroad": {
+        "plays": 19,
+        "share": 0.16
+      },
+      "local": {
+        "plays": 89,
+        "share": 0.77
+      },
+      "unknown": {
+        "plays": 8,
+        "share": 0.07
+      }
+    },
+    "monthly": [
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-01",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-02",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-03",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-04",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-05",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-06",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-07",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-08",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-09",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-10",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2026-11",
+        "unknown": 0
+      },
+      {
+        "abroad": 19,
+        "local": 89,
+        "month": "2026-12",
+        "unknown": 8
+      }
+    ],
+    "top_local_artists": [
+      {
+        "id": "48bKH1ugFBhERC1rdojP9d",
+        "name": "Dewa 19",
+        "plays": 4,
+        "rank": 1
+      },
+      {
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "name": "Padi",
+        "plays": 3,
+        "rank": 2
+      },
+      {
+        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "name": "Once Mekel",
+        "plays": 3,
+        "rank": 3
+      },
+      {
+        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "name": "Andra & The Backbone",
+        "plays": 3,
+        "rank": 4
+      },
+      {
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "name": "Ari Lasso",
+        "plays": 3,
+        "rank": 5
+      },
+      {
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "name": "Kla Project",
+        "plays": 2,
+        "rank": 6
+      },
+      {
+        "id": "2NteKKMj3takKR3ABTd279",
+        "name": "Chrisye",
+        "plays": 2,
+        "rank": 7
+      },
+      {
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "name": "Rafika Duri",
+        "plays": 2,
+        "rank": 8
+      },
+      {
+        "id": "5YgSS2wjwdK1AwdWRDBjRa",
+        "name": "Ahmad Band",
+        "plays": 2,
+        "rank": 9
+      },
+      {
+        "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+        "name": "Reza Artamevia",
+        "plays": 2,
+        "rank": 10
+      }
+    ]
+  },
+  "plays": 116,
+  "schema_version": 2,
   "top_albums": [
     {
       "artist": "Andra & The Backbone",
@@ -325,6 +477,6 @@
       "rank": 10
     }
   ],
-  "tracks": 107,
+  "tracks": 108,
   "year": 2026
 }

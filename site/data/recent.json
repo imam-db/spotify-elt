@@ -1,6 +1,15 @@
 {
   "plays": [
     {
+      "album": "Sinting",
+      "album_id": "1BSAoIN24X3k6KpY6WXasg",
+      "artist": "Semora",
+      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
+      "played_at": "2026-12-18T08:30:15.055000Z",
+      "track": "Sinting",
+      "track_id": "6AwLOdadRBnVUre8IeBinh"
+    },
+    {
       "album": "in & out of spite",
       "album_id": "6HID3xQnn3Rs0l7SenK0fx",
       "artist": "MISTER TWO FIVE",
@@ -890,16 +899,7 @@
       "played_at": "2026-12-15T05:40:06.796000Z",
       "track": "Bismillah",
       "track_id": "5jSsYb2otlowbQELi1HHmc"
-    },
-    {
-      "album": "Atarashii Hajimari 2.0",
-      "album_id": "6zx24S07TjkB8g8IDAwThE",
-      "artist": "Owen Krisnadi",
-      "artist_id": "0TKDsPGN5WLpKesq2R5atk",
-      "played_at": "2026-12-15T05:35:35.269000Z",
-      "track": "Aku Mencoba",
-      "track_id": "5qFH6WnA0oPNDZlva0U2pO"
     }
   ],
-  "schema_version": 1
+  "schema_version": 2
 }
