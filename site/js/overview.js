@@ -27,9 +27,36 @@ function renderPeriod(data, pages, moves, period) {
   $("n-albums").textContent = long;
   $("n-tracks").textContent = long;
   $("albums").innerHTML = coverGrid(ranks.albums.slice(0, 5), { ranked: true, showArtist: true });
+  renderAngles(data, period);
   const opts = { pages, moves: null, sparkWeeks: data.sparkline_weeks };
   $("artists").innerHTML = rankTable("artist", ranks.artists, { ...opts, moves: moves.artist });
   $("tracks").innerHTML = rankTable("track", ranks.tracks.slice(0, 10), { ...opts, moves: moves.track, sparkWeeks: null });
+}
+
+// Local share and music age for the period (spec listening-angles). Older exports have
+// neither key, so the cards stay hidden until the data arrives.
+function renderAngles(data, period) {
+  const origin = data.origin?.[period];
+  const age = data.age?.[period];
+  if (!origin || !age) {
+    $("angles").hidden = true;
+    return;
+  }
+  $("angles").hidden = false;
+  const local = origin.local ?? { plays: 0, share: 0 };
+  $("local-lead").innerHTML = `<b>${pct(local.share)}</b> of plays were Indonesian music`;
+  $("origin").innerHTML = originBar(origin);
+  const median = age.median_age_years;
+  $("age-lead").innerHTML =
+    median === null || median === undefined
+      ? "No release dates yet for this period"
+      : `<b>${plural(Math.round(median), "year")}</b> is the median age of the music`;
+  $("age").innerHTML = [
+    ["New music, out within a year", age.new_music_share === null || age.new_music_share === undefined ? "–" : pct(age.new_music_share)],
+    ["Plays with a release date", fmtInt.format(age.dated_plays ?? 0)],
+  ]
+    .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
+    .join("");
 }
 
 function renderTabs(onPick, current) {

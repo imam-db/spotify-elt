@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-18 | [#29](https://github.com/imam-db/spotify-elt/pull/29) | Site: local share and music age on the overview, "Local vs abroad" and "Time machine" on the year page, and a new `/pipeline` page with the hourly runs of the last week and the dbt tests | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#28](https://github.com/imam-db/spotify-elt/pull/28) | Seed: origins for five new artists; unknown back under 10% | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#27](https://github.com/imam-db/spotify-elt/pull/27) | Pipeline facts: runs labelled by trigger, `pipeline.json` with dbt models and test results | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#26](https://github.com/imam-db/spotify-elt/pull/26) | Time machine: release year and music age per play, age and decade marts, export | [Spec](docs/specs/listening-angles.md) |
@@ -32,6 +33,21 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-18: local vs abroad, time machine and data kitchen on the site ([#29](https://github.com/imam-db/spotify-elt/pull/29))
+
+Phase 5 of the listening angles spec, built to the phase 4 mock-ups.
+
+### Added
+- Overview: two cards under the period tabs that follow the selected period: the Indonesian share (one bar split into Indonesian, abroad and not yet known, with a legend) and the median age of the music with the share of new music.
+- Year page: "Local vs abroad" (shares, Indonesian share by month, top Indonesian artists) and "Time machine" (median age, oldest track, plays by release decade, median age by month with months under 10 dated plays outlined). Each chart has a table view.
+- `/pipeline`: the flow from Spotify to this site; a strip of 168 hourly slots for the last 7 days (on time, made up by the backup or by hand, missed, failed), read live from GitHub's API in the visitor's browser; counts, the longest gap and freshness; the dbt build facts from `pipeline.json` with every test linked to its file.
+- `site/js/slots.js`, the slot rules as pure functions, and `tests/site/slots.test.cjs`, run by CI with `node --test`.
+
+### Changed
+- A run fills one slot: the hour it started in, from :17 to the next :17. The spec's first rule, any run within 70 minutes after a slot, let one run fill two slots.
+- The footer's "How it works" link on every page goes to `/pipeline` instead of the architecture SVG; the overview's intro links there too.
+- `barChart` in `js/common.js` takes a value format, a table column name, outlined bars and a narrower width for half-width columns.
 
 ## 2026-12-18: seed update ([#28](https://github.com/imam-db/spotify-elt/pull/28))
 

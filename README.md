@@ -118,7 +118,7 @@ Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not 
 
 ## Site
 
-`site/` is plain HTML, CSS and JavaScript; there is no build step. Five pages (`index`, `chart`, `artists`, `artist`, `year`) share `styles.css` and `js/common.js`. After `dbt build`, the ingest job runs
+`site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js` are tested with `node --test tests/site/*.test.cjs`. After `dbt build`, the ingest job runs
 
 ```bash
 uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/

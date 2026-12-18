@@ -32,6 +32,9 @@ jobs:
       - name: Unit test
         run: uv run pytest -q
 
+      - name: Site test (slot rules of /pipeline)
+        run: node --test tests/site/*.test.cjs
+
       - name: dbt build (fixture)
         working-directory: dbt_spotify
         env:

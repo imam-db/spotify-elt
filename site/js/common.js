@@ -175,11 +175,13 @@ function topRounded(x, y, w, h) {
   return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
 }
 
-// Vertical bars, one series. points: [{label, tick, value, tip}]. Bars stay thin
+// Vertical bars, one series. points: [{label, tick, value, hollow}]. Bars stay thin
 // (16 px at most), the tallest bar is labelled, every bar has a hover tooltip, and a
-// table view follows the chart.
-function barChart(container, points, { unit = "play", tickEvery = 1, caption = "" } = {}) {
-  const W = 1120;
+// table view follows the chart. A hollow bar is drawn as an outline: a value resting on
+// too few plays to trust. `format` turns a value into the tooltip text.
+function barChart(container, points, { unit = "play", tickEvery = 1, caption = "", valueLabel = "Plays", format, width = 1120 } = {}) {
+  const say = format ?? ((v) => plural(v, unit));
+  const W = width; // 560 for a chart in a half-width column, so its text keeps its size
   const H = 200;
   const top = 24;
   const base = 168;
@@ -196,11 +198,11 @@ function barChart(container, points, { unit = "play", tickEvery = 1, caption = "
     const cx = band * i + band / 2;
     if (p.value > 0) {
       const h = ((base - top) * p.value) / max;
-      const bar = svgEl("path", { class: "bar", d: topRounded(cx - bw / 2, base - h, bw, h) }, svg);
+      const bar = svgEl("path", { class: p.hollow ? "bar hollow" : "bar", d: topRounded(cx - bw / 2, base - h, bw, h) }, svg);
       const hit = svgEl("rect", { class: "hit", x: band * i, y: 0, width: band, height: H }, svg);
       hit.addEventListener("pointerenter", (e) => {
         bar.classList.add("on");
-        tooltip.show(`<b>${esc(p.label)}</b>${plural(p.value, unit)}`, e);
+        tooltip.show(`<b>${esc(p.label)}</b>${esc(say(p.value))}${p.note ? ` · ${esc(p.note)}` : ""}`, e);
       });
       hit.addEventListener("pointermove", (e) => tooltip.move(e));
       hit.addEventListener("pointerleave", () => {
@@ -219,12 +221,34 @@ function barChart(container, points, { unit = "play", tickEvery = 1, caption = "
   });
   fig.appendChild(svg);
   container.replaceChildren(fig);
-  const rows = points.map((p) => `<tr><td>${esc(p.label)}</td><td>${fmtInt.format(p.value)}</td></tr>`).join("");
+  const rows = points.map((p) => `<tr><td>${esc(p.label)}</td><td>${p.value === null ? "–" : fmtInt.format(p.value)}${p.note ? ` (${esc(p.note)})` : ""}</td></tr>`).join("");
   const details = document.createElement("details");
   details.innerHTML = `<summary>Show as table</summary><table class="plain"><thead><tr><th scope="col">${esc(
     caption.split(":")[0] || "Period",
-  )}</th><th scope="col">Plays</th></tr></thead><tbody>${rows}</tbody></table>`;
+  )}</th><th scope="col">${esc(valueLabel)}</th></tr></thead><tbody>${rows}</tbody></table>`;
   container.appendChild(details);
+}
+
+const pct = (share) => `${Math.round(share * 100)}%`;
+
+// Where the music comes from (spec listening-angles): Indonesian, abroad, not yet known.
+// One bar split three ways plus a legend with counts, so the groups differ by label too.
+const ORIGINS = [
+  ["local", "Indonesian"],
+  ["abroad", "Abroad"],
+  ["unknown", "Not yet known"],
+];
+function originBar(groups) {
+  const parts = ORIGINS.map(([key, label]) => [key, label, groups?.[key] ?? { plays: 0, share: 0 }]);
+  const said = parts.map(([, label, g]) => `${label} ${plural(g.plays, "play")} (${pct(g.share)})`).join(", ");
+  const segs = parts
+    .filter(([, , g]) => g.plays > 0)
+    .map(([key, label, g]) => `<span class="seg ${key}" style="flex:${g.plays}" title="${esc(`${label}: ${plural(g.plays, "play")}`)}"></span>`)
+    .join("");
+  const legend = parts
+    .map(([key, label, g]) => `<li><span class="key ${key}" aria-hidden="true"></span>${label} <b>${fmtInt.format(g.plays)}</b> <span class="num">${pct(g.share)}</span></li>`)
+    .join("");
+  return `<div class="share" role="img" aria-label="${esc(said)}">${segs}</div><ul class="legend">${legend}</ul>`;
 }
 
 function showError(target, error) {

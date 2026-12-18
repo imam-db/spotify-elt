@@ -53,6 +53,44 @@
         <div class="head"><h2>Month by month</h2><span class="note" id="new"></span></div>
         <div id="months"></div>
       </section>
+      <section class="section divider-top" id="origin-sec" aria-labelledby="h-origin" hidden>
+        <div class="head"><h2 id="h-origin">Local vs abroad</h2><span class="note">By the main artist of each play</span></div>
+        <p class="prose" id="origin-lead"></p>
+        <div id="origin-bar"></div>
+        <div class="cols" style="margin-top: 48px">
+          <div>
+            <div class="head"><h3 class="h3">Indonesian share by month</h3></div>
+            <div id="origin-months"></div>
+            <p class="note">
+              Origin comes from a list kept by hand. A recording code (ISRC) only says where a release was registered, and
+              many Indonesian releases are registered abroad, so it is only a first guess.
+            </p>
+          </div>
+          <div>
+            <div class="head"><h3 class="h3">Top Indonesian artists</h3></div>
+            <div id="local-artists"></div>
+          </div>
+        </div>
+      </section>
+      <section class="section divider-top" id="age-sec" aria-labelledby="h-age" hidden>
+        <div class="head"><h2 id="h-age">Time machine</h2><span class="note">From each album's release year</span></div>
+        <div class="cols">
+          <div>
+            <p class="big-age" id="age-big"></p>
+            <p class="prose" id="age-lead" style="margin-bottom: 0"></p>
+            <div id="oldest"></div>
+          </div>
+          <div>
+            <div class="head"><h3 class="h3">Plays by release decade</h3></div>
+            <ol class="hbars" id="decades"></ol>
+            <details id="decades-table"></details>
+          </div>
+        </div>
+        <div style="margin-top: 48px">
+          <div class="head"><h3 class="h3">Median age by month</h3><span class="note">Outlined: fewer than 10 dated plays</span></div>
+          <div id="age-months"></div>
+        </div>
+      </section>
       <section class="cols">
         <div><div class="head"><h2 id="h-artists">Top artists</h2></div><div id="artists"></div></div>
         <div><div class="head"><h2 id="h-albums">Top albums</h2></div><ol class="covers" id="albums" style="--cols: 3"></ol></div>
@@ -61,7 +99,7 @@
 
     <footer class="wrap foot">
       <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
-      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="https://github.com/imam-db/spotify-elt/blob/main/docs/architecture.svg">How it works</a></span>
+      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="/pipeline">How it is made</a></span>
     </footer>
     <div class="tooltip" id="tooltip" role="status" hidden></div>
   </body>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How this site is made · vvizh.</title>
+    <meta name="description" content="The data pipeline behind listening.vvizh.com: every hourly run of the last week, and the dbt tests behind every number." />
+    <meta name="theme-color" content="#060D0A" />
+    <link rel="canonical" href="https://listening.vvizh.com/pipeline" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://listening.vvizh.com/pipeline" />
+    <meta property="og:title" content="How this site is made · vvizh." />
+    <meta property="og:description" content="The data pipeline behind listening.vvizh.com: every hourly run of the last week, and the dbt tests behind every number." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/js/common.js" defer></script>
+    <script src="/js/slots.js" defer></script>
+    <script src="/js/pipeline.js" defer></script>
+  </head>
+  <body>
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / <a href="/">listening</a> / pipeline</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/">Overview</a>
+        <a href="/chart">Charts</a>
+        <a href="/artists">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, white on a dark background, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-white.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <section class="hero" style="display: block">
+        <p class="kicker" id="fresh">Runs read live from GitHub</p>
+        <h1>How this site is made</h1>
+        <p class="lede" style="max-width: 640px">
+          Spotify keeps only the last 50 plays, so a job has to collect them every hour. This page shows that job at
+          work: when it ran, when it didn't, and the checks behind every number on the site.
+        </p>
+      </section>
+
+      <ol class="flow" aria-label="From Spotify to this page">
+        <li><b>Spotify API</b><span>keeps the last 50 plays</span></li>
+        <li><b>GitHub Actions</b><span>hourly, with a Cloudflare backup</span></li>
+        <li><b>JSON Lines in git</b><span>raw plays, committed first</span></li>
+        <li><b>dbt on DuckDB</b><span id="flow-dbt">models and tests</span></li>
+        <li><b>JSON export</b><span>one small file per page</span></li>
+        <li><b>Cloudflare</b><span>static site, redeployed on change</span></li>
+      </ol>
+
+      <section class="section divider-top" aria-labelledby="h-slots">
+        <div class="head"><h2 id="h-slots" class="h2-lg">Every hour, the last 7 days</h2><span class="note">Hours in WIB</span></div>
+        <div id="runs"><p class="note">Loading runs from GitHub…</p></div>
+        <p class="note" style="max-width: 760px; margin-top: 24px">
+          GitHub runs scheduled jobs on a best-effort basis and sometimes skips an hour. A Cloudflare cron checks every 10
+          minutes and starts the job when 70 minutes pass without a run. A run fills the hour it started in, counted from
+          minute 17.
+        </p>
+      </section>
+
+      <section class="section divider-top" aria-labelledby="h-dbt">
+        <div class="head"><h2 id="h-dbt" class="h2-lg">What dbt checks</h2><span class="note" id="dbt-version"></span></div>
+        <div id="build"><p class="note">Loading…</p></div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="/pipeline" aria-current="page">How it is made</a></span>
+    </footer>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
+  </body>
+</html>
