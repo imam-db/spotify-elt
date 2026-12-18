@@ -140,7 +140,7 @@ Charts follow the existing bar chart and tooltip helpers in `js/common.js`, with
 
 1. **Origin:** seed, `suggest_origins.py`, `int_artist_origin` and the origin marts, export (#25). The owner fills the seed for the current artists.
 2. **Time machine:** the `int_plays` columns and the age marts, export (#26).
-3. **Pipeline facts:** `run-name` and the Worker input, `pipeline.json`.
+3. **Pipeline facts:** `run-name` and the Worker input, `pipeline.json` (#27).
 4. **Design:** add the three views to the design canvas and agree them.
 5. **Site:** overview figures, year sections, `/pipeline`.
 
