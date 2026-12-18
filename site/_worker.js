@@ -1,16 +1,16 @@
 // fetch: moves visitors from the old host to listening.vvizh.com (ADR 0007), keeping path and
 // query. Every other request is served from the static files in ./site.
 //
-// scheduled: a backup for GitHub's hourly cron, which can run late or skip a slot (ADR 0009).
-// At :47 it asks GitHub when the ingest workflow last ran, and starts it with workflow_dispatch
-// only when nothing ran in the last 50 minutes. Needs the secret GH_DISPATCH_TOKEN: a
+// scheduled: a backup for GitHub's hourly cron, which can run late or skip a slot (ADR 0009,
+// 0010). Every 10 minutes it asks GitHub when the ingest workflow last ran, and starts it with
+// workflow_dispatch only when nothing ran in the last 70 minutes. Needs the secret GH_DISPATCH_TOKEN: a
 // fine-grained token for imam-db/spotify-elt with "Actions: read and write" and nothing else.
 const OLD_HOST = "spotify.vvizh.com";
 const NEW_HOST = "listening.vvizh.com";
 
 const WORKFLOW_URL =
   "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml";
-const RECENT_MS = 50 * 60 * 1000;
+const RECENT_MS = 70 * 60 * 1000;
 
 // Decides from the newest workflow run (or none) whether a backup run is needed.
 export function needsBackup(latestRun, now) {

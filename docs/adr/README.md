@@ -12,4 +12,5 @@ Why the big decisions were made. Accepted ADRs are not edited; when a decision c
 | [0006](0006-static-dashboard-on-cloudflare.md) | Static dashboard at spotify.vvizh.com, fed by a JSON export committed by the ingest job | Accepted; host superseded by 0007 | 2026-12-17 |
 | [0007](0007-listening-subdomain-and-spotify-attribution.md) | Dashboard moves to listening.vvizh.com and follows Spotify's design guidelines | Accepted | 2026-12-17 |
 | [0008](0008-extended-streaming-history-backfill.md) | Backfill from Spotify's Extended Streaming History, stripped and enriched | Accepted | 2026-12-17 |
-| [0009](0009-cloudflare-cron-backup-trigger.md) | A Cloudflare cron backs up GitHub's hourly schedule | Accepted | 2026-12-17 |
+| [0009](0009-cloudflare-cron-backup-trigger.md) | A Cloudflare cron backs up GitHub's hourly schedule | Accepted; schedule superseded by 0010 | 2026-12-17 |
+| [0010](0010-backup-cron-every-ten-minutes.md) | The backup cron checks every 10 minutes, with a 70-minute threshold | Accepted | 2026-12-18 |

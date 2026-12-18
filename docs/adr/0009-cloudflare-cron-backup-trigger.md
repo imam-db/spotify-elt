@@ -1,6 +1,6 @@
 # 0009. A Cloudflare cron backs up GitHub's hourly schedule
 
-- Status: Accepted
+- Status: Accepted; schedule superseded by 0010
 - Date: 2026-12-17
 
 ## Context
