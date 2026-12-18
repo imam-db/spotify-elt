@@ -1,0 +1,16 @@
+version: 2
+
+seeds:
+  - name: artist_origin
+    description: >-
+      Origin of an artist, kept by hand (ADR 0011). origin is an ISO 3166-1 alpha-2
+      code (ID for Indonesia), or empty until decided. Fill it with help from
+      pipeline/suggest_origins.py.
+    data_tests:
+      # Model level: at column level dbt_utils puts the column name in front.
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "origin is null or trim(origin) = '' or regexp_full_match(upper(trim(origin)), '[A-Z]{2}')"
+    columns:
+      - name: artist_id
+        data_tests: [unique, not_null]

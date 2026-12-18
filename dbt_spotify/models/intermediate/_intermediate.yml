@@ -26,3 +26,57 @@ models:
       - dbt_utils.unique_combination_of_columns:
           arguments:
             combination_of_columns: [week_start, kind, item_id]
+
+  - name: int_artist_origin
+    description: >-
+      Origin of each played artist (ADR 0011): the seed when it gives one, else ID
+      from an ID ISRC, else unknown. origin_group is local, abroad or unknown.
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "regexp_full_match(origin, '[A-Z]{2}') or origin = 'unknown'"
+    columns:
+      - name: artist_id
+        data_tests: [unique, not_null]
+      - name: origin
+        data_tests: [not_null]
+      - name: origin_source
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['seed', 'isrc', 'none']}
+      - name: origin_group
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['local', 'abroad', 'unknown']}
+
+unit_tests:
+  - name: origin_rules
+    description: >-
+      The seed wins over the ISRC; an empty seed origin falls through; an ID ISRC
+      in any case gives ID; other prefixes and missing ISRCs stay unknown.
+    model: int_artist_origin
+    given:
+      - input: ref('int_plays')
+        rows:
+          - {artist_id: seeded, artist_name: Seeded, played_at: "2026-12-01 01:00:00+00", isrc: IDA012300001}
+          - {artist_id: blank, artist_name: Blank, played_at: "2026-12-01 02:00:00+00", isrc: IDA012300002}
+          - {artist_id: lower, artist_name: Lower, played_at: "2026-12-01 03:00:00+00", isrc: ida012300003}
+          - {artist_id: mixed, artist_name: Mixed, played_at: "2026-12-01 04:00:00+00", isrc: FRX012300004}
+          - {artist_id: mixed, artist_name: Mixed, played_at: "2026-12-01 05:00:00+00", isrc: IDA012300005}
+          - {artist_id: abroad_isrc, artist_name: Abroad ISRC, played_at: "2026-12-01 06:00:00+00", isrc: FRX012300006}
+          - {artist_id: no_isrc, artist_name: No ISRC, played_at: "2026-12-01 07:00:00+00", isrc: null}
+          - {artist_id: seeded_local, artist_name: Seeded local, played_at: "2026-12-01 08:00:00+00", isrc: DGA012300008}
+      - input: ref('artist_origin')
+        rows:
+          - {artist_id: seeded, artist_name: Seeded, origin: my, note: ""}
+          - {artist_id: blank, artist_name: Blank, origin: "", note: ""}
+          - {artist_id: seeded_local, artist_name: Seeded local, origin: ID, note: ""}
+    expect:
+      rows:
+        - {artist_id: seeded, origin: MY, origin_source: seed, origin_group: abroad}
+        - {artist_id: blank, origin: ID, origin_source: isrc, origin_group: local}
+        - {artist_id: lower, origin: ID, origin_source: isrc, origin_group: local}
+        - {artist_id: mixed, origin: ID, origin_source: isrc, origin_group: local}
+        - {artist_id: abroad_isrc, origin: unknown, origin_source: none, origin_group: unknown}
+        - {artist_id: no_isrc, origin: unknown, origin_source: none, origin_group: unknown}
+        - {artist_id: seeded_local, origin: ID, origin_source: seed, origin_group: local}

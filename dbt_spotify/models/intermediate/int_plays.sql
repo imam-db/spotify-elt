@@ -18,6 +18,7 @@ select
     artist_name,
     album_id,
     album_name,
+    isrc,
     duration_ms,
     cast(null as bigint) as ms_played,
     duration_ms / 60000.0 as minutes,

@@ -100,6 +100,17 @@ uv run python -m pipeline.import_history ~/Downloads/my_spotify_data/Spotify\ Ex
 
 Only an allowlist of fields is written to `data/raw/streaming_history/`: no IP address, country, platform or user name. Episodes, audiobooks, local files and incognito streams are dropped ([ADR 0008](docs/adr/0008-extended-streaming-history-backfill.md)). The dbt models do not read these files yet; see the [listening stats spec](docs/specs/listening-stats.md).
 
+## Artist origin
+
+The site splits plays into Indonesian, abroad and not yet known artists ([ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md)). An ISRC prefix names the registrant, not the artist, so origin comes from [dbt_spotify/seeds/artist_origin.csv](dbt_spotify/seeds/artist_origin.csv), kept by hand. To find artists that still need one:
+
+```bash
+uv run python -m pipeline.suggest_origins           # most played first, with ISRC prefixes and the default guess
+uv run python -m pipeline.suggest_origins --append  # add them to the seed with an empty origin
+```
+
+Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not decided yet. dbt warns when unknown artists carry more than 10% of plays.
+
 ## Site
 
 `site/` is plain HTML, CSS and JavaScript; there is no build step. Five pages (`index`, `chart`, `artists`, `artist`, `year`) share `styles.css` and `js/common.js`. After `dbt build`, the ingest job runs

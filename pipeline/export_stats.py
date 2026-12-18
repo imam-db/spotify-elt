@@ -26,7 +26,7 @@ from pathlib import Path
 
 import duckdb
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 TIMEZONE = "Asia/Jakarta"
 DEFAULT_OUT_DIR = Path("site/data")
 PERIODS = ["7d", "30d", "90d", "365d", "all"]
@@ -236,7 +236,37 @@ def _artist_page(con, stats: dict, months: list[date]) -> dict:
     }
 
 
-def _year_page(con, row: dict) -> dict:
+ORIGIN_GROUPS = ("local", "abroad", "unknown")
+
+
+def _origins(con) -> dict[str, dict]:
+    """Per period: plays and share of plays for local, abroad and unknown artists."""
+    out: dict[str, dict] = {}
+    for r in _rows(con, "select * from marts.origin_by_period"):
+        out.setdefault(r["period"], {})[r["origin_group"]] = {
+            "plays": int(r["plays"]),
+            "share": _num(r["share"]),
+        }
+    return out
+
+
+def _top_local(con, period: str) -> list[dict]:
+    return [
+        {
+            "rank": int(r["rank"]),
+            "id": r["artist_id"],
+            "name": r["artist_name"],
+            "plays": int(r["plays"]),
+        }
+        for r in _rows(
+            con,
+            "select * from marts.top_local_artists where period = ? order by rank",
+            [period],
+        )
+    ]
+
+
+def _year_page(con, row: dict, origins: dict[str, dict]) -> dict:
     year = int(row["year"])
     tops = _rows(
         con,
@@ -256,6 +286,26 @@ def _year_page(con, row: dict) -> dict:
         )
     }
     no_plays = {"plays": 0, "new_artists": 0}
+    origin_months = {
+        r["month_start"].month: r
+        for r in _rows(
+            con, "select * from marts.origin_monthly where year(month_start) = ?", [year]
+        )
+    }
+    origin = {
+        "groups": origins.get(str(year), {}),
+        "monthly": [
+            {
+                "month": f"{year}-{m:02d}",
+                **{
+                    g: int(origin_months[m][f"{g}_plays"]) if m in origin_months else 0
+                    for g in ORIGIN_GROUPS
+                },
+            }
+            for m in range(1, 13)
+        ],
+        "top_local_artists": _top_local(con, str(year)),
+    }
     return {
         "schema_version": SCHEMA_VERSION,
         "year": year,
@@ -272,6 +322,7 @@ def _year_page(con, row: dict) -> dict:
             "plays": int(row["busiest_day_plays"]),
         },
         "hourly_plays": [int(n) for n in row["hourly_plays"]],
+        "origin": origin,
         "monthly": [
             {
                 "month": f"{year}-{m:02d}",
@@ -308,6 +359,7 @@ def empty() -> dict[str, dict]:
             "streaks": {"current": None, "longest": None},
             "sparkline_weeks": [],
             "periods": {p: {key: [] for key in KINDS.values()} for p in PERIODS},
+            "origin": {},
             "chart": None,
             "recent": [],
         },
@@ -381,6 +433,9 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
             }
         )
 
+    origins = _origins(con)
+    overview["origin"] = {p: origins[p] for p in PERIODS if p in origins}
+
     plays = [
         _play(r)
         for r in _rows(
@@ -417,7 +472,7 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
 
     years = _rows(con, "select * from marts.year_summary order by year desc")
     for row in years:
-        files[f"years/{int(row['year'])}.json"] = _year_page(con, row)
+        files[f"years/{int(row['year'])}.json"] = _year_page(con, row, origins)
 
     files["index.json"].update(
         {
