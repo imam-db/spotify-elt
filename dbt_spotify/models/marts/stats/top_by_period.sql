@@ -6,25 +6,8 @@ with items as (
     select * from {{ ref('int_play_items') }}
 ),
 
-as_of as (
-    select max(played_at) as as_of from items
-),
-
-rolling as (
-    select * from (
-        values ('7d', 7), ('30d', 30), ('90d', 90), ('365d', 365), ('all', null)
-    ) as p (period, days)
-),
-
 scoped as (
-    select r.period, 'rolling' as period_type, i.*
-    from items as i
-    cross join rolling as r
-    cross join as_of as a
-    where r.days is null or i.played_at > a.as_of - to_days(r.days)
-    union all
-    select cast(i.played_year as varchar), 'year', i.*
-    from items as i
+    {{ scope_by_period('items') }}
 ),
 
 totals as (

@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-18 | [#25](https://github.com/imam-db/spotify-elt/pull/25) | Artist origin: seed kept by hand, suggestions script, origin marts and export (local vs abroad, phase 1) | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#24](https://github.com/imam-db/spotify-elt/pull/24) | Spec for three new views: local vs abroad, time machine, data kitchen | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#23](https://github.com/imam-db/spotify-elt/pull/23) | The backup cron checks every 10 minutes instead of once an hour at :47 | [ADR 0010](docs/adr/0010-backup-cron-every-ten-minutes.md) |
 | 2026-12-17 | [#22](https://github.com/imam-db/spotify-elt/pull/22) | A Cloudflare cron starts the ingest when GitHub skips its hourly slot | [ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md) |
@@ -28,6 +29,20 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-18: artist origin, phase 1 ([#25](https://github.com/imam-db/spotify-elt/pull/25))
+
+### Added
+- `dbt_spotify/seeds/artist_origin.csv`: the 83 artists played so far, origin still empty for the owner to fill.
+- `pipeline/suggest_origins.py`: lists artists without an origin, most played first, with ISRC prefixes and the default guess; `--append` adds them to the seed with an empty origin. Tests in `tests/test_suggest_origins.py`.
+- `int_artist_origin`: seed first, then an `ID` ISRC, else unknown, with the dbt unit test `origin_rules`.
+- Marts `origin_by_period`, `origin_monthly` and `top_local_artists`, with tests; singular tests that the shares of a period sum to 1, and a warning when unknown passes 10% of all plays.
+- Export: `overview.json` gets `origin` per rolling period; `years/YYYY.json` gets `origin` (groups, monthly plays per group, top local artists). `SCHEMA_VERSION` is 2. The site does not show these yet (phase 5).
+
+### Changed
+- `int_plays` carries `isrc`.
+- The period scoping of `top_by_period` moved into the macro `scope_by_period`, shared with the new marts.
+- The stats export test seeds dbt before building the models.
 
 ## 2026-12-18: spec for local vs abroad, time machine and data kitchen ([#24](https://github.com/imam-db/spotify-elt/pull/24))
 

@@ -39,7 +39,7 @@ def _raw_rows():
                     "duration_ms": 180000,
                     "popularity": 10,
                     "explicit": False,
-                    "isrc": None,
+                    "isrc": "IDA012600001" if artist == "artA" else None,
                     "artist_id": artist,
                     "artist_name": f"Artist {artist}",
                     "artists": [{"id": artist, "name": f"Artist {artist}"}],
@@ -68,6 +68,17 @@ def db(tmp_path_factory):
     mp.setenv("SPOTIFY_RAW_GLOB", raw.as_posix())
     mp.setenv("DUCKDB_PATH", path.as_posix())
     try:
+        seeded = dbt.dbtRunner().invoke(
+            [
+                "seed",
+                "--project-dir", str(DBT_DIR),
+                "--profiles-dir", str(DBT_DIR),
+                "--target-path", str(tmp / "target"),
+                "--no-partial-parse",
+                "--quiet",
+            ]
+        )  # fmt: skip
+        assert seeded.success, seeded.exception
         result = dbt.dbtRunner().invoke(
             [
                 "run",
@@ -162,6 +173,25 @@ def test_artist_and_year_pages(files):
     # Counts and top lists sit under different keys.
     assert (year["artists"], year["tracks"]) == (3, 4)
     assert [a["id"] for a in year["top_artists"]] == ["artA", "bad-id!", "artB"]
+
+
+def test_origin_shares(files):
+    # artA has an ID ISRC (6 plays); artB and bad-id! have none (9 plays).
+    origin = files["overview.json"]["origin"]["all"]
+    assert origin == {
+        "local": {"plays": 6, "share": 0.4},
+        "abroad": {"plays": 0, "share": 0.0},
+        "unknown": {"plays": 9, "share": 0.6},
+    }
+    assert set(files["overview.json"]["origin"]) == {"7d", "30d", "90d", "365d", "all"}
+
+    year = files["years/2026.json"]["origin"]
+    assert year["groups"] == origin
+    assert year["monthly"][10] == {"month": "2026-11", "local": 6, "abroad": 0, "unknown": 9}
+    assert year["monthly"][0] == {"month": "2026-01", "local": 0, "abroad": 0, "unknown": 0}
+    assert year["top_local_artists"] == [
+        {"rank": 1, "id": "artA", "name": "Artist artA", "plays": 6}
+    ]
 
 
 def test_write_is_deterministic_and_removes_stale_pages(files, tmp_path):

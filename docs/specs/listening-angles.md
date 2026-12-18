@@ -45,7 +45,7 @@ The site shows three groups, Indonesian, abroad (every other country) and not ye
 
 ### Keeping the seed current: `pipeline/suggest_origins.py`
 
-Lists artists that are not in the seed, most played first, with play count, ISRC prefixes seen and the default guess. `--append` adds them to the seed with `origin` empty, for the owner to fill. Empty `origin` counts as `unknown`. The script never writes a country by itself.
+Lists artists that are not in the seed, most played first, with play count, ISRC prefixes seen and the default guess. `--append` adds them to the seed with `origin` empty, for the owner to fill. An empty `origin` means "not decided yet": the play falls through to the ISRC rule. The script never writes a country by itself.
 
 ### Models
 
@@ -128,14 +128,14 @@ Charts follow the existing bar chart and tooltip helpers in `js/common.js`, with
 ## Tests
 
 - dbt: the tests named above, plus `accepted_values` on `origin_group` and `release_precision`, and `not_null` on `release_decade` where `album_release_year` is not null.
-- `tests/test_origin.py`: the three rules (seed wins over ISRC, `ID` ISRC, anything else unknown), lower-case `id`, a missing ISRC, and an artist in the seed with an empty origin.
+- dbt unit test `origin_rules` on `int_artist_origin`: the three rules (seed wins over ISRC, `ID` ISRC, anything else unknown), lower-case `id`, a missing ISRC, an artist with both `FR` and `ID` ISRCs, and an artist in the seed with an empty origin.
 - `tests/test_export_stats.py`: shares sum to 1; the year-only release date; a remaster gets `is_reissue`; `pipeline.json` is byte-identical across two exports of the same build.
 - `tests/test_suggest_origins.py`: ordering by plays, `--append` keeps existing rows and adds new ones with an empty origin.
 - Site: the slot logic as a pure function checked on a fixed list of runs (on time, made up, missed, a failed run, a gap across midnight).
 
 ## Phases
 
-1. **Origin:** seed, `suggest_origins.py`, `int_artist_origin` and the origin marts, export. The owner fills the seed for the current artists.
+1. **Origin:** seed, `suggest_origins.py`, `int_artist_origin` and the origin marts, export (#25). The owner fills the seed for the current artists.
 2. **Time machine:** the `int_plays` columns and the age marts, export.
 3. **Pipeline facts:** `run-name` and the Worker input, `pipeline.json`.
 4. **Design:** add the three views to the design canvas and agree them.

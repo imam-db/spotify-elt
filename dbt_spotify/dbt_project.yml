@@ -5,6 +5,7 @@ config-version: 2
 profile: 'spotify_analytics'
 
 model-paths: ["models"]
+seed-paths: ["seeds"]
 macro-paths: ["macros"]
 test-paths: ["tests"]
 
@@ -29,3 +30,14 @@ models:
     marts:
       +materialized: table
       +schema: marts
+
+seeds:
+  spotify_analytics:
+    +schema: seeds
+    artist_origin:
+      # Kept by hand (ADR 0011); read every column as text so empty cells stay empty.
+      +column_types:
+        artist_id: varchar
+        artist_name: varchar
+        origin: varchar
+        note: varchar
