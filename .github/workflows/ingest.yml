@@ -1,9 +1,17 @@
 name: ingest
+# Shown as the run's title, so the /pipeline page can tell schedule, backup and
+# manual runs apart (spec listening-angles; the backup Worker sends trigger=backup).
+run-name: "ingest (${{ inputs.trigger || github.event_name }})"
 
 on:
   schedule:
     - cron: "17 * * * *"  # hourly; Spotify only keeps the last 50 plays
   workflow_dispatch:
+    inputs:
+      trigger:
+        description: Who started the run; the Cloudflare backup cron sends "backup"
+        required: false
+        default: workflow_dispatch
 
 permissions:
   contents: write

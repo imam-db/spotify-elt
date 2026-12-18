@@ -51,7 +51,7 @@ async function backupIngest(env, now) {
   const dispatch = await github("/dispatches", token, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ref: "main" }),
+    body: JSON.stringify({ ref: "main", inputs: { trigger: "backup" } }),
   });
   console.log(`backup cron: workflow_dispatch returned ${dispatch.status}`);
 }

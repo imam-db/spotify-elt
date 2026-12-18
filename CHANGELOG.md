@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-18 | [#27](https://github.com/imam-db/spotify-elt/pull/27) | Pipeline facts: runs labelled by trigger, `pipeline.json` with dbt models and test results | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#26](https://github.com/imam-db/spotify-elt/pull/26) | Time machine: release year and music age per play, age and decade marts, export | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#25](https://github.com/imam-db/spotify-elt/pull/25) | Artist origin: seed kept by hand, suggestions script, origin marts and export (local vs abroad, phase 1) | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#24](https://github.com/imam-db/spotify-elt/pull/24) | Spec for three new views: local vs abroad, time machine, data kitchen | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -30,6 +31,19 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-18: pipeline facts, phase 3 ([#27](https://github.com/imam-db/spotify-elt/pull/27))
+
+### Added
+- `ingest.yml` has `run-name: ingest (<trigger>)` and an optional `workflow_dispatch` input `trigger`. Runs now read `ingest (schedule)`, `ingest (backup)` or `ingest (workflow_dispatch)`, which GitHub's API returns as `display_title`.
+- `pipeline/pipeline_facts.py`: reads dbt's `manifest.json` and `run_results.json` and gives models per layer, data and unit tests, seeds, sources, each test's last status with a link to its file on GitHub, and the source freshness rule. No timings or timestamps, so the file only changes when the project or a result does.
+- `export_stats` writes it as `site/data/pipeline.json` (`--dbt-target`, default `dbt_spotify/target`); without `target/` the file is left as it is. Tests in `tests/test_pipeline_facts.py`; CI checks the file parses.
+
+### Changed
+- The backup Worker sends `trigger: backup` with its `workflow_dispatch`.
+
+### Fixed (before release)
+- dbt on Windows writes backslashes in file paths, which broke the GitHub links; they are turned into slashes.
 
 ## 2026-12-18: time machine, phase 2 ([#26](https://github.com/imam-db/spotify-elt/pull/26))
 

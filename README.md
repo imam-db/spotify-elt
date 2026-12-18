@@ -122,6 +122,7 @@ Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not 
 
 ```bash
 uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/
+                                        # and dbt_spotify/target -> site/data/pipeline.json (models, tests, last results)
 ```
 
 and commits the files that changed. Cloudflare Workers Builds deploys `site/` ([wrangler.jsonc](wrangler.jsonc)). To look at it locally, with the same clean URLs (`/artist?id=…`) as production:

@@ -40,4 +40,4 @@ jobs:
         run: uv run dbt build --profiles-dir .
 
       - name: Export stats pages (fixture)
-        run: uv run python -m pipeline.export_stats --db ci.duckdb --out-dir ci-stats && ls -R ci-stats
+        run: uv run python -m pipeline.export_stats --db ci.duckdb --out-dir ci-stats && ls -R ci-stats && python -m json.tool ci-stats/pipeline.json > /dev/null

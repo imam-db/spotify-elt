@@ -8,7 +8,8 @@ Writes under site/data/:
 - charts/YYYY-Www.json: one weekly chart per file, the 52 latest weeks;
 - artists/<artist_id>.json: one per artist with at least 5 plays;
 - years/YYYY.json: one per local calendar year;
-- index.json: the weeks, artists and years that have a file.
+- index.json: the weeks, artists and years that have a file;
+- pipeline.json: dbt models, tests and their last results (pipeline_facts.py).
 
 The output has no wall-clock time and a file is rewritten only
 when its content changes. Files in charts/, artists/ and years/ that the marts no
@@ -25,6 +26,8 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import duckdb
+
+from pipeline import pipeline_facts
 
 SCHEMA_VERSION = 2
 TIMEZONE = "Asia/Jakarta"
@@ -581,6 +584,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", default=os.environ.get("DUCKDB_PATH", "spotify.duckdb"))
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
+    parser.add_argument("--dbt-target", type=Path, default=pipeline_facts.DEFAULT_TARGET)
     args = parser.parse_args()
 
     if not Path(args.db).exists():
@@ -589,6 +593,10 @@ def main() -> None:
 
     with duckdb.connect(args.db, read_only=True) as con:
         files = build(con)
+    # Without dbt's target/ (a fresh checkout), pipeline.json is left as it is.
+    facts = pipeline_facts.load(args.dbt_target)
+    if facts is not None:
+        files["pipeline.json"] = facts
     written, removed = write_all(files, args.out_dir)
     print(
         f"{args.out_dir}: {len(files)} files, {len(written)} written, {len(removed)} removed "
