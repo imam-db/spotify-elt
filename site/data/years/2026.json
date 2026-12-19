@@ -1,11 +1,11 @@
 {
-  "albums": 175,
-  "artists": 134,
+  "albums": 178,
+  "artists": 135,
   "busiest_day": {
     "date": "2026-12-19",
-    "plays": 88
+    "plays": 89
   },
-  "days_played": 4,
+  "days_played": 5,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -13,7 +13,7 @@
     0,
     0,
     0,
-    0,
+    2,
     5,
     4,
     5,
@@ -29,12 +29,12 @@
     16,
     14,
     37,
-    14,
+    15,
     14,
     0
   ],
-  "last_played_at": "2026-12-19T14:00:29.959000Z",
-  "minutes": 875.44,
+  "last_played_at": "2026-12-19T22:16:21.734000Z",
+  "minutes": 887.17,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 134,
-      "plays": 212
+      "new_artists": 135,
+      "plays": 215
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     },
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 72,
-        "local": 96,
+        "local": 97,
         "month": "2026-12",
-        "unknown": 44
+        "unknown": 46
       }
     ],
     "top_local_artists": [
@@ -218,41 +218,41 @@
         "rank": 5
       },
       {
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "name": "Base Jam",
+        "plays": 3,
+        "rank": 6
+      },
+      {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 3,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
         "plays": 2,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 2,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "3ErcfJwO96HGsKIyGOjvfI",
         "name": "Rafika Duri",
         "plays": 2,
-        "rank": 9
-      },
-      {
-        "id": "5YgSS2wjwdK1AwdWRDBjRa",
-        "name": "Ahmad Band",
-        "plays": 2,
         "rank": 10
       }
     ]
   },
-  "plays": 212,
+  "plays": 215,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 212,
+    "dated_plays": 215,
     "decades": [
       {
         "decade": 1960,
@@ -276,18 +276,18 @@
       },
       {
         "decade": 2000,
-        "plays": 69,
+        "plays": 70,
         "share": 0.33
       },
       {
         "decade": 2010,
-        "plays": 45,
-        "share": 0.21
+        "plays": 47,
+        "share": 0.22
       },
       {
         "decade": 2020,
         "plays": 52,
-        "share": 0.25
+        "share": 0.24
       }
     ],
     "mean_age_years": 17.3,
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 212,
+        "dated_plays": 215,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 201,
+  "tracks": 204,
   "year": 2026
 }

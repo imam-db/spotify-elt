@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 212,
+      "dated_plays": 215,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "365d": {
-      "dated_plays": 212,
+      "dated_plays": 215,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "7d": {
-      "dated_plays": 212,
+      "dated_plays": 215,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "90d": {
-      "dated_plays": 212,
+      "dated_plays": 215,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "all": {
-      "dated_plays": 212,
+      "dated_plays": 215,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     }
   },
-  "as_of": "2026-12-19T14:00:29.959000Z",
+  "as_of": "2026-12-19T22:16:21.734000Z",
   "chart": {
     "albums": [
       {
@@ -382,70 +382,70 @@
     "30d": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     },
     "365d": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     },
     "7d": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     },
     "90d": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     },
     "all": {
       "abroad": {
         "plays": 72,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 96,
+        "plays": 97,
         "share": 0.45
       },
       "unknown": {
-        "plays": 44,
+        "plays": 46,
         "share": 0.21
       }
     }
@@ -3844,6 +3844,33 @@
   },
   "recent": [
     {
+      "album": "Piyu",
+      "album_id": "5tN8E8Lbysv1jANkyu9j2N",
+      "artist": "Piyu",
+      "artist_id": "5GxOy6YOaYJ9IaLSlwfoss",
+      "played_at": "2026-12-19T22:16:21.734000Z",
+      "track": "Firasatku",
+      "track_id": "2rXxg0zpMKkmXVi3EXHuIx"
+    },
+    {
+      "album": "Base Jam",
+      "album_id": "29V0UqbceqhyiL5xuXrbeg",
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "played_at": "2026-12-19T22:11:41.936000Z",
+      "track": "Takkan Berpaling Cinta - 2001 Version",
+      "track_id": "6aD0LhQgOB3RTaKKRrKvQD"
+    },
+    {
+      "album": "Side Pony",
+      "album_id": "1pXxKrTopCyALgXX7h5tmX",
+      "artist": "Lake Street Dive",
+      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
+      "played_at": "2026-12-19T14:12:08.249000Z",
+      "track": "Mistakes",
+      "track_id": "0Sox7tv3MK5h6AkFLUPHtY"
+    },
+    {
       "album": "Growth",
       "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
       "artist": "Olivia Dean",
@@ -3905,33 +3932,6 @@
       "played_at": "2026-12-19T13:41:27.555000Z",
       "track": "You Give Me Something",
       "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
-    },
-    {
-      "album": "In Motion Pictures",
-      "album_id": "2VNMoSXYKrjAAU4aqiTvtY",
-      "artist": "Elvis Costello",
-      "artist_id": "2BGRfQgtzikz1pzAD0kaEn",
-      "played_at": "2026-12-19T13:37:53.856000Z",
-      "track": "She",
-      "track_id": "31Tp5iKrVUayn65qhg06nE"
-    },
-    {
-      "album": "Retrospective 1990-2005 [Ltd. Deluxe Version]",
-      "album_id": "7HmJbm1e1f0BkwyjBwGiGJ",
-      "artist": "Natalie Merchant",
-      "artist_id": "73JEBdDEFeVaOLg3y0HhBD",
-      "played_at": "2026-12-19T13:34:45.744000Z",
-      "track": "One Fine Day - Remastered",
-      "track_id": "2CA4geWmbThuxj1BDaeBfy"
-    },
-    {
-      "album": "The Look Of Love",
-      "album_id": "4nmjBh2Td9I9x9JDncrQr3",
-      "artist": "Diana Krall",
-      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
-      "played_at": "2026-12-19T13:31:58.056000Z",
-      "track": "The Look Of Love",
-      "track_id": "3CDHydgW0ssTh59f0jy1y3"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 3,
-      "end": "2026-12-19",
-      "plays": 182,
+      "days": 4,
+      "end": "2026-12-20",
+      "plays": 185,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 3,
-      "end": "2026-12-19",
-      "plays": 182,
+      "days": 4,
+      "end": "2026-12-20",
+      "plays": 185,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 175,
-    "artists": 134,
-    "days_played": 4,
+    "albums": 178,
+    "artists": 135,
+    "days_played": 5,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-19",
-    "minutes": 875.44,
-    "plays": 212,
-    "tracks": 201
+    "last_day": "2026-12-20",
+    "minutes": 887.17,
+    "plays": 215,
+    "tracks": 204
   }
 }
