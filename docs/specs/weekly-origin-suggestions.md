@@ -1,6 +1,6 @@
 # Spec: weekly pull request with origin suggestions
 
-Status: Built, 2026-12-19 (#39). Builds on [ADR 0011](../adr/0011-artist-origin-from-a-seed.md) and the `--musicbrainz` option of `pipeline/suggest_origins.py` (#31).
+Status: Built, 2026-12-19 (#39; started from Cloudflare since #40). Builds on [ADR 0011](../adr/0011-artist-origin-from-a-seed.md) and the `--musicbrainz` option of `pipeline/suggest_origins.py` (#31).
 
 ## Goal
 
@@ -10,7 +10,7 @@ New artists show up as "Not yet known" on the site until the owner gives them an
 
 ### Workflow `.github/workflows/origins.yml`
 
-- Triggers: `schedule` on Mondays at 01:37 UTC (08:37 WIB), and `workflow_dispatch` to run it by hand. GitHub's schedule can run late or skip (ADR 0012); for a weekly job that is fine.
+- Triggers: `workflow_dispatch`, from the site's Worker on Mondays at 01:37 UTC (08:37 WIB) or by hand, and `schedule` at 04:37 UTC as a fallback. GitHub's schedule ran only a fraction of its hourly slots on 2026-12-18 and 19 (ADR 0012), so it cannot be the main trigger even for a weekly job (changed in #40). When both run, the second finds the pull request open, or nothing new, and stops.
 - Permissions: `contents: write`, `pull-requests: write`.
 - Steps:
   1. If an open pull request from the branch `bot/origin-suggestions` exists, stop: the owner has not finished last week's, and their edits on that branch must not be overwritten.

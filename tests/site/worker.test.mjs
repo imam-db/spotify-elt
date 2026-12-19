@@ -1,7 +1,7 @@
 // When the site's Worker starts the ingest (ADR 0010, 0012). Run with: node --test tests/site/*.test.*
 import test from "node:test";
 import assert from "node:assert/strict";
-import { triggerFor, HOURLY_CRON } from "../../site/_worker.js";
+import { triggerFor, workflowFor, HOURLY_CRON, ORIGINS_CRON } from "../../site/_worker.js";
 
 const BACKUP_CRON = "*/10 * * * *";
 const NOW = Date.parse("2026-12-19T05:17:00Z");
@@ -29,4 +29,10 @@ test("nothing starts while a run is queued or running", () => {
     assert.equal(triggerFor(cron, run(120, "queued"), NOW), null);
     assert.equal(triggerFor(cron, run(120, "in_progress"), NOW), null);
   }
+});
+
+test("the Monday cron starts origins.yml, the others the ingest", () => {
+  assert.equal(workflowFor(ORIGINS_CRON), "origins.yml");
+  assert.equal(workflowFor(HOURLY_CRON), "ingest.yml");
+  assert.equal(workflowFor(BACKUP_CRON), "ingest.yml");
 });

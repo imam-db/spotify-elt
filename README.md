@@ -115,7 +115,7 @@ uv run python -m pipeline.suggest_origins --append  # add them to the seed with 
 uv run python -m pipeline.suggest_origins --musicbrainz --append  # also ask MusicBrainz; its country goes into `note`
 ```
 
-Every Monday `.github/workflows/origins.yml` does this on its own: it runs the last of these commands and opens a pull request when there are new artists, with MusicBrainz suggestions in `note` ([spec](docs/specs/weekly-origin-suggestions.md)). The owner fills `origin` on that branch and merges; it can also be started by hand from the Actions tab. It needs the repo setting "Allow GitHub Actions to create and approve pull requests".
+Every Monday the site's Worker starts `.github/workflows/origins.yml`, which does this on its own (GitHub's schedule is only its fallback, three hours later): it runs the last of these commands and opens a pull request when there are new artists, with MusicBrainz suggestions in `note` ([spec](docs/specs/weekly-origin-suggestions.md)). The owner fills `origin` on that branch and merges; it can also be started by hand from the Actions tab. It needs the repo setting "Allow GitHub Actions to create and approve pull requests".
 
 Spotify's API has no country for an artist. With `--musicbrainz` the script asks [MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_API), an open music database, by ISRC first and then by exact name, at one request a second ([pipeline/musicbrainz.py](pipeline/musicbrainz.py)). Its answer lands in `note`, never in `origin`; a match by name only is starred in the list and marked "check" in the note, since another artist can share the name. Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not decided yet. dbt warns when unknown artists carry more than 10% of plays.
 
