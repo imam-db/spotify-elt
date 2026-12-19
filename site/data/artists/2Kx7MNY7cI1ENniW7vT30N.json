@@ -1,0 +1,74 @@
+{
+  "albums": 4,
+  "best_chart_rank": 2,
+  "days_played": 1,
+  "first_played_at": "2026-12-18T13:47:03.415000Z",
+  "id": "2Kx7MNY7cI1ENniW7vT30N",
+  "last_played_at": "2026-12-18T14:31:59.226000Z",
+  "minutes": 18.87,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Norah Jones",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W51"
+  },
+  "plays": 5,
+  "rank": 2,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "3ArSFkv4OQOosOvYTrZNIl",
+      "name": "Come Away With Me (Super Deluxe Edition)",
+      "plays": 2
+    },
+    {
+      "id": "1bqunVAYMifyWG4VXYRix5",
+      "name": "April's Gone (with Chris Stapleton)",
+      "plays": 1
+    },
+    {
+      "id": "0iDASlJ6faB4ZDVkKlqbHj",
+      "name": "Begin Again",
+      "plays": 1
+    },
+    {
+      "id": "3N9ECfsk4OUDKhmhPT3OPX",
+      "name": "Little Broken Hearts",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "3dQGIaKFqXMaWunmfxPNjN",
+      "name": "April's Gone (with Chris Stapleton)",
+      "plays": 1
+    },
+    {
+      "id": "11F7j5xGRbsajmUPrwkqDP",
+      "name": "It Was You",
+      "plays": 1
+    },
+    {
+      "id": "1SqwLblPWSihJlNC1AK0mz",
+      "name": "Good Morning",
+      "plays": 1
+    },
+    {
+      "id": "3oBsEd0mQKKge4HSSt5yV8",
+      "name": "Seven Years",
+      "plays": 1
+    },
+    {
+      "id": "1zNXF2svmdlNxfS5XeNUgr",
+      "name": "Don't Know Why",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 1
+}

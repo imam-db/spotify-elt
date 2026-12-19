@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 123,
-      "median_age_years": 18.0,
-      "new_music_share": 0.09
+      "dated_plays": 129,
+      "median_age_years": 16.0,
+      "new_music_share": 0.1
     },
     "365d": {
-      "dated_plays": 123,
-      "median_age_years": 18.0,
-      "new_music_share": 0.09
+      "dated_plays": 129,
+      "median_age_years": 16.0,
+      "new_music_share": 0.1
     },
     "7d": {
-      "dated_plays": 123,
-      "median_age_years": 18.0,
-      "new_music_share": 0.09
+      "dated_plays": 129,
+      "median_age_years": 16.0,
+      "new_music_share": 0.1
     },
     "90d": {
-      "dated_plays": 123,
-      "median_age_years": 18.0,
-      "new_music_share": 0.09
+      "dated_plays": 129,
+      "median_age_years": 16.0,
+      "new_music_share": 0.1
     },
     "all": {
-      "dated_plays": 123,
-      "median_age_years": 18.0,
-      "new_music_share": 0.09
+      "dated_plays": 129,
+      "median_age_years": 16.0,
+      "new_music_share": 0.1
     }
   },
-  "as_of": "2026-12-18T13:58:18.816000Z",
+  "as_of": "2026-12-18T23:56:06.450000Z",
   "chart": {
     "albums": [
       {
@@ -162,19 +162,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Norah Jones",
         "peak_rank": 2,
-        "plays": 4,
+        "plays": 5,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Dewa 19",
         "peak_rank": 3,
         "plays": 4,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     },
     "365d": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     },
     "7d": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     },
     "90d": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     },
     "all": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     }
   },
@@ -707,10 +707,10 @@
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
-          "plays": 4,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 18.87,
+          "name": "Norah Jones",
+          "plays": 5,
           "rank": 2,
           "spark": [
             0,
@@ -724,13 +724,13 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 14.33,
-          "name": "Norah Jones",
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 18.55,
+          "name": "Dewa 19",
           "plays": 4,
           "rank": 3,
           "spark": [
@@ -1385,10 +1385,10 @@
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
-          "plays": 4,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 18.87,
+          "name": "Norah Jones",
+          "plays": 5,
           "rank": 2,
           "spark": [
             0,
@@ -1402,13 +1402,13 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 14.33,
-          "name": "Norah Jones",
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 18.55,
+          "name": "Dewa 19",
           "plays": 4,
           "rank": 3,
           "spark": [
@@ -2063,10 +2063,10 @@
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
-          "plays": 4,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 18.87,
+          "name": "Norah Jones",
+          "plays": 5,
           "rank": 2,
           "spark": [
             0,
@@ -2080,13 +2080,13 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 14.33,
-          "name": "Norah Jones",
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 18.55,
+          "name": "Dewa 19",
           "plays": 4,
           "rank": 3,
           "spark": [
@@ -2741,10 +2741,10 @@
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
-          "plays": 4,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 18.87,
+          "name": "Norah Jones",
+          "plays": 5,
           "rank": 2,
           "spark": [
             0,
@@ -2758,13 +2758,13 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 14.33,
-          "name": "Norah Jones",
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 18.55,
+          "name": "Dewa 19",
           "plays": 4,
           "rank": 3,
           "spark": [
@@ -3419,10 +3419,10 @@
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
-          "plays": 4,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 18.87,
+          "name": "Norah Jones",
+          "plays": 5,
           "rank": 2,
           "spark": [
             0,
@@ -3436,13 +3436,13 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 14.33,
-          "name": "Norah Jones",
+          "id": "48bKH1ugFBhERC1rdojP9d",
+          "minutes": 18.55,
+          "name": "Dewa 19",
           "plays": 4,
           "rank": 3,
           "spark": [
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Absolution",
+      "album_id": "2Eq6RyxCm7qEAF2YLOxa4s",
+      "artist": "Muse",
+      "artist_id": "12Chz98pHFMPJEknJQMWvI",
+      "played_at": "2026-12-18T23:56:06.450000Z",
+      "track": "Hysteria",
+      "track_id": "0knbMPVHpFbsx38pLoYSRs"
+    },
+    {
+      "album": "Paramore",
+      "album_id": "4sgYpkIASM1jVlNC8Wp9oF",
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "played_at": "2026-12-18T23:52:18.874000Z",
+      "track": "(One of Those) Crazy Girls",
+      "track_id": "6JmV5cyTQ934NxLY4Z0tg1"
+    },
+    {
+      "album": "Let's Cheers To This",
+      "album_id": "3RSJ0kbP7TxLRqH7BqX8Gl",
+      "artist": "Sleeping With Sirens",
+      "artist_id": "3N8Hy6xQnQv1F1XCiyGQqA",
+      "played_at": "2026-12-18T23:48:45.860000Z",
+      "track": "Who Are You Now",
+      "track_id": "4FlTTDBPpmQO08EeF8GI8V"
+    },
+    {
+      "album": "Pinkish / Don't Try",
+      "album_id": "7fpFbFL4pSmgou3wF1l2Kc",
+      "artist": "Gerard Way",
+      "artist_id": "4YZ5ECfbM2xSTSQTJGBbO5",
+      "played_at": "2026-12-18T23:44:27.949000Z",
+      "track": "Don't Try",
+      "track_id": "28u3vSLy2OyVsZOlIAR6ba"
+    },
+    {
+      "album": "A Fever You Can't Sweat Out (20th Anniversary Deluxe)",
+      "album_id": "1pDZThfhTaBQRa2yDMOr1H",
+      "artist": "Panic! At The Disco",
+      "artist_id": "20JZFwl6HVl6yg8a4H3ZqK",
+      "played_at": "2026-12-18T23:39:20.940000Z",
+      "track": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off - 2025 Remaster",
+      "track_id": "4V9UHgbaP7tXRFJ0y86507"
+    },
+    {
+      "album": "April's Gone (with Chris Stapleton)",
+      "album_id": "1bqunVAYMifyWG4VXYRix5",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-18T14:31:59.226000Z",
+      "track": "April's Gone (with Chris Stapleton)",
+      "track_id": "3dQGIaKFqXMaWunmfxPNjN"
+    },
+    {
       "album": "Begin Again",
       "album_id": "0iDASlJ6faB4ZDVkKlqbHj",
       "artist": "Norah Jones",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-18T13:47:03.415000Z",
       "track": "Don't Know Why",
       "track_id": "1zNXF2svmdlNxfS5XeNUgr"
-    },
-    {
-      "album": "Forever, For Always, For Luther",
-      "album_id": "2yRAGKnGPPdigTqe3qsYeN",
-      "artist": "Dave Koz",
-      "artist_id": "0ZcJXldoq09BRIMl0Qh1Vm",
-      "played_at": "2026-12-18T13:40:15.417000Z",
-      "track": "If Only For One Night",
-      "track_id": "6O4i4aMjDM7JVexa5hA3sk"
-    },
-    {
-      "album": "Send One Your Love",
-      "album_id": "7g5WWkH9quZp6S3lxDBCV6",
-      "artist": "Boney James",
-      "artist_id": "1sBRcMH8DDR8Nsk2RoJmjS",
-      "played_at": "2026-12-18T13:34:58.914000Z",
-      "track": "Hold On Tight",
-      "track_id": "5qsm0eGh4vPXOOEKNrH6cX"
-    },
-    {
-      "album": "Find Someone Like You",
-      "album_id": "63okbbo4mM33XJt2DmYRgS",
-      "artist": "Jonas Wall",
-      "artist_id": "2Fawi4h6lz8tvYaHRkq7fo",
-      "played_at": "2026-12-18T13:29:53.716000Z",
-      "track": "Find Someone Like You",
-      "track_id": "0Y2ILiQA9YbWev5YpkzOu9"
-    },
-    {
-      "album": "Sinting",
-      "album_id": "1BSAoIN24X3k6KpY6WXasg",
-      "artist": "Semora",
-      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
-      "played_at": "2026-12-18T08:30:15.055000Z",
-      "track": "Sinting",
-      "track_id": "6AwLOdadRBnVUre8IeBinh"
-    },
-    {
-      "album": "in & out of spite",
-      "album_id": "6HID3xQnn3Rs0l7SenK0fx",
-      "artist": "MISTER TWO FIVE",
-      "artist_id": "3ktfXasHfUIS1KgXvjkg1o",
-      "played_at": "2026-12-18T08:07:31.363000Z",
-      "track": "mister kawasaki",
-      "track_id": "72SRtu3qWReFJhSGq0EroC"
-    },
-    {
-      "album": "Blinded By Yellow",
-      "album_id": "4ysTgWvw6rLxZzhtS7gkoQ",
-      "artist": "WONHO",
-      "artist_id": "6pC3vnUgNVITdYMMXefi6D",
-      "played_at": "2026-12-18T08:04:21.682000Z",
-      "track": "Blinded By Yellow",
-      "track_id": "0ohwDadM2JJ7AmAtFUv89W"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 2,
-      "end": "2026-12-18",
-      "plays": 93,
+      "days": 3,
+      "end": "2026-12-19",
+      "plays": 99,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 2,
-      "end": "2026-12-18",
-      "plays": 93,
+      "days": 3,
+      "end": "2026-12-19",
+      "plays": 99,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 110,
-    "artists": 88,
-    "days_played": 3,
+    "albums": 116,
+    "artists": 93,
+    "days_played": 4,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-18",
-    "minutes": 522.31,
-    "plays": 123,
-    "tracks": 115
+    "last_day": "2026-12-19",
+    "minutes": 546.91,
+    "plays": 129,
+    "tracks": 121
   }
 }

@@ -1,11 +1,11 @@
 {
-  "albums": 110,
-  "artists": 88,
+  "albums": 116,
+  "artists": 93,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
   },
-  "days_played": 3,
+  "days_played": 4,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -14,7 +14,7 @@
     0,
     0,
     0,
-    0,
+    5,
     0,
     0,
     0,
@@ -29,12 +29,12 @@
     0,
     0,
     21,
-    12,
+    13,
     14,
     0
   ],
-  "last_played_at": "2026-12-18T13:58:18.816000Z",
-  "minutes": 522.31,
+  "last_played_at": "2026-12-18T23:56:06.450000Z",
+  "minutes": 546.91,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 88,
-      "plays": 123
+      "new_artists": 93,
+      "plays": 129
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 26,
+        "plays": 27,
         "share": 0.21
       },
       "local": {
         "plays": 89,
-        "share": 0.72
+        "share": 0.69
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.07
+        "plays": 13,
+        "share": 0.1
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 26,
+        "abroad": 27,
         "local": 89,
         "month": "2026-12",
-        "unknown": 8
+        "unknown": 13
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 123,
+  "plays": 129,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 123,
+    "dated_plays": 129,
     "decades": [
       {
         "decade": 1980,
@@ -262,26 +262,26 @@
       {
         "decade": 1990,
         "plays": 32,
-        "share": 0.26
+        "share": 0.25
       },
       {
         "decade": 2000,
-        "plays": 29,
-        "share": 0.24
+        "plays": 30,
+        "share": 0.23
       },
       {
         "decade": 2010,
-        "plays": 22,
-        "share": 0.18
+        "plays": 25,
+        "share": 0.19
       },
       {
         "decade": 2020,
-        "plays": 38,
+        "plays": 40,
         "share": 0.31
       }
     ],
-    "mean_age_years": 16.1,
-    "median_age_years": 18.0,
+    "mean_age_years": 15.8,
+    "median_age_years": 16.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -350,13 +350,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 123,
+        "dated_plays": 129,
         "low_sample": false,
-        "median_age_years": 18.0,
+        "median_age_years": 16.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.09,
+    "new_music_share": 0.1,
     "oldest_track": {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -366,7 +366,7 @@
       "plays": 2,
       "release_year": 1983
     },
-    "reissue_share": 0.03
+    "reissue_share": 0.04
   },
   "top_albums": [
     {
@@ -458,14 +458,14 @@
       "rank": 1
     },
     {
-      "id": "48bKH1ugFBhERC1rdojP9d",
-      "name": "Dewa 19",
-      "plays": 4,
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 5,
       "rank": 2
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
-      "name": "Norah Jones",
+      "id": "48bKH1ugFBhERC1rdojP9d",
+      "name": "Dewa 19",
       "plays": 4,
       "rank": 3
     },
@@ -594,6 +594,6 @@
       "rank": 10
     }
   ],
-  "tracks": 115,
+  "tracks": 121,
   "year": 2026
 }
