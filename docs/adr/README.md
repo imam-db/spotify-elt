@@ -15,4 +15,5 @@ Why the big decisions were made. Accepted ADRs are not edited; when a decision c
 | [0009](0009-cloudflare-cron-backup-trigger.md) | A Cloudflare cron backs up GitHub's hourly schedule | Accepted; schedule superseded by 0010, main trigger by 0012 | 2026-12-17 |
 | [0010](0010-backup-cron-every-ten-minutes.md) | The backup cron checks every 10 minutes, with a 70-minute threshold | Accepted; main trigger superseded by 0012 | 2026-12-18 |
 | [0011](0011-artist-origin-from-a-seed.md) | Artist origin comes from a seed kept by hand; ISRC is only a default | Accepted | 2026-12-18 |
-| [0012](0012-cloudflare-cron-starts-the-hourly-ingest.md) | The Cloudflare cron starts the hourly ingest; GitHub's schedule is the fallback | Accepted | 2026-12-19 |
+| [0012](0012-cloudflare-cron-starts-the-hourly-ingest.md) | The Cloudflare cron starts the hourly ingest; GitHub's schedule is the fallback | Accepted; 30-minute gap superseded by 0013 | 2026-12-19 |
+| [0013](0013-hourly-trigger-five-minute-gap.md) | The hourly trigger yields only to a run from the last 5 minutes | Accepted | 2026-12-19 |

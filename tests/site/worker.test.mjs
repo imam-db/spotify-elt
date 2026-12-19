@@ -10,10 +10,11 @@ const run = (minutesAgo, status = "completed") => ({
   status,
 });
 
-test("the hourly cron starts a run unless one started in the last 30 minutes", () => {
+test("the hourly cron starts a run unless one started in the last 5 minutes", () => {
   assert.equal(triggerFor(HOURLY_CRON, run(60), NOW), "cloudflare");
-  assert.equal(triggerFor(HOURLY_CRON, run(30), NOW), "cloudflare");
-  assert.equal(triggerFor(HOURLY_CRON, run(10), NOW), null); // e.g. a run by hand
+  assert.equal(triggerFor(HOURLY_CRON, run(27), NOW), "cloudflare"); // a backup run at :50
+  assert.equal(triggerFor(HOURLY_CRON, run(7), NOW), "cloudflare"); // a backup run at :10
+  assert.equal(triggerFor(HOURLY_CRON, run(3), NOW), null); // e.g. a run by hand
   assert.equal(triggerFor(HOURLY_CRON, null, NOW), "cloudflare");
 });
 

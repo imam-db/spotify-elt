@@ -1,6 +1,6 @@
 # 0012. The Cloudflare cron starts the hourly ingest; GitHub's schedule is the fallback
 
-- Status: Accepted
+- Status: Accepted; the 30-minute gap superseded by [0013](0013-hourly-trigger-five-minute-gap.md)
 - Date: 2026-12-19
 
 ## Context
