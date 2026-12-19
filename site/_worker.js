@@ -8,16 +8,25 @@
 //                  the backup often runs at :00 to :10, and a longer gap would skip every hour.
 //   "*/10 * * * *" the backup (ADR 0010): only when nothing ran in the last 70 minutes, for when
 //                  the hourly call itself failed.
-// GitHub's schedule stays in ingest.yml every three hours, as the fallback if the token expires.
+//   "37 1 * * 1"   Mondays 08:37 WIB: starts origins.yml, the weekly pull request with origin
+//                  suggestions (spec weekly-origin-suggestions). That workflow skips the week
+//                  itself when last week's pull request is still open.
+// GitHub's schedule stays in ingest.yml every three hours and in origins.yml on Mondays three
+// hours later, as the fallback if the token expires.
 // Needs the secret GH_DISPATCH_TOKEN: a fine-grained token for imam-db/spotify-elt with
 // "Actions: read and write" and nothing else.
 const OLD_HOST = "spotify.vvizh.com";
 const NEW_HOST = "listening.vvizh.com";
 
-const WORKFLOW_URL =
-  "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml";
+const WORKFLOWS_URL = "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/";
 const MINUTE = 60 * 1000;
 export const HOURLY_CRON = "17 * * * *";
+export const ORIGINS_CRON = "37 1 * * 1";
+
+// Which workflow a cron starts.
+export function workflowFor(cron) {
+  return cron === ORIGINS_CRON ? "origins.yml" : "ingest.yml";
+}
 const HOURLY_GAP_MS = 5 * MINUTE;
 const BACKUP_GAP_MS = 70 * MINUTE;
 
@@ -32,8 +41,8 @@ export function triggerFor(cron, latestRun, now) {
   return since >= (hourly ? HOURLY_GAP_MS : BACKUP_GAP_MS) ? trigger : null;
 }
 
-async function github(path, token, init = {}) {
-  return fetch(WORKFLOW_URL + path, {
+async function github(workflow, path, token, init = {}) {
+  return fetch(WORKFLOWS_URL + workflow + path, {
     ...init,
     headers: {
       Accept: "application/vnd.github+json",
@@ -51,7 +60,7 @@ async function startIngest(env, cron, now) {
     console.log(`cron ${cron}: GH_DISPATCH_TOKEN is not set, skipping`);
     return;
   }
-  const res = await github("/runs?per_page=1", token);
+  const res = await github("ingest.yml", "/runs?per_page=1", token);
   if (!res.ok) {
     console.log(`cron ${cron}: listing runs failed with ${res.status}`);
     return;
@@ -62,12 +71,27 @@ async function startIngest(env, cron, now) {
     console.log(`cron ${cron}: last run ${latest.created_at} (${latest.display_title}), nothing to do`);
     return;
   }
-  const dispatch = await github("/dispatches", token, {
+  const dispatch = await github("ingest.yml", "/dispatches", token, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ ref: "main", inputs: { trigger } }),
   });
   console.log(`cron ${cron}: workflow_dispatch (${trigger}) returned ${dispatch.status}`);
+}
+
+// No check first: origins.yml has a concurrency group and skips the week on its own.
+async function startOrigins(env, cron) {
+  const token = env.GH_DISPATCH_TOKEN;
+  if (!token) {
+    console.log(`cron ${cron}: GH_DISPATCH_TOKEN is not set, skipping`);
+    return;
+  }
+  const dispatch = await github("origins.yml", "/dispatches", token, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  console.log(`cron ${cron}: workflow_dispatch (origins) returned ${dispatch.status}`);
 }
 
 export default {
@@ -81,6 +105,9 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(startIngest(env, controller.cron, controller.scheduledTime));
+    const { cron, scheduledTime } = controller;
+    ctx.waitUntil(
+      workflowFor(cron) === "origins.yml" ? startOrigins(env, cron) : startIngest(env, cron, scheduledTime),
+    );
   },
 };

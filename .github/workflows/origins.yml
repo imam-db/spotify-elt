@@ -4,8 +4,11 @@ name: origins
 # (spec weekly-origin-suggestions, ADR 0011). Never writes `origin` itself.
 
 on:
+  # The site's Worker starts this on Mondays at 01:37 UTC (08:37 WIB). GitHub's own schedule,
+  # which often runs late or not at all, is the fallback three hours later: after a Worker run
+  # it finds the pull request already open, or nothing new, and does nothing.
   schedule:
-    - cron: "37 1 * * 1"  # Mondays, 08:37 WIB
+    - cron: "37 4 * * 1"
   workflow_dispatch:
 
 permissions:
