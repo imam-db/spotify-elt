@@ -1,0 +1,31 @@
+// When the site's Worker starts the ingest (ADR 0010, 0012). Run with: node --test tests/site/*.test.*
+import test from "node:test";
+import assert from "node:assert/strict";
+import { triggerFor, HOURLY_CRON } from "../../site/_worker.js";
+
+const BACKUP_CRON = "*/10 * * * *";
+const NOW = Date.parse("2026-12-19T05:17:00Z");
+const run = (minutesAgo, status = "completed") => ({
+  created_at: new Date(NOW - minutesAgo * 60000).toISOString(),
+  status,
+});
+
+test("the hourly cron starts a run unless one started in the last 30 minutes", () => {
+  assert.equal(triggerFor(HOURLY_CRON, run(60), NOW), "cloudflare");
+  assert.equal(triggerFor(HOURLY_CRON, run(30), NOW), "cloudflare");
+  assert.equal(triggerFor(HOURLY_CRON, run(10), NOW), null); // e.g. a run by hand
+  assert.equal(triggerFor(HOURLY_CRON, null, NOW), "cloudflare");
+});
+
+test("the backup cron waits 70 minutes after the last run", () => {
+  assert.equal(triggerFor(BACKUP_CRON, run(69), NOW), null);
+  assert.equal(triggerFor(BACKUP_CRON, run(70), NOW), "backup");
+  assert.equal(triggerFor(BACKUP_CRON, null, NOW), "backup");
+});
+
+test("nothing starts while a run is queued or running", () => {
+  for (const cron of [HOURLY_CRON, BACKUP_CRON]) {
+    assert.equal(triggerFor(cron, run(120, "queued"), NOW), null);
+    assert.equal(triggerFor(cron, run(120, "in_progress"), NOW), null);
+  }
+});

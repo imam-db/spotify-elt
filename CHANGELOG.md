@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#37](https://github.com/imam-db/spotify-elt/pull/37) | The Worker's cron starts the ingest at :17 every hour; GitHub's schedule drops to a three-hourly fallback | [ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) |
 | 2026-12-19 | [#36](https://github.com/imam-db/spotify-elt/pull/36) | Seed: `ID` for the last 17 artists without an origin; every played artist now has one | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#35](https://github.com/imam-db/spotify-elt/pull/35) | Seed: Of Monsters and Men `IS` | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#34](https://github.com/imam-db/spotify-elt/pull/34) | Seed: origin for the last seven unknown artists, looked up by the owner; no plays left as unknown | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -40,6 +41,17 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: Cloudflare starts the hourly ingest ([#37](https://github.com/imam-db/spotify-elt/pull/37))
+
+### Changed
+- `site/_worker.js` and `wrangler.jsonc`: a new cron at `17 * * * *` starts `ingest.yml` with `trigger: cloudflare`, unless a run is queued, running or started in the last 30 minutes. The 10-minute backup with its 70-minute threshold stays (ADR 0010).
+- `ingest.yml`: GitHub's schedule moves from every hour to `47 */3 * * *`, a fallback that does not need the Worker's token.
+- `/pipeline`: runs from the Worker's hourly cron count as on time, next to GitHub's schedule; the runs list now reads up to three pages for its 8 days.
+
+### Added
+- ADR 0012, with the numbers behind it: in the day before, 15 runs came from the backup and 4 from GitHub's schedule.
+- `tests/site/worker.test.mjs` for when the Worker starts a run, and a slot test for `cloudflare` runs; CI runs both kinds of site test.
 
 ## 2026-12-19: origin for every played artist ([#36](https://github.com/imam-db/spotify-elt/pull/36))
 

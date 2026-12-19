@@ -1,15 +1,18 @@
 name: ingest
-# Shown as the run's title, so the /pipeline page can tell schedule, backup and
-# manual runs apart (spec listening-angles; the backup Worker sends trigger=backup).
+# Shown as the run's title, so the /pipeline page can tell the runs apart (spec
+# listening-angles): the site's Worker sends trigger=cloudflare (hourly) or backup.
 run-name: "ingest (${{ inputs.trigger || github.event_name }})"
 
 on:
   schedule:
-    - cron: "17 * * * *"  # hourly; Spotify only keeps the last 50 plays
+    # The Cloudflare Worker starts this every hour (ADR 0012). GitHub's own cron is only the
+    # fallback for when the Worker's token stops working: every three hours, about as long as
+    # Spotify's last 50 plays last.
+    - cron: "47 */3 * * *"
   workflow_dispatch:
     inputs:
       trigger:
-        description: Who started the run; the Cloudflare backup cron sends "backup"
+        description: Who started the run; the Cloudflare Worker sends "cloudflare" or "backup"
         required: false
         default: workflow_dispatch
 

@@ -1,22 +1,34 @@
 // fetch: moves visitors from the old host to listening.vvizh.com (ADR 0007), keeping path and
 // query. Every other request is served from the static files in ./site.
 //
-// scheduled: a backup for GitHub's hourly cron, which can run late or skip a slot (ADR 0009,
-// 0010). Every 10 minutes it asks GitHub when the ingest workflow last ran, and starts it with
-// workflow_dispatch only when nothing ran in the last 70 minutes. Needs the secret GH_DISPATCH_TOKEN: a
-// fine-grained token for imam-db/spotify-elt with "Actions: read and write" and nothing else.
+// scheduled: starts the hourly ingest (ADR 0012). GitHub's own cron runs late or skips slots,
+// so the Worker is the main trigger:
+//   "17 * * * *"   the hourly run, sent as trigger "cloudflare", unless a run is queued, running
+//                  or started in the last 30 minutes (someone ran it by hand, say).
+//   "*/10 * * * *" the backup (ADR 0010): only when nothing ran in the last 70 minutes, for when
+//                  the hourly call itself failed.
+// GitHub's schedule stays in ingest.yml every three hours, as the fallback if the token expires.
+// Needs the secret GH_DISPATCH_TOKEN: a fine-grained token for imam-db/spotify-elt with
+// "Actions: read and write" and nothing else.
 const OLD_HOST = "spotify.vvizh.com";
 const NEW_HOST = "listening.vvizh.com";
 
 const WORKFLOW_URL =
   "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml";
-const RECENT_MS = 70 * 60 * 1000;
+const MINUTE = 60 * 1000;
+export const HOURLY_CRON = "17 * * * *";
+const HOURLY_GAP_MS = 30 * MINUTE;
+const BACKUP_GAP_MS = 70 * MINUTE;
 
-// Decides from the newest workflow run (or none) whether a backup run is needed.
-export function needsBackup(latestRun, now) {
-  if (!latestRun) return true;
-  if (latestRun.status !== "completed") return false; // queued or running
-  return now - Date.parse(latestRun.created_at) >= RECENT_MS;
+// Decides from the cron that fired and the newest workflow run (or none) whether to start the
+// ingest, and with which trigger name; null means nothing to do.
+export function triggerFor(cron, latestRun, now) {
+  const hourly = cron === HOURLY_CRON;
+  const trigger = hourly ? "cloudflare" : "backup";
+  if (!latestRun) return trigger;
+  if (latestRun.status !== "completed") return null; // queued or running
+  const since = now - Date.parse(latestRun.created_at);
+  return since >= (hourly ? HOURLY_GAP_MS : BACKUP_GAP_MS) ? trigger : null;
 }
 
 async function github(path, token, init = {}) {
@@ -32,28 +44,29 @@ async function github(path, token, init = {}) {
   });
 }
 
-async function backupIngest(env, now) {
+async function startIngest(env, cron, now) {
   const token = env.GH_DISPATCH_TOKEN;
   if (!token) {
-    console.log("backup cron: GH_DISPATCH_TOKEN is not set, skipping");
+    console.log(`cron ${cron}: GH_DISPATCH_TOKEN is not set, skipping`);
     return;
   }
   const res = await github("/runs?per_page=1", token);
   if (!res.ok) {
-    console.log(`backup cron: listing runs failed with ${res.status}`);
+    console.log(`cron ${cron}: listing runs failed with ${res.status}`);
     return;
   }
   const latest = (await res.json()).workflow_runs?.[0];
-  if (!needsBackup(latest, now)) {
-    console.log(`backup cron: last run ${latest.created_at} (${latest.event}), nothing to do`);
+  const trigger = triggerFor(cron, latest, now);
+  if (!trigger) {
+    console.log(`cron ${cron}: last run ${latest.created_at} (${latest.display_title}), nothing to do`);
     return;
   }
   const dispatch = await github("/dispatches", token, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ref: "main", inputs: { trigger: "backup" } }),
+    body: JSON.stringify({ ref: "main", inputs: { trigger } }),
   });
-  console.log(`backup cron: workflow_dispatch returned ${dispatch.status}`);
+  console.log(`cron ${cron}: workflow_dispatch (${trigger}) returned ${dispatch.status}`);
 }
 
 export default {
@@ -67,6 +80,6 @@ export default {
   },
 
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(backupIngest(env, controller.scheduledTime));
+    ctx.waitUntil(startIngest(env, controller.cron, controller.scheduledTime));
   },
 };

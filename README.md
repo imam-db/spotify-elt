@@ -22,7 +22,7 @@ Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one i
 
 The `recently-played` endpoint only keeps the **last 50 plays**. Fetch once a day and every play beyond the 50th is gone for good. Hourly runs are safe for about three hours of non-stop music between runs.
 
-GitHub runs scheduled workflows on a best-effort basis, so a slot can start late or not at all. The site's Worker therefore has a backup cron every 10 minutes ([ADR 0009](docs/adr/0009-cloudflare-cron-backup-trigger.md), [0010](docs/adr/0010-backup-cron-every-ten-minutes.md)): if `ingest.yml` has not run in the last 70 minutes, it starts it with `workflow_dispatch`. It needs one Worker secret, a fine-grained token for this repo with only "Actions: read and write":
+GitHub runs scheduled workflows on a best-effort basis, so a slot can start late or not at all. The site's Worker therefore starts the ingest itself ([ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md)): a cron at :17 every hour calls `workflow_dispatch`, and a backup cron every 10 minutes starts it if nothing ran in the last 70 minutes ([0010](docs/adr/0010-backup-cron-every-ten-minutes.md)). GitHub's own schedule stays every three hours, as the fallback if the Worker's token stops working. The Worker needs one secret, a fine-grained token for this repo with only "Actions: read and write":
 
 ```bash
 npx wrangler secret put GH_DISPATCH_TOKEN
@@ -119,7 +119,7 @@ Spotify's API has no country for an artist. With `--musicbrainz` the script asks
 
 ## Site
 
-`site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js` are tested with `node --test tests/site/*.test.cjs`. After `dbt build`, the ingest job runs
+`site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js`, and when the Worker starts a run, are tested with `node --test tests/site/*.test.cjs tests/site/*.test.mjs`. After `dbt build`, the ingest job runs
 
 ```bash
 uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/

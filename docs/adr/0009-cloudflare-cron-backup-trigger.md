@@ -1,6 +1,6 @@
 # 0009. A Cloudflare cron backs up GitHub's hourly schedule
 
-- Status: Accepted; schedule superseded by 0010
+- Status: Accepted; schedule superseded by 0010, main trigger superseded by [0012](0012-cloudflare-cron-starts-the-hourly-ingest.md)
 - Date: 2026-12-17
 
 ## Context

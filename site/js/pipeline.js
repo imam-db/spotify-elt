@@ -7,7 +7,7 @@ const RUNS_PAGE = "https://github.com/imam-db/spotify-elt/actions/workflows/inge
 // The first ingest run; slots before it are drawn as "not started yet".
 const PIPELINE_START = Date.parse("2026-12-17T06:34:19Z");
 const STATUS = {
-  ontime: ["On time", "ran on GitHub's schedule"],
+  ontime: ["On time", "ran on schedule, from Cloudflare or GitHub"],
   madeup: ["Made up", "run by the Cloudflare backup or by hand"],
   failed: ["Failed", "a run started and failed"],
   missed: ["Missed", "no run"],
@@ -15,7 +15,7 @@ const STATUS = {
   future: ["Later today", ""],
   before: ["Before the start", "the pipeline did not exist yet"],
 };
-const TRIGGER_NAMES = { schedule: "GitHub schedule", backup: "Cloudflare backup", manual: "by hand" };
+const TRIGGER_NAMES = { cloudflare: "Cloudflare hourly", schedule: "GitHub schedule", backup: "Cloudflare backup", manual: "by hand" };
 
 function ago(ms) {
   const min = Math.round(ms / 60000);
@@ -24,11 +24,11 @@ function ago(ms) {
   return min % 60 ? `${h}h ${String(min % 60).padStart(2, "0")}m` : plural(h, "hour");
 }
 
-// Two pages of 100 cover a week even with backup and manual runs on top of the hourly ones.
+// Three pages of 100 cover 8 days of hourly runs plus GitHub's fallback, backup and manual runs.
 // Unauthenticated: 60 calls an hour per visitor, and the repo is public.
 async function fetchRuns(since) {
   const runs = [];
-  for (let page = 1; page <= 2; page += 1) {
+  for (let page = 1; page <= 3; page += 1) {
     const url = `${RUNS_URL}?per_page=100&page=${page}&created=${encodeURIComponent(`>=${new Date(since).toISOString()}`)}`;
     const res = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
     if (!res.ok) throw new Error(`GitHub API: HTTP ${res.status}`);
@@ -106,7 +106,7 @@ function renderRuns(runs, now, lastPlay) {
   $("fresh").textContent = `Runs read live from GitHub${fresh.length ? ` · ${fresh.join(" · ")}` : ""}`;
   const missed = s.statuses.missed + s.statuses.failed;
   const stats = [
-    ["On time", s.statuses.ontime, "hours run on GitHub's schedule"],
+    ["On time", s.statuses.ontime, "hours run on schedule"],
     ["Made up", s.statuses.madeup, `from ${plural(s.triggers.backup, "backup run")} and ${plural(s.triggers.manual, "run")} by hand`],
     ["Missed", missed, s.failures ? `${plural(s.failures, "failed run")}` : "no failed runs"],
     ["Longest gap", s.longestGap ? ago(s.longestGap) : "–", "between two successful runs"],
@@ -119,7 +119,7 @@ function renderRuns(runs, now, lastPlay) {
         `Hourly slots for the last 7 days in WIB: ${s.statuses.ontime} on time, ${s.statuses.madeup} made up, ${missed} missed.`,
       )}" id="strip"></div>
       <figcaption><ul class="legend">
-        <li><span class="key ontime" aria-hidden="true"></span>On time (GitHub schedule)</li>
+        <li><span class="key ontime" aria-hidden="true"></span>On time (Cloudflare hourly or GitHub schedule)</li>
         <li><span class="key madeup" aria-hidden="true"></span>Made up (Cloudflare backup or by hand)</li>
         <li><span class="key missed" aria-hidden="true"></span>Missed</li>
         <li><span class="key failed" aria-hidden="true"></span>Failed</li>
