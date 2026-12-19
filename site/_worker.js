@@ -4,7 +4,8 @@
 // scheduled: starts the hourly ingest (ADR 0012). GitHub's own cron runs late or skips slots,
 // so the Worker is the main trigger:
 //   "17 * * * *"   the hourly run, sent as trigger "cloudflare", unless a run is queued, running
-//                  or started in the last 30 minutes (someone ran it by hand, say).
+//                  or started in the last 5 minutes (someone ran it by hand, say). Not longer:
+//                  the backup often runs at :00 to :10, and a longer gap would skip every hour.
 //   "*/10 * * * *" the backup (ADR 0010): only when nothing ran in the last 70 minutes, for when
 //                  the hourly call itself failed.
 // GitHub's schedule stays in ingest.yml every three hours, as the fallback if the token expires.
@@ -17,7 +18,7 @@ const WORKFLOW_URL =
   "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/ingest.yml";
 const MINUTE = 60 * 1000;
 export const HOURLY_CRON = "17 * * * *";
-const HOURLY_GAP_MS = 30 * MINUTE;
+const HOURLY_GAP_MS = 5 * MINUTE;
 const BACKUP_GAP_MS = 70 * MINUTE;
 
 // Decides from the cron that fired and the newest workflow run (or none) whether to start the
