@@ -1,6 +1,6 @@
 {
-  "albums": 123,
-  "artists": 100,
+  "albums": 129,
+  "artists": 101,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -16,9 +16,9 @@
     0,
     5,
     4,
-    4,
+    5,
     0,
-    0,
+    5,
     8,
     13,
     11,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-19T01:18:18.889000Z",
-  "minutes": 588.46,
+  "last_played_at": "2026-12-19T03:47:24.563000Z",
+  "minutes": 611.91,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 100,
-      "plays": 137
+      "new_artists": 101,
+      "plays": 143
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 40,
-        "local": 89,
+        "abroad": 43,
+        "local": 95,
         "month": "2026-12",
-        "unknown": 8
+        "unknown": 5
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 137,
+  "plays": 143,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 137,
+    "dated_plays": 143,
     "decades": [
       {
         "decade": 1980,
@@ -262,26 +262,26 @@
       {
         "decade": 1990,
         "plays": 32,
-        "share": 0.23
+        "share": 0.22
       },
       {
         "decade": 2000,
-        "plays": 36,
+        "plays": 37,
         "share": 0.26
       },
       {
         "decade": 2010,
-        "plays": 27,
-        "share": 0.2
+        "plays": 30,
+        "share": 0.21
       },
       {
         "decade": 2020,
-        "plays": 40,
+        "plays": 42,
         "share": 0.29
       }
     ],
-    "mean_age_years": 16.0,
-    "median_age_years": 18.0,
+    "mean_age_years": 15.7,
+    "median_age_years": 16.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -350,9 +350,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 137,
+        "dated_plays": 143,
         "low_sample": false,
-        "median_age_years": 18.0,
+        "median_age_years": 16.0,
         "month": "2026-12"
       }
     ],
@@ -458,56 +458,56 @@
       "rank": 1
     },
     {
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "name": "Of Monsters and Men",
+      "plays": 5,
+      "rank": 2
+    },
+    {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
       "plays": 5,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "48bKH1ugFBhERC1rdojP9d",
       "name": "Dewa 19",
       "plays": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 3,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "57rIw0vk3eEuJlVblR4CrE",
       "name": "Once Mekel",
       "plays": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "4ucwey7FxkHXkLK7jSfevU",
       "name": "Andra & The Backbone",
       "plays": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "name": "Ari Lasso",
       "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "0nmQIMXWTXfhgOBdNzhGOs",
       "name": "Avenged Sevenfold",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "14kOlzXpWXGqpmhb05NcyU",
       "name": "Kla Project",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
       "plays": 2,
       "rank": 10
     }
@@ -594,6 +594,6 @@
       "rank": 10
     }
   ],
-  "tracks": 128,
+  "tracks": 134,
   "year": 2026
 }

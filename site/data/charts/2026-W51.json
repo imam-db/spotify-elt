@@ -253,9 +253,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "movement": "new",
-      "name": "Norah Jones",
+      "name": "Of Monsters and Men",
       "peak_rank": 2,
       "plays": 5,
       "previous_rank": null,
@@ -263,29 +263,29 @@
       "weeks_on_chart": 1
     },
     {
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "movement": "new",
+      "name": "Norah Jones",
+      "peak_rank": 3,
+      "plays": 5,
+      "previous_rank": null,
+      "rank": 3,
+      "weeks_on_chart": 1
+    },
+    {
       "id": "48bKH1ugFBhERC1rdojP9d",
       "movement": "new",
       "name": "Dewa 19",
-      "peak_rank": 3,
+      "peak_rank": 4,
       "plays": 4,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 4,
       "weeks_on_chart": 1
     },
     {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "movement": "new",
       "name": "Padi",
-      "peak_rank": 4,
-      "plays": 3,
-      "previous_rank": null,
-      "rank": 4,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "57rIw0vk3eEuJlVblR4CrE",
-      "movement": "new",
-      "name": "Once Mekel",
       "peak_rank": 5,
       "plays": 3,
       "previous_rank": null,
@@ -293,9 +293,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "57rIw0vk3eEuJlVblR4CrE",
       "movement": "new",
-      "name": "Andra & The Backbone",
+      "name": "Once Mekel",
       "peak_rank": 6,
       "plays": 3,
       "previous_rank": null,
@@ -303,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "4ucwey7FxkHXkLK7jSfevU",
       "movement": "new",
-      "name": "Ari Lasso",
+      "name": "Andra & The Backbone",
       "peak_rank": 7,
       "plays": 3,
       "previous_rank": null,
@@ -313,19 +313,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "movement": "new",
-      "name": "Avenged Sevenfold",
+      "name": "Ari Lasso",
       "peak_rank": 8,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 8,
       "weeks_on_chart": 1
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
       "movement": "new",
-      "name": "Kla Project",
+      "name": "Avenged Sevenfold",
       "peak_rank": 9,
       "plays": 2,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Kla Project",
       "peak_rank": 10,
       "plays": 2,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Chrisye",
       "peak_rank": 11,
       "plays": 2,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Rafika Duri",
       "peak_rank": 12,
       "plays": 2,
       "previous_rank": null,
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "5YgSS2wjwdK1AwdWRDBjRa",
       "movement": "new",
-      "name": "Reza Artamevia",
+      "name": "Ahmad Band",
       "peak_rank": 13,
       "plays": 2,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "movement": "new",
-      "name": "Tarrarin",
+      "name": "Reza Artamevia",
       "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
       "movement": "new",
-      "name": "Rnjb Beats",
+      "name": "Tarrarin",
       "peak_rank": 15,
       "plays": 2,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "movement": "new",
-      "name": "Gigi",
+      "name": "Rnjb Beats",
       "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
       "movement": "new",
-      "name": "Base Jam",
+      "name": "Gigi",
       "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "movement": "new",
-      "name": "Dewa",
+      "name": "Base Jam",
       "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "19aDvXqd8iJncnUTcxy4Ge",
+      "id": "35dWPb7Tmq0WESp6KAUJ8w",
       "movement": "new",
-      "name": "Alexa",
+      "name": "Dewa",
       "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5E0ZEllVLvhodbjpK5k9s1",
+      "id": "74XFHRwlV6OrjEM0A2NCMF",
       "movement": "new",
-      "name": "POTRET",
+      "name": "Paramore",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,

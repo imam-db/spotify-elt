@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 137,
-      "median_age_years": 18.0,
+      "dated_plays": 143,
+      "median_age_years": 16.0,
       "new_music_share": 0.09
     },
     "365d": {
-      "dated_plays": 137,
-      "median_age_years": 18.0,
+      "dated_plays": 143,
+      "median_age_years": 16.0,
       "new_music_share": 0.09
     },
     "7d": {
-      "dated_plays": 137,
-      "median_age_years": 18.0,
+      "dated_plays": 143,
+      "median_age_years": 16.0,
       "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 137,
-      "median_age_years": 18.0,
+      "dated_plays": 143,
+      "median_age_years": 16.0,
       "new_music_share": 0.09
     },
     "all": {
-      "dated_plays": 137,
-      "median_age_years": 18.0,
+      "dated_plays": 143,
+      "median_age_years": 16.0,
       "new_music_share": 0.09
     }
   },
-  "as_of": "2026-12-19T01:18:18.889000Z",
+  "as_of": "2026-12-19T03:47:24.563000Z",
   "chart": {
     "albums": [
       {
@@ -162,9 +162,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "4dwdTW1Lfiq0cM8nBAqIIz",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Of Monsters and Men",
         "peak_rank": 2,
         "plays": 5,
         "previous_rank": null,
@@ -172,29 +172,29 @@
         "weeks_on_chart": 1
       },
       {
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "movement": "new",
+        "name": "Norah Jones",
+        "peak_rank": 3,
+        "plays": 5,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
         "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
         "name": "Dewa 19",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 4,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
         "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
         "name": "Padi",
-        "peak_rank": 4,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
-        "movement": "new",
-        "name": "Once Mekel",
         "peak_rank": 5,
         "plays": 3,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Andra & The Backbone",
+        "name": "Once Mekel",
         "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "id": "4ucwey7FxkHXkLK7jSfevU",
         "movement": "new",
-        "name": "Ari Lasso",
+        "name": "Andra & The Backbone",
         "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
@@ -222,19 +222,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0nmQIMXWTXfhgOBdNzhGOs",
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "movement": "new",
-        "name": "Avenged Sevenfold",
+        "name": "Ari Lasso",
         "peak_rank": 8,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 8,
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "0nmQIMXWTXfhgOBdNzhGOs",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Avenged Sevenfold",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2NteKKMj3takKR3ABTd279",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Chrisye",
+        "name": "Kla Project",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     },
     "365d": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     },
     "7d": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     },
     "90d": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     },
     "all": {
       "abroad": {
-        "plays": 40,
-        "share": 0.29
+        "plays": 43,
+        "share": 0.3
       },
       "local": {
-        "plays": 89,
-        "share": 0.65
+        "plays": 95,
+        "share": 0.66
       },
       "unknown": {
-        "plays": 8,
-        "share": 0.06
+        "plays": 5,
+        "share": 0.04
       }
     }
   },
@@ -707,11 +707,32 @@
           ]
         },
         {
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 19.12,
+          "name": "Of Monsters and Men",
+          "plays": 5,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
           "minutes": 18.87,
           "name": "Norah Jones",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -732,7 +753,7 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -753,7 +774,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -774,7 +795,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -816,7 +837,7 @@
           "minutes": 10.99,
           "name": "Ari Lasso",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -837,7 +858,7 @@
           "minutes": 17.55,
           "name": "Avenged Sevenfold",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -857,27 +878,6 @@
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 10.43,
-          "name": "Chrisye",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1385,11 +1385,32 @@
           ]
         },
         {
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 19.12,
+          "name": "Of Monsters and Men",
+          "plays": 5,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
           "minutes": 18.87,
           "name": "Norah Jones",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1410,7 +1431,7 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1431,7 +1452,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1452,7 +1473,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1494,7 +1515,7 @@
           "minutes": 10.99,
           "name": "Ari Lasso",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1515,7 +1536,7 @@
           "minutes": 17.55,
           "name": "Avenged Sevenfold",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1535,27 +1556,6 @@
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 10.43,
-          "name": "Chrisye",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2063,11 +2063,32 @@
           ]
         },
         {
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 19.12,
+          "name": "Of Monsters and Men",
+          "plays": 5,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
           "minutes": 18.87,
           "name": "Norah Jones",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2088,7 +2109,7 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2109,7 +2130,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2130,7 +2151,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2172,7 +2193,7 @@
           "minutes": 10.99,
           "name": "Ari Lasso",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2193,7 +2214,7 @@
           "minutes": 17.55,
           "name": "Avenged Sevenfold",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2213,27 +2234,6 @@
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 10.43,
-          "name": "Chrisye",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2741,11 +2741,32 @@
           ]
         },
         {
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 19.12,
+          "name": "Of Monsters and Men",
+          "plays": 5,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
           "minutes": 18.87,
           "name": "Norah Jones",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2766,7 +2787,7 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2787,7 +2808,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2808,7 +2829,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2850,7 +2871,7 @@
           "minutes": 10.99,
           "name": "Ari Lasso",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2871,7 +2892,7 @@
           "minutes": 17.55,
           "name": "Avenged Sevenfold",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2891,27 +2912,6 @@
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 10.43,
-          "name": "Chrisye",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3419,11 +3419,32 @@
           ]
         },
         {
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 19.12,
+          "name": "Of Monsters and Men",
+          "plays": 5,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
           "minutes": 18.87,
           "name": "Norah Jones",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3444,7 +3465,7 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3465,7 +3486,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3486,7 +3507,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3528,7 +3549,7 @@
           "minutes": 10.99,
           "name": "Ari Lasso",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3549,7 +3570,7 @@
           "minutes": 17.55,
           "name": "Avenged Sevenfold",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3569,27 +3590,6 @@
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 10.43,
-          "name": "Chrisye",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "All is Love and Pain in the Mouse Parade",
+      "album_id": "3EFTmIZhmh99NqPm85vn8b",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T03:47:24.563000Z",
+      "track": "The Actor",
+      "track_id": "6JUErtHigVLVCTKrNcgaEA"
+    },
+    {
+      "album": "The Walking Dead (AMC’s Original Soundtrack – Vol. 1)",
+      "album_id": "6m6doB3yM5Fehx4wukSvEs",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T03:38:52.153000Z",
+      "track": "Sinking Man - The Walking Dead Soundtrack",
+      "track_id": "2xC8hhXv0bs9idCEQLs6Un"
+    },
+    {
+      "album": "This Happiness",
+      "album_id": "4IyxEZYcdlaGjd34JZN9tK",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T03:36:05.073000Z",
+      "track": "This Happiness",
+      "track_id": "4PQsjg2Bfm7b7OhwLsbtio"
+    },
+    {
+      "album": "LIVE FROM VATNAGARÐAR",
+      "album_id": "2uPzmLNiwogDAiyKfl7HX5",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T03:32:11.753000Z",
+      "track": "Skeletons",
+      "track_id": "0NTvHRakuujdGeObYQE2Ed"
+    },
+    {
+      "album": "My Head Is An Animal",
+      "album_id": "4p9dVvZDaZliSjTCbFRhJy",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T03:28:44.073000Z",
+      "track": "Little Talks",
+      "track_id": "2ihCaVdNZmnHZWt0fvAM7B"
+    },
+    {
+      "album": "Brand New Eyes",
+      "album_id": "27UqZoE1kV6sIV6uQcI28A",
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "played_at": "2026-12-19T01:26:51.677000Z",
+      "track": "Turn It Off",
+      "track_id": "0q99swv2f9L5m8JHkF3sDC"
+    },
+    {
       "album": "Fast Times At Barrington High",
       "album_id": "2IEGo0H1J8AihVqaf5ghkJ",
       "artist": "The Academy Is...",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-19T01:04:36.889000Z",
       "track": "In Bloom",
       "track_id": "0lgiIwUU7Y10uXfKkgXdjk"
-    },
-    {
-      "album": "Move Along",
-      "album_id": "2DKhm6OXfWDgpiMJKMpXzN",
-      "artist": "The All-American Rejects",
-      "artist_id": "3vAaWhdBR38Q02ohXqaNHT",
-      "played_at": "2026-12-19T00:54:30.673000Z",
-      "track": "Stab My Back",
-      "track_id": "1kk6dap3AnDSs3p7pufUBy"
-    },
-    {
-      "album": "Three Cheers for Sweet Revenge",
-      "album_id": "3DuiGV3J09SUhvp8gqNx8h",
-      "artist": "My Chemical Romance",
-      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
-      "played_at": "2026-12-19T00:51:21.149000Z",
-      "track": "The Jetset Life Is Gonna Kill You",
-      "track_id": "7HKfrU3iuEFrKxTAfVznrG"
-    },
-    {
-      "album": "City of Evil",
-      "album_id": "55tK4Ab7XHTOKkw0xDz3AA",
-      "artist": "Avenged Sevenfold",
-      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "played_at": "2026-12-19T00:47:21.740000Z",
-      "track": "M.I.A.",
-      "track_id": "3PrvYgv97s5U752pIpDMNf"
-    },
-    {
-      "album": "City of Evil",
-      "album_id": "55tK4Ab7XHTOKkw0xDz3AA",
-      "artist": "Avenged Sevenfold",
-      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "played_at": "2026-12-19T00:15:27.550000Z",
-      "track": "M.I.A.",
-      "track_id": "3PrvYgv97s5U752pIpDMNf"
-    },
-    {
-      "album": "Absolution",
-      "album_id": "2Eq6RyxCm7qEAF2YLOxa4s",
-      "artist": "Muse",
-      "artist_id": "12Chz98pHFMPJEknJQMWvI",
-      "played_at": "2026-12-18T23:56:06.450000Z",
-      "track": "Hysteria",
-      "track_id": "0knbMPVHpFbsx38pLoYSRs"
-    },
-    {
-      "album": "Paramore",
-      "album_id": "4sgYpkIASM1jVlNC8Wp9oF",
-      "artist": "Paramore",
-      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
-      "played_at": "2026-12-18T23:52:18.874000Z",
-      "track": "(One of Those) Crazy Girls",
-      "track_id": "6JmV5cyTQ934NxLY4Z0tg1"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 107,
+      "plays": 113,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 107,
+      "plays": 113,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 123,
-    "artists": 100,
+    "albums": 129,
+    "artists": 101,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 588.46,
-    "plays": 137,
-    "tracks": 128
+    "minutes": 611.91,
+    "plays": 143,
+    "tracks": 134
   }
 }

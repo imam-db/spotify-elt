@@ -1,0 +1,79 @@
+{
+  "albums": 5,
+  "best_chart_rank": 2,
+  "days_played": 1,
+  "first_played_at": "2026-12-19T03:28:44.073000Z",
+  "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+  "last_played_at": "2026-12-19T03:47:24.563000Z",
+  "minutes": 19.12,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Of Monsters and Men",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W51"
+  },
+  "plays": 5,
+  "rank": 2,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "3EFTmIZhmh99NqPm85vn8b",
+      "name": "All is Love and Pain in the Mouse Parade",
+      "plays": 1
+    },
+    {
+      "id": "6m6doB3yM5Fehx4wukSvEs",
+      "name": "The Walking Dead (AMC’s Original Soundtrack – Vol. 1)",
+      "plays": 1
+    },
+    {
+      "id": "4IyxEZYcdlaGjd34JZN9tK",
+      "name": "This Happiness",
+      "plays": 1
+    },
+    {
+      "id": "2uPzmLNiwogDAiyKfl7HX5",
+      "name": "LIVE FROM VATNAGARÐAR",
+      "plays": 1
+    },
+    {
+      "id": "4p9dVvZDaZliSjTCbFRhJy",
+      "name": "My Head Is An Animal",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "6JUErtHigVLVCTKrNcgaEA",
+      "name": "The Actor",
+      "plays": 1
+    },
+    {
+      "id": "2xC8hhXv0bs9idCEQLs6Un",
+      "name": "Sinking Man - The Walking Dead Soundtrack",
+      "plays": 1
+    },
+    {
+      "id": "4PQsjg2Bfm7b7OhwLsbtio",
+      "name": "This Happiness",
+      "plays": 1
+    },
+    {
+      "id": "0NTvHRakuujdGeObYQE2Ed",
+      "name": "Skeletons",
+      "plays": 1
+    },
+    {
+      "id": "2ihCaVdNZmnHZWt0fvAM7B",
+      "name": "Little Talks",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 1
+}
