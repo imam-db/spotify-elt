@@ -1,6 +1,6 @@
 {
-  "albums": 135,
-  "artists": 105,
+  "albums": 152,
+  "artists": 118,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -24,17 +24,17 @@
     11,
     23,
     20,
-    6,
-    0,
-    0,
+    7,
+    5,
+    13,
     0,
     21,
     13,
     14,
     0
   ],
-  "last_played_at": "2026-12-19T09:00:11.107000Z",
-  "minutes": 672.57,
+  "last_played_at": "2026-12-19T11:47:48.943000Z",
+  "minutes": 743.47,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 105,
-      "plays": 159
+      "new_artists": 118,
+      "plays": 178
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 59,
+        "abroad": 63,
         "local": 96,
         "month": "2026-12",
-        "unknown": 4
+        "unknown": 19
       }
     ],
     "top_local_artists": [
@@ -249,39 +249,49 @@
       }
     ]
   },
-  "plays": 159,
+  "plays": 178,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 159,
+    "dated_plays": 178,
     "decades": [
       {
-        "decade": 1980,
-        "plays": 2,
+        "decade": 1960,
+        "plays": 1,
         "share": 0.01
+      },
+      {
+        "decade": 1970,
+        "plays": 1,
+        "share": 0.01
+      },
+      {
+        "decade": 1980,
+        "plays": 3,
+        "share": 0.02
       },
       {
         "decade": 1990,
         "plays": 32,
-        "share": 0.2
+        "share": 0.18
       },
       {
         "decade": 2000,
-        "plays": 40,
-        "share": 0.25
+        "plays": 50,
+        "share": 0.28
       },
       {
         "decade": 2010,
-        "plays": 36,
-        "share": 0.23
+        "plays": 42,
+        "share": 0.24
       },
       {
         "decade": 2020,
         "plays": 49,
-        "share": 0.31
+        "share": 0.28
       }
     ],
-    "mean_age_years": 15.0,
-    "median_age_years": 15.0,
+    "mean_age_years": 15.9,
+    "median_age_years": 16.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -350,21 +360,21 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 159,
+        "dated_plays": 178,
         "low_sample": false,
-        "median_age_years": 15.0,
+        "median_age_years": 16.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.08,
+    "new_music_share": 0.07,
     "oldest_track": {
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "id": "0BunGQl83pcs99Gx6YgGNX",
+      "artist": "Dionne Warwick",
+      "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
+      "id": "6QhJngmKqelOcCc3bUiKYY",
       "is_reissue": false,
-      "name": "Semesra Pesona",
-      "plays": 2,
-      "release_year": 1983
+      "name": "What the World Needs Now (Is Love)",
+      "plays": 1,
+      "release_year": 1967
     },
     "reissue_share": 0.06
   },
@@ -378,12 +388,20 @@
       "rank": 1
     },
     {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3ArSFkv4OQOosOvYTrZNIl",
+      "name": "Come Away With Me (Super Deluxe Edition)",
+      "plays": 4,
+      "rank": 2
+    },
+    {
       "artist": "Andra & The Backbone",
       "artist_id": "4ucwey7FxkHXkLK7jSfevU",
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Rnjb Beats",
@@ -391,21 +409,13 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 3,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Of Monsters and Men",
       "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
-      "plays": 3,
-      "rank": 4
-    },
-    {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "3ArSFkv4OQOosOvYTrZNIl",
-      "name": "Come Away With Me (Super Deluxe Edition)",
       "plays": 3,
       "rank": 5
     },
@@ -458,15 +468,15 @@
       "rank": 1
     },
     {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "name": "Coldplay",
-      "plays": 9,
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 10,
       "rank": 2
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
-      "name": "Norah Jones",
-      "plays": 6,
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
+      "plays": 9,
       "rank": 3
     },
     {
@@ -594,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 150,
+  "tracks": 169,
   "year": 2026
 }

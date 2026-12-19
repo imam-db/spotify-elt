@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 159,
-      "median_age_years": 15.0,
-      "new_music_share": 0.08
+      "dated_plays": 178,
+      "median_age_years": 16.0,
+      "new_music_share": 0.07
     },
     "365d": {
-      "dated_plays": 159,
-      "median_age_years": 15.0,
-      "new_music_share": 0.08
+      "dated_plays": 178,
+      "median_age_years": 16.0,
+      "new_music_share": 0.07
     },
     "7d": {
-      "dated_plays": 159,
-      "median_age_years": 15.0,
-      "new_music_share": 0.08
+      "dated_plays": 178,
+      "median_age_years": 16.0,
+      "new_music_share": 0.07
     },
     "90d": {
-      "dated_plays": 159,
-      "median_age_years": 15.0,
-      "new_music_share": 0.08
+      "dated_plays": 178,
+      "median_age_years": 16.0,
+      "new_music_share": 0.07
     },
     "all": {
-      "dated_plays": 159,
-      "median_age_years": 15.0,
-      "new_music_share": 0.08
+      "dated_plays": 178,
+      "median_age_years": 16.0,
+      "new_music_share": 0.07
     }
   },
-  "as_of": "2026-12-19T09:00:11.107000Z",
+  "as_of": "2026-12-19T11:47:48.943000Z",
   "chart": {
     "albums": [
       {
@@ -42,15 +42,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Norah Jones",
+        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "3ArSFkv4OQOosOvYTrZNIl",
+        "movement": "new",
+        "name": "Come Away With Me (Super Deluxe Edition)",
+        "peak_rank": 2,
+        "plays": 4,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Andra & The Backbone",
         "artist_id": "4ucwey7FxkHXkLK7jSfevU",
         "id": "4wbSuyTH7N2J9bEcQICdw3",
         "movement": "new",
         "name": "Season 2",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 3,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,10 +71,10 @@
         "id": "7HR1fm1dJEryGWTo2pTDTA",
         "movement": "new",
         "name": "Last Chapter",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 3,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,18 +83,6 @@
         "id": "3jk6oyfKCny48ZYb1CPjLa",
         "movement": "new",
         "name": "FEVER DREAM",
-        "peak_rank": 4,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Norah Jones",
-        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-        "id": "3ArSFkv4OQOosOvYTrZNIl",
-        "movement": "new",
-        "name": "Come Away With Me (Super Deluxe Edition)",
         "peak_rank": 5,
         "plays": 3,
         "previous_rank": null,
@@ -162,21 +162,21 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4gzpq5DPGxSnKTe4SA8HAU",
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
         "movement": "new",
-        "name": "Coldplay",
+        "name": "Norah Jones",
         "peak_rank": 2,
-        "plays": 9,
+        "plays": 10,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "4gzpq5DPGxSnKTe4SA8HAU",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Coldplay",
         "peak_rank": 3,
-        "plays": 6,
+        "plays": 9,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     },
     "365d": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     },
     "7d": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     },
     "90d": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     },
     "all": {
       "abroad": {
-        "plays": 59,
-        "share": 0.37
+        "plays": 63,
+        "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.6
+        "share": 0.54
       },
       "unknown": {
-        "plays": 4,
-        "share": 0.03
+        "plays": 19,
+        "share": 0.11
       }
     }
   },
@@ -477,13 +477,36 @@
           ]
         },
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 11.79,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 4,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -506,7 +529,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -528,29 +551,6 @@
           "id": "3jk6oyfKCny48ZYb1CPjLa",
           "minutes": 10.98,
           "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 8.83,
-          "name": "Come Away With Me (Super Deluxe Edition)",
           "plays": 3,
           "rank": 5,
           "spark": [
@@ -707,10 +707,10 @@
           ]
         },
         {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
-          "name": "Coldplay",
-          "plays": 9,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 35.14,
+          "name": "Norah Jones",
+          "plays": 10,
           "rank": 2,
           "spark": [
             0,
@@ -724,14 +724,14 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 22.17,
-          "name": "Norah Jones",
-          "plays": 6,
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 37.62,
+          "name": "Coldplay",
+          "plays": 9,
           "rank": 3,
           "spark": [
             0,
@@ -745,7 +745,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -1155,13 +1155,36 @@
           ]
         },
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 11.79,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 4,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1184,7 +1207,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1206,29 +1229,6 @@
           "id": "3jk6oyfKCny48ZYb1CPjLa",
           "minutes": 10.98,
           "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 8.83,
-          "name": "Come Away With Me (Super Deluxe Edition)",
           "plays": 3,
           "rank": 5,
           "spark": [
@@ -1385,10 +1385,10 @@
           ]
         },
         {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
-          "name": "Coldplay",
-          "plays": 9,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 35.14,
+          "name": "Norah Jones",
+          "plays": 10,
           "rank": 2,
           "spark": [
             0,
@@ -1402,14 +1402,14 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 22.17,
-          "name": "Norah Jones",
-          "plays": 6,
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 37.62,
+          "name": "Coldplay",
+          "plays": 9,
           "rank": 3,
           "spark": [
             0,
@@ -1423,7 +1423,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -1833,13 +1833,36 @@
           ]
         },
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 11.79,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 4,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1862,7 +1885,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1884,29 +1907,6 @@
           "id": "3jk6oyfKCny48ZYb1CPjLa",
           "minutes": 10.98,
           "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 8.83,
-          "name": "Come Away With Me (Super Deluxe Edition)",
           "plays": 3,
           "rank": 5,
           "spark": [
@@ -2063,10 +2063,10 @@
           ]
         },
         {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
-          "name": "Coldplay",
-          "plays": 9,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 35.14,
+          "name": "Norah Jones",
+          "plays": 10,
           "rank": 2,
           "spark": [
             0,
@@ -2080,14 +2080,14 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 22.17,
-          "name": "Norah Jones",
-          "plays": 6,
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 37.62,
+          "name": "Coldplay",
+          "plays": 9,
           "rank": 3,
           "spark": [
             0,
@@ -2101,7 +2101,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -2511,13 +2511,36 @@
           ]
         },
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 11.79,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 4,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2540,7 +2563,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2562,29 +2585,6 @@
           "id": "3jk6oyfKCny48ZYb1CPjLa",
           "minutes": 10.98,
           "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 8.83,
-          "name": "Come Away With Me (Super Deluxe Edition)",
           "plays": 3,
           "rank": 5,
           "spark": [
@@ -2741,10 +2741,10 @@
           ]
         },
         {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
-          "name": "Coldplay",
-          "plays": 9,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 35.14,
+          "name": "Norah Jones",
+          "plays": 10,
           "rank": 2,
           "spark": [
             0,
@@ -2758,14 +2758,14 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 22.17,
-          "name": "Norah Jones",
-          "plays": 6,
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 37.62,
+          "name": "Coldplay",
+          "plays": 9,
           "rank": 3,
           "spark": [
             0,
@@ -2779,7 +2779,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -3189,13 +3189,36 @@
           ]
         },
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 11.79,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 4,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3218,7 +3241,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3240,29 +3263,6 @@
           "id": "3jk6oyfKCny48ZYb1CPjLa",
           "minutes": 10.98,
           "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 8.83,
-          "name": "Come Away With Me (Super Deluxe Edition)",
           "plays": 3,
           "rank": 5,
           "spark": [
@@ -3419,10 +3419,10 @@
           ]
         },
         {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
-          "name": "Coldplay",
-          "plays": 9,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 35.14,
+          "name": "Norah Jones",
+          "plays": 10,
           "rank": 2,
           "spark": [
             0,
@@ -3436,14 +3436,14 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 22.17,
-          "name": "Norah Jones",
-          "plays": 6,
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 37.62,
+          "name": "Coldplay",
+          "plays": 9,
           "rank": 3,
           "spark": [
             0,
@@ -3457,7 +3457,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Live In Paris",
-      "album_id": "5VarMGaR1VFP4vlmzZsKgV",
-      "artist": "Diana Krall",
-      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
-      "played_at": "2026-12-19T09:00:11.107000Z",
-      "track": "Just The Way You Are",
-      "track_id": "1GGK81j5LaThJjnJHhfGDq"
+      "album": "The Stranger",
+      "album_id": "3IILMjMMnoN2sKzgesX8KV",
+      "artist": "Billy Joel",
+      "artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
+      "played_at": "2026-12-19T11:47:48.943000Z",
+      "track": "Just the Way You Are",
+      "track_id": "06RdYCp0UxsBtWsonHfSZz"
     },
     {
-      "album": "French Touch",
-      "album_id": "2bHQTGyLGnwMDqrsuMvTsQ",
-      "artist": "Carla Bruni",
-      "artist_id": "1HVwzNriKEjaeE06okqSpx",
-      "played_at": "2026-12-19T08:55:10.158000Z",
-      "track": "Moon River",
-      "track_id": "3sICyTPASesVzpfGc1nM2t"
+      "album": "Fly Me to the Moon (Acoustic)",
+      "album_id": "1ovLgVpS60gnpjz8l5ebnw",
+      "artist": "Angelina Jordan",
+      "artist_id": "0iQDOaYEA5i9RAF0Z73iXb",
+      "played_at": "2026-12-19T11:42:57.921000Z",
+      "track": "Fly Me to the Moon - Acoustic",
+      "track_id": "3pPHbJUQ7BjG7FWXn1uLcD"
     },
     {
-      "album": "What a Difference a Day Makes (from the Netflix Limited Series \"Black Rabbit\")",
-      "album_id": "3GKIxiQ8p5H77TPsK2TZ0l",
-      "artist": "RAYE",
-      "artist_id": "5KKpBU5eC2tJDzf0wmlRp2",
-      "played_at": "2026-12-19T08:51:55.253000Z",
-      "track": "What a Difference a Day Makes (from the Netflix Limited Series \"Black Rabbit\")",
-      "track_id": "1cq6HORyFRru04fKA5PJ5Z"
+      "album": "Renee Olstead",
+      "album_id": "0xBTBaqqZd6Vnmp0tJ3g42",
+      "artist": "Renee Olstead",
+      "artist_id": "19B0pJt4UEl3fUijGTRzxB",
+      "played_at": "2026-12-19T11:40:10.150000Z",
+      "track": "A Love That Will Last",
+      "track_id": "4bJbSERtCqK9D6DRUPMmMh"
     },
     {
-      "album": "Lovers Rock",
-      "album_id": "0NxA1D1taWpPdIc6uIlAi9",
-      "artist": "Sade",
-      "artist_id": "47zz7sob9NUcODy0BTDvKx",
-      "played_at": "2026-12-19T08:47:33.559000Z",
-      "track": "By Your Side",
-      "track_id": "7H3ojI1BsVy0dEJENqMt1k"
+      "album": "Tracy Chapman",
+      "album_id": "6hmmX5UP4rIvOpGSaPerV8",
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "played_at": "2026-12-19T11:36:37.504000Z",
+      "track": "Fast Car",
+      "track_id": "2M9ro2krNb7nr7HSprkEgo"
     },
     {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "album": "Not Too Late",
+      "album_id": "6hpBCxDD4f45hI0UMvOggI",
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T08:42:50.156000Z",
-      "track": "Come Away With Me",
-      "track_id": "6jGnykaS6TkWp15utXSAeI"
+      "played_at": "2026-12-19T11:31:40.255000Z",
+      "track": "Thinking About You",
+      "track_id": "0suRVpl5fIZVm7PuROSRsQ"
     },
     {
-      "album": "FEVER DREAM",
-      "album_id": "3jk6oyfKCny48ZYb1CPjLa",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:38:50.412000Z",
-      "track": "Sleepwalker",
-      "track_id": "12o5Dx6tvMTxyhqWO3BcRj"
+      "album": "Songs From The Analog Playground",
+      "album_id": "2nzu90QhAEQaZgZacFVApI",
+      "artist": "Charlie Hunter",
+      "artist_id": "0si9BxvM2C33fAIkr1pgUc",
+      "played_at": "2026-12-19T11:28:22.459000Z",
+      "track": "More Than This",
+      "track_id": "2xb1HCvRkwY0vof2Z6VMe9"
     },
     {
-      "album": "All is Love and Pain in the Mouse Parade",
-      "album_id": "3EFTmIZhmh99NqPm85vn8b",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:27:35.013000Z",
-      "track": "Television Love",
-      "track_id": "7gyrD315yebtMgzOzjAE7u"
+      "album": "Good Thing",
+      "album_id": "7J9fifadXb0PPSBWXctbi8",
+      "artist": "Leon Bridges",
+      "artist_id": "3qnGvpP8Yth1AqSBMqON5x",
+      "played_at": "2026-12-19T11:24:11.257000Z",
+      "track": "Beyond",
+      "track_id": "1Omt5bfz1tZUCqd26HxbS0"
     },
     {
-      "album": "Last Chapter",
-      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "played_at": "2026-12-19T04:23:16.497000Z",
-      "track": "Tentang Kamu",
-      "track_id": "4wyjvxLxB63yJbdlcoV51C"
+      "album": "Continuum",
+      "album_id": "2gR5VChCr7aKQ2Ybk6vpf3",
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "played_at": "2026-12-19T11:20:10.155000Z",
+      "track": "Slow Dancing in a Burning Room",
+      "track_id": "75zIfJpcYFYHSBMVlmdiYc"
     },
     {
-      "album": "FEVER DREAM",
-      "album_id": "3jk6oyfKCny48ZYb1CPjLa",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:22:53.699000Z",
-      "track": "Wild Roses",
-      "track_id": "7f8iBUiwio1oX5lAFwC5xI"
+      "album": "Corinne Bailey Rae",
+      "album_id": "141Mp3P2VKHQMhtkW1DyQg",
+      "artist": "Corinne Bailey Rae",
+      "artist_id": "29WzbAQtDnBJF09es0uddn",
+      "played_at": "2026-12-19T11:16:07.703000Z",
+      "track": "Trouble Sleeping",
+      "track_id": "7m8PDR3PRg5lPhWMdYrktc"
     },
     {
-      "album": "All is Love and Pain in the Mouse Parade",
-      "album_id": "3EFTmIZhmh99NqPm85vn8b",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:18:50.511000Z",
-      "track": "Tuna in a Can",
-      "track_id": "5gdyRfsh9WnlmXshalldJ4"
+      "album": "Greatest Hits",
+      "album_id": "6UadJ2GvNZBAIRZadmbii4",
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "played_at": "2026-12-19T11:12:38.465000Z",
+      "track": "Stand by Me - Live at the Late Show with David Letterman",
+      "track_id": "2gs8HVC6KXOQe76XggzZH5"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 129,
+      "plays": 148,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 129,
+      "plays": 148,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 135,
-    "artists": 105,
+    "albums": 152,
+    "artists": 118,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 672.57,
-    "plays": 159,
-    "tracks": 150
+    "minutes": 743.47,
+    "plays": 178,
+    "tracks": 169
   }
 }

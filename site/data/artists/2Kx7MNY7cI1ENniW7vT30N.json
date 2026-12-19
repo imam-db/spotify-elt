@@ -1,30 +1,40 @@
 {
-  "albums": 4,
-  "best_chart_rank": 3,
+  "albums": 6,
+  "best_chart_rank": 2,
   "days_played": 2,
   "first_played_at": "2026-12-18T13:47:03.415000Z",
   "id": "2Kx7MNY7cI1ENniW7vT30N",
-  "last_played_at": "2026-12-19T08:42:50.156000Z",
-  "minutes": 22.17,
+  "last_played_at": "2026-12-19T11:31:40.255000Z",
+  "minutes": 35.14,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 6
+      "plays": 10
     }
   ],
   "name": "Norah Jones",
   "peak_week": {
-    "plays": 6,
+    "plays": 10,
     "week": "2026-W51"
   },
-  "plays": 6,
-  "rank": 3,
+  "plays": 10,
+  "rank": 2,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 3
+      "plays": 4
+    },
+    {
+      "id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "name": "Feels Like Home",
+      "plays": 2
+    },
+    {
+      "id": "6hpBCxDD4f45hI0UMvOggI",
+      "name": "Not Too Late",
+      "plays": 1
     },
     {
       "id": "1bqunVAYMifyWG4VXYRix5",
@@ -43,6 +53,26 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "0suRVpl5fIZVm7PuROSRsQ",
+      "name": "Thinking About You",
+      "plays": 1
+    },
+    {
+      "id": "57Uj1R74XAM4cSkgSWgAF7",
+      "name": "Feelin' The Same Way",
+      "plays": 1
+    },
+    {
+      "id": "7zkLpY72g6lKQbiHDqri1S",
+      "name": "Sunrise",
+      "plays": 1
+    },
+    {
+      "id": "2MKLbFPQ3QDXpQ0KnS06Kl",
+      "name": "Those Sweet Words",
+      "plays": 1
+    },
     {
       "id": "6jGnykaS6TkWp15utXSAeI",
       "name": "Come Away With Me",
@@ -74,6 +104,6 @@
       "plays": 1
     }
   ],
-  "tracks": 6,
+  "tracks": 10,
   "weeks_on_chart": 1
 }

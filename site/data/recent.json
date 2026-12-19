@@ -1,6 +1,177 @@
 {
   "plays": [
     {
+      "album": "The Stranger",
+      "album_id": "3IILMjMMnoN2sKzgesX8KV",
+      "artist": "Billy Joel",
+      "artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
+      "played_at": "2026-12-19T11:47:48.943000Z",
+      "track": "Just the Way You Are",
+      "track_id": "06RdYCp0UxsBtWsonHfSZz"
+    },
+    {
+      "album": "Fly Me to the Moon (Acoustic)",
+      "album_id": "1ovLgVpS60gnpjz8l5ebnw",
+      "artist": "Angelina Jordan",
+      "artist_id": "0iQDOaYEA5i9RAF0Z73iXb",
+      "played_at": "2026-12-19T11:42:57.921000Z",
+      "track": "Fly Me to the Moon - Acoustic",
+      "track_id": "3pPHbJUQ7BjG7FWXn1uLcD"
+    },
+    {
+      "album": "Renee Olstead",
+      "album_id": "0xBTBaqqZd6Vnmp0tJ3g42",
+      "artist": "Renee Olstead",
+      "artist_id": "19B0pJt4UEl3fUijGTRzxB",
+      "played_at": "2026-12-19T11:40:10.150000Z",
+      "track": "A Love That Will Last",
+      "track_id": "4bJbSERtCqK9D6DRUPMmMh"
+    },
+    {
+      "album": "Tracy Chapman",
+      "album_id": "6hmmX5UP4rIvOpGSaPerV8",
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "played_at": "2026-12-19T11:36:37.504000Z",
+      "track": "Fast Car",
+      "track_id": "2M9ro2krNb7nr7HSprkEgo"
+    },
+    {
+      "album": "Not Too Late",
+      "album_id": "6hpBCxDD4f45hI0UMvOggI",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T11:31:40.255000Z",
+      "track": "Thinking About You",
+      "track_id": "0suRVpl5fIZVm7PuROSRsQ"
+    },
+    {
+      "album": "Songs From The Analog Playground",
+      "album_id": "2nzu90QhAEQaZgZacFVApI",
+      "artist": "Charlie Hunter",
+      "artist_id": "0si9BxvM2C33fAIkr1pgUc",
+      "played_at": "2026-12-19T11:28:22.459000Z",
+      "track": "More Than This",
+      "track_id": "2xb1HCvRkwY0vof2Z6VMe9"
+    },
+    {
+      "album": "Good Thing",
+      "album_id": "7J9fifadXb0PPSBWXctbi8",
+      "artist": "Leon Bridges",
+      "artist_id": "3qnGvpP8Yth1AqSBMqON5x",
+      "played_at": "2026-12-19T11:24:11.257000Z",
+      "track": "Beyond",
+      "track_id": "1Omt5bfz1tZUCqd26HxbS0"
+    },
+    {
+      "album": "Continuum",
+      "album_id": "2gR5VChCr7aKQ2Ybk6vpf3",
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "played_at": "2026-12-19T11:20:10.155000Z",
+      "track": "Slow Dancing in a Burning Room",
+      "track_id": "75zIfJpcYFYHSBMVlmdiYc"
+    },
+    {
+      "album": "Corinne Bailey Rae",
+      "album_id": "141Mp3P2VKHQMhtkW1DyQg",
+      "artist": "Corinne Bailey Rae",
+      "artist_id": "29WzbAQtDnBJF09es0uddn",
+      "played_at": "2026-12-19T11:16:07.703000Z",
+      "track": "Trouble Sleeping",
+      "track_id": "7m8PDR3PRg5lPhWMdYrktc"
+    },
+    {
+      "album": "Greatest Hits",
+      "album_id": "6UadJ2GvNZBAIRZadmbii4",
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "played_at": "2026-12-19T11:12:38.465000Z",
+      "track": "Stand by Me - Live at the Late Show with David Letterman",
+      "track_id": "2gs8HVC6KXOQe76XggzZH5"
+    },
+    {
+      "album": "Fun Machine EP",
+      "album_id": "0fhggG3ywOi3jav209WMoI",
+      "artist": "Lake Street Dive",
+      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
+      "played_at": "2026-12-19T11:09:48.958000Z",
+      "track": "I Want You Back",
+      "track_id": "6xsJn5g4oc2GYax11iFwCS"
+    },
+    {
+      "album": "Breakfast on the Morning Tram (Bonus Edition)",
+      "album_id": "6XmdcBZamVqXAQflgp9ksR",
+      "artist": "Stacey Kent",
+      "artist_id": "03EYBMnqSchCMp5D9qmFXi",
+      "played_at": "2026-12-19T11:05:29.228000Z",
+      "track": "What a Wonderful World",
+      "track_id": "7a4zmOB89TE5AC3nAMwhMN"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T11:00:51.456000Z",
+      "track": "Feelin' The Same Way",
+      "track_id": "57Uj1R74XAM4cSkgSWgAF7"
+    },
+    {
+      "album": "Wallflower",
+      "album_id": "6xUodRTpBiWXfQwPVZ5hIN",
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "played_at": "2026-12-19T10:57:53.548000Z",
+      "track": "Alone Again (Naturally)",
+      "track_id": "0JCfVb2qlq79Q479BUb0jK"
+    },
+    {
+      "album": "Here Where There Is Love",
+      "album_id": "1I5H0kXxePgiHJMFNhJws3",
+      "artist": "Dionne Warwick",
+      "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
+      "played_at": "2026-12-19T10:54:02.342000Z",
+      "track": "What the World Needs Now (Is Love)",
+      "track_id": "6QhJngmKqelOcCc3bUiKYY"
+    },
+    {
+      "album": "Time After Time",
+      "album_id": "721GzAQ3io1Koz4v0HMEur",
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "played_at": "2026-12-19T10:50:51.956000Z",
+      "track": "Time After Time (Time After Time)",
+      "track_id": "7ExSGiqt0W5xu3XoAwjnDm"
+    },
+    {
+      "album": "Woodland",
+      "album_id": "1lq6KMHFACcE6GQZysxnSZ",
+      "artist": "The Paper Kites",
+      "artist_id": "79hrYiudVcFyyxyJW0ipTy",
+      "played_at": "2026-12-19T10:46:51.456000Z",
+      "track": "Bloom - Bonus Track",
+      "track_id": "1HMQmOWrkieKYWlFsjUP3D"
+    },
+    {
+      "album": "Feels Like Home",
+      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T10:43:20.856000Z",
+      "track": "Sunrise",
+      "track_id": "7zkLpY72g6lKQbiHDqri1S"
+    },
+    {
+      "album": "Feels Like Home",
+      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T09:11:28.948000Z",
+      "track": "Those Sweet Words",
+      "track_id": "2MKLbFPQ3QDXpQ0KnS06Kl"
+    },
+    {
       "album": "Live In Paris",
       "album_id": "5VarMGaR1VFP4vlmzZsKgV",
       "artist": "Diana Krall",
@@ -728,177 +899,6 @@
       "played_at": "2026-12-17T14:14:32.824000Z",
       "track": "Hitamku",
       "track_id": "6y80ayvbK3OIi2pLvRY0tn"
-    },
-    {
-      "album": "The Singer-Songwriter",
-      "album_id": "3v8wT0Wg9KJVRsVJAO1Rbp",
-      "artist": "Bebi Romeo",
-      "artist_id": "4zUazOJyoPHwJcwFDL6mtJ",
-      "played_at": "2026-12-17T14:10:05.424000Z",
-      "track": "Bunga Terakhir",
-      "track_id": "0Sc9gR17FPe35uRtVe1rD3"
-    },
-    {
-      "album": "SATU",
-      "album_id": "2NF9NZQfpgEVtslQ8AA9U0",
-      "artist": "Noah",
-      "artist_id": "31aMmlq8isIAgojvmIwiS4",
-      "played_at": "2026-12-17T14:05:14.902000Z",
-      "track": "Kemesraan",
-      "track_id": "0lfIelUJKd6KktxK21o3FT"
-    },
-    {
-      "album": "Winning 11",
-      "album_id": "6nFdenkFLOxjD5eYaD6pZc",
-      "artist": "Yovie & Nuno",
-      "artist_id": "3DHOtJqv0Bw65ENlK4FiSF",
-      "played_at": "2026-12-17T13:59:55.223000Z",
-      "track": "Tak Setampan Romeo",
-      "track_id": "54aLrbeFF2z98O4sbkdny1"
-    },
-    {
-      "album": "Bersama",
-      "album_id": "7C0YJ8nBCeViW2agixbokz",
-      "artist": "Ratu",
-      "artist_id": "44XAmn8OQeCCeigsJuju7D",
-      "played_at": "2026-12-17T13:55:59.203000Z",
-      "track": "Salahkah Aku Terlalu Mencintaimu",
-      "track_id": "47ZMWI1QLORF4wGMd9YpZa"
-    },
-    {
-      "album": "Sabda Alam",
-      "album_id": "1AyNTu4yw9aJM9ningYjsL",
-      "artist": "Once Mekel",
-      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
-      "played_at": "2026-12-17T13:51:13.525000Z",
-      "track": "Sabda Alam",
-      "track_id": "3v8trqA4NUcQhZLBk6jRWa"
-    },
-    {
-      "album": "Pandawa Lima",
-      "album_id": "1aYiNBH11asv0vNU653O44",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-17T13:46:33.784000Z",
-      "track": "Kamulah Satu - Satunya",
-      "track_id": "51UJt6m37i6zpHEsASEdi7"
-    },
-    {
-      "album": "Best Cuts",
-      "album_id": "4IG85ecdfWPeECMX8N35xR",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-17T13:42:34.126000Z",
-      "track": "Yogyakarta",
-      "track_id": "4Guc4Epn4ZzeJlfEobL7wi"
-    },
-    {
-      "album": "The Best",
-      "album_id": "2kFxReqreHFoL6kvgXUAGE",
-      "artist": "Naif",
-      "artist_id": "69kihYAcQNLmqq6uJWulyP",
-      "played_at": "2026-12-17T13:37:26.824000Z",
-      "track": "Air & Api",
-      "track_id": "0Z3E3USDNRILRhQBwy0ljP"
-    },
-    {
-      "album": "Ello",
-      "album_id": "3drZS8rKcEkKSaxFJ4XA2s",
-      "artist": "Marcello Tahitoe",
-      "artist_id": "3Al8UPsWIzZPMApZDU9Isp",
-      "played_at": "2026-12-17T13:34:08.482000Z",
-      "track": "Pergi Untuk Kembali",
-      "track_id": "1WS4gL6sXWZ832B2SKYMq2"
-    },
-    {
-      "album": "Bunga Asmara",
-      "album_id": "4zQx4McYXURGPfuwDyrJGb",
-      "artist": "Keenan Nasution & His Gank",
-      "artist_id": "1bA79z6y0GLpJGDUxGWRXS",
-      "played_at": "2026-12-17T13:29:40.360000Z",
-      "track": "Nuansa Bening",
-      "track_id": "0LMn25FEPgSBslmq2GDcjh"
-    },
-    {
-      "album": "Kulihat, Kudengar, Kurasa",
-      "album_id": "4pzLKNjb0KZBh9KMuwccDU",
-      "artist": "Ari Lasso",
-      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "played_at": "2026-12-17T13:24:19.219000Z",
-      "track": "Mengejar Matahari",
-      "track_id": "5cGvCQYsh98oklfvH6Dl0n"
-    },
-    {
-      "album": "Cerita Cinta",
-      "album_id": "7fqO7s8kRiS08Cph3rkpOz",
-      "artist": "Kahitna",
-      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
-      "played_at": "2026-12-17T13:21:00.210000Z",
-      "track": "Cerita Cinta",
-      "track_id": "7Ehk7Ml72Hhe4ASO2Wa16j"
-    },
-    {
-      "album": "Keyakinan",
-      "album_id": "0N3BD5YQWBvEbjSYmCMGSF",
-      "artist": "Reza Artamevia",
-      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "played_at": "2026-12-17T13:16:35.724000Z",
-      "track": "Berharap Tak Berpisah",
-      "track_id": "5xKovpSlp7iKLMQTwGhOaD"
-    },
-    {
-      "album": "Album Satu",
-      "album_id": "60OnIH0pqdnbN6OqrY2tJI",
-      "artist": "Dea Mirella",
-      "artist_id": "78i9tlFRGQDDTeWAxzEjbs",
-      "played_at": "2026-12-17T13:12:27.948000Z",
-      "track": "Miliki Aku",
-      "track_id": "5PgVQ3G4C6P4CW2n9Y3Ktc"
-    },
-    {
-      "album": "Bahasa Kalbu",
-      "album_id": "4IQlUwtNfn3rpNSqhOEOLS",
-      "artist": "Titi DJ",
-      "artist_id": "2XHFhl3jenckLAT8SWVegS",
-      "played_at": "2026-12-17T13:07:52.025000Z",
-      "track": "Jangan Berhenti Mencintaiku",
-      "track_id": "3LRWiR47CbjuU7Jb2AcuVc"
-    },
-    {
-      "album": "Sesuatu Yang Tertunda",
-      "album_id": "6mkU1z9nlxjLcmFHz7TsX1",
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "played_at": "2026-12-17T13:03:13.419000Z",
-      "track": "Semua Tak Sama",
-      "track_id": "4DSOQ3kfCw70iWDswduLGN"
-    },
-    {
-      "album": "A Head Full of Dreams",
-      "album_id": "3cfAM8b8KqJRoIzt3zLKqw",
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "played_at": "2026-12-17T09:20:14.547000Z",
-      "track": "Up&Up",
-      "track_id": "31L9yLXSj6LpCFupyMV6CR"
-    },
-    {
-      "album": "Flags",
-      "album_id": "4JYjZh7R8F7Na5x1lVqOl9",
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "played_at": "2026-12-17T09:14:26.938000Z",
-      "track": "Flags",
-      "track_id": "2RZ8SjEJYJHZ8YCUzls77w"
-    },
-    {
-      "album": "feelslikeimfallinginlove",
-      "album_id": "6RjTapeTvms8jSeIRGc5Ve",
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "played_at": "2026-12-17T09:10:49.900000Z",
-      "track": "feelslikeimfallinginlove - Single Version",
-      "track_id": "1YsU8rW2u8z4F0pwOBQ4Ea"
     }
   ],
   "schema_version": 2
