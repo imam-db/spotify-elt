@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#30](https://github.com/imam-db/spotify-elt/pull/30) | Seed: origins for twelve new rock and emo artists; unknown back under 10% | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#29](https://github.com/imam-db/spotify-elt/pull/29) | Site: local share and music age on the overview, "Local vs abroad" and "Time machine" on the year page, and a new `/pipeline` page with the hourly runs of the last week and the dbt tests | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#28](https://github.com/imam-db/spotify-elt/pull/28) | Seed: origins for five new artists; unknown back under 10% | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#27](https://github.com/imam-db/spotify-elt/pull/27) | Pipeline facts: runs labelled by trigger, `pipeline.json` with dbt models and test results | [Spec](docs/specs/listening-angles.md) |
@@ -33,6 +34,14 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: seed update ([#30](https://github.com/imam-db/spotify-elt/pull/30))
+
+### Changed
+- `artist_origin.csv`: Avenged Sevenfold, Gerard Way, Green Day, My Chemical Romance, Panic! At The Disco, Paramore, Pierce The Veil, Sleeping With Sirens, The Academy Is... and The All-American Rejects (US), Muse and Neck Deep (GB), confirmed by the owner. Overnight plays of these artists took unknown to 15% and raised the dbt warning; it is now 6%.
+
+### Fixed
+- The seed keeps one line ending throughout (CRLF in the Windows working copy). Rows added with LF next to CRLF rows made DuckDB's CSV sniffer fail and `dbt seed` stop.
 
 ## 2026-12-18: local vs abroad, time machine and data kitchen on the site ([#29](https://github.com/imam-db/spotify-elt/pull/29))
 
