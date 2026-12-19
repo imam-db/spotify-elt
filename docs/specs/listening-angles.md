@@ -47,6 +47,8 @@ The site shows three groups, Indonesian, abroad (every other country) and not ye
 
 Lists artists that are not in the seed, most played first, with play count, ISRC prefixes seen and the default guess. `--append` adds them to the seed with `origin` empty, for the owner to fill. An empty `origin` means "not decided yet": the play falls through to the ISRC rule. The script never writes a country by itself.
 
+`--musicbrainz` (added after phase 5, #31) also asks MusicBrainz for each listed artist's country: by ISRC first, where the recording's credited artist must carry our artist's name, then by an exact-name search that must have a single top hit. The country, or the ISO code of the artist's area, goes into `note` as a suggestion; a match by name only says "check", because another artist can share the name (the Indonesian band Alexa matched a Korean singer). The client sends a User-Agent naming the repo, waits 1.1 s between calls and retries a 503 with back-off.
+
 ### Models
 
 - `int_artist_origin` (table): one row per artist that has a play, with `origin`, `origin_group` (`local`, `abroad`, `unknown`) and `origin_source`. Tests: unique `artist_id`; `origin_group` in the three values; `origin` matches `^[A-Z]{2}$` or is `unknown`.
