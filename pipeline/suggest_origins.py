@@ -20,11 +20,12 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from pipeline import musicbrainz
+from pipeline import musicbrainz, origin_pr
 
 DEFAULT_RAW = Path("data/raw/recently_played")
 DEFAULT_SEED = Path("dbt_spotify/seeds/artist_origin.csv")
@@ -146,6 +147,9 @@ def main() -> None:
     parser.add_argument(
         "--musicbrainz", action="store_true", help="look up each artist's country on MusicBrainz"
     )
+    parser.add_argument(
+        "--report", type=Path, help="write the list as Markdown, for the weekly pull request"
+    )
     args = parser.parse_args()
 
     seed_rows = read_seed(args.seed)
@@ -166,6 +170,12 @@ def main() -> None:
     )
     if args.append:
         print(f"{append(args.seed, todo, seed_rows, matches)} added to {args.seed}")
+    if args.report:
+        args.report.write_text(origin_pr.report(todo, matches), encoding="utf-8")
+    # For .github/workflows/origins.yml, like pipeline.extract's `added`.
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+            out.write(f"artists={len(todo)}\nfound={len(matches)}\n")
 
 
 if __name__ == "__main__":

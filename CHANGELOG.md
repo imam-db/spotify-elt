@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#39](https://github.com/imam-db/spotify-elt/pull/39) | Weekly workflow that opens a pull request with origin suggestions for new artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#38](https://github.com/imam-db/spotify-elt/pull/38) | The hourly trigger skips only for a run from the last 5 minutes, not 30, so the backup cannot keep it from ever running | [ADR 0013](docs/adr/0013-hourly-trigger-five-minute-gap.md) |
 | 2026-12-19 | [#37](https://github.com/imam-db/spotify-elt/pull/37) | The Worker's cron starts the ingest at :17 every hour; GitHub's schedule drops to a three-hourly fallback | [ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) |
 | 2026-12-19 | [#36](https://github.com/imam-db/spotify-elt/pull/36) | Seed: `ID` for the last 17 artists without an origin; every played artist now has one | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -42,6 +43,14 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: weekly origin suggestions ([#39](https://github.com/imam-db/spotify-elt/pull/39))
+
+### Added
+- `.github/workflows/origins.yml`: every Monday at 01:37 UTC (and by hand), runs `suggest_origins --musicbrainz --append` and, when the seed changed, opens a pull request from `bot/origin-suggestions` with a table of the artists and their MusicBrainz suggestions, plus a CHANGELOG entry. It skips the week while last week's pull request is still open. `origin` stays for the owner (ADR 0011).
+- `suggest_origins --report PATH` writes that table as Markdown, and the job's outputs `artists` and `found`.
+- `pipeline/origin_pr.py`: the pull request body and the CHANGELOG entry, with `tests/test_origin_pr.py`.
+- Spec `docs/specs/weekly-origin-suggestions.md` and a roadmap row.
 
 ## 2026-12-19: the hourly trigger's gap ([#38](https://github.com/imam-db/spotify-elt/pull/38))
 

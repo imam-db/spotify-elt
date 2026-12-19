@@ -1,0 +1,83 @@
+name: origins
+# Weekly: lists artists with plays and no origin, asks MusicBrainz about them, and opens a
+# pull request that adds them to the seed with empty `origin`, for the owner to fill
+# (spec weekly-origin-suggestions, ADR 0011). Never writes `origin` itself.
+
+on:
+  schedule:
+    - cron: "37 1 * * 1"  # Mondays, 08:37 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: origins
+  cancel-in-progress: false
+
+env:
+  BRANCH: bot/origin-suggestions
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # The owner may still be filling last week's; their pushes to the branch must stay.
+      - name: Skip while last week's pull request is open
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --state open --json number -q '.[0].number')
+          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+          if [ -n "$pr" ]; then echo "Pull request #$pr is still open; nothing to do this week." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - uses: astral-sh/setup-uv@v5
+        if: steps.open.outputs.pr == ''
+        with:
+          enable-cache: true
+
+      - if: steps.open.outputs.pr == ''
+        run: uv sync --frozen --no-dev
+
+      - name: Suggest origins
+        id: suggest
+        if: steps.open.outputs.pr == ''
+        run: uv run python -m pipeline.suggest_origins --musicbrainz --append --report origin-report.md
+
+      - name: Open the pull request
+        if: steps.open.outputs.pr == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTISTS: ${{ steps.suggest.outputs.artists }}
+          FOUND: ${{ steps.suggest.outputs.found }}
+        run: |
+          if git diff --quiet -- dbt_spotify/seeds/artist_origin.csv; then
+            echo "No new artists without an origin." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git add dbt_spotify/seeds/artist_origin.csv
+          git commit -m "data: $ARTISTS artists without an origin, from the weekly job"
+          git push --force origin "$BRANCH"
+          title="data: origin suggestions for $ARTISTS artists"
+          if ! url=$(gh pr create --base main --head "$BRANCH" --title "$title" --body-file origin-report.md); then
+            {
+              echo "GitHub did not let this workflow open a pull request. Turn on"
+              echo "Settings → Actions → General → \"Allow GitHub Actions to create and approve pull requests\","
+              echo "or open it by hand: ${{ github.server_url }}/${{ github.repository }}/compare/main...$BRANCH?expand=1"
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          pr=${url##*/}
+          uv run python -m pipeline.origin_pr changelog --pr "$pr" --artists "$ARTISTS" --found "$FOUND"
+          git add CHANGELOG.md
+          git commit -m "docs: CHANGELOG for #$pr"
+          git push origin "$BRANCH"
+          echo "Opened $url" >> "$GITHUB_STEP_SUMMARY"
