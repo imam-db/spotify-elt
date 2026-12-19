@@ -1,29 +1,49 @@
 {
-  "albums": 5,
-  "best_chart_rank": 2,
+  "albums": 7,
+  "best_chart_rank": 1,
   "days_played": 1,
   "first_played_at": "2026-12-19T03:28:44.073000Z",
   "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-  "last_played_at": "2026-12-19T03:47:24.563000Z",
-  "minutes": 19.12,
+  "last_played_at": "2026-12-19T04:27:35.013000Z",
+  "minutes": 52.06,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 14
     }
   ],
   "name": "Of Monsters and Men",
   "peak_week": {
-    "plays": 5,
+    "plays": 14,
     "week": "2026-W51"
   },
-  "plays": 5,
-  "rank": 2,
+  "plays": 14,
+  "rank": 1,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3EFTmIZhmh99NqPm85vn8b",
       "name": "All is Love and Pain in the Mouse Parade",
+      "plays": 5
+    },
+    {
+      "id": "3jk6oyfKCny48ZYb1CPjLa",
+      "name": "FEVER DREAM",
+      "plays": 2
+    },
+    {
+      "id": "4p9dVvZDaZliSjTCbFRhJy",
+      "name": "My Head Is An Animal",
+      "plays": 2
+    },
+    {
+      "id": "2uPzmLNiwogDAiyKfl7HX5",
+      "name": "LIVE FROM VATNAGARÐAR",
+      "plays": 2
+    },
+    {
+      "id": "1oQYM3uKcmLBHvdO7vzRLo",
+      "name": "My Head Is An Animal (The Cabin Sessions)",
       "plays": 1
     },
     {
@@ -35,45 +55,60 @@
       "id": "4IyxEZYcdlaGjd34JZN9tK",
       "name": "This Happiness",
       "plays": 1
-    },
-    {
-      "id": "2uPzmLNiwogDAiyKfl7HX5",
-      "name": "LIVE FROM VATNAGARÐAR",
-      "plays": 1
-    },
-    {
-      "id": "4p9dVvZDaZliSjTCbFRhJy",
-      "name": "My Head Is An Animal",
-      "plays": 1
     }
   ],
   "top_tracks": [
     {
+      "id": "7gyrD315yebtMgzOzjAE7u",
+      "name": "Television Love",
+      "plays": 1
+    },
+    {
+      "id": "7f8iBUiwio1oX5lAFwC5xI",
+      "name": "Wild Roses",
+      "plays": 1
+    },
+    {
+      "id": "5gdyRfsh9WnlmXshalldJ4",
+      "name": "Tuna in a Can",
+      "plays": 1
+    },
+    {
+      "id": "4hIE3oiWIoevdtFMywJgOu",
+      "name": "Ordinary Creature",
+      "plays": 1
+    },
+    {
+      "id": "310d8Vawp5kYDYrGrrTAzl",
+      "name": "King And Lionheart",
+      "plays": 1
+    },
+    {
+      "id": "0dGVOz8yFNtoF9TNOLv4MW",
+      "name": "Little Talks",
+      "plays": 1
+    },
+    {
+      "id": "4eBJVNnyNtmw4D4bnpUk9L",
+      "name": "Numb Bears - The Cabin Sessions",
+      "plays": 1
+    },
+    {
+      "id": "5lSsADkyQcMlmKgrPXs0ja",
+      "name": "Dream Team",
+      "plays": 1
+    },
+    {
+      "id": "6DZ5EOzz715nW5UIovhIWD",
+      "name": "Wars",
+      "plays": 1
+    },
+    {
       "id": "6JUErtHigVLVCTKrNcgaEA",
       "name": "The Actor",
       "plays": 1
-    },
-    {
-      "id": "2xC8hhXv0bs9idCEQLs6Un",
-      "name": "Sinking Man - The Walking Dead Soundtrack",
-      "plays": 1
-    },
-    {
-      "id": "4PQsjg2Bfm7b7OhwLsbtio",
-      "name": "This Happiness",
-      "plays": 1
-    },
-    {
-      "id": "0NTvHRakuujdGeObYQE2Ed",
-      "name": "Skeletons",
-      "plays": 1
-    },
-    {
-      "id": "2ihCaVdNZmnHZWt0fvAM7B",
-      "name": "Little Talks",
-      "plays": 1
     }
   ],
-  "tracks": 5,
+  "tracks": 14,
   "weeks_on_chart": 1
 }

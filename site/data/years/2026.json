@@ -1,5 +1,5 @@
 {
-  "albums": 129,
+  "albums": 131,
   "artists": 101,
   "busiest_day": {
     "date": "2026-12-17",
@@ -18,8 +18,8 @@
     4,
     5,
     0,
-    5,
-    8,
+    7,
+    16,
     13,
     11,
     23,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-19T03:47:24.563000Z",
-  "minutes": 611.91,
+  "last_played_at": "2026-12-19T04:27:35.013000Z",
+  "minutes": 648.77,
   "monthly": [
     {
       "month": "2026-01",
@@ -94,22 +94,22 @@
     {
       "month": "2026-12",
       "new_artists": 101,
-      "plays": 143
+      "plays": 153
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 43,
-        "share": 0.3
+        "plays": 57,
+        "share": 0.37
       },
       "local": {
-        "plays": 95,
-        "share": 0.66
+        "plays": 96,
+        "share": 0.63
       },
       "unknown": {
-        "plays": 5,
-        "share": 0.04
+        "plays": 0,
+        "share": 0.0
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 43,
-        "local": 95,
+        "abroad": 57,
+        "local": 96,
         "month": "2026-12",
-        "unknown": 5
+        "unknown": 0
       }
     ],
     "top_local_artists": [
@@ -212,47 +212,47 @@
         "rank": 4
       },
       {
+        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "name": "Rnjb Beats",
+        "plays": 3,
+        "rank": 5
+      },
+      {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 3,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
         "plays": 2,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 2,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "3ErcfJwO96HGsKIyGOjvfI",
         "name": "Rafika Duri",
         "plays": 2,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "5YgSS2wjwdK1AwdWRDBjRa",
         "name": "Ahmad Band",
         "plays": 2,
-        "rank": 9
-      },
-      {
-        "id": "6ZKqWNmLTzV5kMwIh3VeVF",
-        "name": "Reza Artamevia",
-        "plays": 2,
         "rank": 10
       }
     ]
   },
-  "plays": 143,
+  "plays": 153,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 143,
+    "dated_plays": 153,
     "decades": [
       {
         "decade": 1980,
@@ -262,26 +262,26 @@
       {
         "decade": 1990,
         "plays": 32,
-        "share": 0.22
+        "share": 0.21
       },
       {
         "decade": 2000,
         "plays": 37,
-        "share": 0.26
+        "share": 0.24
       },
       {
         "decade": 2010,
-        "plays": 30,
-        "share": 0.21
+        "plays": 34,
+        "share": 0.22
       },
       {
         "decade": 2020,
-        "plays": 42,
-        "share": 0.29
+        "plays": 48,
+        "share": 0.31
       }
     ],
-    "mean_age_years": 15.7,
-    "median_age_years": 16.0,
+    "mean_age_years": 15.0,
+    "median_age_years": 15.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -350,9 +350,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 143,
+        "dated_plays": 153,
         "low_sample": false,
-        "median_age_years": 16.0,
+        "median_age_years": 15.0,
         "month": "2026-12"
       }
     ],
@@ -366,16 +366,32 @@
       "plays": 2,
       "release_year": 1983
     },
-    "reissue_share": 0.04
+    "reissue_share": 0.05
   },
   "top_albums": [
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "3EFTmIZhmh99NqPm85vn8b",
+      "name": "All is Love and Pain in the Mouse Parade",
+      "plays": 5,
+      "rank": 1
+    },
     {
       "artist": "Andra & The Backbone",
       "artist_id": "4ucwey7FxkHXkLK7jSfevU",
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7HR1fm1dJEryGWTo2pTDTA",
+      "name": "Last Chapter",
+      "plays": 3,
+      "rank": 3
     },
     {
       "artist": "Avenged Sevenfold",
@@ -383,7 +399,7 @@
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "name": "City of Evil",
       "plays": 2,
-      "rank": 2
+      "rank": 4
     },
     {
       "artist": "Coldplay",
@@ -391,7 +407,7 @@
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
       "plays": 2,
-      "rank": 3
+      "rank": 5
     },
     {
       "artist": "Padi",
@@ -399,7 +415,7 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
       "plays": 2,
-      "rank": 4
+      "rank": 6
     },
     {
       "artist": "Rafika Duri",
@@ -407,7 +423,7 @@
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "name": "Tirai",
       "plays": 2,
-      "rank": 5
+      "rank": 7
     },
     {
       "artist": "Ahmad Band",
@@ -415,7 +431,15 @@
       "id": "1Nb75qknxd4L0P5xnlZDoi",
       "name": "Ideologi, Sikap, Otak",
       "plays": 2,
-      "rank": 6
+      "rank": 8
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4p9dVvZDaZliSjTCbFRhJy",
+      "name": "My Head Is An Animal",
+      "plays": 2,
+      "rank": 9
     },
     {
       "artist": "Tarrarin",
@@ -423,44 +447,20 @@
       "id": "0gPs7f2gxGCvPzq1l3s1Wn",
       "name": "BOSSATRONICA",
       "plays": 2,
-      "rank": 7
-    },
-    {
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "id": "7HR1fm1dJEryGWTo2pTDTA",
-      "name": "Last Chapter",
-      "plays": 2,
-      "rank": 8
-    },
-    {
-      "artist": "Ari Lasso",
-      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "id": "4pzLKNjb0KZBh9KMuwccDU",
-      "name": "Kulihat, Kudengar, Kurasa",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Alexa",
-      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-      "id": "7BXEn7MbcnB0KUEyaiVUUz",
-      "name": "Alexa Special Edition",
-      "plays": 2,
       "rank": 10
     }
   ],
   "top_artists": [
     {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "name": "Coldplay",
-      "plays": 9,
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "name": "Of Monsters and Men",
+      "plays": 14,
       "rank": 1
     },
     {
-      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "name": "Of Monsters and Men",
-      "plays": 5,
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
+      "plays": 9,
       "rank": 2
     },
     {
@@ -494,20 +494,20 @@
       "rank": 7
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "name": "Ari Lasso",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "name": "Rnjb Beats",
       "plays": 3,
       "rank": 8
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "name": "Avenged Sevenfold",
-      "plays": 2,
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "name": "Ari Lasso",
+      "plays": 3,
       "rank": 9
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
-      "name": "Kla Project",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "name": "Avenged Sevenfold",
       "plays": 2,
       "rank": 10
     }
@@ -594,6 +594,6 @@
       "rank": 10
     }
   ],
-  "tracks": 134,
+  "tracks": 144,
   "year": 2026
 }

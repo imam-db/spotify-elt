@@ -1,87 +1,27 @@
 {
   "albums": [
     {
-      "artist": "Andra & The Backbone",
-      "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-      "id": "4wbSuyTH7N2J9bEcQICdw3",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "3EFTmIZhmh99NqPm85vn8b",
       "movement": "new",
-      "name": "Season 2",
+      "name": "All is Love and Pain in the Mouse Parade",
       "peak_rank": 1,
-      "plays": 3,
+      "plays": 5,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
     },
     {
-      "artist": "Avenged Sevenfold",
-      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "id": "55tK4Ab7XHTOKkw0xDz3AA",
+      "artist": "Andra & The Backbone",
+      "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "4wbSuyTH7N2J9bEcQICdw3",
       "movement": "new",
-      "name": "City of Evil",
+      "name": "Season 2",
       "peak_rank": 2,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 2,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "3cfAM8b8KqJRoIzt3zLKqw",
-      "movement": "new",
-      "name": "A Head Full of Dreams",
-      "peak_rank": 3,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 3,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0nDCPJisoeMqIPBZu8L2Z1",
-      "movement": "new",
-      "name": "Lain Dunia",
-      "peak_rank": 4,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 4,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-      "movement": "new",
-      "name": "Tirai",
-      "peak_rank": 5,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 5,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Ahmad Band",
-      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "id": "1Nb75qknxd4L0P5xnlZDoi",
-      "movement": "new",
-      "name": "Ideologi, Sikap, Otak",
-      "peak_rank": 6,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 6,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Tarrarin",
-      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-      "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-      "movement": "new",
-      "name": "BOSSATRONICA",
-      "peak_rank": 7,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +30,106 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "movement": "new",
       "name": "Last Chapter",
+      "peak_rank": 3,
+      "plays": 3,
+      "previous_rank": null,
+      "rank": 3,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "55tK4Ab7XHTOKkw0xDz3AA",
+      "movement": "new",
+      "name": "City of Evil",
+      "peak_rank": 4,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 4,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3cfAM8b8KqJRoIzt3zLKqw",
+      "movement": "new",
+      "name": "A Head Full of Dreams",
+      "peak_rank": 5,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0nDCPJisoeMqIPBZu8L2Z1",
+      "movement": "new",
+      "name": "Lain Dunia",
+      "peak_rank": 6,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "5IUP0Ux9OyVBlF7txqDS2Z",
+      "movement": "new",
+      "name": "Tirai",
+      "peak_rank": 7,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Ahmad Band",
+      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "1Nb75qknxd4L0P5xnlZDoi",
+      "movement": "new",
+      "name": "Ideologi, Sikap, Otak",
       "peak_rank": 8,
       "plays": 2,
       "previous_rank": null,
       "rank": 8,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4p9dVvZDaZliSjTCbFRhJy",
+      "movement": "new",
+      "name": "My Head Is An Animal",
+      "peak_rank": 9,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Tarrarin",
+      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "0gPs7f2gxGCvPzq1l3s1Wn",
+      "movement": "new",
+      "name": "BOSSATRONICA",
+      "peak_rank": 10,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "3jk6oyfKCny48ZYb1CPjLa",
+      "movement": "new",
+      "name": "FEVER DREAM",
+      "peak_rank": 11,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +138,22 @@
       "id": "4pzLKNjb0KZBh9KMuwccDU",
       "movement": "new",
       "name": "Kulihat, Kudengar, Kurasa",
-      "peak_rank": 9,
+      "peak_rank": 12,
       "plays": 2,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "2uPzmLNiwogDAiyKfl7HX5",
+      "movement": "new",
+      "name": "LIVE FROM VATNAGARÐAR",
+      "peak_rank": 13,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +162,10 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "movement": "new",
       "name": "Alexa Special Edition",
-      "peak_rank": 10,
+      "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +174,10 @@
       "id": "31IoksqFlfWn3P6r5U3o6F",
       "movement": "new",
       "name": "Potret II",
-      "peak_rank": 11,
+      "peak_rank": 15,
       "plays": 2,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +186,10 @@
       "id": "1WP2z2APltSSXR4GUsLsR0",
       "movement": "new",
       "name": "Mata Roda",
-      "peak_rank": 12,
+      "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +198,10 @@
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "movement": "new",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "peak_rank": 13,
+      "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +210,10 @@
       "id": "7h5xn0Olvx2p0eQcSt1Osy",
       "movement": "new",
       "name": "Metallica (Remastered Deluxe Box Set)",
-      "peak_rank": 14,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -174,10 +222,10 @@
       "id": "4r8AyN6dqNmi3i9Kf8U83E",
       "movement": "new",
       "name": "Betapa Ku Cinta Padamu",
-      "peak_rank": 15,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -186,54 +234,6 @@
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "movement": "new",
       "name": "AkustiChrisye",
-      "peak_rank": 16,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 16,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "id": "1akZMXCg8uU7Kl8hcTSp4A",
-      "movement": "new",
-      "name": "DEKADE 1988 - 1998",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "6mkU1z9nlxjLcmFHz7TsX1",
-      "movement": "new",
-      "name": "Sesuatu Yang Tertunda",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Anggun",
-      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-      "id": "1ZaJ0s1WB4e0OlwmQu332v",
-      "movement": "new",
-      "name": "Best Of",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "id": "28xoY5tybWGhCujex9PLUl",
-      "movement": "new",
-      "name": "Tak Kan Ada Cinta Yang Lain",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -243,21 +243,21 @@
   ],
   "artists": [
     {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "movement": "new",
-      "name": "Coldplay",
+      "name": "Of Monsters and Men",
       "peak_rank": 1,
-      "plays": 9,
+      "plays": 14,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
     },
     {
-      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
       "movement": "new",
-      "name": "Of Monsters and Men",
+      "name": "Coldplay",
       "peak_rank": 2,
-      "plays": 5,
+      "plays": 9,
       "previous_rank": null,
       "rank": 2,
       "weeks_on_chart": 1
@@ -313,9 +313,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "movement": "new",
-      "name": "Ari Lasso",
+      "name": "Rnjb Beats",
       "peak_rank": 8,
       "plays": 3,
       "previous_rank": null,
@@ -323,19 +323,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "movement": "new",
-      "name": "Avenged Sevenfold",
+      "name": "Ari Lasso",
       "peak_rank": 9,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 9,
       "weeks_on_chart": 1
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
       "movement": "new",
-      "name": "Kla Project",
+      "name": "Avenged Sevenfold",
       "peak_rank": 10,
       "plays": 2,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Kla Project",
       "peak_rank": 11,
       "plays": 2,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Chrisye",
       "peak_rank": 12,
       "plays": 2,
       "previous_rank": null,
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Rafika Duri",
       "peak_rank": 13,
       "plays": 2,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "5YgSS2wjwdK1AwdWRDBjRa",
       "movement": "new",
-      "name": "Reza Artamevia",
+      "name": "Ahmad Band",
       "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "movement": "new",
-      "name": "Tarrarin",
+      "name": "Reza Artamevia",
       "peak_rank": 15,
       "plays": 2,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
       "movement": "new",
-      "name": "Rnjb Beats",
+      "name": "Tarrarin",
       "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
