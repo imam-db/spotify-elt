@@ -2,7 +2,7 @@ artist_id,artist_name,origin,note
 4gzpq5DPGxSnKTe4SA8HAU,Coldplay,GB,
 48bKH1ugFBhERC1rdojP9d,Dewa 19,ID,"musicbrainz ID via name: Dewa 19 (a36d5b2b-ccd3-47ec-83fb-73bd69f5687c), check: matched by name only"
 4ucwey7FxkHXkLK7jSfevU,Andra & The Backbone,,
-1sqYIwXAmhrcSTsYmsTFAr,Ari Lasso,,"musicbrainz ID via name: Ari Lasso (671cd9c9-fc2c-48e7-a5da-ef9c3a6b78a1), check: matched by name only"
+1sqYIwXAmhrcSTsYmsTFAr,Ari Lasso,ID,"musicbrainz ID via name: Ari Lasso (671cd9c9-fc2c-48e7-a5da-ef9c3a6b78a1), check: matched by name only"
 57rIw0vk3eEuJlVblR4CrE,Once Mekel,ID,"musicbrainz ID via name: Once Mekel (ec5ddd9c-4a04-48d0-aff0-5884b2917fd8), check: matched by name only"
 6PL8FkAt5nOZwYpPIhuAJg,Padi,,
 5YgSS2wjwdK1AwdWRDBjRa,Ahmad Band,ID,"musicbrainz ID via name: Ahmad Band (9b7da1d9-dc7b-4ea9-805e-af2fb6fdc340), check: matched by name only"
@@ -11,7 +11,7 @@ artist_id,artist_name,origin,note
 2NteKKMj3takKR3ABTd279,Chrisye,ID,musicbrainz ID via isrc: Chrisye (adfff063-402d-4e97-a34d-c1cb6adaa7a1)
 35dWPb7Tmq0WESp6KAUJ8w,Dewa,,
 2Gp3RWqEXPEV38Oqv5ZiNf,Gigi,,
-14kOlzXpWXGqpmhb05NcyU,Kla Project,,"musicbrainz ID via name: KLa Project (af6fc27a-eeec-49e4-89a0-86591ad37b15), check: matched by name only"
+14kOlzXpWXGqpmhb05NcyU,Kla Project,ID,"musicbrainz ID via name: KLa Project (af6fc27a-eeec-49e4-89a0-86591ad37b15), check: matched by name only"
 1AeEfjFOH9wilAH7eYeETa,Orkes Pensil Alis,,
 5E0ZEllVLvhodbjpK5k9s1,POTRET,ID,"musicbrainz ID via name: Potret (23a73641-8f5c-4649-9070-1a35f4e434fa), check: matched by name only"
 3ErcfJwO96HGsKIyGOjvfI,Rafika Duri,ID,"musicbrainz ID via name: Rafika Duri (c156c33a-25fd-4976-b19a-9188ca4a30c0), check: matched by name only"
@@ -29,7 +29,7 @@ artist_id,artist_name,origin,note
 4zUazOJyoPHwJcwFDL6mtJ,Bebi Romeo,ID,"musicbrainz ID via name: Bebi Romeo (1a735ebe-ad9f-47e8-8303-105cede1d8e8), check: matched by name only"
 38WNCkKE1yfMPShLzqvSDR,Boomerang,ID,
 1pELtwHOyeDM1ecKfux8Tw,Bunga,,
-1jWIP5sLhDZttQeR0mPffn,Citra Scholastika,,"musicbrainz ID via name: Citra Scholastika (eedcc1d4-8a74-4b35-9578-c48bb80b2796), check: matched by name only"
+1jWIP5sLhDZttQeR0mPffn,Citra Scholastika,ID,"musicbrainz ID via name: Citra Scholastika (eedcc1d4-8a74-4b35-9578-c48bb80b2796), check: matched by name only"
 5d0bxRte3J74ZXyEGRL8uU,Dato' Sri Siti Nurhaliza,MY,
 78i9tlFRGQDDTeWAxzEjbs,Dea Mirella,ID,"musicbrainz ID via name: Dea Mirella (c99aa45f-4442-45c0-af58-da7ca06b0d7b), check: matched by name only"
 0DdKmEBoSQuTWY9Mo2EQm2,DEABDIL,ID,
@@ -44,7 +44,7 @@ artist_id,artist_name,origin,note
 5zGnoscN1lVq4vWNExbDZO,Gabriella Fernaldi,ID,
 4rUYk0fV0Z4pOtwVbEAyK9,Glenn Fredly,ID,"musicbrainz ID via name: Glenn Fredly (aab5d7a7-3909-4442-ae18-2f0741184429), check: matched by name only"
 51kyrUsAVqUBcoDEMFkX12,Hindia,ID,
-7LkkXDrBNVODZKIJlWGwbX,Iwan Fals,,musicbrainz ID via isrc: Iwan Fals (326894c5-953a-45ac-9774-bc348a51214d)
+7LkkXDrBNVODZKIJlWGwbX,Iwan Fals,ID,musicbrainz ID via isrc: Iwan Fals (326894c5-953a-45ac-9774-bc348a51214d)
 74gLVxOL0zRcLIpZfYS0nf,Java Jive,ID,"musicbrainz ID via name: Java Jive (10f368d5-3842-4e32-8acd-6d3ce50b7c0c), check: matched by name only"
 3D8nTpWtMvOKTU0ovYthOj,Juliette,,
 2WhoMc7XqIzVXWbQqSoqe7,Kahitna,ID,musicbrainz ID via isrc: Kahitna (d9190b3f-3888-4cf9-b60e-25af432e5450)
@@ -54,7 +54,7 @@ artist_id,artist_name,origin,note
 62iHk6QVt1QjJ1hsYMb5Zm,MahadewA,ID,
 3wOsYKZM0zcKNasi3I7fP4,Mahalini,ID,
 18PmEN8ZiHBQlDpxrgR2xs,MALIQ & D'Essentials,ID,
-3Al8UPsWIzZPMApZDU9Isp,Marcello Tahitoe,,"musicbrainz ID via name: Marcello Tahitoe (45c16c09-a476-484d-bd91-05dcf2e301b9), check: matched by name only"
+3Al8UPsWIzZPMApZDU9Isp,Marcello Tahitoe,ID,"musicbrainz ID via name: Marcello Tahitoe (45c16c09-a476-484d-bd91-05dcf2e301b9), check: matched by name only"
 2ye2Wgw4gimLv2eAKyk1NB,Metallica,US,
 3ktfXasHfUIS1KgXvjkg1o,MISTER TWO FIVE,,
 1xQXTnhREkLm14Wvrogo1g,Monita Tahalea,ID,
@@ -76,7 +76,7 @@ artist_id,artist_name,origin,note
 2IJ8oh3Gh6pX8RSJ4mLo2U,T A T O,,
 3HOa5hXtbHiiWZmMVmRatl,Tatjana Saphira,ID,
 2XHFhl3jenckLAT8SWVegS,Titi DJ,ID,"musicbrainz ID via name: Titi DJ (33a23cda-043d-484c-9228-09317be1ebe5), check: matched by name only"
-3FxQst3IlItxaNPGzjl17G,Tompi,,"musicbrainz ID via name: Tompi (b0021c1e-e539-4687-95ef-5252d056bda8), check: matched by name only"
+3FxQst3IlItxaNPGzjl17G,Tompi,ID,"musicbrainz ID via name: Tompi (b0021c1e-e539-4687-95ef-5252d056bda8), check: matched by name only"
 1CNVTPOO0uV2uXIILfHMPM,Traffic Jam,,
 7v6IIFpLYnp34paTPfFGnV,Wong,,
 6pC3vnUgNVITdYMMXefi6D,WONHO,KR,
