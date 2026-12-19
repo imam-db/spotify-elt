@@ -4,20 +4,20 @@
   "days_played": 1,
   "first_played_at": "2026-12-19T03:28:44.073000Z",
   "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-  "last_played_at": "2026-12-19T04:27:35.013000Z",
-  "minutes": 52.06,
+  "last_played_at": "2026-12-19T04:38:50.412000Z",
+  "minutes": 55.38,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 14
+      "plays": 15
     }
   ],
   "name": "Of Monsters and Men",
   "peak_week": {
-    "plays": 14,
+    "plays": 15,
     "week": "2026-W51"
   },
-  "plays": 14,
+  "plays": 15,
   "rank": 1,
   "schema_version": 2,
   "top_albums": [
@@ -29,7 +29,7 @@
     {
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
-      "plays": 2
+      "plays": 3
     },
     {
       "id": "4p9dVvZDaZliSjTCbFRhJy",
@@ -58,6 +58,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "12o5Dx6tvMTxyhqWO3BcRj",
+      "name": "Sleepwalker",
+      "plays": 1
+    },
     {
       "id": "7gyrD315yebtMgzOzjAE7u",
       "name": "Television Love",
@@ -102,13 +107,8 @@
       "id": "6DZ5EOzz715nW5UIovhIWD",
       "name": "Wars",
       "plays": 1
-    },
-    {
-      "id": "6JUErtHigVLVCTKrNcgaEA",
-      "name": "The Actor",
-      "plays": 1
     }
   ],
-  "tracks": 14,
+  "tracks": 15,
   "weeks_on_chart": 1
 }

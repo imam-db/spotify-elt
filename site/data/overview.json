@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 153,
+      "dated_plays": 159,
       "median_age_years": 15.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.08
     },
     "365d": {
-      "dated_plays": 153,
+      "dated_plays": 159,
       "median_age_years": 15.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.08
     },
     "7d": {
-      "dated_plays": 153,
+      "dated_plays": 159,
       "median_age_years": 15.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.08
     },
     "90d": {
-      "dated_plays": 153,
+      "dated_plays": 159,
       "median_age_years": 15.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.08
     },
     "all": {
-      "dated_plays": 153,
+      "dated_plays": 159,
       "median_age_years": 15.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.08
     }
   },
-  "as_of": "2026-12-19T04:27:35.013000Z",
+  "as_of": "2026-12-19T09:00:11.107000Z",
   "chart": {
     "albums": [
       {
@@ -66,15 +66,39 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Of Monsters and Men",
+        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+        "id": "3jk6oyfKCny48ZYb1CPjLa",
+        "movement": "new",
+        "name": "FEVER DREAM",
+        "peak_rank": 4,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Norah Jones",
+        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "3ArSFkv4OQOosOvYTrZNIl",
+        "movement": "new",
+        "name": "Come Away With Me (Super Deluxe Edition)",
+        "peak_rank": 5,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Avenged Sevenfold",
         "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
         "id": "55tK4Ab7XHTOKkw0xDz3AA",
         "movement": "new",
         "name": "City of Evil",
-        "peak_rank": 4,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +107,10 @@
         "id": "3cfAM8b8KqJRoIzt3zLKqw",
         "movement": "new",
         "name": "A Head Full of Dreams",
-        "peak_rank": 5,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +119,10 @@
         "id": "0nDCPJisoeMqIPBZu8L2Z1",
         "movement": "new",
         "name": "Lain Dunia",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +131,10 @@
         "id": "5IUP0Ux9OyVBlF7txqDS2Z",
         "movement": "new",
         "name": "Tirai",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -119,30 +143,6 @@
         "id": "1Nb75qknxd4L0P5xnlZDoi",
         "movement": "new",
         "name": "Ideologi, Sikap, Otak",
-        "peak_rank": 8,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Of Monsters and Men",
-        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-        "id": "4p9dVvZDaZliSjTCbFRhJy",
-        "movement": "new",
-        "name": "My Head Is An Animal",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Tarrarin",
-        "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-        "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-        "movement": "new",
-        "name": "BOSSATRONICA",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -156,7 +156,7 @@
         "movement": "new",
         "name": "Of Monsters and Men",
         "peak_rank": 1,
-        "plays": 14,
+        "plays": 15,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
@@ -176,7 +176,7 @@
         "movement": "new",
         "name": "Norah Jones",
         "peak_rank": 3,
-        "plays": 5,
+        "plays": 6,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 57,
+        "plays": 59,
         "share": 0.37
       },
       "local": {
         "plays": 96,
-        "share": 0.63
+        "share": 0.6
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.03
       }
     },
     "365d": {
       "abroad": {
-        "plays": 57,
+        "plays": 59,
         "share": 0.37
       },
       "local": {
         "plays": 96,
-        "share": 0.63
+        "share": 0.6
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.03
       }
     },
     "7d": {
       "abroad": {
-        "plays": 57,
+        "plays": 59,
         "share": 0.37
       },
       "local": {
         "plays": 96,
-        "share": 0.63
+        "share": 0.6
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.03
       }
     },
     "90d": {
       "abroad": {
-        "plays": 57,
+        "plays": 59,
         "share": 0.37
       },
       "local": {
         "plays": 96,
-        "share": 0.63
+        "share": 0.6
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.03
       }
     },
     "all": {
       "abroad": {
-        "plays": 57,
+        "plays": 59,
         "share": 0.37
       },
       "local": {
         "plays": 96,
-        "share": 0.63
+        "share": 0.6
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.03
       }
     }
   },
@@ -523,13 +523,59 @@
           ]
         },
         {
+          "artist": "Of Monsters and Men",
+          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "id": "3jk6oyfKCny48ZYb1CPjLa",
+          "minutes": 10.98,
+          "name": "FEVER DREAM",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 8.83,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -552,7 +598,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -575,7 +621,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -598,7 +644,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -621,52 +667,6 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "4p9dVvZDaZliSjTCbFRhJy",
-          "minutes": 9.01,
-          "name": "My Head Is An Animal",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-          "minutes": 8.72,
-          "name": "BOSSATRONICA",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -687,9 +687,9 @@
       "artists": [
         {
           "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 52.06,
+          "minutes": 55.38,
           "name": "Of Monsters and Men",
-          "plays": 14,
+          "plays": 15,
           "rank": 1,
           "spark": [
             0,
@@ -703,7 +703,7 @@
             0,
             0,
             0,
-            14
+            15
           ]
         },
         {
@@ -729,9 +729,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 18.87,
+          "minutes": 22.17,
           "name": "Norah Jones",
-          "plays": 5,
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -745,7 +745,7 @@
             0,
             0,
             0,
-            5
+            6
           ]
         },
         {
@@ -1201,13 +1201,59 @@
           ]
         },
         {
+          "artist": "Of Monsters and Men",
+          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "id": "3jk6oyfKCny48ZYb1CPjLa",
+          "minutes": 10.98,
+          "name": "FEVER DREAM",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 8.83,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1230,7 +1276,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1253,7 +1299,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1276,7 +1322,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1299,52 +1345,6 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "4p9dVvZDaZliSjTCbFRhJy",
-          "minutes": 9.01,
-          "name": "My Head Is An Animal",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-          "minutes": 8.72,
-          "name": "BOSSATRONICA",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1365,9 +1365,9 @@
       "artists": [
         {
           "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 52.06,
+          "minutes": 55.38,
           "name": "Of Monsters and Men",
-          "plays": 14,
+          "plays": 15,
           "rank": 1,
           "spark": [
             0,
@@ -1381,7 +1381,7 @@
             0,
             0,
             0,
-            14
+            15
           ]
         },
         {
@@ -1407,9 +1407,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 18.87,
+          "minutes": 22.17,
           "name": "Norah Jones",
-          "plays": 5,
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -1423,7 +1423,7 @@
             0,
             0,
             0,
-            5
+            6
           ]
         },
         {
@@ -1879,13 +1879,59 @@
           ]
         },
         {
+          "artist": "Of Monsters and Men",
+          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "id": "3jk6oyfKCny48ZYb1CPjLa",
+          "minutes": 10.98,
+          "name": "FEVER DREAM",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 8.83,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1908,7 +1954,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1931,7 +1977,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1954,7 +2000,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1977,52 +2023,6 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "4p9dVvZDaZliSjTCbFRhJy",
-          "minutes": 9.01,
-          "name": "My Head Is An Animal",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-          "minutes": 8.72,
-          "name": "BOSSATRONICA",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2043,9 +2043,9 @@
       "artists": [
         {
           "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 52.06,
+          "minutes": 55.38,
           "name": "Of Monsters and Men",
-          "plays": 14,
+          "plays": 15,
           "rank": 1,
           "spark": [
             0,
@@ -2059,7 +2059,7 @@
             0,
             0,
             0,
-            14
+            15
           ]
         },
         {
@@ -2085,9 +2085,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 18.87,
+          "minutes": 22.17,
           "name": "Norah Jones",
-          "plays": 5,
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -2101,7 +2101,7 @@
             0,
             0,
             0,
-            5
+            6
           ]
         },
         {
@@ -2557,13 +2557,59 @@
           ]
         },
         {
+          "artist": "Of Monsters and Men",
+          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "id": "3jk6oyfKCny48ZYb1CPjLa",
+          "minutes": 10.98,
+          "name": "FEVER DREAM",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 8.83,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2586,7 +2632,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2609,7 +2655,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2632,7 +2678,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2655,52 +2701,6 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "4p9dVvZDaZliSjTCbFRhJy",
-          "minutes": 9.01,
-          "name": "My Head Is An Animal",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-          "minutes": 8.72,
-          "name": "BOSSATRONICA",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2721,9 +2721,9 @@
       "artists": [
         {
           "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 52.06,
+          "minutes": 55.38,
           "name": "Of Monsters and Men",
-          "plays": 14,
+          "plays": 15,
           "rank": 1,
           "spark": [
             0,
@@ -2737,7 +2737,7 @@
             0,
             0,
             0,
-            14
+            15
           ]
         },
         {
@@ -2763,9 +2763,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 18.87,
+          "minutes": 22.17,
           "name": "Norah Jones",
-          "plays": 5,
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -2779,7 +2779,7 @@
             0,
             0,
             0,
-            5
+            6
           ]
         },
         {
@@ -3235,13 +3235,59 @@
           ]
         },
         {
+          "artist": "Of Monsters and Men",
+          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "id": "3jk6oyfKCny48ZYb1CPjLa",
+          "minutes": 10.98,
+          "name": "FEVER DREAM",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 8.83,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 3,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3264,7 +3310,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3287,7 +3333,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3310,7 +3356,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3333,52 +3379,6 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "4p9dVvZDaZliSjTCbFRhJy",
-          "minutes": 9.01,
-          "name": "My Head Is An Animal",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "0gPs7f2gxGCvPzq1l3s1Wn",
-          "minutes": 8.72,
-          "name": "BOSSATRONICA",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3399,9 +3399,9 @@
       "artists": [
         {
           "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 52.06,
+          "minutes": 55.38,
           "name": "Of Monsters and Men",
-          "plays": 14,
+          "plays": 15,
           "rank": 1,
           "spark": [
             0,
@@ -3415,7 +3415,7 @@
             0,
             0,
             0,
-            14
+            15
           ]
         },
         {
@@ -3441,9 +3441,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 18.87,
+          "minutes": 22.17,
           "name": "Norah Jones",
-          "plays": 5,
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -3457,7 +3457,7 @@
             0,
             0,
             0,
-            5
+            6
           ]
         },
         {
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Live In Paris",
+      "album_id": "5VarMGaR1VFP4vlmzZsKgV",
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "played_at": "2026-12-19T09:00:11.107000Z",
+      "track": "Just The Way You Are",
+      "track_id": "1GGK81j5LaThJjnJHhfGDq"
+    },
+    {
+      "album": "French Touch",
+      "album_id": "2bHQTGyLGnwMDqrsuMvTsQ",
+      "artist": "Carla Bruni",
+      "artist_id": "1HVwzNriKEjaeE06okqSpx",
+      "played_at": "2026-12-19T08:55:10.158000Z",
+      "track": "Moon River",
+      "track_id": "3sICyTPASesVzpfGc1nM2t"
+    },
+    {
+      "album": "What a Difference a Day Makes (from the Netflix Limited Series \"Black Rabbit\")",
+      "album_id": "3GKIxiQ8p5H77TPsK2TZ0l",
+      "artist": "RAYE",
+      "artist_id": "5KKpBU5eC2tJDzf0wmlRp2",
+      "played_at": "2026-12-19T08:51:55.253000Z",
+      "track": "What a Difference a Day Makes (from the Netflix Limited Series \"Black Rabbit\")",
+      "track_id": "1cq6HORyFRru04fKA5PJ5Z"
+    },
+    {
+      "album": "Lovers Rock",
+      "album_id": "0NxA1D1taWpPdIc6uIlAi9",
+      "artist": "Sade",
+      "artist_id": "47zz7sob9NUcODy0BTDvKx",
+      "played_at": "2026-12-19T08:47:33.559000Z",
+      "track": "By Your Side",
+      "track_id": "7H3ojI1BsVy0dEJENqMt1k"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T08:42:50.156000Z",
+      "track": "Come Away With Me",
+      "track_id": "6jGnykaS6TkWp15utXSAeI"
+    },
+    {
+      "album": "FEVER DREAM",
+      "album_id": "3jk6oyfKCny48ZYb1CPjLa",
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "played_at": "2026-12-19T04:38:50.412000Z",
+      "track": "Sleepwalker",
+      "track_id": "12o5Dx6tvMTxyhqWO3BcRj"
+    },
+    {
       "album": "All is Love and Pain in the Mouse Parade",
       "album_id": "3EFTmIZhmh99NqPm85vn8b",
       "artist": "Of Monsters and Men",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-19T04:18:50.511000Z",
       "track": "Tuna in a Can",
       "track_id": "5gdyRfsh9WnlmXshalldJ4"
-    },
-    {
-      "album": "All is Love and Pain in the Mouse Parade",
-      "album_id": "3EFTmIZhmh99NqPm85vn8b",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:15:43.614000Z",
-      "track": "Ordinary Creature",
-      "track_id": "4hIE3oiWIoevdtFMywJgOu"
-    },
-    {
-      "album": "My Head Is An Animal",
-      "album_id": "4p9dVvZDaZliSjTCbFRhJy",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:12:02.915000Z",
-      "track": "King And Lionheart",
-      "track_id": "310d8Vawp5kYDYrGrrTAzl"
-    },
-    {
-      "album": "LIVE FROM VATNAGARÐAR",
-      "album_id": "2uPzmLNiwogDAiyKfl7HX5",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:07:17.114000Z",
-      "track": "Little Talks",
-      "track_id": "0dGVOz8yFNtoF9TNOLv4MW"
-    },
-    {
-      "album": "My Head Is An Animal (The Cabin Sessions)",
-      "album_id": "1oQYM3uKcmLBHvdO7vzRLo",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T04:02:19.456000Z",
-      "track": "Numb Bears - The Cabin Sessions",
-      "track_id": "4eBJVNnyNtmw4D4bnpUk9L"
-    },
-    {
-      "album": "All is Love and Pain in the Mouse Parade",
-      "album_id": "3EFTmIZhmh99NqPm85vn8b",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T03:58:34.783000Z",
-      "track": "Dream Team",
-      "track_id": "5lSsADkyQcMlmKgrPXs0ja"
-    },
-    {
-      "album": "FEVER DREAM",
-      "album_id": "3jk6oyfKCny48ZYb1CPjLa",
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "played_at": "2026-12-19T03:55:04.389000Z",
-      "track": "Wars",
-      "track_id": "6DZ5EOzz715nW5UIovhIWD"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 123,
+      "plays": 129,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 123,
+      "plays": 129,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 131,
-    "artists": 101,
+    "albums": 135,
+    "artists": 105,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 648.77,
-    "plays": 153,
-    "tracks": 144
+    "minutes": 672.57,
+    "plays": 159,
+    "tracks": 150
   }
 }

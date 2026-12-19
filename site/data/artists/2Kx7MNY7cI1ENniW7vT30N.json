@@ -1,30 +1,30 @@
 {
   "albums": 4,
   "best_chart_rank": 3,
-  "days_played": 1,
+  "days_played": 2,
   "first_played_at": "2026-12-18T13:47:03.415000Z",
   "id": "2Kx7MNY7cI1ENniW7vT30N",
-  "last_played_at": "2026-12-18T14:31:59.226000Z",
-  "minutes": 18.87,
+  "last_played_at": "2026-12-19T08:42:50.156000Z",
+  "minutes": 22.17,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 6
     }
   ],
   "name": "Norah Jones",
   "peak_week": {
-    "plays": 5,
+    "plays": 6,
     "week": "2026-W51"
   },
-  "plays": 5,
+  "plays": 6,
   "rank": 3,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 2
+      "plays": 3
     },
     {
       "id": "1bqunVAYMifyWG4VXYRix5",
@@ -43,6 +43,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "6jGnykaS6TkWp15utXSAeI",
+      "name": "Come Away With Me",
+      "plays": 1
+    },
     {
       "id": "3dQGIaKFqXMaWunmfxPNjN",
       "name": "April's Gone (with Chris Stapleton)",
@@ -69,6 +74,6 @@
       "plays": 1
     }
   ],
-  "tracks": 5,
+  "tracks": 6,
   "weeks_on_chart": 1
 }
