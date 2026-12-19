@@ -47,8 +47,8 @@ class Match:
 def http_fetch(min_interval: float = 1.1, retries: int = 4, sleep=time.sleep) -> Fetch:
     """A fetch that waits between calls, returns None on 404, and retries a 503.
 
-    MusicBrainz answers 503 when a client goes over its rate; the call is tried again
-    after Retry-After, or after 2, 4, 8 … seconds."""
+    MusicBrainz answers 503 when a client goes over its rate, and sometimes drops the
+    connection; the call is tried again after Retry-After, or after 2, 4, 8 … seconds."""
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
     last = [0.0]
@@ -59,7 +59,13 @@ def http_fetch(min_interval: float = 1.1, retries: int = 4, sleep=time.sleep) ->
             if wait > 0:
                 sleep(wait)
             last[0] = time.monotonic()
-            res = session.get(f"{API}/{path}", params={**params, "fmt": "json"}, timeout=20)
+            try:
+                res = session.get(f"{API}/{path}", params={**params, "fmt": "json"}, timeout=20)
+            except requests.ConnectionError:
+                if attempt == retries:
+                    raise
+                sleep(2 ** (attempt + 1))
+                continue
             if res.status_code == 503 and attempt < retries:
                 after = res.headers.get("Retry-After", "")
                 sleep(float(after) if after.isdigit() else 2 ** (attempt + 1))

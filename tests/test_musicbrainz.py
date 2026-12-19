@@ -92,3 +92,32 @@ def test_quotes_in_names_are_escaped():
     mb.by_name(fetch, 'The "Band"')
     # The query reached fetch with the quotes escaped; nothing found is fine.
     assert fetch.calls == ["artist"]
+
+
+def test_http_fetch_retries_dropped_connections_and_503(monkeypatch):
+    import requests
+
+    class Res:
+        def __init__(self, status, body=None):
+            self.status_code, self.body, self.headers = status, body, {}
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise requests.HTTPError(str(self.status_code))
+
+        def json(self):
+            return self.body
+
+    answers = [requests.ConnectionError("dropped"), Res(503), Res(200, {"ok": True})]
+
+    def get(self, url, params, timeout):
+        answer = answers.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    monkeypatch.setattr(requests.Session, "get", get)
+    waits = []
+    fetch = mb.http_fetch(min_interval=0, sleep=waits.append)
+    assert fetch("artist/x", {}) == {"ok": True}
+    assert answers == [] and waits == [2, 4]
