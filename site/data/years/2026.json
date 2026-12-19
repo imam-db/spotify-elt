@@ -1,9 +1,9 @@
 {
-  "albums": 156,
-  "artists": 121,
+  "albums": 167,
+  "artists": 127,
   "busiest_day": {
-    "date": "2026-12-17",
-    "plays": 72
+    "date": "2026-12-19",
+    "plays": 75
   },
   "days_played": 4,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
@@ -27,14 +27,14 @@
     7,
     5,
     16,
-    3,
-    21,
+    14,
+    25,
     13,
     14,
     0
   ],
-  "last_played_at": "2026-12-19T12:14:12.059000Z",
-  "minutes": 769.79,
+  "last_played_at": "2026-12-19T13:14:15.056000Z",
+  "minutes": 829.31,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 121,
-      "plays": 184
+      "new_artists": 127,
+      "plays": 199
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 64,
+        "abroad": 69,
         "local": 96,
         "month": "2026-12",
-        "unknown": 24
+        "unknown": 34
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 184,
+  "plays": 199,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 184,
+    "dated_plays": 199,
     "decades": [
       {
         "decade": 1960,
@@ -261,8 +261,8 @@
       },
       {
         "decade": 1970,
-        "plays": 1,
-        "share": 0.01
+        "plays": 5,
+        "share": 0.03
       },
       {
         "decade": 1980,
@@ -271,27 +271,27 @@
       },
       {
         "decade": 1990,
-        "plays": 34,
+        "plays": 36,
         "share": 0.18
       },
       {
         "decade": 2000,
-        "plays": 54,
-        "share": 0.29
+        "plays": 61,
+        "share": 0.31
       },
       {
         "decade": 2010,
-        "plays": 42,
-        "share": 0.23
+        "plays": 43,
+        "share": 0.22
       },
       {
         "decade": 2020,
-        "plays": 49,
-        "share": 0.27
+        "plays": 50,
+        "share": 0.25
       }
     ],
-    "mean_age_years": 16.2,
-    "median_age_years": 17.0,
+    "mean_age_years": 17.2,
+    "median_age_years": 18.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 184,
+        "dated_plays": 199,
         "low_sample": false,
-        "median_age_years": 17.0,
+        "median_age_years": 18.0,
         "month": "2026-12"
       }
     ],
@@ -376,24 +376,32 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.06
+    "reissue_share": 0.08
   },
   "top_albums": [
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3ArSFkv4OQOosOvYTrZNIl",
+      "name": "Come Away With Me (Super Deluxe Edition)",
+      "plays": 6,
+      "rank": 1
+    },
     {
       "artist": "Of Monsters and Men",
       "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "id": "3EFTmIZhmh99NqPm85vn8b",
       "name": "All is Love and Pain in the Mouse Parade",
       "plays": 5,
-      "rank": 1
+      "rank": 2
     },
     {
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "3ArSFkv4OQOosOvYTrZNIl",
-      "name": "Come Away With Me (Super Deluxe Edition)",
+      "id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "name": "Feels Like Home",
       "plays": 4,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Andra & The Backbone",
@@ -401,7 +409,7 @@
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Rnjb Beats",
@@ -409,7 +417,15 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 3,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+      "name": "Continuum",
+      "plays": 3,
+      "rank": 6
     },
     {
       "artist": "Of Monsters and Men",
@@ -417,15 +433,7 @@
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
       "plays": 3,
-      "rank": 5
-    },
-    {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "7GaAXgbFSpcJOiLlFGYyOL",
-      "name": "Feels Like Home",
-      "plays": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Avenged Sevenfold",
@@ -433,7 +441,7 @@
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "name": "City of Evil",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Coldplay",
@@ -441,21 +449,13 @@
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Padi",
       "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-      "name": "Tirai",
       "plays": 2,
       "rank": 10
     }
@@ -470,7 +470,7 @@
     {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
-      "plays": 11,
+      "plays": 15,
       "rank": 2
     },
     {
@@ -504,21 +504,21 @@
       "rank": 7
     },
     {
-      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "name": "Rnjb Beats",
+      "id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "name": "Eva Cassidy",
       "plays": 3,
       "rank": 8
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "name": "Ari Lasso",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "name": "Rnjb Beats",
       "plays": 3,
       "rank": 9
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "name": "Avenged Sevenfold",
-      "plays": 2,
+      "id": "7oPgCQqMMXEXrNau5vxYZP",
+      "name": "Tracy Chapman",
+      "plays": 3,
       "rank": 10
     }
   ],
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 175,
+  "tracks": 190,
   "year": 2026
 }

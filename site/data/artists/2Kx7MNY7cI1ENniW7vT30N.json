@@ -1,35 +1,40 @@
 {
-  "albums": 6,
+  "albums": 7,
   "best_chart_rank": 2,
   "days_played": 2,
   "first_played_at": "2026-12-18T13:47:03.415000Z",
   "id": "2Kx7MNY7cI1ENniW7vT30N",
-  "last_played_at": "2026-12-19T11:59:47.256000Z",
-  "minutes": 38.64,
+  "last_played_at": "2026-12-19T13:14:15.056000Z",
+  "minutes": 51.45,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 11
+      "plays": 15
     }
   ],
   "name": "Norah Jones",
   "peak_week": {
-    "plays": 11,
+    "plays": 15,
     "week": "2026-W51"
   },
-  "plays": 11,
+  "plays": 15,
   "rank": 2,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 4
+      "plays": 6
     },
     {
       "id": "7GaAXgbFSpcJOiLlFGYyOL",
       "name": "Feels Like Home",
-      "plays": 3
+      "plays": 4
+    },
+    {
+      "id": "7ampUMuhfCx0briKjYNKRQ",
+      "name": "Day Breaks",
+      "plays": 1
     },
     {
       "id": "6hpBCxDD4f45hI0UMvOggI",
@@ -53,6 +58,26 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "6Ji1sHZczmntLaTrQa1uLg",
+      "name": "Shoot The Moon",
+      "plays": 1
+    },
+    {
+      "id": "4ZFhVVawR0xMJ5dJFNxFRl",
+      "name": "Carry On",
+      "plays": 1
+    },
+    {
+      "id": "1qzHqfvKrZWo6dVHM1dXrj",
+      "name": "Turn Me On",
+      "plays": 1
+    },
+    {
+      "id": "3URb74mrpnRWY1HtTBEUKH",
+      "name": "Be Here To Love Me",
+      "plays": 1
+    },
     {
       "id": "0AMKZWRgdFfGYYTxiWrwwH",
       "name": "What Am I To You?",
@@ -82,28 +107,8 @@
       "id": "6jGnykaS6TkWp15utXSAeI",
       "name": "Come Away With Me",
       "plays": 1
-    },
-    {
-      "id": "3dQGIaKFqXMaWunmfxPNjN",
-      "name": "April's Gone (with Chris Stapleton)",
-      "plays": 1
-    },
-    {
-      "id": "11F7j5xGRbsajmUPrwkqDP",
-      "name": "It Was You",
-      "plays": 1
-    },
-    {
-      "id": "1SqwLblPWSihJlNC1AK0mz",
-      "name": "Good Morning",
-      "plays": 1
-    },
-    {
-      "id": "3oBsEd0mQKKge4HSSt5yV8",
-      "name": "Seven Years",
-      "plays": 1
     }
   ],
-  "tracks": 11,
+  "tracks": 15,
   "weeks_on_chart": 1
 }

@@ -1,92 +1,56 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 184,
-      "median_age_years": 17.0,
+      "dated_plays": 199,
+      "median_age_years": 18.0,
       "new_music_share": 0.07
     },
     "365d": {
-      "dated_plays": 184,
-      "median_age_years": 17.0,
+      "dated_plays": 199,
+      "median_age_years": 18.0,
       "new_music_share": 0.07
     },
     "7d": {
-      "dated_plays": 184,
-      "median_age_years": 17.0,
+      "dated_plays": 199,
+      "median_age_years": 18.0,
       "new_music_share": 0.07
     },
     "90d": {
-      "dated_plays": 184,
-      "median_age_years": 17.0,
+      "dated_plays": 199,
+      "median_age_years": 18.0,
       "new_music_share": 0.07
     },
     "all": {
-      "dated_plays": 184,
-      "median_age_years": 17.0,
+      "dated_plays": 199,
+      "median_age_years": 18.0,
       "new_music_share": 0.07
     }
   },
-  "as_of": "2026-12-19T12:14:12.059000Z",
+  "as_of": "2026-12-19T13:14:15.056000Z",
   "chart": {
     "albums": [
-      {
-        "artist": "Of Monsters and Men",
-        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-        "id": "3EFTmIZhmh99NqPm85vn8b",
-        "movement": "new",
-        "name": "All is Love and Pain in the Mouse Parade",
-        "peak_rank": 1,
-        "plays": 5,
-        "previous_rank": null,
-        "rank": 1,
-        "weeks_on_chart": 1
-      },
       {
         "artist": "Norah Jones",
         "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
         "id": "3ArSFkv4OQOosOvYTrZNIl",
         "movement": "new",
         "name": "Come Away With Me (Super Deluxe Edition)",
-        "peak_rank": 2,
-        "plays": 4,
+        "peak_rank": 1,
+        "plays": 6,
         "previous_rank": null,
-        "rank": 2,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Andra & The Backbone",
-        "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-        "id": "4wbSuyTH7N2J9bEcQICdw3",
-        "movement": "new",
-        "name": "Season 2",
-        "peak_rank": 3,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 3,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Rnjb Beats",
-        "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-        "id": "7HR1fm1dJEryGWTo2pTDTA",
-        "movement": "new",
-        "name": "Last Chapter",
-        "peak_rank": 4,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 4,
+        "rank": 1,
         "weeks_on_chart": 1
       },
       {
         "artist": "Of Monsters and Men",
         "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-        "id": "3jk6oyfKCny48ZYb1CPjLa",
+        "id": "3EFTmIZhmh99NqPm85vn8b",
         "movement": "new",
-        "name": "FEVER DREAM",
-        "peak_rank": 5,
-        "plays": 3,
+        "name": "All is Love and Pain in the Mouse Parade",
+        "peak_rank": 2,
+        "plays": 5,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +59,58 @@
         "id": "7GaAXgbFSpcJOiLlFGYyOL",
         "movement": "new",
         "name": "Feels Like Home",
+        "peak_rank": 3,
+        "plays": 4,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Andra & The Backbone",
+        "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "4wbSuyTH7N2J9bEcQICdw3",
+        "movement": "new",
+        "name": "Season 2",
+        "peak_rank": 4,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Rnjb Beats",
+        "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "id": "7HR1fm1dJEryGWTo2pTDTA",
+        "movement": "new",
+        "name": "Last Chapter",
+        "peak_rank": 5,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "John Mayer",
+        "artist_id": "0hEurMDQu99nJRq8pTxO14",
+        "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+        "movement": "new",
+        "name": "Continuum",
         "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
         "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Of Monsters and Men",
+        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+        "id": "3jk6oyfKCny48ZYb1CPjLa",
+        "movement": "new",
+        "name": "FEVER DREAM",
+        "peak_rank": 7,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "55tK4Ab7XHTOKkw0xDz3AA",
         "movement": "new",
         "name": "City of Evil",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "3cfAM8b8KqJRoIzt3zLKqw",
         "movement": "new",
         "name": "A Head Full of Dreams",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "0nDCPJisoeMqIPBZu8L2Z1",
         "movement": "new",
         "name": "Lain Dunia",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Rafika Duri",
-        "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-        "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-        "movement": "new",
-        "name": "Tirai",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -166,7 +166,7 @@
         "movement": "new",
         "name": "Norah Jones",
         "peak_rank": 2,
-        "plays": 11,
+        "plays": 15,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "id": "6fNmOWQzfOVyHLQ2UqUQew",
         "movement": "new",
-        "name": "Rnjb Beats",
+        "name": "Eva Cassidy",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "movement": "new",
-        "name": "Ari Lasso",
+        "name": "Rnjb Beats",
         "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
@@ -242,11 +242,11 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0nmQIMXWTXfhgOBdNzhGOs",
+        "id": "7oPgCQqMMXEXrNau5vxYZP",
         "movement": "new",
-        "name": "Avenged Sevenfold",
+        "name": "Tracy Chapman",
         "peak_rank": 10,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     },
     "365d": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     },
     "7d": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     },
     "90d": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     },
     "all": {
       "abroad": {
-        "plays": 64,
+        "plays": 69,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.52
+        "share": 0.48
       },
       "unknown": {
-        "plays": 24,
-        "share": 0.13
+        "plays": 34,
+        "share": 0.17
       }
     }
   },
@@ -454,13 +454,36 @@
     "30d": {
       "albums": [
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 18.32,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 6,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "artist": "Of Monsters and Men",
           "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
           "id": "3EFTmIZhmh99NqPm85vn8b",
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -479,11 +502,11 @@
         {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 11.79,
-          "name": "Come Away With Me (Super Deluxe Edition)",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 13.7,
+          "name": "Feels Like Home",
           "plays": 4,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -506,7 +529,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -529,7 +552,30 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "John Mayer",
+          "artist_id": "0hEurMDQu99nJRq8pTxO14",
+          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+          "minutes": 11.47,
+          "name": "Continuum",
+          "plays": 3,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -552,30 +598,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 10.22,
-          "name": "Feels Like Home",
-          "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -643,29 +666,6 @@
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 10.29,
           "name": "Lain Dunia",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-          "minutes": 9.66,
-          "name": "Tirai",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -708,9 +708,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 38.64,
+          "minutes": 51.45,
           "name": "Norah Jones",
-          "plays": 11,
+          "plays": 15,
           "rank": 2,
           "spark": [
             0,
@@ -724,7 +724,7 @@
             0,
             0,
             0,
-            11
+            15
           ]
         },
         {
@@ -833,9 +833,9 @@
           ]
         },
         {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 12.61,
+          "name": "Eva Cassidy",
           "plays": 3,
           "rank": 8,
           "spark": [
@@ -854,9 +854,9 @@
           ]
         },
         {
-          "id": "1sqYIwXAmhrcSTsYmsTFAr",
-          "minutes": 10.99,
-          "name": "Ari Lasso",
+          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "minutes": 12.57,
+          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -875,10 +875,10 @@
           ]
         },
         {
-          "id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "minutes": 17.55,
-          "name": "Avenged Sevenfold",
-          "plays": 2,
+          "id": "7oPgCQqMMXEXrNau5vxYZP",
+          "minutes": 12.24,
+          "name": "Tracy Chapman",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -892,7 +892,7 @@
             0,
             0,
             0,
-            2
+            3
           ]
         }
       ],
@@ -1132,13 +1132,36 @@
     "365d": {
       "albums": [
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 18.32,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 6,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "artist": "Of Monsters and Men",
           "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
           "id": "3EFTmIZhmh99NqPm85vn8b",
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -1157,11 +1180,11 @@
         {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 11.79,
-          "name": "Come Away With Me (Super Deluxe Edition)",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 13.7,
+          "name": "Feels Like Home",
           "plays": 4,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1184,7 +1207,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1207,7 +1230,30 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "John Mayer",
+          "artist_id": "0hEurMDQu99nJRq8pTxO14",
+          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+          "minutes": 11.47,
+          "name": "Continuum",
+          "plays": 3,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1230,30 +1276,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 10.22,
-          "name": "Feels Like Home",
-          "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1321,29 +1344,6 @@
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 10.29,
           "name": "Lain Dunia",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-          "minutes": 9.66,
-          "name": "Tirai",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1386,9 +1386,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 38.64,
+          "minutes": 51.45,
           "name": "Norah Jones",
-          "plays": 11,
+          "plays": 15,
           "rank": 2,
           "spark": [
             0,
@@ -1402,7 +1402,7 @@
             0,
             0,
             0,
-            11
+            15
           ]
         },
         {
@@ -1511,9 +1511,9 @@
           ]
         },
         {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 12.61,
+          "name": "Eva Cassidy",
           "plays": 3,
           "rank": 8,
           "spark": [
@@ -1532,9 +1532,9 @@
           ]
         },
         {
-          "id": "1sqYIwXAmhrcSTsYmsTFAr",
-          "minutes": 10.99,
-          "name": "Ari Lasso",
+          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "minutes": 12.57,
+          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -1553,10 +1553,10 @@
           ]
         },
         {
-          "id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "minutes": 17.55,
-          "name": "Avenged Sevenfold",
-          "plays": 2,
+          "id": "7oPgCQqMMXEXrNau5vxYZP",
+          "minutes": 12.24,
+          "name": "Tracy Chapman",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -1570,7 +1570,7 @@
             0,
             0,
             0,
-            2
+            3
           ]
         }
       ],
@@ -1810,13 +1810,36 @@
     "7d": {
       "albums": [
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 18.32,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 6,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "artist": "Of Monsters and Men",
           "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
           "id": "3EFTmIZhmh99NqPm85vn8b",
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -1835,11 +1858,11 @@
         {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 11.79,
-          "name": "Come Away With Me (Super Deluxe Edition)",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 13.7,
+          "name": "Feels Like Home",
           "plays": 4,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1862,7 +1885,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1885,7 +1908,30 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "John Mayer",
+          "artist_id": "0hEurMDQu99nJRq8pTxO14",
+          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+          "minutes": 11.47,
+          "name": "Continuum",
+          "plays": 3,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1908,30 +1954,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 10.22,
-          "name": "Feels Like Home",
-          "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1954,7 +1977,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1999,29 +2022,6 @@
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 10.29,
           "name": "Lain Dunia",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-          "minutes": 9.66,
-          "name": "Tirai",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2064,9 +2064,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 38.64,
+          "minutes": 51.45,
           "name": "Norah Jones",
-          "plays": 11,
+          "plays": 15,
           "rank": 2,
           "spark": [
             0,
@@ -2080,7 +2080,7 @@
             0,
             0,
             0,
-            11
+            15
           ]
         },
         {
@@ -2189,9 +2189,9 @@
           ]
         },
         {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 12.61,
+          "name": "Eva Cassidy",
           "plays": 3,
           "rank": 8,
           "spark": [
@@ -2210,9 +2210,9 @@
           ]
         },
         {
-          "id": "1sqYIwXAmhrcSTsYmsTFAr",
-          "minutes": 10.99,
-          "name": "Ari Lasso",
+          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "minutes": 12.57,
+          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -2231,10 +2231,10 @@
           ]
         },
         {
-          "id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "minutes": 17.55,
-          "name": "Avenged Sevenfold",
-          "plays": 2,
+          "id": "7oPgCQqMMXEXrNau5vxYZP",
+          "minutes": 12.24,
+          "name": "Tracy Chapman",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -2248,7 +2248,7 @@
             0,
             0,
             0,
-            2
+            3
           ]
         }
       ],
@@ -2488,13 +2488,36 @@
     "90d": {
       "albums": [
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 18.32,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 6,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "artist": "Of Monsters and Men",
           "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
           "id": "3EFTmIZhmh99NqPm85vn8b",
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -2513,11 +2536,11 @@
         {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 11.79,
-          "name": "Come Away With Me (Super Deluxe Edition)",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 13.7,
+          "name": "Feels Like Home",
           "plays": 4,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2540,7 +2563,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2563,7 +2586,30 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "John Mayer",
+          "artist_id": "0hEurMDQu99nJRq8pTxO14",
+          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+          "minutes": 11.47,
+          "name": "Continuum",
+          "plays": 3,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2586,30 +2632,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 10.22,
-          "name": "Feels Like Home",
-          "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2677,29 +2700,6 @@
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 10.29,
           "name": "Lain Dunia",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-          "minutes": 9.66,
-          "name": "Tirai",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2742,9 +2742,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 38.64,
+          "minutes": 51.45,
           "name": "Norah Jones",
-          "plays": 11,
+          "plays": 15,
           "rank": 2,
           "spark": [
             0,
@@ -2758,7 +2758,7 @@
             0,
             0,
             0,
-            11
+            15
           ]
         },
         {
@@ -2867,9 +2867,9 @@
           ]
         },
         {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 12.61,
+          "name": "Eva Cassidy",
           "plays": 3,
           "rank": 8,
           "spark": [
@@ -2888,9 +2888,9 @@
           ]
         },
         {
-          "id": "1sqYIwXAmhrcSTsYmsTFAr",
-          "minutes": 10.99,
-          "name": "Ari Lasso",
+          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "minutes": 12.57,
+          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -2909,10 +2909,10 @@
           ]
         },
         {
-          "id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "minutes": 17.55,
-          "name": "Avenged Sevenfold",
-          "plays": 2,
+          "id": "7oPgCQqMMXEXrNau5vxYZP",
+          "minutes": 12.24,
+          "name": "Tracy Chapman",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -2926,7 +2926,7 @@
             0,
             0,
             0,
-            2
+            3
           ]
         }
       ],
@@ -3166,13 +3166,36 @@
     "all": {
       "albums": [
         {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3ArSFkv4OQOosOvYTrZNIl",
+          "minutes": 18.32,
+          "name": "Come Away With Me (Super Deluxe Edition)",
+          "plays": 6,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "artist": "Of Monsters and Men",
           "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
           "id": "3EFTmIZhmh99NqPm85vn8b",
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -3191,11 +3214,11 @@
         {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 11.79,
-          "name": "Come Away With Me (Super Deluxe Edition)",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 13.7,
+          "name": "Feels Like Home",
           "plays": 4,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3218,7 +3241,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3241,7 +3264,30 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "artist": "John Mayer",
+          "artist_id": "0hEurMDQu99nJRq8pTxO14",
+          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+          "minutes": 11.47,
+          "name": "Continuum",
+          "plays": 3,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3264,30 +3310,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 10.22,
-          "name": "Feels Like Home",
-          "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3355,29 +3378,6 @@
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 10.29,
           "name": "Lain Dunia",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "5IUP0Ux9OyVBlF7txqDS2Z",
-          "minutes": 9.66,
-          "name": "Tirai",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3420,9 +3420,9 @@
         },
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 38.64,
+          "minutes": 51.45,
           "name": "Norah Jones",
-          "plays": 11,
+          "plays": 15,
           "rank": 2,
           "spark": [
             0,
@@ -3436,7 +3436,7 @@
             0,
             0,
             0,
-            11
+            15
           ]
         },
         {
@@ -3545,9 +3545,9 @@
           ]
         },
         {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 12.61,
+          "name": "Eva Cassidy",
           "plays": 3,
           "rank": 8,
           "spark": [
@@ -3566,9 +3566,9 @@
           ]
         },
         {
-          "id": "1sqYIwXAmhrcSTsYmsTFAr",
-          "minutes": 10.99,
-          "name": "Ari Lasso",
+          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "minutes": 12.57,
+          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -3587,10 +3587,10 @@
           ]
         },
         {
-          "id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "minutes": 17.55,
-          "name": "Avenged Sevenfold",
-          "plays": 2,
+          "id": "7oPgCQqMMXEXrNau5vxYZP",
+          "minutes": 12.24,
+          "name": "Tracy Chapman",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -3604,7 +3604,7 @@
             0,
             0,
             0,
-            2
+            3
           ]
         }
       ],
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "On How Life Is",
-      "album_id": "50DkoLL4ArRVXhWx9ssQSe",
-      "artist": "Macy Gray",
-      "artist_id": "4ylR3zwA0zaapAu94fktwa",
-      "played_at": "2026-12-19T12:14:12.059000Z",
-      "track": "I Try",
-      "track_id": "5TAf4lnZCZTLlZHNZMLFLi"
-    },
-    {
-      "album": "American Tune",
-      "album_id": "1J0XIdXJbglxTJW65Jcsre",
-      "artist": "Eva Cassidy",
-      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "played_at": "2026-12-19T12:10:12.157000Z",
-      "track": "True Colors (American Tune)",
-      "track_id": "7iYvpjSQ9OuXTAMGSRiLJZ"
-    },
-    {
-      "album": "Luck Of The Draw",
-      "album_id": "6blrkOZ0VmkhYPjfoD7eqf",
-      "artist": "Bonnie Raitt",
-      "artist_id": "4KDyYWR7IpxZ7xrdYbKrqY",
-      "played_at": "2026-12-19T12:05:20.859000Z",
-      "track": "I Can't Make You Love Me",
-      "track_id": "69uJi5QsBtqlYkGURTBli8"
-    },
-    {
-      "album": "Feels Like Home",
-      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T11:59:47.256000Z",
-      "track": "What Am I To You?",
-      "track_id": "0AMKZWRgdFfGYYTxiWrwwH"
+      "played_at": "2026-12-19T13:14:15.056000Z",
+      "track": "Shoot The Moon",
+      "track_id": "6Ji1sHZczmntLaTrQa1uLg"
+    },
+    {
+      "album": "Still Bill",
+      "album_id": "0sFuW4rH5mFZUjNKnckO3v",
+      "artist": "Bill Withers",
+      "artist_id": "1ThoqLcyIYvZn7iWbj8fsj",
+      "played_at": "2026-12-19T13:10:17.726000Z",
+      "track": "Lean on Me",
+      "track_id": "3M8FzayQWtkvOhqMn2V4T2"
+    },
+    {
+      "album": "Let's Stay Together",
+      "album_id": "58eMx3QrTkiRmGGbSz2XL0",
+      "artist": "Al Green",
+      "artist_id": "3dkbV4qihUeMsqN4vBGg93",
+      "played_at": "2026-12-19T13:05:58.356000Z",
+      "track": "Let's Stay Together",
+      "track_id": "63xdwScd1Ai1GigAwQxE8y"
+    },
+    {
+      "album": "Chance & Circumstance",
+      "album_id": "7xYwv42Yde4Bxb9ePZ5peu",
+      "artist": "The Peter Malick Group",
+      "artist_id": "2KQp9h8634hhAdwmgJ3bjD",
+      "played_at": "2026-12-19T13:02:38.496000Z",
+      "track": "New York City",
+      "track_id": "4HQwRgC3tueJnqHQaLUXtf"
+    },
+    {
+      "album": "Day Breaks",
+      "album_id": "7ampUMuhfCx0briKjYNKRQ",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T12:57:31.968000Z",
+      "track": "Carry On",
+      "track_id": "4ZFhVVawR0xMJ5dJFNxFRl"
+    },
+    {
+      "album": "I Was Born To Love You",
+      "album_id": "02MVHB8DuzSjoU3pXTg8N6",
+      "artist": "Ray LaMontagne",
+      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
+      "played_at": "2026-12-19T12:54:43.356000Z",
+      "track": "I Was Born To Love You",
+      "track_id": "24CcvMOaNniXXcxA8HjUw1"
+    },
+    {
+      "album": "Eva By Heart",
+      "album_id": "1zH23TucJAY5jNQA1b4xP7",
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "played_at": "2026-12-19T12:50:17.027000Z",
+      "track": "Songbird (Eva By Heart)",
+      "track_id": "7G86DBnh06o8lrS5FLmriW"
     },
     {
       "album": "Continuum",
       "album_id": "2gR5VChCr7aKQ2Ybk6vpf3",
       "artist": "John Mayer",
       "artist_id": "0hEurMDQu99nJRq8pTxO14",
-      "played_at": "2026-12-19T11:56:16.756000Z",
-      "track": "Waiting On the World to Change",
-      "track_id": "1lRmQ9D6oNYiuCXdGlKCs0"
+      "played_at": "2026-12-19T12:46:30.717000Z",
+      "track": "Gravity",
+      "track_id": "67ZToNMUVrEPd4LppSTjH7"
     },
     {
-      "album": "Trouble",
-      "album_id": "0YWVOgUZl59PurjohaioRw",
-      "artist": "Ray LaMontagne",
-      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
-      "played_at": "2026-12-19T11:52:55.657000Z",
-      "track": "Hold You in My Arms",
-      "track_id": "0OiCqRaoKK6nuSIty8zHjl"
+      "album": "Killing Me Softly (2025 Remaster)",
+      "album_id": "5cT1JJv03xYOCoMIU8QzLK",
+      "artist": "Roberta Flack",
+      "artist_id": "0W498bDDNlJIrYMKXdpLHA",
+      "played_at": "2026-12-19T12:42:24.414000Z",
+      "track": "Killing Me Softly With His Song - 2025 Remaster",
+      "track_id": "58o1XVr12bLTOuH61FpnLP"
     },
     {
-      "album": "The Stranger",
-      "album_id": "3IILMjMMnoN2sKzgesX8KV",
-      "artist": "Billy Joel",
-      "artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
-      "played_at": "2026-12-19T11:47:48.943000Z",
-      "track": "Just the Way You Are",
-      "track_id": "06RdYCp0UxsBtWsonHfSZz"
-    },
-    {
-      "album": "Fly Me to the Moon (Acoustic)",
-      "album_id": "1ovLgVpS60gnpjz8l5ebnw",
-      "artist": "Angelina Jordan",
-      "artist_id": "0iQDOaYEA5i9RAF0Z73iXb",
-      "played_at": "2026-12-19T11:42:57.921000Z",
-      "track": "Fly Me to the Moon - Acoustic",
-      "track_id": "3pPHbJUQ7BjG7FWXn1uLcD"
-    },
-    {
-      "album": "Renee Olstead",
-      "album_id": "0xBTBaqqZd6Vnmp0tJ3g42",
-      "artist": "Renee Olstead",
-      "artist_id": "19B0pJt4UEl3fUijGTRzxB",
-      "played_at": "2026-12-19T11:40:10.150000Z",
-      "track": "A Love That Will Last",
-      "track_id": "4bJbSERtCqK9D6DRUPMmMh"
-    },
-    {
-      "album": "Tracy Chapman",
-      "album_id": "6hmmX5UP4rIvOpGSaPerV8",
-      "artist": "Tracy Chapman",
-      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
-      "played_at": "2026-12-19T11:36:37.504000Z",
-      "track": "Fast Car",
-      "track_id": "2M9ro2krNb7nr7HSprkEgo"
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T12:37:28.656000Z",
+      "track": "Turn Me On",
+      "track_id": "1qzHqfvKrZWo6dVHM1dXrj"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 154,
+      "plays": 169,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 154,
+      "plays": 169,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 156,
-    "artists": 121,
+    "albums": 167,
+    "artists": 127,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 769.79,
-    "plays": 184,
-    "tracks": 175
+    "minutes": 829.31,
+    "plays": 199,
+    "tracks": 190
   }
 }
