@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#35](https://github.com/imam-db/spotify-elt/pull/35) | Seed: Of Monsters and Men `IS` | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#34](https://github.com/imam-db/spotify-elt/pull/34) | Seed: origin for the last seven unknown artists, looked up by the owner; no plays left as unknown | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#33](https://github.com/imam-db/spotify-elt/pull/33) | MusicBrainz client retries dropped connections; seed origin `ID` for 6 artists whose lookup failed before | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#32](https://github.com/imam-db/spotify-elt/pull/32) | Seed: MusicBrainz suggestions in `note` for 27 artists; `origin` filled from 26 of them after review (not Alexa) | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -38,6 +39,11 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: Of Monsters and Men ([#35](https://github.com/imam-db/spotify-elt/pull/35))
+
+### Changed
+- `dbt_spotify/seeds/artist_origin.csv`: Of Monsters and Men, first played after #34, is `IS` (Iceland); their ISRC is registered in the US, so the default rule left them unknown. No plays are unknown again.
 
 ## 2026-12-19: origin for the last unknown artists ([#34](https://github.com/imam-db/spotify-elt/pull/34))
 
