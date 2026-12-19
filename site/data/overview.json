@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 215,
+      "dated_plays": 229,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "365d": {
-      "dated_plays": 215,
+      "dated_plays": 229,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "7d": {
-      "dated_plays": 215,
+      "dated_plays": 229,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "90d": {
-      "dated_plays": 215,
+      "dated_plays": 229,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "all": {
-      "dated_plays": 215,
+      "dated_plays": 229,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     }
   },
-  "as_of": "2026-12-19T22:16:21.734000Z",
+  "as_of": "2026-12-19T23:14:42.701000Z",
   "chart": {
     "albums": [
       {
@@ -176,7 +176,7 @@
         "movement": "new",
         "name": "Coldplay",
         "peak_rank": 3,
-        "plays": 9,
+        "plays": 10,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 72,
-        "share": 0.33
+        "plays": 73,
+        "share": 0.32
       },
       "local": {
-        "plays": 97,
-        "share": 0.45
+        "plays": 101,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 46,
-        "share": 0.21
+        "plays": 55,
+        "share": 0.24
       }
     },
     "365d": {
       "abroad": {
-        "plays": 72,
-        "share": 0.33
+        "plays": 73,
+        "share": 0.32
       },
       "local": {
-        "plays": 97,
-        "share": 0.45
+        "plays": 101,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 46,
-        "share": 0.21
+        "plays": 55,
+        "share": 0.24
       }
     },
     "7d": {
       "abroad": {
-        "plays": 72,
-        "share": 0.33
+        "plays": 73,
+        "share": 0.32
       },
       "local": {
-        "plays": 97,
-        "share": 0.45
+        "plays": 101,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 46,
-        "share": 0.21
+        "plays": 55,
+        "share": 0.24
       }
     },
     "90d": {
       "abroad": {
-        "plays": 72,
-        "share": 0.33
+        "plays": 73,
+        "share": 0.32
       },
       "local": {
-        "plays": 97,
-        "share": 0.45
+        "plays": 101,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 46,
-        "share": 0.21
+        "plays": 55,
+        "share": 0.24
       }
     },
     "all": {
       "abroad": {
-        "plays": 72,
-        "share": 0.33
+        "plays": 73,
+        "share": 0.32
       },
       "local": {
-        "plays": 97,
-        "share": 0.45
+        "plays": 101,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 46,
-        "share": 0.21
+        "plays": 55,
+        "share": 0.24
       }
     }
   },
@@ -729,9 +729,9 @@
         },
         {
           "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
+          "minutes": 41.4,
           "name": "Coldplay",
-          "plays": 9,
+          "plays": 10,
           "rank": 3,
           "spark": [
             0,
@@ -745,7 +745,7 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
@@ -1407,9 +1407,9 @@
         },
         {
           "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
+          "minutes": 41.4,
           "name": "Coldplay",
-          "plays": 9,
+          "plays": 10,
           "rank": 3,
           "spark": [
             0,
@@ -1423,7 +1423,7 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
@@ -2085,9 +2085,9 @@
         },
         {
           "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
+          "minutes": 41.4,
           "name": "Coldplay",
-          "plays": 9,
+          "plays": 10,
           "rank": 3,
           "spark": [
             0,
@@ -2101,7 +2101,7 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
@@ -2763,9 +2763,9 @@
         },
         {
           "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
+          "minutes": 41.4,
           "name": "Coldplay",
-          "plays": 9,
+          "plays": 10,
           "rank": 3,
           "spark": [
             0,
@@ -2779,7 +2779,7 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
@@ -3441,9 +3441,9 @@
         },
         {
           "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 37.62,
+          "minutes": 41.4,
           "name": "Coldplay",
-          "plays": 9,
+          "plays": 10,
           "rank": 3,
           "spark": [
             0,
@@ -3457,7 +3457,7 @@
             0,
             0,
             0,
-            9
+            10
           ]
         },
         {
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Piyu",
-      "album_id": "5tN8E8Lbysv1jANkyu9j2N",
-      "artist": "Piyu",
-      "artist_id": "5GxOy6YOaYJ9IaLSlwfoss",
-      "played_at": "2026-12-19T22:16:21.734000Z",
-      "track": "Firasatku",
-      "track_id": "2rXxg0zpMKkmXVi3EXHuIx"
+      "album": "Sing When You're Winning",
+      "album_id": "11DmTQm7WPeSXih1FPuaXL",
+      "artist": "Robbie Williams",
+      "artist_id": "2HcwFjNelS49kFbfvMxQYw",
+      "played_at": "2026-12-19T23:14:42.701000Z",
+      "track": "Better Man",
+      "track_id": "4w2Yq2cklbssmUtUy5Vh6H"
     },
     {
-      "album": "Base Jam",
-      "album_id": "29V0UqbceqhyiL5xuXrbeg",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-19T22:11:41.936000Z",
-      "track": "Takkan Berpaling Cinta - 2001 Version",
-      "track_id": "6aD0LhQgOB3RTaKKRrKvQD"
+      "album": "More Than You Think You Are",
+      "album_id": "7fv4OVYUiixcwCGDRwvcH8",
+      "artist": "Matchbox Twenty",
+      "artist_id": "3Ngh2zDBRPEriyxQDAMKd1",
+      "played_at": "2026-12-19T23:11:19.582000Z",
+      "track": "Unwell",
+      "track_id": "6Bm6qUCSatPAqkQllFL7oA"
     },
     {
-      "album": "Side Pony",
-      "album_id": "1pXxKrTopCyALgXX7h5tmX",
-      "artist": "Lake Street Dive",
-      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
-      "played_at": "2026-12-19T14:12:08.249000Z",
-      "track": "Mistakes",
-      "track_id": "0Sox7tv3MK5h6AkFLUPHtY"
+      "album": "A Rush of Blood to the Head",
+      "album_id": "0RHX9XECH8IVI3LNgWDpmQ",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2026-12-19T23:07:30.317000Z",
+      "track": "In My Place",
+      "track_id": "2nvC4i2aMo4CzRjRflysah"
     },
     {
-      "album": "Growth",
-      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
-      "artist": "Olivia Dean",
-      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
-      "played_at": "2026-12-19T14:00:29.959000Z",
-      "track": "Float",
-      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+      "album": "Bleed American",
+      "album_id": "0UJhhj5bn5AGAjryFnhueP",
+      "artist": "Jimmy Eat World",
+      "artist_id": "3Ayl7mCk0nScecqOzvNp6s",
+      "played_at": "2026-12-19T23:03:43.135000Z",
+      "track": "The Middle",
+      "track_id": "6GG73Jik4jUlQCkKg9JuGO"
     },
     {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T13:57:26.057000Z",
-      "track": "The Nearness Of You",
-      "track_id": "3HuLpW8NmFFO5GKY8andY2"
+      "album": "Too Blind to Hear",
+      "album_id": "4wxiFbSYIVrqi4E0puqPmo",
+      "artist": "Budapest",
+      "artist_id": "5YlxkQVXVioESz27HnltnS",
+      "played_at": "2026-12-19T23:00:56.822000Z",
+      "track": "Is This the Best It Gets?",
+      "track_id": "5jJLanI6c7RVjn0yNGgh71"
     },
     {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T13:54:17.779000Z",
-      "track": "The Nearness Of You",
-      "track_id": "3HuLpW8NmFFO5GKY8andY2"
+      "album": "Elephunk",
+      "album_id": "3eqkfT9f1XyM8GME1gVDrD",
+      "artist": "Black Eyed Peas",
+      "artist_id": "1yxSLGMDHlW21z4YXirZDS",
+      "played_at": "2026-12-19T22:56:07.878000Z",
+      "track": "Shut Up",
+      "track_id": "0KxU9wjCedUxSGdjuFdBDu"
     },
     {
-      "album": "Time After Time",
-      "album_id": "721GzAQ3io1Koz4v0HMEur",
-      "artist": "Eva Cassidy",
-      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "played_at": "2026-12-19T13:51:09.556000Z",
-      "track": "At Last (Time After Time)",
-      "track_id": "7JskklMjLX2Jhoc5XkwMZE"
+      "album": "Stadium Arcadium",
+      "album_id": "7xl50xr9NDkd3i2kBbzsNZ",
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "played_at": "2026-12-19T22:51:11.216000Z",
+      "track": "Snow (Hey Oh)",
+      "track_id": "2aibwv5hGXSgw7Yru8IYTO"
     },
     {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T13:48:10.547000Z",
-      "track": "Cold Cold Heart",
-      "track_id": "4cOtcRXI3a2v1gEsI1Meeo"
+      "album": "Ocean Eyes",
+      "album_id": "3vf65wfk1EEjVhy6BjENsS",
+      "artist": "Owl City",
+      "artist_id": "07QEuhtrNmmZ0zEcqE9SF6",
+      "played_at": "2026-12-19T22:45:36.035000Z",
+      "track": "Fireflies",
+      "track_id": "3DamFFqW32WihKkTVlwTYQ"
     },
     {
-      "album": "Growth",
-      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
-      "artist": "Olivia Dean",
-      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
-      "played_at": "2026-12-19T13:44:31.418000Z",
-      "track": "Float",
-      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+      "album": "Electric Version at Abbey Rd",
+      "album_id": "2n0y30LP1A0KdCe0Af9Ani",
+      "artist": "D’MASIV",
+      "artist_id": "1hioeMAsVwJ3bvcb9lxBpB",
+      "played_at": "2026-12-19T22:40:21.587000Z",
+      "track": "Tak Punya Nyali",
+      "track_id": "3NtMGKYtgRfC6PSxvnluM5"
     },
     {
-      "album": "Undiscovered (International Version)",
-      "album_id": "0cHXj1g4NdFEQinwxj4soZ",
-      "artist": "James Morrison",
-      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
-      "played_at": "2026-12-19T13:41:27.555000Z",
-      "track": "You Give Me Something",
-      "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
+      "album": "Jiba Ku",
+      "album_id": "3ZIPh0nJJCp15BkwjIkTxd",
+      "artist": "noatress",
+      "artist_id": "2NkgnKEmWce7h8RPPCCg2M",
+      "played_at": "2026-12-19T22:36:21.536000Z",
+      "track": "My Jiba",
+      "track_id": "2h5cboR5Nsx3j0YH0hHOgW"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 185,
+      "plays": 199,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 185,
+      "plays": 199,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 178,
-    "artists": 135,
+    "albums": 192,
+    "artists": 148,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 887.17,
-    "plays": 215,
-    "tracks": 204
+    "minutes": 943.98,
+    "plays": 229,
+    "tracks": 218
   }
 }

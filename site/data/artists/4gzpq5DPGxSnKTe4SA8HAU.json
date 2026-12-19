@@ -1,23 +1,23 @@
 {
-  "albums": 8,
+  "albums": 9,
   "best_chart_rank": 3,
-  "days_played": 1,
+  "days_played": 2,
   "first_played_at": "2026-12-17T08:44:37.813000Z",
   "id": "4gzpq5DPGxSnKTe4SA8HAU",
-  "last_played_at": "2026-12-17T09:20:14.547000Z",
-  "minutes": 37.62,
+  "last_played_at": "2026-12-19T23:07:30.317000Z",
+  "minutes": 41.4,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 9
+      "plays": 10
     }
   ],
   "name": "Coldplay",
   "peak_week": {
-    "plays": 9,
+    "plays": 10,
     "week": "2026-W51"
   },
-  "plays": 9,
+  "plays": 10,
   "rank": 3,
   "schema_version": 2,
   "top_albums": [
@@ -25,6 +25,11 @@
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
       "plays": 2
+    },
+    {
+      "id": "0RHX9XECH8IVI3LNgWDpmQ",
+      "name": "A Rush of Blood to the Head",
+      "plays": 1
     },
     {
       "id": "4JYjZh7R8F7Na5x1lVqOl9",
@@ -63,6 +68,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "2nvC4i2aMo4CzRjRflysah",
+      "name": "In My Place",
+      "plays": 1
+    },
     {
       "id": "31L9yLXSj6LpCFupyMV6CR",
       "name": "Up&Up",
@@ -109,6 +119,6 @@
       "plays": 1
     }
   ],
-  "tracks": 9,
+  "tracks": 10,
   "weeks_on_chart": 1
 }
