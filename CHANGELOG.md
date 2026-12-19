@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#31](https://github.com/imam-db/spotify-elt/pull/31) | `suggest_origins --musicbrainz`: country suggestions from MusicBrainz, written into the seed's `note`, never `origin` | [Spec](docs/specs/listening-angles.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#30](https://github.com/imam-db/spotify-elt/pull/30) | Seed: origins for twelve new rock and emo artists; unknown back under 10% | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-18 | [#29](https://github.com/imam-db/spotify-elt/pull/29) | Site: local share and music age on the overview, "Local vs abroad" and "Time machine" on the year page, and a new `/pipeline` page with the hourly runs of the last week and the dbt tests | [Spec](docs/specs/listening-angles.md) |
 | 2026-12-18 | [#28](https://github.com/imam-db/spotify-elt/pull/28) | Seed: origins for five new artists; unknown back under 10% | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -34,6 +35,18 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: country suggestions from MusicBrainz ([#31](https://github.com/imam-db/spotify-elt/pull/31))
+
+### Added
+- `pipeline/musicbrainz.py`: looks up an artist's country on MusicBrainz, by the ISRC of a played track first and then by an unambiguous exact name. One request every 1.1 s, a User-Agent naming the repo, and retries on 503.
+- `suggest_origins --musicbrainz` shows the country in its own column (starred when matched by name only). With `--append`, the match goes into `note` of new rows and of existing rows with an empty origin and note; `origin` stays for the owner (ADR 0011).
+- `tests/test_musicbrainz.py` on canned answers, and new cases in `tests/test_suggest_origins.py`.
+
+### Changed
+- `--append` keeps the seed's existing line ending, so it never mixes LF and CRLF (see #30).
+
+A first real run found a country for 32 of the 56 artists without an origin. One was wrong: the Indonesian band Alexa matched a Korean singer by name, which is why name matches say "check".
 
 ## 2026-12-19: seed update ([#30](https://github.com/imam-db/spotify-elt/pull/30))
 

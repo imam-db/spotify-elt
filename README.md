@@ -112,9 +112,10 @@ The site splits plays into Indonesian, abroad and not yet known artists ([ADR 00
 ```bash
 uv run python -m pipeline.suggest_origins           # most played first, with ISRC prefixes and the default guess
 uv run python -m pipeline.suggest_origins --append  # add them to the seed with an empty origin
+uv run python -m pipeline.suggest_origins --musicbrainz --append  # also ask MusicBrainz; its country goes into `note`
 ```
 
-Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not decided yet. dbt warns when unknown artists carry more than 10% of plays.
+Spotify's API has no country for an artist. With `--musicbrainz` the script asks [MusicBrainz](https://musicbrainz.org/doc/MusicBrainz_API), an open music database, by ISRC first and then by exact name, at one request a second ([pipeline/musicbrainz.py](pipeline/musicbrainz.py)). Its answer lands in `note`, never in `origin`; a match by name only is starred in the list and marked "check" in the note, since another artist can share the name. Fill `origin` with a country code (`ID` for Indonesia); an empty cell means not decided yet. dbt warns when unknown artists carry more than 10% of plays.
 
 ## Site
 
