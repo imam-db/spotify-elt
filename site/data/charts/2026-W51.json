@@ -7,7 +7,7 @@
       "movement": "new",
       "name": "Come Away With Me (Super Deluxe Edition)",
       "peak_rank": 1,
-      "plays": 6,
+      "plays": 9,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
@@ -205,15 +205,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "721GzAQ3io1Koz4v0HMEur",
+      "movement": "new",
+      "name": "Time After Time",
+      "peak_rank": 18,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "POTRET",
       "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
       "id": "31IoksqFlfWn3P6r5U3o6F",
       "movement": "new",
       "name": "Potret II",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -222,20 +234,8 @@
       "id": "1WP2z2APltSSXR4GUsLsR0",
       "movement": "new",
       "name": "Mata Roda",
-      "peak_rank": 19,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Metallica",
-      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "id": "7h5xn0Olvx2p0eQcSt1Osy",
-      "movement": "new",
-      "name": "Metallica (Remastered Deluxe Box Set)",
       "peak_rank": 20,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 20,
       "weeks_on_chart": 1
@@ -243,19 +243,19 @@
   ],
   "artists": [
     {
-      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
       "movement": "new",
-      "name": "Of Monsters and Men",
+      "name": "Norah Jones",
       "peak_rank": 1,
-      "plays": 15,
+      "plays": 18,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "movement": "new",
-      "name": "Norah Jones",
+      "name": "Of Monsters and Men",
       "peak_rank": 2,
       "plays": 15,
       "previous_rank": null,
@@ -283,19 +283,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "6fNmOWQzfOVyHLQ2UqUQew",
       "movement": "new",
-      "name": "Padi",
+      "name": "Eva Cassidy",
       "peak_rank": 5,
-      "plays": 3,
+      "plays": 4,
       "previous_rank": null,
       "rank": 5,
       "weeks_on_chart": 1
     },
     {
-      "id": "57rIw0vk3eEuJlVblR4CrE",
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "movement": "new",
-      "name": "Once Mekel",
+      "name": "Padi",
       "peak_rank": 6,
       "plays": 3,
       "previous_rank": null,
@@ -303,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "57rIw0vk3eEuJlVblR4CrE",
       "movement": "new",
-      "name": "Andra & The Backbone",
+      "name": "Once Mekel",
       "peak_rank": 7,
       "plays": 3,
       "previous_rank": null,
@@ -313,9 +313,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "5z1VAFwT35EVvCp1XlZZuL",
       "movement": "new",
-      "name": "Eva Cassidy",
+      "name": "Diana Krall",
       "peak_rank": 8,
       "plays": 3,
       "previous_rank": null,
@@ -323,9 +323,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "4ucwey7FxkHXkLK7jSfevU",
       "movement": "new",
-      "name": "Rnjb Beats",
+      "name": "Andra & The Backbone",
       "peak_rank": 9,
       "plays": 3,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "7oPgCQqMMXEXrNau5vxYZP",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "movement": "new",
-      "name": "Tracy Chapman",
+      "name": "Rnjb Beats",
       "peak_rank": 10,
       "plays": 3,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "7oPgCQqMMXEXrNau5vxYZP",
       "movement": "new",
-      "name": "John Mayer",
+      "name": "Tracy Chapman",
       "peak_rank": 11,
       "plays": 3,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "0hEurMDQu99nJRq8pTxO14",
       "movement": "new",
-      "name": "Ari Lasso",
+      "name": "John Mayer",
       "peak_rank": 12,
       "plays": 3,
       "previous_rank": null,
@@ -363,19 +363,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
       "movement": "new",
-      "name": "Avenged Sevenfold",
+      "name": "Ari Lasso",
       "peak_rank": 13,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 13,
       "weeks_on_chart": 1
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
       "movement": "new",
-      "name": "Kla Project",
+      "name": "Avenged Sevenfold",
       "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Kla Project",
       "peak_rank": 15,
       "plays": 2,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Chrisye",
       "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Rafika Duri",
       "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6DoH7ywD5BcQvjloe9OcIj",
+      "id": "5YgSS2wjwdK1AwdWRDBjRa",
       "movement": "new",
-      "name": "Ray LaMontagne",
+      "name": "Ahmad Band",
       "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "6DoH7ywD5BcQvjloe9OcIj",
       "movement": "new",
-      "name": "Reza Artamevia",
+      "name": "Ray LaMontagne",
       "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5z1VAFwT35EVvCp1XlZZuL",
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "movement": "new",
-      "name": "Diana Krall",
+      "name": "Reza Artamevia",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,
@@ -556,15 +556,39 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3HuLpW8NmFFO5GKY8andY2",
+      "movement": "new",
+      "name": "The Nearness Of You",
+      "peak_rank": 10,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "id": "031T6v4JIcPlkbzOrpzOnv",
+      "movement": "new",
+      "name": "Float",
+      "peak_rank": 11,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 11,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Coldplay",
       "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
       "id": "31L9yLXSj6LpCFupyMV6CR",
       "movement": "new",
       "name": "Up&Up",
-      "peak_rank": 10,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +597,10 @@
       "id": "6QAsrXPnMSXIbV0yEJHlEX",
       "movement": "new",
       "name": "Nothing Else Matters - Remastered 2021",
-      "peak_rank": 11,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +609,10 @@
       "id": "3rqpxF2ZSnlRIdb85ecaId",
       "movement": "new",
       "name": "Betapa Ku Cinta Padamu",
-      "peak_rank": 12,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +621,10 @@
       "id": "62pM3uBfRYhAvJQzvJSFBQ",
       "movement": "new",
       "name": "Pagi",
-      "peak_rank": 13,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +633,10 @@
       "id": "2kajLENh5WrHs5rllnE6fF",
       "movement": "new",
       "name": "Yogyakarta (Klakustik)",
-      "peak_rank": 14,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +645,10 @@
       "id": "4DSOQ3kfCw70iWDswduLGN",
       "movement": "new",
       "name": "Semua Tak Sama",
-      "peak_rank": 15,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -633,10 +657,10 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "movement": "new",
       "name": "Mimpi",
-      "peak_rank": 16,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -645,10 +669,10 @@
       "id": "7yBLhTjRstDTodjeNiij6i",
       "movement": "new",
       "name": "Tak Kan Ada Cinta Yang Lain",
-      "peak_rank": 17,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -657,30 +681,6 @@
       "id": "1ltqjgdkalJm0ZYtmj4eSP",
       "movement": "new",
       "name": "Kisah Kehidupan",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Bonnie Raitt",
-      "artist_id": "4KDyYWR7IpxZ7xrdYbKrqY",
-      "id": "69uJi5QsBtqlYkGURTBli8",
-      "movement": "new",
-      "name": "I Can't Make You Love Me",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "11F7j5xGRbsajmUPrwkqDP",
-      "movement": "new",
-      "name": "It Was You",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

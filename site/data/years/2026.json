@@ -1,9 +1,9 @@
 {
-  "albums": 167,
-  "artists": 127,
+  "albums": 175,
+  "artists": 134,
   "busiest_day": {
     "date": "2026-12-19",
-    "plays": 75
+    "plays": 88
   },
   "days_played": 4,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
@@ -28,13 +28,13 @@
     5,
     16,
     14,
-    25,
-    13,
+    37,
+    14,
     14,
     0
   ],
-  "last_played_at": "2026-12-19T13:14:15.056000Z",
-  "minutes": 829.31,
+  "last_played_at": "2026-12-19T14:00:29.959000Z",
+  "minutes": 875.44,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 127,
-      "plays": 199
+      "new_artists": 134,
+      "plays": 212
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 69,
+        "abroad": 72,
         "local": 96,
         "month": "2026-12",
-        "unknown": 34
+        "unknown": 44
       }
     ],
     "top_local_artists": [
@@ -249,48 +249,48 @@
       }
     ]
   },
-  "plays": 199,
+  "plays": 212,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 199,
+    "dated_plays": 212,
     "decades": [
       {
         "decade": 1960,
         "plays": 1,
-        "share": 0.01
+        "share": 0.0
       },
       {
         "decade": 1970,
         "plays": 5,
-        "share": 0.03
+        "share": 0.02
       },
       {
         "decade": 1980,
         "plays": 3,
-        "share": 0.02
+        "share": 0.01
       },
       {
         "decade": 1990,
-        "plays": 36,
-        "share": 0.18
+        "plays": 37,
+        "share": 0.17
       },
       {
         "decade": 2000,
-        "plays": 61,
-        "share": 0.31
+        "plays": 69,
+        "share": 0.33
       },
       {
         "decade": 2010,
-        "plays": 43,
-        "share": 0.22
+        "plays": 45,
+        "share": 0.21
       },
       {
         "decade": 2020,
-        "plays": 50,
+        "plays": 52,
         "share": 0.25
       }
     ],
-    "mean_age_years": 17.2,
+    "mean_age_years": 17.3,
     "median_age_years": 18.0,
     "monthly": [
       {
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 199,
+        "dated_plays": 212,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.07,
+    "new_music_share": 0.06,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.08
+    "reissue_share": 0.09
   },
   "top_albums": [
     {
@@ -384,7 +384,7 @@
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 6,
+      "plays": 9,
       "rank": 1
     },
     {
@@ -462,14 +462,14 @@
   ],
   "top_artists": [
     {
-      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "name": "Of Monsters and Men",
-      "plays": 15,
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 18,
       "rank": 1
     },
     {
-      "id": "2Kx7MNY7cI1ENniW7vT30N",
-      "name": "Norah Jones",
+      "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "name": "Of Monsters and Men",
       "plays": 15,
       "rank": 2
     },
@@ -486,38 +486,38 @@
       "rank": 4
     },
     {
+      "id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "name": "Eva Cassidy",
+      "plays": 4,
+      "rank": 5
+    },
+    {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "57rIw0vk3eEuJlVblR4CrE",
       "name": "Once Mekel",
       "plays": 3,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "id": "5z1VAFwT35EVvCp1XlZZuL",
+      "name": "Diana Krall",
+      "plays": 3,
+      "rank": 8
     },
     {
       "id": "4ucwey7FxkHXkLK7jSfevU",
       "name": "Andra & The Backbone",
       "plays": 3,
-      "rank": 7
-    },
-    {
-      "id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "name": "Eva Cassidy",
-      "plays": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "name": "Rnjb Beats",
-      "plays": 3,
-      "rank": 9
-    },
-    {
-      "id": "7oPgCQqMMXEXrNau5vxYZP",
-      "name": "Tracy Chapman",
       "plays": 3,
       "rank": 10
     }
@@ -596,14 +596,14 @@
       "rank": 9
     },
     {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "31L9yLXSj6LpCFupyMV6CR",
-      "name": "Up&Up",
-      "plays": 1,
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3HuLpW8NmFFO5GKY8andY2",
+      "name": "The Nearness Of You",
+      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 190,
+  "tracks": 201,
   "year": 2026
 }

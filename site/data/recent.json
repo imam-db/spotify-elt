@@ -1,6 +1,123 @@
 {
   "plays": [
     {
+      "album": "Growth",
+      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "played_at": "2026-12-19T14:00:29.959000Z",
+      "track": "Float",
+      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T13:57:26.057000Z",
+      "track": "The Nearness Of You",
+      "track_id": "3HuLpW8NmFFO5GKY8andY2"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T13:54:17.779000Z",
+      "track": "The Nearness Of You",
+      "track_id": "3HuLpW8NmFFO5GKY8andY2"
+    },
+    {
+      "album": "Time After Time",
+      "album_id": "721GzAQ3io1Koz4v0HMEur",
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "played_at": "2026-12-19T13:51:09.556000Z",
+      "track": "At Last (Time After Time)",
+      "track_id": "7JskklMjLX2Jhoc5XkwMZE"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-19T13:48:10.547000Z",
+      "track": "Cold Cold Heart",
+      "track_id": "4cOtcRXI3a2v1gEsI1Meeo"
+    },
+    {
+      "album": "Growth",
+      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "played_at": "2026-12-19T13:44:31.418000Z",
+      "track": "Float",
+      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+    },
+    {
+      "album": "Undiscovered (International Version)",
+      "album_id": "0cHXj1g4NdFEQinwxj4soZ",
+      "artist": "James Morrison",
+      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
+      "played_at": "2026-12-19T13:41:27.555000Z",
+      "track": "You Give Me Something",
+      "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
+    },
+    {
+      "album": "In Motion Pictures",
+      "album_id": "2VNMoSXYKrjAAU4aqiTvtY",
+      "artist": "Elvis Costello",
+      "artist_id": "2BGRfQgtzikz1pzAD0kaEn",
+      "played_at": "2026-12-19T13:37:53.856000Z",
+      "track": "She",
+      "track_id": "31Tp5iKrVUayn65qhg06nE"
+    },
+    {
+      "album": "Retrospective 1990-2005 [Ltd. Deluxe Version]",
+      "album_id": "7HmJbm1e1f0BkwyjBwGiGJ",
+      "artist": "Natalie Merchant",
+      "artist_id": "73JEBdDEFeVaOLg3y0HhBD",
+      "played_at": "2026-12-19T13:34:45.744000Z",
+      "track": "One Fine Day - Remastered",
+      "track_id": "2CA4geWmbThuxj1BDaeBfy"
+    },
+    {
+      "album": "The Look Of Love",
+      "album_id": "4nmjBh2Td9I9x9JDncrQr3",
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "played_at": "2026-12-19T13:31:58.056000Z",
+      "track": "The Look Of Love",
+      "track_id": "3CDHydgW0ssTh59f0jy1y3"
+    },
+    {
+      "album": "Make this moment",
+      "album_id": "4NaucYV5XP8jadj2GftgLY",
+      "artist": "Inger Marie Gundersen",
+      "artist_id": "1J2TFd0Li2fs50iJBS5MOq",
+      "played_at": "2026-12-19T13:27:15.537000Z",
+      "track": "Will you still love me tomorrow",
+      "track_id": "2pzhO7ZJ3tQGnnkxI6sc5o"
+    },
+    {
+      "album": "Someday We'll All Be Free",
+      "album_id": "6kWqwXiHxRwvLKFScZbbdS",
+      "artist": "Donny Hathaway",
+      "artist_id": "0HU0U9kdXEHZVxUNbuQe8S",
+      "played_at": "2026-12-19T13:22:27.421000Z",
+      "track": "Jealous Guy",
+      "track_id": "4ZMofBIe1948b23GZJriAd"
+    },
+    {
+      "album": "Harvest Moon",
+      "album_id": "0tdm853TNWjVVChbJRbu3Q",
+      "artist": "Neil Young",
+      "artist_id": "6v8FB84lnmJs434UJf2Mrm",
+      "played_at": "2026-12-19T13:19:18.756000Z",
+      "track": "Harvest Moon",
+      "track_id": "5l9c6bJmzvftumhz4TMPgk"
+    },
+    {
       "album": "Come Away With Me (Super Deluxe Edition)",
       "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
@@ -782,123 +899,6 @@
       "played_at": "2026-12-18T07:44:39.821000Z",
       "track": "Memulai Kembali",
       "track_id": "7hUIyCWlieYBICMoa3SynY"
-    },
-    {
-      "album": "Riot On An Empty Street",
-      "album_id": "2AlmzyF5aM1A1Mq9QkwTEI",
-      "artist": "Kings of Convenience",
-      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
-      "played_at": "2026-12-18T07:32:10.755000Z",
-      "track": "Cayman Islands",
-      "track_id": "6R8agdKCfA4Poo0vnRKQKo"
-    },
-    {
-      "album": "Daur Hidup",
-      "album_id": "6LVBF7LOvsD1vpacxXS1VI",
-      "artist": "Donne Maula",
-      "artist_id": "5DKFj8QL05LWzVG82W29CG",
-      "played_at": "2026-12-18T07:29:07.283000Z",
-      "track": "Bercinta Lewat Kata - From \"Jatuh Cinta Seperti di Film-Film\"",
-      "track_id": "4snIhdHJ9q2ZNR7egVpG5v"
-    },
-    {
-      "album": "OK Computer",
-      "album_id": "6dVIqQ8qmQ5GBnJ9shOYGE",
-      "artist": "Radiohead",
-      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "played_at": "2026-12-18T07:26:17.788000Z",
-      "track": "No Surprises",
-      "track_id": "10nyNJ6zNy2YVYLrcwLccB"
-    },
-    {
-      "album": "Live to Love",
-      "album_id": "1FkKLER6tPVDdYUSZOWeyN",
-      "artist": "Afgan",
-      "artist_id": "4cgBCGxtlfap2g6jveB7du",
-      "played_at": "2026-12-18T07:22:28.183000Z",
-      "track": "Jodoh Pasti Bertemu",
-      "track_id": "4csPgl0UlCya7pFqxEwoes"
-    },
-    {
-      "album": "Past To Present",
-      "album_id": "6zwqYwsDUrq5jPGH2cou9s",
-      "artist": "MahadewA",
-      "artist_id": "62iHk6QVt1QjJ1hsYMb5Zm",
-      "played_at": "2026-12-18T07:18:22.402000Z",
-      "track": "Immortal Love Song",
-      "track_id": "7fVE7nYoeQl4Eciml52QHt"
-    },
-    {
-      "album": "Kau Rumahku",
-      "album_id": "7vPQboGZn7eLlwwyOeCTQO",
-      "artist": "raissa anggiani",
-      "artist_id": "11k3Y6uyixbyGfgPl8qZTZ",
-      "played_at": "2026-12-18T07:14:09.518000Z",
-      "track": "Kau Rumahku",
-      "track_id": "7nQoDLkzCcoIpKPQt3eCdN"
-    },
-    {
-      "album": "fábula",
-      "album_id": "1vva4fJyjXaJ2RDsGmIbCv",
-      "artist": "Mahalini",
-      "artist_id": "3wOsYKZM0zcKNasi3I7fP4",
-      "played_at": "2026-12-18T07:09:33.584000Z",
-      "track": "Melawan Restu",
-      "track_id": "6H7lvP0NgAF39Rn3qve4Og"
-    },
-    {
-      "album": "A Star Is Born Soundtrack (Without Dialogue)",
-      "album_id": "3edjzMAVB9RYRd4UcZBchx",
-      "artist": "Lady Gaga",
-      "artist_id": "1HY2Jd0NmPuamShAr6KMms",
-      "played_at": "2026-12-18T07:05:53.085000Z",
-      "track": "Always Remember Us This Way",
-      "track_id": "2rbDhOo9Fh61Bbu23T2qCk"
-    },
-    {
-      "album": "Menari Dengan Bayangan",
-      "album_id": "1DAuVHMlBvIjzWZALSUXbn",
-      "artist": "Hindia",
-      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
-      "played_at": "2026-12-18T07:02:22.385000Z",
-      "track": "Secukupnya",
-      "track_id": "5drW6PGRxkE6MxttzVLNk5"
-    },
-    {
-      "album": "Last Chapter",
-      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "played_at": "2026-12-18T06:58:56.405000Z",
-      "track": "Back to Reality",
-      "track_id": "7GboXuQoFbERuCVdujXuHP"
-    },
-    {
-      "album": "Satu",
-      "album_id": "1tuhzRxF6AC6vf4KAVZyo2",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-17T15:57:35.698000Z",
-      "track": "Satu",
-      "track_id": "1b2jYMszVkouMDrlw8f1SA"
-    },
-    {
-      "album": "Cintailah Cinta",
-      "album_id": "6ifjItwHx7S2mhoX6tWSlK",
-      "artist": "Dewa",
-      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
-      "played_at": "2026-12-17T15:54:26.423000Z",
-      "track": "Kosong",
-      "track_id": "3qTMi0kMvqMHiZ0vZD9Q6G"
-    },
-    {
-      "album": "Symphoni Yang Indah (Remastered 2026)",
-      "album_id": "3TicgRNsgQBzjIzSHaunil",
-      "artist": "Once Mekel",
-      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
-      "played_at": "2026-12-17T15:50:50.555000Z",
-      "track": "Symphoni Yang Indah - Remastered 2026",
-      "track_id": "0wSoLJv6R8yrJF88iyii0z"
     }
   ],
   "schema_version": 2

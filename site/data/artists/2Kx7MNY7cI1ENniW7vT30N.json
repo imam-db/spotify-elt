@@ -1,30 +1,30 @@
 {
   "albums": 7,
-  "best_chart_rank": 2,
+  "best_chart_rank": 1,
   "days_played": 2,
   "first_played_at": "2026-12-18T13:47:03.415000Z",
   "id": "2Kx7MNY7cI1ENniW7vT30N",
-  "last_played_at": "2026-12-19T13:14:15.056000Z",
-  "minutes": 51.45,
+  "last_played_at": "2026-12-19T13:57:26.057000Z",
+  "minutes": 61.35,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 15
+      "plays": 18
     }
   ],
   "name": "Norah Jones",
   "peak_week": {
-    "plays": 15,
+    "plays": 18,
     "week": "2026-W51"
   },
-  "plays": 15,
-  "rank": 2,
+  "plays": 18,
+  "rank": 1,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 6
+      "plays": 9
     },
     {
       "id": "7GaAXgbFSpcJOiLlFGYyOL",
@@ -58,6 +58,16 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "3HuLpW8NmFFO5GKY8andY2",
+      "name": "The Nearness Of You",
+      "plays": 2
+    },
+    {
+      "id": "4cOtcRXI3a2v1gEsI1Meeo",
+      "name": "Cold Cold Heart",
+      "plays": 1
+    },
     {
       "id": "6Ji1sHZczmntLaTrQa1uLg",
       "name": "Shoot The Moon",
@@ -97,18 +107,8 @@
       "id": "7zkLpY72g6lKQbiHDqri1S",
       "name": "Sunrise",
       "plays": 1
-    },
-    {
-      "id": "2MKLbFPQ3QDXpQ0KnS06Kl",
-      "name": "Those Sweet Words",
-      "plays": 1
-    },
-    {
-      "id": "6jGnykaS6TkWp15utXSAeI",
-      "name": "Come Away With Me",
-      "plays": 1
     }
   ],
-  "tracks": 15,
+  "tracks": 17,
   "weeks_on_chart": 1
 }

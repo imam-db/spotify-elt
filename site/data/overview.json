@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 199,
+      "dated_plays": 212,
       "median_age_years": 18.0,
-      "new_music_share": 0.07
+      "new_music_share": 0.06
     },
     "365d": {
-      "dated_plays": 199,
+      "dated_plays": 212,
       "median_age_years": 18.0,
-      "new_music_share": 0.07
+      "new_music_share": 0.06
     },
     "7d": {
-      "dated_plays": 199,
+      "dated_plays": 212,
       "median_age_years": 18.0,
-      "new_music_share": 0.07
+      "new_music_share": 0.06
     },
     "90d": {
-      "dated_plays": 199,
+      "dated_plays": 212,
       "median_age_years": 18.0,
-      "new_music_share": 0.07
+      "new_music_share": 0.06
     },
     "all": {
-      "dated_plays": 199,
+      "dated_plays": 212,
       "median_age_years": 18.0,
-      "new_music_share": 0.07
+      "new_music_share": 0.06
     }
   },
-  "as_of": "2026-12-19T13:14:15.056000Z",
+  "as_of": "2026-12-19T14:00:29.959000Z",
   "chart": {
     "albums": [
       {
@@ -36,7 +36,7 @@
         "movement": "new",
         "name": "Come Away With Me (Super Deluxe Edition)",
         "peak_rank": 1,
-        "plays": 6,
+        "plays": 9,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
@@ -152,19 +152,19 @@
     ],
     "artists": [
       {
-        "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+        "id": "2Kx7MNY7cI1ENniW7vT30N",
         "movement": "new",
-        "name": "Of Monsters and Men",
+        "name": "Norah Jones",
         "peak_rank": 1,
-        "plays": 15,
+        "plays": 18,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "4dwdTW1Lfiq0cM8nBAqIIz",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Of Monsters and Men",
         "peak_rank": 2,
         "plays": 15,
         "previous_rank": null,
@@ -192,19 +192,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "6fNmOWQzfOVyHLQ2UqUQew",
         "movement": "new",
-        "name": "Padi",
+        "name": "Eva Cassidy",
         "peak_rank": 5,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Padi",
         "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Andra & The Backbone",
+        "name": "Once Mekel",
         "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6fNmOWQzfOVyHLQ2UqUQew",
+        "id": "5z1VAFwT35EVvCp1XlZZuL",
         "movement": "new",
-        "name": "Eva Cassidy",
+        "name": "Diana Krall",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "id": "4ucwey7FxkHXkLK7jSfevU",
         "movement": "new",
-        "name": "Rnjb Beats",
+        "name": "Andra & The Backbone",
         "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7oPgCQqMMXEXrNau5vxYZP",
+        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "movement": "new",
-        "name": "Tracy Chapman",
+        "name": "Rnjb Beats",
         "peak_rank": 10,
         "plays": 3,
         "previous_rank": null,
@@ -362,13 +362,13 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Coldplay",
-        "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-        "id": "31L9yLXSj6LpCFupyMV6CR",
+        "artist": "Norah Jones",
+        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "3HuLpW8NmFFO5GKY8andY2",
         "movement": "new",
-        "name": "Up&Up",
+        "name": "The Nearness Of You",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     },
     "365d": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     },
     "7d": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     },
     "90d": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     },
     "all": {
       "abroad": {
-        "plays": 69,
-        "share": 0.35
+        "plays": 72,
+        "share": 0.34
       },
       "local": {
         "plays": 96,
-        "share": 0.48
+        "share": 0.45
       },
       "unknown": {
-        "plays": 34,
-        "share": 0.17
+        "plays": 44,
+        "share": 0.21
       }
     }
   },
@@ -457,9 +457,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 18.32,
+          "minutes": 28.22,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 6,
+          "plays": 9,
           "rank": 1,
           "spark": [
             0,
@@ -473,7 +473,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -686,10 +686,10 @@
       ],
       "artists": [
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 61.35,
+          "name": "Norah Jones",
+          "plays": 18,
           "rank": 1,
           "spark": [
             0,
@@ -703,13 +703,13 @@
             0,
             0,
             0,
-            15
+            18
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 51.45,
-          "name": "Norah Jones",
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 55.38,
+          "name": "Of Monsters and Men",
           "plays": 15,
           "rank": 2,
           "spark": [
@@ -770,11 +770,32 @@
           ]
         },
         {
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 15.58,
+          "name": "Eva Cassidy",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,28 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "5z1VAFwT35EVvCp1XlZZuL",
+          "minutes": 13.55,
+          "name": "Diana Krall",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -816,28 +858,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 12.61,
-          "name": "Eva Cassidy",
-          "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -857,27 +878,6 @@
           "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
           "minutes": 12.57,
           "name": "Rnjb Beats",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "7oPgCQqMMXEXrNau5vxYZP",
-          "minutes": 12.24,
-          "name": "Tracy Chapman",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1105,12 +1105,12 @@
           ]
         },
         {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "31L9yLXSj6LpCFupyMV6CR",
-          "minutes": 6.76,
-          "name": "Up&Up",
-          "plays": 1,
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1124,7 +1124,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ]
@@ -1135,9 +1135,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 18.32,
+          "minutes": 28.22,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 6,
+          "plays": 9,
           "rank": 1,
           "spark": [
             0,
@@ -1151,7 +1151,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -1364,10 +1364,10 @@
       ],
       "artists": [
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 61.35,
+          "name": "Norah Jones",
+          "plays": 18,
           "rank": 1,
           "spark": [
             0,
@@ -1381,13 +1381,13 @@
             0,
             0,
             0,
-            15
+            18
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 51.45,
-          "name": "Norah Jones",
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 55.38,
+          "name": "Of Monsters and Men",
           "plays": 15,
           "rank": 2,
           "spark": [
@@ -1448,11 +1448,32 @@
           ]
         },
         {
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 15.58,
+          "name": "Eva Cassidy",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,28 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "5z1VAFwT35EVvCp1XlZZuL",
+          "minutes": 13.55,
+          "name": "Diana Krall",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1494,28 +1536,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 12.61,
-          "name": "Eva Cassidy",
-          "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1535,27 +1556,6 @@
           "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
           "minutes": 12.57,
           "name": "Rnjb Beats",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "7oPgCQqMMXEXrNau5vxYZP",
-          "minutes": 12.24,
-          "name": "Tracy Chapman",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1783,12 +1783,12 @@
           ]
         },
         {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "31L9yLXSj6LpCFupyMV6CR",
-          "minutes": 6.76,
-          "name": "Up&Up",
-          "plays": 1,
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1802,7 +1802,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ]
@@ -1813,9 +1813,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 18.32,
+          "minutes": 28.22,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 6,
+          "plays": 9,
           "rank": 1,
           "spark": [
             0,
@@ -1829,7 +1829,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -2042,10 +2042,10 @@
       ],
       "artists": [
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 61.35,
+          "name": "Norah Jones",
+          "plays": 18,
           "rank": 1,
           "spark": [
             0,
@@ -2059,13 +2059,13 @@
             0,
             0,
             0,
-            15
+            18
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 51.45,
-          "name": "Norah Jones",
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 55.38,
+          "name": "Of Monsters and Men",
           "plays": 15,
           "rank": 2,
           "spark": [
@@ -2126,11 +2126,32 @@
           ]
         },
         {
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 15.58,
+          "name": "Eva Cassidy",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,28 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "5z1VAFwT35EVvCp1XlZZuL",
+          "minutes": 13.55,
+          "name": "Diana Krall",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2172,28 +2214,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 12.61,
-          "name": "Eva Cassidy",
-          "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2213,27 +2234,6 @@
           "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
           "minutes": 12.57,
           "name": "Rnjb Beats",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "7oPgCQqMMXEXrNau5vxYZP",
-          "minutes": 12.24,
-          "name": "Tracy Chapman",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2461,12 +2461,12 @@
           ]
         },
         {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "31L9yLXSj6LpCFupyMV6CR",
-          "minutes": 6.76,
-          "name": "Up&Up",
-          "plays": 1,
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2480,7 +2480,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ]
@@ -2491,9 +2491,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 18.32,
+          "minutes": 28.22,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 6,
+          "plays": 9,
           "rank": 1,
           "spark": [
             0,
@@ -2507,7 +2507,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -2720,10 +2720,10 @@
       ],
       "artists": [
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 61.35,
+          "name": "Norah Jones",
+          "plays": 18,
           "rank": 1,
           "spark": [
             0,
@@ -2737,13 +2737,13 @@
             0,
             0,
             0,
-            15
+            18
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 51.45,
-          "name": "Norah Jones",
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 55.38,
+          "name": "Of Monsters and Men",
           "plays": 15,
           "rank": 2,
           "spark": [
@@ -2804,11 +2804,32 @@
           ]
         },
         {
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 15.58,
+          "name": "Eva Cassidy",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,28 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "5z1VAFwT35EVvCp1XlZZuL",
+          "minutes": 13.55,
+          "name": "Diana Krall",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2850,28 +2892,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 12.61,
-          "name": "Eva Cassidy",
-          "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2891,27 +2912,6 @@
           "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
           "minutes": 12.57,
           "name": "Rnjb Beats",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "7oPgCQqMMXEXrNau5vxYZP",
-          "minutes": 12.24,
-          "name": "Tracy Chapman",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3139,12 +3139,12 @@
           ]
         },
         {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "31L9yLXSj6LpCFupyMV6CR",
-          "minutes": 6.76,
-          "name": "Up&Up",
-          "plays": 1,
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3158,7 +3158,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ]
@@ -3169,9 +3169,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 18.32,
+          "minutes": 28.22,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 6,
+          "plays": 9,
           "rank": 1,
           "spark": [
             0,
@@ -3185,7 +3185,7 @@
             0,
             0,
             0,
-            6
+            9
           ]
         },
         {
@@ -3398,10 +3398,10 @@
       ],
       "artists": [
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
+          "id": "2Kx7MNY7cI1ENniW7vT30N",
+          "minutes": 61.35,
+          "name": "Norah Jones",
+          "plays": 18,
           "rank": 1,
           "spark": [
             0,
@@ -3415,13 +3415,13 @@
             0,
             0,
             0,
-            15
+            18
           ]
         },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 51.45,
-          "name": "Norah Jones",
+          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+          "minutes": 55.38,
+          "name": "Of Monsters and Men",
           "plays": 15,
           "rank": 2,
           "spark": [
@@ -3482,11 +3482,32 @@
           ]
         },
         {
+          "id": "6fNmOWQzfOVyHLQ2UqUQew",
+          "minutes": 15.58,
+          "name": "Eva Cassidy",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,28 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "5z1VAFwT35EVvCp1XlZZuL",
+          "minutes": 13.55,
+          "name": "Diana Krall",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3528,28 +3570,7 @@
           "minutes": 13.44,
           "name": "Andra & The Backbone",
           "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 12.61,
-          "name": "Eva Cassidy",
-          "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3569,27 +3590,6 @@
           "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
           "minutes": 12.57,
           "name": "Rnjb Beats",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "7oPgCQqMMXEXrNau5vxYZP",
-          "minutes": 12.24,
-          "name": "Tracy Chapman",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3817,12 +3817,12 @@
           ]
         },
         {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "31L9yLXSj6LpCFupyMV6CR",
-          "minutes": 6.76,
-          "name": "Up&Up",
-          "plays": 1,
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3836,7 +3836,7 @@
             0,
             0,
             0,
-            1
+            2
           ]
         }
       ]
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
+      "album": "Growth",
+      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "played_at": "2026-12-19T14:00:29.959000Z",
+      "track": "Float",
+      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+    },
+    {
       "album": "Come Away With Me (Super Deluxe Edition)",
       "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T13:14:15.056000Z",
-      "track": "Shoot The Moon",
-      "track_id": "6Ji1sHZczmntLaTrQa1uLg"
+      "played_at": "2026-12-19T13:57:26.057000Z",
+      "track": "The Nearness Of You",
+      "track_id": "3HuLpW8NmFFO5GKY8andY2"
     },
     {
-      "album": "Still Bill",
-      "album_id": "0sFuW4rH5mFZUjNKnckO3v",
-      "artist": "Bill Withers",
-      "artist_id": "1ThoqLcyIYvZn7iWbj8fsj",
-      "played_at": "2026-12-19T13:10:17.726000Z",
-      "track": "Lean on Me",
-      "track_id": "3M8FzayQWtkvOhqMn2V4T2"
-    },
-    {
-      "album": "Let's Stay Together",
-      "album_id": "58eMx3QrTkiRmGGbSz2XL0",
-      "artist": "Al Green",
-      "artist_id": "3dkbV4qihUeMsqN4vBGg93",
-      "played_at": "2026-12-19T13:05:58.356000Z",
-      "track": "Let's Stay Together",
-      "track_id": "63xdwScd1Ai1GigAwQxE8y"
-    },
-    {
-      "album": "Chance & Circumstance",
-      "album_id": "7xYwv42Yde4Bxb9ePZ5peu",
-      "artist": "The Peter Malick Group",
-      "artist_id": "2KQp9h8634hhAdwmgJ3bjD",
-      "played_at": "2026-12-19T13:02:38.496000Z",
-      "track": "New York City",
-      "track_id": "4HQwRgC3tueJnqHQaLUXtf"
-    },
-    {
-      "album": "Day Breaks",
-      "album_id": "7ampUMuhfCx0briKjYNKRQ",
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T12:57:31.968000Z",
-      "track": "Carry On",
-      "track_id": "4ZFhVVawR0xMJ5dJFNxFRl"
+      "played_at": "2026-12-19T13:54:17.779000Z",
+      "track": "The Nearness Of You",
+      "track_id": "3HuLpW8NmFFO5GKY8andY2"
     },
     {
-      "album": "I Was Born To Love You",
-      "album_id": "02MVHB8DuzSjoU3pXTg8N6",
-      "artist": "Ray LaMontagne",
-      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
-      "played_at": "2026-12-19T12:54:43.356000Z",
-      "track": "I Was Born To Love You",
-      "track_id": "24CcvMOaNniXXcxA8HjUw1"
-    },
-    {
-      "album": "Eva By Heart",
-      "album_id": "1zH23TucJAY5jNQA1b4xP7",
+      "album": "Time After Time",
+      "album_id": "721GzAQ3io1Koz4v0HMEur",
       "artist": "Eva Cassidy",
       "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "played_at": "2026-12-19T12:50:17.027000Z",
-      "track": "Songbird (Eva By Heart)",
-      "track_id": "7G86DBnh06o8lrS5FLmriW"
-    },
-    {
-      "album": "Continuum",
-      "album_id": "2gR5VChCr7aKQ2Ybk6vpf3",
-      "artist": "John Mayer",
-      "artist_id": "0hEurMDQu99nJRq8pTxO14",
-      "played_at": "2026-12-19T12:46:30.717000Z",
-      "track": "Gravity",
-      "track_id": "67ZToNMUVrEPd4LppSTjH7"
-    },
-    {
-      "album": "Killing Me Softly (2025 Remaster)",
-      "album_id": "5cT1JJv03xYOCoMIU8QzLK",
-      "artist": "Roberta Flack",
-      "artist_id": "0W498bDDNlJIrYMKXdpLHA",
-      "played_at": "2026-12-19T12:42:24.414000Z",
-      "track": "Killing Me Softly With His Song - 2025 Remaster",
-      "track_id": "58o1XVr12bLTOuH61FpnLP"
+      "played_at": "2026-12-19T13:51:09.556000Z",
+      "track": "At Last (Time After Time)",
+      "track_id": "7JskklMjLX2Jhoc5XkwMZE"
     },
     {
       "album": "Come Away With Me (Super Deluxe Edition)",
       "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T12:37:28.656000Z",
-      "track": "Turn Me On",
-      "track_id": "1qzHqfvKrZWo6dVHM1dXrj"
+      "played_at": "2026-12-19T13:48:10.547000Z",
+      "track": "Cold Cold Heart",
+      "track_id": "4cOtcRXI3a2v1gEsI1Meeo"
+    },
+    {
+      "album": "Growth",
+      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "played_at": "2026-12-19T13:44:31.418000Z",
+      "track": "Float",
+      "track_id": "031T6v4JIcPlkbzOrpzOnv"
+    },
+    {
+      "album": "Undiscovered (International Version)",
+      "album_id": "0cHXj1g4NdFEQinwxj4soZ",
+      "artist": "James Morrison",
+      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
+      "played_at": "2026-12-19T13:41:27.555000Z",
+      "track": "You Give Me Something",
+      "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
+    },
+    {
+      "album": "In Motion Pictures",
+      "album_id": "2VNMoSXYKrjAAU4aqiTvtY",
+      "artist": "Elvis Costello",
+      "artist_id": "2BGRfQgtzikz1pzAD0kaEn",
+      "played_at": "2026-12-19T13:37:53.856000Z",
+      "track": "She",
+      "track_id": "31Tp5iKrVUayn65qhg06nE"
+    },
+    {
+      "album": "Retrospective 1990-2005 [Ltd. Deluxe Version]",
+      "album_id": "7HmJbm1e1f0BkwyjBwGiGJ",
+      "artist": "Natalie Merchant",
+      "artist_id": "73JEBdDEFeVaOLg3y0HhBD",
+      "played_at": "2026-12-19T13:34:45.744000Z",
+      "track": "One Fine Day - Remastered",
+      "track_id": "2CA4geWmbThuxj1BDaeBfy"
+    },
+    {
+      "album": "The Look Of Love",
+      "album_id": "4nmjBh2Td9I9x9JDncrQr3",
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "played_at": "2026-12-19T13:31:58.056000Z",
+      "track": "The Look Of Love",
+      "track_id": "3CDHydgW0ssTh59f0jy1y3"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 169,
+      "plays": 182,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 169,
+      "plays": 182,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 167,
-    "artists": 127,
+    "albums": 175,
+    "artists": 134,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 829.31,
-    "plays": 199,
-    "tracks": 190
+    "minutes": 875.44,
+    "plays": 212,
+    "tracks": 201
   }
 }
