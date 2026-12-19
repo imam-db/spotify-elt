@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-19 | [#36](https://github.com/imam-db/spotify-elt/pull/36) | Seed: `ID` for the last 17 artists without an origin; every played artist now has one | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#35](https://github.com/imam-db/spotify-elt/pull/35) | Seed: Of Monsters and Men `IS` | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#34](https://github.com/imam-db/spotify-elt/pull/34) | Seed: origin for the last seven unknown artists, looked up by the owner; no plays left as unknown | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#33](https://github.com/imam-db/spotify-elt/pull/33) | MusicBrainz client retries dropped connections; seed origin `ID` for 6 artists whose lookup failed before | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -39,6 +40,11 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-19: origin for every played artist ([#36](https://github.com/imam-db/spotify-elt/pull/36))
+
+### Changed
+- `dbt_spotify/seeds/artist_origin.csv`: the owner confirmed the last 17 artists without an origin as Indonesian (Padi, Dewa, Gigi, Andra & The Backbone, Al-Ghazali, Dipha Barus and others). All carried an ID ISRC, so the site's shares do not move; `origin_source` is now the seed instead of the ISRC rule. `suggest_origins` lists no artists.
 
 ## 2026-12-19: Of Monsters and Men ([#35](https://github.com/imam-db/spotify-elt/pull/35))
 
