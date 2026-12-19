@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 129,
-      "median_age_years": 16.0,
-      "new_music_share": 0.1
+      "dated_plays": 137,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
     },
     "365d": {
-      "dated_plays": 129,
-      "median_age_years": 16.0,
-      "new_music_share": 0.1
+      "dated_plays": 137,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
     },
     "7d": {
-      "dated_plays": 129,
-      "median_age_years": 16.0,
-      "new_music_share": 0.1
+      "dated_plays": 137,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 129,
-      "median_age_years": 16.0,
-      "new_music_share": 0.1
+      "dated_plays": 137,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
     },
     "all": {
-      "dated_plays": 129,
-      "median_age_years": 16.0,
-      "new_music_share": 0.1
+      "dated_plays": 137,
+      "median_age_years": 18.0,
+      "new_music_share": 0.09
     }
   },
-  "as_of": "2026-12-18T23:56:06.450000Z",
+  "as_of": "2026-12-19T01:18:18.889000Z",
   "chart": {
     "albums": [
       {
@@ -42,15 +42,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Avenged Sevenfold",
+        "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+        "id": "55tK4Ab7XHTOKkw0xDz3AA",
+        "movement": "new",
+        "name": "City of Evil",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Coldplay",
         "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
         "id": "3cfAM8b8KqJRoIzt3zLKqw",
         "movement": "new",
         "name": "A Head Full of Dreams",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,10 +71,10 @@
         "id": "0nDCPJisoeMqIPBZu8L2Z1",
         "movement": "new",
         "name": "Lain Dunia",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,10 +83,10 @@
         "id": "5IUP0Ux9OyVBlF7txqDS2Z",
         "movement": "new",
         "name": "Tirai",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "1Nb75qknxd4L0P5xnlZDoi",
         "movement": "new",
         "name": "Ideologi, Sikap, Otak",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "0gPs7f2gxGCvPzq1l3s1Wn",
         "movement": "new",
         "name": "BOSSATRONICA",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "7HR1fm1dJEryGWTo2pTDTA",
         "movement": "new",
         "name": "Last Chapter",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "4pzLKNjb0KZBh9KMuwccDU",
         "movement": "new",
         "name": "Kulihat, Kudengar, Kurasa",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "7BXEn7MbcnB0KUEyaiVUUz",
         "movement": "new",
         "name": "Alexa Special Edition",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "POTRET",
-        "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-        "id": "31IoksqFlfWn3P6r5U3o6F",
-        "movement": "new",
-        "name": "Potret II",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "0nmQIMXWTXfhgOBdNzhGOs",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Avenged Sevenfold",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2NteKKMj3takKR3ABTd279",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Chrisye",
+        "name": "Kla Project",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "2NteKKMj3takKR3ABTd279",
         "movement": "new",
-        "name": "Rafika Duri",
+        "name": "Chrisye",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -254,15 +254,27 @@
     ],
     "tracks": [
       {
+        "artist": "Avenged Sevenfold",
+        "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+        "id": "3PrvYgv97s5U752pIpDMNf",
+        "movement": "new",
+        "name": "M.I.A.",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Padi",
         "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
         "id": "0GI6KBji23F1191IABn0FL",
         "movement": "new",
         "name": "Begitu Indah",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -271,10 +283,10 @@
         "id": "0BunGQl83pcs99Gx6YgGNX",
         "movement": "new",
         "name": "Semesra Pesona",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +295,10 @@
         "id": "0YXvBsyi6PWxVva36Ducsa",
         "movement": "new",
         "name": "Aku Cinta Kau dan Dia",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +307,10 @@
         "id": "5p1DHBFL8o3NZRJFsnE4c1",
         "movement": "new",
         "name": "Wanita",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +319,10 @@
         "id": "7GboXuQoFbERuCVdujXuHP",
         "movement": "new",
         "name": "Back to Reality",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "2A0O5BDYaSrrEcDKvF9Aoo",
         "movement": "new",
         "name": "Sampai Kapan",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "70JTKMRMXueCMdBmvfCnPY",
         "movement": "new",
         "name": "Salah",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "0UymVZCHlAqzoX66OC0Qx8",
         "movement": "new",
         "name": "Mata Roda",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "31L9yLXSj6LpCFupyMV6CR",
         "movement": "new",
         "name": "Up&Up",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Metallica",
-        "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-        "id": "6QAsrXPnMSXIbV0yEJHlEX",
-        "movement": "new",
-        "name": "Nothing Else Matters - Remastered 2021",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     },
     "365d": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     },
     "7d": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     },
     "90d": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     },
     "all": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     }
   },
@@ -477,13 +477,36 @@
           ]
         },
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -506,7 +529,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -529,7 +552,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -552,7 +575,7 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -575,7 +598,7 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 8.66,
           "name": "Last Chapter",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 7.49,
           "name": "Kulihat, Kudengar, Kurasa",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -643,29 +666,6 @@
           "id": "7BXEn7MbcnB0KUEyaiVUUz",
           "minutes": 7.0,
           "name": "Alexa Special Edition",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "31IoksqFlfWn3P6r5U3o6F",
-          "minutes": 6.77,
-          "name": "Potret II",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -833,11 +833,32 @@
           ]
         },
         {
+          "id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "minutes": 17.55,
+          "name": "Avenged Sevenfold",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -858,27 +879,6 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3ErcfJwO96HGsKIyGOjvfI",
-          "minutes": 9.66,
-          "name": "Rafika Duri",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -898,13 +898,36 @@
       ],
       "tracks": [
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "3PrvYgv97s5U752pIpDMNf",
+          "minutes": 17.55,
+          "name": "M.I.A.",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -927,7 +950,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -950,7 +973,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -973,7 +996,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -996,7 +1019,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1019,7 +1042,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,7 +1065,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1087,29 +1110,6 @@
           "id": "31L9yLXSj6LpCFupyMV6CR",
           "minutes": 6.76,
           "name": "Up&Up",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "6QAsrXPnMSXIbV0yEJHlEX",
-          "minutes": 6.48,
-          "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -1155,13 +1155,36 @@
           ]
         },
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1184,7 +1207,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1207,7 +1230,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1230,7 +1253,7 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1253,7 +1276,7 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 8.66,
           "name": "Last Chapter",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 7.49,
           "name": "Kulihat, Kudengar, Kurasa",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1321,29 +1344,6 @@
           "id": "7BXEn7MbcnB0KUEyaiVUUz",
           "minutes": 7.0,
           "name": "Alexa Special Edition",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "31IoksqFlfWn3P6r5U3o6F",
-          "minutes": 6.77,
-          "name": "Potret II",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1511,11 +1511,32 @@
           ]
         },
         {
+          "id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "minutes": 17.55,
+          "name": "Avenged Sevenfold",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1536,27 +1557,6 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3ErcfJwO96HGsKIyGOjvfI",
-          "minutes": 9.66,
-          "name": "Rafika Duri",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1576,13 +1576,36 @@
       ],
       "tracks": [
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "3PrvYgv97s5U752pIpDMNf",
+          "minutes": 17.55,
+          "name": "M.I.A.",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -1605,7 +1628,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1628,7 +1651,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1651,7 +1674,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1674,7 +1697,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1697,7 +1720,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,7 +1743,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1765,29 +1788,6 @@
           "id": "31L9yLXSj6LpCFupyMV6CR",
           "minutes": 6.76,
           "name": "Up&Up",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "6QAsrXPnMSXIbV0yEJHlEX",
-          "minutes": 6.48,
-          "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -1833,13 +1833,36 @@
           ]
         },
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1862,7 +1885,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1885,7 +1908,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1908,7 +1931,7 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1931,7 +1954,7 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1954,7 +1977,7 @@
           "minutes": 8.66,
           "name": "Last Chapter",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 7.49,
           "name": "Kulihat, Kudengar, Kurasa",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1999,29 +2022,6 @@
           "id": "7BXEn7MbcnB0KUEyaiVUUz",
           "minutes": 7.0,
           "name": "Alexa Special Edition",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "31IoksqFlfWn3P6r5U3o6F",
-          "minutes": 6.77,
-          "name": "Potret II",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2189,11 +2189,32 @@
           ]
         },
         {
+          "id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "minutes": 17.55,
+          "name": "Avenged Sevenfold",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2214,27 +2235,6 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3ErcfJwO96HGsKIyGOjvfI",
-          "minutes": 9.66,
-          "name": "Rafika Duri",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2254,13 +2254,36 @@
       ],
       "tracks": [
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "3PrvYgv97s5U752pIpDMNf",
+          "minutes": 17.55,
+          "name": "M.I.A.",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -2283,7 +2306,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2306,7 +2329,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2329,7 +2352,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2352,7 +2375,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2375,7 +2398,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2398,7 +2421,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "31L9yLXSj6LpCFupyMV6CR",
           "minutes": 6.76,
           "name": "Up&Up",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "6QAsrXPnMSXIbV0yEJHlEX",
-          "minutes": 6.48,
-          "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -2511,13 +2511,36 @@
           ]
         },
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2540,7 +2563,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2563,7 +2586,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2586,7 +2609,7 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2609,7 +2632,7 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 8.66,
           "name": "Last Chapter",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 7.49,
           "name": "Kulihat, Kudengar, Kurasa",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2677,29 +2700,6 @@
           "id": "7BXEn7MbcnB0KUEyaiVUUz",
           "minutes": 7.0,
           "name": "Alexa Special Edition",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "31IoksqFlfWn3P6r5U3o6F",
-          "minutes": 6.77,
-          "name": "Potret II",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2867,11 +2867,32 @@
           ]
         },
         {
+          "id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "minutes": 17.55,
+          "name": "Avenged Sevenfold",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2892,27 +2913,6 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3ErcfJwO96HGsKIyGOjvfI",
-          "minutes": 9.66,
-          "name": "Rafika Duri",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2932,13 +2932,36 @@
       ],
       "tracks": [
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "3PrvYgv97s5U752pIpDMNf",
+          "minutes": 17.55,
+          "name": "M.I.A.",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -2961,7 +2984,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2984,7 +3007,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3007,7 +3030,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3030,7 +3053,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3053,7 +3076,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,7 +3099,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3121,29 +3144,6 @@
           "id": "31L9yLXSj6LpCFupyMV6CR",
           "minutes": 6.76,
           "name": "Up&Up",
-          "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "6QAsrXPnMSXIbV0yEJHlEX",
-          "minutes": 6.48,
-          "name": "Nothing Else Matters - Remastered 2021",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -3189,13 +3189,36 @@
           ]
         },
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Coldplay",
           "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3218,7 +3241,7 @@
           "minutes": 10.29,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3241,7 +3264,7 @@
           "minutes": 9.66,
           "name": "Tirai",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3264,7 +3287,7 @@
           "minutes": 9.62,
           "name": "Ideologi, Sikap, Otak",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3287,7 +3310,7 @@
           "minutes": 8.72,
           "name": "BOSSATRONICA",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 8.66,
           "name": "Last Chapter",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 7.49,
           "name": "Kulihat, Kudengar, Kurasa",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3355,29 +3378,6 @@
           "id": "7BXEn7MbcnB0KUEyaiVUUz",
           "minutes": 7.0,
           "name": "Alexa Special Edition",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "31IoksqFlfWn3P6r5U3o6F",
-          "minutes": 6.77,
-          "name": "Potret II",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3545,11 +3545,32 @@
           ]
         },
         {
+          "id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "minutes": 17.55,
+          "name": "Avenged Sevenfold",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 10.78,
           "name": "Kla Project",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3570,27 +3591,6 @@
           "minutes": 10.43,
           "name": "Chrisye",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3ErcfJwO96HGsKIyGOjvfI",
-          "minutes": 9.66,
-          "name": "Rafika Duri",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3610,13 +3610,36 @@
       ],
       "tracks": [
         {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "3PrvYgv97s5U752pIpDMNf",
+          "minutes": 17.55,
+          "name": "M.I.A.",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -3639,7 +3662,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3662,7 +3685,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3685,7 +3708,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3708,7 +3731,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3731,7 +3754,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,7 +3777,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,29 +3823,6 @@
           "minutes": 6.76,
           "name": "Up&Up",
           "plays": 1,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "artist": "Metallica",
-          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-          "id": "6QAsrXPnMSXIbV0yEJHlEX",
-          "minutes": 6.48,
-          "name": "Nothing Else Matters - Remastered 2021",
-          "plays": 1,
           "rank": 10,
           "spark": [
             0,
@@ -3844,6 +3844,78 @@
   },
   "recent": [
     {
+      "album": "Fast Times At Barrington High",
+      "album_id": "2IEGo0H1J8AihVqaf5ghkJ",
+      "artist": "The Academy Is...",
+      "artist_id": "3jwm6OBdUY5xzFiFIPhMHu",
+      "played_at": "2026-12-19T01:18:18.889000Z",
+      "track": "About a Girl",
+      "track_id": "5johpJIVjqU2Ki03DOA7Jr"
+    },
+    {
+      "album": "Collide With The Sky",
+      "album_id": "661Hz0qJK8WIp7vAWsqKvk",
+      "artist": "Pierce The Veil",
+      "artist_id": "4iJLPqClelZOBCBifm8Fzv",
+      "played_at": "2026-12-19T01:14:47.995000Z",
+      "track": "Hold On Till May",
+      "track_id": "5u2FOoFhp495GIj5BJC77J"
+    },
+    {
+      "album": "American Idiot",
+      "album_id": "5dN7F9DV0Qg1XRdIgW8rke",
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "played_at": "2026-12-19T01:10:08.894000Z",
+      "track": "Give Me Novacaine / She's a Rebel",
+      "track_id": "11I3KKHv7g2pXiuqRDabRA"
+    },
+    {
+      "album": "The Peace And The Panic",
+      "album_id": "76NbbdvTc4yP50p5m4u9H3",
+      "artist": "Neck Deep",
+      "artist_id": "2TM0qnbJH4QPhGMCdPt7fH",
+      "played_at": "2026-12-19T01:04:36.889000Z",
+      "track": "In Bloom",
+      "track_id": "0lgiIwUU7Y10uXfKkgXdjk"
+    },
+    {
+      "album": "Move Along",
+      "album_id": "2DKhm6OXfWDgpiMJKMpXzN",
+      "artist": "The All-American Rejects",
+      "artist_id": "3vAaWhdBR38Q02ohXqaNHT",
+      "played_at": "2026-12-19T00:54:30.673000Z",
+      "track": "Stab My Back",
+      "track_id": "1kk6dap3AnDSs3p7pufUBy"
+    },
+    {
+      "album": "Three Cheers for Sweet Revenge",
+      "album_id": "3DuiGV3J09SUhvp8gqNx8h",
+      "artist": "My Chemical Romance",
+      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
+      "played_at": "2026-12-19T00:51:21.149000Z",
+      "track": "The Jetset Life Is Gonna Kill You",
+      "track_id": "7HKfrU3iuEFrKxTAfVznrG"
+    },
+    {
+      "album": "City of Evil",
+      "album_id": "55tK4Ab7XHTOKkw0xDz3AA",
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "played_at": "2026-12-19T00:47:21.740000Z",
+      "track": "M.I.A.",
+      "track_id": "3PrvYgv97s5U752pIpDMNf"
+    },
+    {
+      "album": "City of Evil",
+      "album_id": "55tK4Ab7XHTOKkw0xDz3AA",
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "played_at": "2026-12-19T00:15:27.550000Z",
+      "track": "M.I.A.",
+      "track_id": "3PrvYgv97s5U752pIpDMNf"
+    },
+    {
       "album": "Absolution",
       "album_id": "2Eq6RyxCm7qEAF2YLOxa4s",
       "artist": "Muse",
@@ -3860,78 +3932,6 @@
       "played_at": "2026-12-18T23:52:18.874000Z",
       "track": "(One of Those) Crazy Girls",
       "track_id": "6JmV5cyTQ934NxLY4Z0tg1"
-    },
-    {
-      "album": "Let's Cheers To This",
-      "album_id": "3RSJ0kbP7TxLRqH7BqX8Gl",
-      "artist": "Sleeping With Sirens",
-      "artist_id": "3N8Hy6xQnQv1F1XCiyGQqA",
-      "played_at": "2026-12-18T23:48:45.860000Z",
-      "track": "Who Are You Now",
-      "track_id": "4FlTTDBPpmQO08EeF8GI8V"
-    },
-    {
-      "album": "Pinkish / Don't Try",
-      "album_id": "7fpFbFL4pSmgou3wF1l2Kc",
-      "artist": "Gerard Way",
-      "artist_id": "4YZ5ECfbM2xSTSQTJGBbO5",
-      "played_at": "2026-12-18T23:44:27.949000Z",
-      "track": "Don't Try",
-      "track_id": "28u3vSLy2OyVsZOlIAR6ba"
-    },
-    {
-      "album": "A Fever You Can't Sweat Out (20th Anniversary Deluxe)",
-      "album_id": "1pDZThfhTaBQRa2yDMOr1H",
-      "artist": "Panic! At The Disco",
-      "artist_id": "20JZFwl6HVl6yg8a4H3ZqK",
-      "played_at": "2026-12-18T23:39:20.940000Z",
-      "track": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off - 2025 Remaster",
-      "track_id": "4V9UHgbaP7tXRFJ0y86507"
-    },
-    {
-      "album": "April's Gone (with Chris Stapleton)",
-      "album_id": "1bqunVAYMifyWG4VXYRix5",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-18T14:31:59.226000Z",
-      "track": "April's Gone (with Chris Stapleton)",
-      "track_id": "3dQGIaKFqXMaWunmfxPNjN"
-    },
-    {
-      "album": "Begin Again",
-      "album_id": "0iDASlJ6faB4ZDVkKlqbHj",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-18T13:58:18.816000Z",
-      "track": "It Was You",
-      "track_id": "11F7j5xGRbsajmUPrwkqDP"
-    },
-    {
-      "album": "Little Broken Hearts",
-      "album_id": "3N9ECfsk4OUDKhmhPT3OPX",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-18T13:52:47.614000Z",
-      "track": "Good Morning",
-      "track_id": "1SqwLblPWSihJlNC1AK0mz"
-    },
-    {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-18T13:49:29.398000Z",
-      "track": "Seven Years",
-      "track_id": "3oBsEd0mQKKge4HSSt5yV8"
-    },
-    {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-18T13:47:03.415000Z",
-      "track": "Don't Know Why",
-      "track_id": "1zNXF2svmdlNxfS5XeNUgr"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 99,
+      "plays": 107,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 3,
       "end": "2026-12-19",
-      "plays": 99,
+      "plays": 107,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 116,
-    "artists": 93,
+    "albums": 123,
+    "artists": 100,
     "days_played": 4,
     "first_day": "2026-12-15",
     "last_day": "2026-12-19",
-    "minutes": 546.91,
-    "plays": 129,
-    "tracks": 121
+    "minutes": 588.46,
+    "plays": 137,
+    "tracks": 128
   }
 }

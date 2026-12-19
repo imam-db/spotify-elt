@@ -1,6 +1,6 @@
 {
-  "albums": 116,
-  "artists": 93,
+  "albums": 123,
+  "artists": 100,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -15,8 +15,8 @@
     0,
     0,
     5,
-    0,
-    0,
+    4,
+    4,
     0,
     0,
     8,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-18T23:56:06.450000Z",
-  "minutes": 546.91,
+  "last_played_at": "2026-12-19T01:18:18.889000Z",
+  "minutes": 588.46,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 93,
-      "plays": 129
+      "new_artists": 100,
+      "plays": 137
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 27,
-        "share": 0.21
+        "share": 0.2
       },
       "local": {
         "plays": 89,
-        "share": 0.69
+        "share": 0.65
       },
       "unknown": {
-        "plays": 13,
-        "share": 0.1
+        "plays": 21,
+        "share": 0.15
       }
     },
     "monthly": [
@@ -183,7 +183,7 @@
         "abroad": 27,
         "local": 89,
         "month": "2026-12",
-        "unknown": 13
+        "unknown": 21
       }
     ],
     "top_local_artists": [
@@ -249,39 +249,39 @@
       }
     ]
   },
-  "plays": 129,
+  "plays": 137,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 129,
+    "dated_plays": 137,
     "decades": [
       {
         "decade": 1980,
         "plays": 2,
-        "share": 0.02
+        "share": 0.01
       },
       {
         "decade": 1990,
         "plays": 32,
-        "share": 0.25
-      },
-      {
-        "decade": 2000,
-        "plays": 30,
         "share": 0.23
       },
       {
+        "decade": 2000,
+        "plays": 36,
+        "share": 0.26
+      },
+      {
         "decade": 2010,
-        "plays": 25,
-        "share": 0.19
+        "plays": 27,
+        "share": 0.2
       },
       {
         "decade": 2020,
         "plays": 40,
-        "share": 0.31
+        "share": 0.29
       }
     ],
-    "mean_age_years": 15.8,
-    "median_age_years": 16.0,
+    "mean_age_years": 16.0,
+    "median_age_years": 18.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -350,13 +350,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 129,
+        "dated_plays": 137,
         "low_sample": false,
-        "median_age_years": 16.0,
+        "median_age_years": 18.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.1,
+    "new_music_share": 0.09,
     "oldest_track": {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
@@ -378,12 +378,20 @@
       "rank": 1
     },
     {
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "55tK4Ab7XHTOKkw0xDz3AA",
+      "name": "City of Evil",
+      "plays": 2,
+      "rank": 2
+    },
+    {
       "artist": "Coldplay",
       "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
       "plays": 2,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Padi",
@@ -391,7 +399,7 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
       "plays": 2,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Rafika Duri",
@@ -399,7 +407,7 @@
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "name": "Tirai",
       "plays": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Ahmad Band",
@@ -407,7 +415,7 @@
       "id": "1Nb75qknxd4L0P5xnlZDoi",
       "name": "Ideologi, Sikap, Otak",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Tarrarin",
@@ -415,7 +423,7 @@
       "id": "0gPs7f2gxGCvPzq1l3s1Wn",
       "name": "BOSSATRONICA",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Rnjb Beats",
@@ -423,7 +431,7 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Ari Lasso",
@@ -431,21 +439,13 @@
       "id": "4pzLKNjb0KZBh9KMuwccDU",
       "name": "Kulihat, Kudengar, Kurasa",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Alexa",
       "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "name": "Alexa Special Edition",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "POTRET",
-      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-      "id": "31IoksqFlfWn3P6r5U3o6F",
-      "name": "Potret II",
       "plays": 2,
       "rank": 10
     }
@@ -494,32 +494,40 @@
       "rank": 7
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
-      "name": "Kla Project",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "name": "Avenged Sevenfold",
       "plays": 2,
       "rank": 8
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "name": "Kla Project",
       "plays": 2,
       "rank": 9
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
-      "name": "Rafika Duri",
+      "id": "2NteKKMj3takKR3ABTd279",
+      "name": "Chrisye",
       "plays": 2,
       "rank": 10
     }
   ],
   "top_tracks": [
     {
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "3PrvYgv97s5U752pIpDMNf",
+      "name": "M.I.A.",
+      "plays": 2,
+      "rank": 1
+    },
+    {
       "artist": "Padi",
       "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
       "id": "0GI6KBji23F1191IABn0FL",
       "name": "Begitu Indah",
       "plays": 2,
-      "rank": 1
+      "rank": 2
     },
     {
       "artist": "Rafika Duri",
@@ -527,7 +535,7 @@
       "id": "0BunGQl83pcs99Gx6YgGNX",
       "name": "Semesra Pesona",
       "plays": 2,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Ahmad Band",
@@ -535,7 +543,7 @@
       "id": "0YXvBsyi6PWxVva36Ducsa",
       "name": "Aku Cinta Kau dan Dia",
       "plays": 2,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Tarrarin",
@@ -543,7 +551,7 @@
       "id": "5p1DHBFL8o3NZRJFsnE4c1",
       "name": "Wanita",
       "plays": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Rnjb Beats",
@@ -551,7 +559,7 @@
       "id": "7GboXuQoFbERuCVdujXuHP",
       "name": "Back to Reality",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Alexa",
@@ -559,7 +567,7 @@
       "id": "2A0O5BDYaSrrEcDKvF9Aoo",
       "name": "Sampai Kapan",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "POTRET",
@@ -567,7 +575,7 @@
       "id": "70JTKMRMXueCMdBmvfCnPY",
       "name": "Salah",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Orkes Pensil Alis",
@@ -575,7 +583,7 @@
       "id": "0UymVZCHlAqzoX66OC0Qx8",
       "name": "Mata Roda",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Coldplay",
@@ -583,17 +591,9 @@
       "id": "31L9yLXSj6LpCFupyMV6CR",
       "name": "Up&Up",
       "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Metallica",
-      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "id": "6QAsrXPnMSXIbV0yEJHlEX",
-      "name": "Nothing Else Matters - Remastered 2021",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 121,
+  "tracks": 128,
   "year": 2026
 }
