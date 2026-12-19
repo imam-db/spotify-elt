@@ -61,15 +61,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "movement": "new",
+      "name": "Feels Like Home",
+      "peak_rank": 6,
+      "plays": 3,
+      "previous_rank": null,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Avenged Sevenfold",
       "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "movement": "new",
       "name": "City of Evil",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 2,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +90,10 @@
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "movement": "new",
       "name": "A Head Full of Dreams",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 2,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +102,10 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "movement": "new",
       "name": "Lain Dunia",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 2,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +114,10 @@
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "movement": "new",
       "name": "Tirai",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 2,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +126,10 @@
       "id": "1Nb75qknxd4L0P5xnlZDoi",
       "movement": "new",
       "name": "Ideologi, Sikap, Otak",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 2,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +138,10 @@
       "id": "4p9dVvZDaZliSjTCbFRhJy",
       "movement": "new",
       "name": "My Head Is An Animal",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 2,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +150,10 @@
       "id": "0gPs7f2gxGCvPzq1l3s1Wn",
       "movement": "new",
       "name": "BOSSATRONICA",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 2,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +162,22 @@
       "id": "4pzLKNjb0KZBh9KMuwccDU",
       "movement": "new",
       "name": "Kulihat, Kudengar, Kurasa",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+      "movement": "new",
+      "name": "Continuum",
+      "peak_rank": 15,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +186,10 @@
       "id": "2uPzmLNiwogDAiyKfl7HX5",
       "movement": "new",
       "name": "LIVE FROM VATNAGARÐAR",
-      "peak_rank": 14,
+      "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -174,10 +198,10 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "movement": "new",
       "name": "Alexa Special Edition",
-      "peak_rank": 15,
+      "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -186,22 +210,10 @@
       "id": "31IoksqFlfWn3P6r5U3o6F",
       "movement": "new",
       "name": "Potret II",
-      "peak_rank": 16,
+      "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
-      "rank": 16,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "7GaAXgbFSpcJOiLlFGYyOL",
-      "movement": "new",
-      "name": "Feels Like Home",
-      "peak_rank": 17,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -210,10 +222,10 @@
       "id": "1WP2z2APltSSXR4GUsLsR0",
       "movement": "new",
       "name": "Mata Roda",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -222,18 +234,6 @@
       "id": "7h5xn0Olvx2p0eQcSt1Osy",
       "movement": "new",
       "name": "Metallica (Remastered Deluxe Box Set)",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Dato' Sri Siti Nurhaliza",
-      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
-      "id": "4r8AyN6dqNmi3i9Kf8U83E",
-      "movement": "new",
-      "name": "Betapa Ku Cinta Padamu",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -257,7 +257,7 @@
       "movement": "new",
       "name": "Norah Jones",
       "peak_rank": 2,
-      "plays": 10,
+      "plays": 11,
       "previous_rank": null,
       "rank": 2,
       "weeks_on_chart": 1
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "6fNmOWQzfOVyHLQ2UqUQew",
       "movement": "new",
-      "name": "Tarrarin",
+      "name": "Eva Cassidy",
       "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "0KKh5D2k0gvbsSKwDiR00f",
       "movement": "new",
-      "name": "Gigi",
+      "name": "Tarrarin",
       "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
       "movement": "new",
-      "name": "Base Jam",
+      "name": "Gigi",
       "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "movement": "new",
-      "name": "Dewa",
+      "name": "Base Jam",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,
@@ -664,11 +664,11 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "11F7j5xGRbsajmUPrwkqDP",
+      "artist": "Bonnie Raitt",
+      "artist_id": "4KDyYWR7IpxZ7xrdYbKrqY",
+      "id": "69uJi5QsBtqlYkGURTBli8",
       "movement": "new",
-      "name": "It Was You",
+      "name": "I Can't Make You Love Me",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -676,11 +676,11 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Green Day",
-      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
-      "id": "11I3KKHv7g2pXiuqRDabRA",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "11F7j5xGRbsajmUPrwkqDP",
       "movement": "new",
-      "name": "Give Me Novacaine / She's a Rebel",
+      "name": "It Was You",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

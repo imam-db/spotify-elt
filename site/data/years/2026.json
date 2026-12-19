@@ -1,6 +1,6 @@
 {
-  "albums": 152,
-  "artists": 118,
+  "albums": 156,
+  "artists": 121,
   "busiest_day": {
     "date": "2026-12-17",
     "plays": 72
@@ -26,15 +26,15 @@
     20,
     7,
     5,
-    13,
-    0,
+    16,
+    3,
     21,
     13,
     14,
     0
   ],
-  "last_played_at": "2026-12-19T11:47:48.943000Z",
-  "minutes": 743.47,
+  "last_played_at": "2026-12-19T12:14:12.059000Z",
+  "minutes": 769.79,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 118,
-      "plays": 178
+      "new_artists": 121,
+      "plays": 184
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 63,
+        "plays": 64,
         "share": 0.35
       },
       "local": {
         "plays": 96,
-        "share": 0.54
+        "share": 0.52
       },
       "unknown": {
-        "plays": 19,
-        "share": 0.11
+        "plays": 24,
+        "share": 0.13
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 63,
+        "abroad": 64,
         "local": 96,
         "month": "2026-12",
-        "unknown": 19
+        "unknown": 24
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 178,
+  "plays": 184,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 178,
+    "dated_plays": 184,
     "decades": [
       {
         "decade": 1960,
@@ -271,27 +271,27 @@
       },
       {
         "decade": 1990,
-        "plays": 32,
+        "plays": 34,
         "share": 0.18
       },
       {
         "decade": 2000,
-        "plays": 50,
-        "share": 0.28
+        "plays": 54,
+        "share": 0.29
       },
       {
         "decade": 2010,
         "plays": 42,
-        "share": 0.24
+        "share": 0.23
       },
       {
         "decade": 2020,
         "plays": 49,
-        "share": 0.28
+        "share": 0.27
       }
     ],
-    "mean_age_years": 15.9,
-    "median_age_years": 16.0,
+    "mean_age_years": 16.2,
+    "median_age_years": 17.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 178,
+        "dated_plays": 184,
         "low_sample": false,
-        "median_age_years": 16.0,
+        "median_age_years": 17.0,
         "month": "2026-12"
       }
     ],
@@ -420,12 +420,20 @@
       "rank": 5
     },
     {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "name": "Feels Like Home",
+      "plays": 3,
+      "rank": 6
+    },
+    {
       "artist": "Avenged Sevenfold",
       "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "name": "City of Evil",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Coldplay",
@@ -433,7 +441,7 @@
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Padi",
@@ -441,21 +449,13 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Rafika Duri",
       "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
       "id": "5IUP0Ux9OyVBlF7txqDS2Z",
       "name": "Tirai",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Ahmad Band",
-      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "id": "1Nb75qknxd4L0P5xnlZDoi",
-      "name": "Ideologi, Sikap, Otak",
       "plays": 2,
       "rank": 10
     }
@@ -470,7 +470,7 @@
     {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
-      "plays": 10,
+      "plays": 11,
       "rank": 2
     },
     {
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 169,
+  "tracks": 175,
   "year": 2026
 }
