@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     },
     "365d": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     },
     "7d": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     },
     "90d": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     },
     "all": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     }
   },

@@ -100,16 +100,16 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 27,
-        "share": 0.2
+        "plays": 40,
+        "share": 0.29
       },
       "local": {
         "plays": 89,
         "share": 0.65
       },
       "unknown": {
-        "plays": 21,
-        "share": 0.15
+        "plays": 8,
+        "share": 0.06
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 27,
+        "abroad": 40,
         "local": 89,
         "month": "2026-12",
-        "unknown": 21
+        "unknown": 8
       }
     ],
     "top_local_artists": [
