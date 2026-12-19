@@ -65,6 +65,13 @@ test("a schedule run wins over a backup run in the same slot", () => {
   assert.deepEqual(c.triggers.sort(), ["backup", "schedule"]);
 });
 
+test("the Worker's hourly run counts as on time (ADR 0012)", () => {
+  assert.equal(triggerOf(run("2026-12-18T05:17:00Z", "ingest (cloudflare)")), "cloudflare");
+  const c = cell(slotStrip([run("2026-12-18T05:17:30Z", "ingest (cloudflare)")], NOW), "2026-12-18", 12);
+  assert.equal(c.status, "ontime");
+  assert.deepEqual(c.triggers, ["cloudflare"]);
+});
+
 test("slots before the pipeline started are marked as such", () => {
   const start = Date.parse("2026-12-17T08:28:00Z"); // 15:28 WIB
   const rows = slotStrip([], NOW, { start });
@@ -84,7 +91,7 @@ test("a gap across midnight WIB is one gap", () => {
   assert.equal(cell(rows, "2026-12-18", 4).status, "madeup");
   const s = slotSummary(runs, rows, NOW);
   assert.equal(s.longestGap, 17 * 3600 * 1000); // 04:20 to 21:20 WIB on the 18th
-  assert.deepEqual(s.triggers, { schedule: 2, backup: 1, manual: 0 });
+  assert.deepEqual(s.triggers, { cloudflare: 0, schedule: 2, backup: 1, manual: 0 });
   assert.equal(s.lastSuccess, Date.parse("2026-12-18T14:20:00Z"));
 });
 
@@ -97,7 +104,7 @@ test("summary counts failures and leaves out runs before the window", () => {
   const rows = slotStrip(runs, NOW);
   const s = slotSummary(runs, rows, NOW);
   assert.equal(s.failures, 1);
-  assert.deepEqual(s.triggers, { schedule: 0, backup: 1, manual: 0 });
+  assert.deepEqual(s.triggers, { cloudflare: 0, schedule: 0, backup: 1, manual: 0 });
   assert.equal(s.statuses.failed, 1);
   assert.equal(s.statuses.madeup, 1);
   assert.equal(s.longestGap, NOW - Date.parse("2026-12-18T12:20:00Z"));

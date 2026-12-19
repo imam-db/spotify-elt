@@ -6,21 +6,24 @@ const SLOT_MINUTE = 17; // ingest.yml runs at minute 17 of every hour, UTC
 const HOUR_MS = 3600 * 1000;
 const WIB_MS = 7 * HOUR_MS; // Asia/Jakarta has no daylight saving
 
-// What started a run: GitHub's own schedule, the Cloudflare backup, or someone by hand.
-// Runs since #27 carry it in their title, "ingest (backup)"; older ones only in `event`.
+// What started a run: the Worker's hourly cron, GitHub's own schedule, the Cloudflare
+// backup, or someone by hand. Runs since #27 carry it in their title, "ingest (backup)";
+// older ones only in `event`.
+const TRIGGERS = ["cloudflare", "schedule", "backup"];
+const SCHEDULED = new Set(["cloudflare", "schedule"]); // the planned runs (ADR 0012)
+
 function triggerOf(run) {
   const m = /\((\w+)\)\s*$/.exec(run.display_title ?? "");
   const word = m ? m[1] : run.event;
-  if (word === "schedule") return "schedule";
-  if (word === "backup") return "backup";
-  return "manual";
+  return TRIGGERS.includes(word) ? word : "manual";
 }
 
 // The strip covers the last `days` calendar days in WIB, today included: one row per
 // day, one cell per hour. Each cell is the slot at minute 17 of that hour.
 // A run fills one slot: the hour it started in, from :17 to the next :17. So a late
-// schedule run still counts for its hour, and the backup, which starts 70 minutes after
-// the last run (ADR 0010), fills the hour it makes up for.
+// scheduled run still counts for its hour, and the backup, which starts 70 minutes after
+// the last run (ADR 0010), fills the hour it makes up for. A slot is on time when a planned
+// run filled it: the Worker's hourly cron, or GitHub's schedule (ADR 0012).
 // Status: ontime, madeup, missed, failed (only failed runs in its hour), pending (the
 // hour is not over), future, or before (the pipeline did not exist yet).
 function slotStrip(runs, now, { days = 7, start = null } = {}) {
@@ -43,7 +46,7 @@ function slotStrip(runs, now, { days = 7, start = null } = {}) {
       const hits = ok.filter((r) => inWindow(r.at));
       let status;
       if (start !== null && slot + HOUR_MS <= start) status = "before";
-      else if (hits.some((r) => r.trigger === "schedule")) status = "ontime";
+      else if (hits.some((r) => SCHEDULED.has(r.trigger))) status = "ontime";
       else if (hits.length) status = "madeup";
       else if (slot > now) status = "future";
       else if (slot + HOUR_MS > now) status = "pending";
@@ -62,7 +65,7 @@ function slotSummary(runs, rows, now) {
   const from = rows[0].cells[0].slot;
   const statuses = { ontime: 0, madeup: 0, missed: 0, failed: 0 };
   for (const row of rows) for (const c of row.cells) if (c.status in statuses) statuses[c.status] += 1;
-  const triggers = { schedule: 0, backup: 0, manual: 0 };
+  const triggers = { cloudflare: 0, schedule: 0, backup: 0, manual: 0 };
   let failures = 0;
   const times = [];
   for (const run of runs) {

@@ -88,7 +88,7 @@ The page reads `https://api.github.com/repos/imam-db/spotify-elt/actions/workflo
 
 From the runs the page shows, for the last 7 days:
 
-- **Slots:** every hour at :17 UTC is a slot, and a run fills the slot of the hour it started in (from :17 to the next :17). A slot is *on time* when a `schedule` run filled it, *made up* when only a `backup` or manual run did, *failed* when only failed runs started in it, and *missed* otherwise. Shown as a strip of 168 small cells, one per hour, with a table view. (The first draft said "within 70 minutes after it"; that let one run fill two slots, so phase 5 changed it.)
+- **Slots:** every hour at :17 UTC is a slot, and a run fills the slot of the hour it started in (from :17 to the next :17). A slot is *on time* when a `schedule` run filled it (since [ADR 0012](../adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) also a `cloudflare` run, the Worker's hourly cron), *made up* when only a `backup` or manual run did, *failed* when only failed runs started in it, and *missed* otherwise. Shown as a strip of 168 small cells, one per hour, with a table view. (The first draft said "within 70 minutes after it"; that let one run fill two slots, so phase 5 changed it.)
 - **Counts:** runs by trigger, failures, and the longest gap between two successful runs.
 - **Freshness:** time since the last successful run and since the last play (`overview.json`), in the visitor's clock.
 

@@ -1,6 +1,6 @@
 # 0010. The backup cron checks every 10 minutes, with a 70-minute threshold
 
-- Status: Accepted
+- Status: Accepted; main trigger superseded by [0012](0012-cloudflare-cron-starts-the-hourly-ingest.md)
 - Date: 2026-12-18
 
 ## Context
