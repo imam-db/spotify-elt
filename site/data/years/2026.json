@@ -1,6 +1,6 @@
 {
-  "albums": 207,
-  "artists": 158,
+  "albums": 212,
+  "artists": 162,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -27,14 +27,14 @@
     7,
     15,
     17,
-    14,
+    20,
     37,
     15,
     14,
     0
   ],
-  "last_played_at": "2026-12-20T11:59:56.819000Z",
-  "minutes": 1004.75,
+  "last_played_at": "2026-12-20T12:51:25.197000Z",
+  "minutes": 1029.81,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 158,
-      "plays": 246
+      "new_artists": 162,
+      "plays": 252
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     },
@@ -181,58 +181,58 @@
       },
       {
         "abroad": 74,
-        "local": 102,
+        "local": 107,
         "month": "2026-12",
-        "unknown": 70
+        "unknown": 71
       }
     ],
     "top_local_artists": [
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
-        "name": "Dewa 19",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "name": "Padi",
         "plays": 4,
         "rank": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "name": "Padi",
-        "plays": 3,
+        "id": "48bKH1ugFBhERC1rdojP9d",
+        "name": "Dewa 19",
+        "plays": 4,
         "rank": 2
+      },
+      {
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "name": "Kla Project",
+        "plays": 3,
+        "rank": 3
       },
       {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 3
+        "rank": 4
       },
       {
         "id": "4ucwey7FxkHXkLK7jSfevU",
         "name": "Andra & The Backbone",
         "plays": 3,
-        "rank": 4
+        "rank": 5
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 3,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
         "plays": 3,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 3,
-        "rank": 7
-      },
-      {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
-        "name": "Kla Project",
-        "plays": 2,
         "rank": 8
       },
       {
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 246,
+  "plays": 252,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 246,
+    "dated_plays": 252,
     "decades": [
       {
         "decade": 1960,
@@ -271,27 +271,27 @@
       },
       {
         "decade": 1990,
-        "plays": 37,
-        "share": 0.15
+        "plays": 42,
+        "share": 0.17
       },
       {
         "decade": 2000,
         "plays": 90,
-        "share": 0.37
+        "share": 0.36
       },
       {
         "decade": 2010,
-        "plays": 51,
+        "plays": 52,
         "share": 0.21
       },
       {
         "decade": 2020,
         "plays": 59,
-        "share": 0.24
+        "share": 0.23
       }
     ],
-    "mean_age_years": 17.2,
-    "median_age_years": 18.0,
+    "mean_age_years": 17.5,
+    "median_age_years": 18.5,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 246,
+        "dated_plays": 252,
         "low_sample": false,
-        "median_age_years": 18.0,
+        "median_age_years": 18.5,
         "month": "2026-12"
       }
     ],
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.09
+    "reissue_share": 0.08
   },
   "top_albums": [
     {
@@ -404,12 +404,20 @@
       "rank": 3
     },
     {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0nDCPJisoeMqIPBZu8L2Z1",
+      "name": "Lain Dunia",
+      "plays": 3,
+      "rank": 4
+    },
+    {
       "artist": "Andra & The Backbone",
       "artist_id": "4ucwey7FxkHXkLK7jSfevU",
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Rnjb Beats",
@@ -417,7 +425,7 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "John Mayer",
@@ -425,7 +433,7 @@
       "id": "2gR5VChCr7aKQ2Ybk6vpf3",
       "name": "Continuum",
       "plays": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Of Monsters and Men",
@@ -433,7 +441,7 @@
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
       "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Avenged Sevenfold",
@@ -441,21 +449,13 @@
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "name": "City of Evil",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Coldplay",
       "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0nDCPJisoeMqIPBZu8L2Z1",
-      "name": "Lain Dunia",
       "plays": 2,
       "rank": 10
     }
@@ -486,38 +486,38 @@
       "rank": 4
     },
     {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "name": "Padi",
+      "plays": 4,
+      "rank": 5
+    },
+    {
       "id": "48bKH1ugFBhERC1rdojP9d",
       "name": "Dewa 19",
       "plays": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "6fNmOWQzfOVyHLQ2UqUQew",
       "name": "Eva Cassidy",
       "plays": 4,
-      "rank": 6
+      "rank": 7
     },
     {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "name": "Padi",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "name": "Kla Project",
       "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "57rIw0vk3eEuJlVblR4CrE",
       "name": "Once Mekel",
       "plays": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "5z1VAFwT35EVvCp1XlZZuL",
       "name": "Diana Krall",
-      "plays": 3,
-      "rank": 9
-    },
-    {
-      "id": "4ucwey7FxkHXkLK7jSfevU",
-      "name": "Andra & The Backbone",
       "plays": 3,
       "rank": 10
     }
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 235,
+  "tracks": 241,
   "year": 2026
 }

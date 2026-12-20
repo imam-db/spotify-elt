@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 246,
-      "median_age_years": 18.0,
+      "dated_plays": 252,
+      "median_age_years": 18.5,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 246,
-      "median_age_years": 18.0,
+      "dated_plays": 252,
+      "median_age_years": 18.5,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 246,
-      "median_age_years": 18.0,
+      "dated_plays": 252,
+      "median_age_years": 18.5,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 246,
-      "median_age_years": 18.0,
+      "dated_plays": 252,
+      "median_age_years": 18.5,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 246,
-      "median_age_years": 18.0,
+      "dated_plays": 252,
+      "median_age_years": 18.5,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T11:59:56.819000Z",
+  "as_of": "2026-12-20T12:51:25.197000Z",
   "chart": {
     "albums": [
       {
@@ -66,15 +66,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Padi",
+        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "0nDCPJisoeMqIPBZu8L2Z1",
+        "movement": "new",
+        "name": "Lain Dunia",
+        "peak_rank": 4,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Andra & The Backbone",
         "artist_id": "4ucwey7FxkHXkLK7jSfevU",
         "id": "4wbSuyTH7N2J9bEcQICdw3",
         "movement": "new",
         "name": "Season 2",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 3,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "7HR1fm1dJEryGWTo2pTDTA",
         "movement": "new",
         "name": "Last Chapter",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "2gR5VChCr7aKQ2Ybk6vpf3",
         "movement": "new",
         "name": "Continuum",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "3jk6oyfKCny48ZYb1CPjLa",
         "movement": "new",
         "name": "FEVER DREAM",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "55tK4Ab7XHTOKkw0xDz3AA",
         "movement": "new",
         "name": "City of Evil",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "3cfAM8b8KqJRoIzt3zLKqw",
         "movement": "new",
         "name": "A Head Full of Dreams",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Padi",
-        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "id": "0nDCPJisoeMqIPBZu8L2Z1",
-        "movement": "new",
-        "name": "Lain Dunia",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -192,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Padi",
         "peak_rank": 5,
         "plays": 4,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6fNmOWQzfOVyHLQ2UqUQew",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Eva Cassidy",
+        "name": "Dewa 19",
         "peak_rank": 6,
         "plays": 4,
         "previous_rank": null,
@@ -212,19 +212,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "6fNmOWQzfOVyHLQ2UqUQew",
         "movement": "new",
-        "name": "Padi",
+        "name": "Eva Cassidy",
         "peak_rank": 7,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Kla Project",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5z1VAFwT35EVvCp1XlZZuL",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Diana Krall",
+        "name": "Once Mekel",
         "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "5z1VAFwT35EVvCp1XlZZuL",
         "movement": "new",
-        "name": "Andra & The Backbone",
+        "name": "Diana Krall",
         "peak_rank": 10,
         "plays": 3,
         "previous_rank": null,
@@ -382,70 +382,70 @@
     "30d": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     },
     "365d": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     },
     "7d": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     },
     "90d": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     },
     "all": {
       "abroad": {
         "plays": 74,
-        "share": 0.3
+        "share": 0.29
       },
       "local": {
-        "plays": 102,
-        "share": 0.41
+        "plays": 107,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 70,
+        "plays": 71,
         "share": 0.28
       }
     }
@@ -523,13 +523,36 @@
           ]
         },
         {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 14.49,
+          "name": "Lain Dunia",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -552,7 +575,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -575,7 +598,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -643,29 +666,6 @@
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 10.29,
-          "name": "Lain Dunia",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -770,11 +770,32 @@
           ]
         },
         {
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 20.15,
+          "name": "Padi",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -812,11 +833,11 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 15.95,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 15.7,
+          "name": "Kla Project",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -837,7 +858,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -857,27 +878,6 @@
           "id": "5z1VAFwT35EVvCp1XlZZuL",
           "minutes": 13.55,
           "name": "Diana Krall",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "4ucwey7FxkHXkLK7jSfevU",
-          "minutes": 13.44,
-          "name": "Andra & The Backbone",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1201,13 +1201,36 @@
           ]
         },
         {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 14.49,
+          "name": "Lain Dunia",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1230,7 +1253,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1253,7 +1276,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1321,29 +1344,6 @@
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 10.29,
-          "name": "Lain Dunia",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1448,11 +1448,32 @@
           ]
         },
         {
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 20.15,
+          "name": "Padi",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1490,11 +1511,11 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 15.95,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 15.7,
+          "name": "Kla Project",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1515,7 +1536,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1535,27 +1556,6 @@
           "id": "5z1VAFwT35EVvCp1XlZZuL",
           "minutes": 13.55,
           "name": "Diana Krall",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "4ucwey7FxkHXkLK7jSfevU",
-          "minutes": 13.44,
-          "name": "Andra & The Backbone",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1879,13 +1879,36 @@
           ]
         },
         {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 14.49,
+          "name": "Lain Dunia",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1908,7 +1931,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1931,7 +1954,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1954,7 +1977,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1999,29 +2022,6 @@
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 10.29,
-          "name": "Lain Dunia",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2126,11 +2126,32 @@
           ]
         },
         {
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 20.15,
+          "name": "Padi",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2168,11 +2189,11 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 15.95,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 15.7,
+          "name": "Kla Project",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2193,7 +2214,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2213,27 +2234,6 @@
           "id": "5z1VAFwT35EVvCp1XlZZuL",
           "minutes": 13.55,
           "name": "Diana Krall",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "4ucwey7FxkHXkLK7jSfevU",
-          "minutes": 13.44,
-          "name": "Andra & The Backbone",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2557,13 +2557,36 @@
           ]
         },
         {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 14.49,
+          "name": "Lain Dunia",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2586,7 +2609,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2609,7 +2632,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2677,29 +2700,6 @@
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 10.29,
-          "name": "Lain Dunia",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2804,11 +2804,32 @@
           ]
         },
         {
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 20.15,
+          "name": "Padi",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2846,11 +2867,11 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 15.95,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 15.7,
+          "name": "Kla Project",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2871,7 +2892,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2891,27 +2912,6 @@
           "id": "5z1VAFwT35EVvCp1XlZZuL",
           "minutes": 13.55,
           "name": "Diana Krall",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "4ucwey7FxkHXkLK7jSfevU",
-          "minutes": 13.44,
-          "name": "Andra & The Backbone",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3235,13 +3235,36 @@
           ]
         },
         {
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "0nDCPJisoeMqIPBZu8L2Z1",
+          "minutes": 14.49,
+          "name": "Lain Dunia",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Andra & The Backbone",
           "artist_id": "4ucwey7FxkHXkLK7jSfevU",
           "id": "4wbSuyTH7N2J9bEcQICdw3",
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3264,7 +3287,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3287,7 +3310,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 17.55,
           "name": "City of Evil",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3355,29 +3378,6 @@
           "id": "3cfAM8b8KqJRoIzt3zLKqw",
           "minutes": 10.57,
           "name": "A Head Full of Dreams",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 10.29,
-          "name": "Lain Dunia",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3482,11 +3482,32 @@
           ]
         },
         {
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 20.15,
+          "name": "Padi",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3524,11 +3545,11 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 15.95,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 15.7,
+          "name": "Kla Project",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3549,7 +3570,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3569,27 +3590,6 @@
           "id": "5z1VAFwT35EVvCp1XlZZuL",
           "minutes": 13.55,
           "name": "Diana Krall",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "4ucwey7FxkHXkLK7jSfevU",
-          "minutes": 13.44,
-          "name": "Andra & The Backbone",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Sahabat Lama",
+      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "played_at": "2026-12-20T12:51:25.197000Z",
+      "track": "Bersama",
+      "track_id": "764kjTp5BboOQdRY8cb4ql"
+    },
+    {
+      "album": "Sublime",
+      "album_id": "14eK347GdWO4mBBx78tsut",
+      "artist": "Sublime",
+      "artist_id": "0EdvGhlC1FkGItLOWQzG4J",
+      "played_at": "2026-12-20T12:47:12.498000Z",
+      "track": "Santeria",
+      "track_id": "2hnMS47jN0etwvFPzYk11f"
+    },
+    {
+      "album": "KLakustik #1",
+      "album_id": "0FxKCfhRvRWOmGWhZ1NDQV",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-20T12:44:09.198000Z",
+      "track": "Gerimis (Klakustik)",
+      "track_id": "6lAHOdZU7xlQmbjXDpNWxs"
+    },
+    {
+      "album": "Lain Dunia",
+      "album_id": "0nDCPJisoeMqIPBZu8L2Z1",
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "played_at": "2026-12-20T12:39:13.482000Z",
+      "track": "Mahadewi",
+      "track_id": "2YiMdiqqE2fWIYuwH8Djk3"
+    },
+    {
+      "album": "Journey",
+      "album_id": "0GIQP7S9kO5BVUT9TAdPtX",
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "played_at": "2026-12-20T12:35:01.098000Z",
+      "track": "She Wants To",
+      "track_id": "1Kl3enI6gh7RLUg4RaTwn0"
+    },
+    {
+      "album": "Kuingin Kembali",
+      "album_id": "6csTMn4GNFA9KwMTnlFW3C",
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "played_at": "2026-12-20T12:31:19.091000Z",
+      "track": "Kuingin Kembali",
+      "track_id": "5HA2YM7QOZDj0BCKb06skG"
+    },
+    {
       "album": "I’m a Mess (with YUNGBLUD)",
       "album_id": "7kpLyQOiE4j9bNCZhKvWBr",
       "artist": "Avril Lavigne",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-20T10:43:50.255000Z",
       "track": "Bois Lie (feat. Machine Gun Kelly)",
       "track_id": "2lHktSigIAZqf7BkA7NRS7"
-    },
-    {
-      "album": "Nobody's Home",
-      "album_id": "3lcqYhgY599FdXetGtNElV",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T10:41:06.437000Z",
-      "track": "Knockin' on Heaven's Door - Studio Version",
-      "track_id": "6xF5RkVUNl7YkNapPCk2Ds"
-    },
-    {
-      "album": "Internet Killed The Rockstar",
-      "album_id": "2XeTY6zdUIUfItgZxXKsiO",
-      "artist": "MOD SUN",
-      "artist_id": "3u2R8st1bb6zfBqNWceRXG",
-      "played_at": "2026-12-20T10:38:15.453000Z",
-      "track": "Flames (feat. Avril Lavigne)",
-      "track_id": "4nEYidcaoFBLj9veMFc0Qf"
-    },
-    {
-      "album": "Let Go",
-      "album_id": "3zXjR3y2dUWklKmmp6lEhy",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T10:35:42.921000Z",
-      "track": "Complicated",
-      "track_id": "5xEM5hIgJ1jjgcEBfpkt2F"
-    },
-    {
-      "album": "Helplessness Blues",
-      "album_id": "7D0rCfJjFj9x0bdgRKtvzb",
-      "artist": "Fleet Foxes",
-      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
-      "played_at": "2026-12-20T10:27:46.021000Z",
-      "track": "Montezuma",
-      "track_id": "5Civg4JEWHLe2gqMG5vW6E"
-    },
-    {
-      "album": "Time Without Consequence",
-      "album_id": "5fmaU892kTASSOqHyk1May",
-      "artist": "Alexi Murdoch",
-      "artist_id": "25mrbNwFzoqPWyYXLhiDRw",
-      "played_at": "2026-12-20T10:24:08.913000Z",
-      "track": "All My Days",
-      "track_id": "5NwpfDSHmNc7gu23GQK5DF"
-    },
-    {
-      "album": "Cease To Begin",
-      "album_id": "0zWsqSsamm615uHbVj7uiZ",
-      "artist": "Band of Horses",
-      "artist_id": "0OdUWJ0sBjDrqHygGUXeCF",
-      "played_at": "2026-12-20T10:19:11.056000Z",
-      "track": "No One's Gonna Love You",
-      "track_id": "2IvNxLl01CTAfCOA103Tgx"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 216,
+      "plays": 222,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 216,
+      "plays": 222,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 207,
-    "artists": 158,
+    "albums": 212,
+    "artists": 162,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1004.75,
-    "plays": 246,
-    "tracks": 235
+    "minutes": 1029.81,
+    "plays": 252,
+    "tracks": 241
   }
 }
