@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 229,
+      "dated_plays": 234,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "365d": {
-      "dated_plays": 229,
+      "dated_plays": 234,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "7d": {
-      "dated_plays": 229,
+      "dated_plays": 234,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "90d": {
-      "dated_plays": 229,
+      "dated_plays": 234,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "all": {
-      "dated_plays": 229,
+      "dated_plays": 234,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     }
   },
-  "as_of": "2026-12-19T23:14:42.701000Z",
+  "as_of": "2026-12-19T23:34:25.937000Z",
   "chart": {
     "albums": [
       {
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     },
     "365d": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     },
     "7d": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     },
     "90d": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     },
     "all": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     }
   },
@@ -3844,6 +3844,51 @@
   },
   "recent": [
     {
+      "album": "Let Go",
+      "album_id": "3zXjR3y2dUWklKmmp6lEhy",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-19T23:34:25.937000Z",
+      "track": "Sk8er Boi",
+      "track_id": "00Mb3DuaIH1kjrwOku9CGU"
+    },
+    {
+      "album": "A Twist In My Story",
+      "album_id": "5gZWshCxaxuim3bSyRIc6n",
+      "artist": "Secondhand Serenade",
+      "artist_id": "6eouuqqGggqDlYRV63cgPo",
+      "played_at": "2026-12-19T23:31:01.431000Z",
+      "track": "Fall For You",
+      "track_id": "0bJ7Fs6uqdILGFy8O7Stz7"
+    },
+    {
+      "album": "Audioslave",
+      "album_id": "7ysDeat0kDelEE7M6MUwXZ",
+      "artist": "Audioslave",
+      "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+      "played_at": "2026-12-19T23:27:57.336000Z",
+      "track": "Like a Stone",
+      "track_id": "2xt2piJx6jlFkjS77YiqpL"
+    },
+    {
+      "album": "07 Des",
+      "album_id": "59MdGM9vovHOEqp40fpthI",
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "played_at": "2026-12-19T23:23:02.875000Z",
+      "track": "Tentang Hidup",
+      "track_id": "6ZpVPGKuSrAYQEEkYYCAF6"
+    },
+    {
+      "album": "From Under The Cork Tree (20th Anniversary Deluxe)",
+      "album_id": "3mcEMwTAA2eJUDsUgsdCbc",
+      "artist": "Fall Out Boy",
+      "artist_id": "4UXqAaa6dQYAk18Lv7PEgX",
+      "played_at": "2026-12-19T23:18:32.340000Z",
+      "track": "Sugar, We're Goin Down",
+      "track_id": "29g8TANm3twLJM2oFw90uI"
+    },
+    {
       "album": "Sing When You're Winning",
       "album_id": "11DmTQm7WPeSXih1FPuaXL",
       "artist": "Robbie Williams",
@@ -3887,51 +3932,6 @@
       "played_at": "2026-12-19T23:00:56.822000Z",
       "track": "Is This the Best It Gets?",
       "track_id": "5jJLanI6c7RVjn0yNGgh71"
-    },
-    {
-      "album": "Elephunk",
-      "album_id": "3eqkfT9f1XyM8GME1gVDrD",
-      "artist": "Black Eyed Peas",
-      "artist_id": "1yxSLGMDHlW21z4YXirZDS",
-      "played_at": "2026-12-19T22:56:07.878000Z",
-      "track": "Shut Up",
-      "track_id": "0KxU9wjCedUxSGdjuFdBDu"
-    },
-    {
-      "album": "Stadium Arcadium",
-      "album_id": "7xl50xr9NDkd3i2kBbzsNZ",
-      "artist": "Red Hot Chili Peppers",
-      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
-      "played_at": "2026-12-19T22:51:11.216000Z",
-      "track": "Snow (Hey Oh)",
-      "track_id": "2aibwv5hGXSgw7Yru8IYTO"
-    },
-    {
-      "album": "Ocean Eyes",
-      "album_id": "3vf65wfk1EEjVhy6BjENsS",
-      "artist": "Owl City",
-      "artist_id": "07QEuhtrNmmZ0zEcqE9SF6",
-      "played_at": "2026-12-19T22:45:36.035000Z",
-      "track": "Fireflies",
-      "track_id": "3DamFFqW32WihKkTVlwTYQ"
-    },
-    {
-      "album": "Electric Version at Abbey Rd",
-      "album_id": "2n0y30LP1A0KdCe0Af9Ani",
-      "artist": "D’MASIV",
-      "artist_id": "1hioeMAsVwJ3bvcb9lxBpB",
-      "played_at": "2026-12-19T22:40:21.587000Z",
-      "track": "Tak Punya Nyali",
-      "track_id": "3NtMGKYtgRfC6PSxvnluM5"
-    },
-    {
-      "album": "Jiba Ku",
-      "album_id": "3ZIPh0nJJCp15BkwjIkTxd",
-      "artist": "noatress",
-      "artist_id": "2NkgnKEmWce7h8RPPCCg2M",
-      "played_at": "2026-12-19T22:36:21.536000Z",
-      "track": "My Jiba",
-      "track_id": "2h5cboR5Nsx3j0YH0hHOgW"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 199,
+      "plays": 204,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 199,
+      "plays": 204,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 192,
-    "artists": 148,
+    "albums": 197,
+    "artists": 153,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 943.98,
-    "plays": 229,
-    "tracks": 218
+    "minutes": 963.66,
+    "plays": 234,
+    "tracks": 223
   }
 }

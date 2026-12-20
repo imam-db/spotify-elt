@@ -1,6 +1,6 @@
 {
-  "albums": 192,
-  "artists": 148,
+  "albums": 197,
+  "artists": 153,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -14,7 +14,7 @@
     0,
     0,
     11,
-    10,
+    15,
     4,
     5,
     0,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-19T23:14:42.701000Z",
-  "minutes": 943.98,
+  "last_played_at": "2026-12-19T23:34:25.937000Z",
+  "minutes": 963.66,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 148,
-      "plays": 229
+      "new_artists": 153,
+      "plays": 234
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 73,
-        "share": 0.32
+        "share": 0.31
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.44
       },
       "unknown": {
-        "plays": 55,
-        "share": 0.24
+        "plays": 59,
+        "share": 0.25
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 73,
-        "local": 101,
+        "local": 102,
         "month": "2026-12",
-        "unknown": 55
+        "unknown": 59
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 229,
+  "plays": 234,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 229,
+    "dated_plays": 234,
     "decades": [
       {
         "decade": 1960,
@@ -276,8 +276,8 @@
       },
       {
         "decade": 2000,
-        "plays": 79,
-        "share": 0.34
+        "plays": 83,
+        "share": 0.35
       },
       {
         "decade": 2010,
@@ -286,7 +286,7 @@
       },
       {
         "decade": 2020,
-        "plays": 55,
+        "plays": 56,
         "share": 0.24
       }
     ],
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 229,
+        "dated_plays": 234,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.08
+    "reissue_share": 0.09
   },
   "top_albums": [
     {
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 218,
+  "tracks": 223,
   "year": 2026
 }
