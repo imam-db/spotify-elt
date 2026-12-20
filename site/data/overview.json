@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 236,
+      "dated_plays": 245,
       "median_age_years": 18.0,
-      "new_music_share": 0.06
+      "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 236,
+      "dated_plays": 245,
       "median_age_years": 18.0,
-      "new_music_share": 0.06
+      "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 236,
+      "dated_plays": 245,
       "median_age_years": 18.0,
-      "new_music_share": 0.06
+      "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 236,
+      "dated_plays": 245,
       "median_age_years": 18.0,
-      "new_music_share": 0.06
+      "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 236,
+      "dated_plays": 245,
       "median_age_years": 18.0,
-      "new_music_share": 0.06
+      "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T10:15:33.254000Z",
+  "as_of": "2026-12-20T10:51:51.655000Z",
   "chart": {
     "albums": [
       {
@@ -182,19 +182,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "0p4nmQO2msCgU4IF37Wi3j",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Avril Lavigne",
         "peak_rank": 4,
-        "plays": 4,
+        "plays": 6,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "id": "6fNmOWQzfOVyHLQ2UqUQew",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Eva Cassidy",
+        "name": "Dewa 19",
         "peak_rank": 5,
         "plays": 4,
         "previous_rank": null,
@@ -202,19 +202,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "6fNmOWQzfOVyHLQ2UqUQew",
         "movement": "new",
-        "name": "Padi",
+        "name": "Eva Cassidy",
         "peak_rank": 6,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Padi",
         "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5z1VAFwT35EVvCp1XlZZuL",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Diana Krall",
+        "name": "Once Mekel",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
+        "id": "5z1VAFwT35EVvCp1XlZZuL",
         "movement": "new",
-        "name": "Andra & The Backbone",
+        "name": "Diana Krall",
         "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "id": "4ucwey7FxkHXkLK7jSfevU",
         "movement": "new",
-        "name": "Rnjb Beats",
+        "name": "Andra & The Backbone",
         "peak_rank": 10,
         "plays": 3,
         "previous_rank": null,
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 74,
-        "share": 0.31
+        "share": 0.3
       },
       "local": {
         "plays": 102,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 60,
-        "share": 0.25
+        "plays": 69,
+        "share": 0.28
       }
     },
     "365d": {
       "abroad": {
         "plays": 74,
-        "share": 0.31
+        "share": 0.3
       },
       "local": {
         "plays": 102,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 60,
-        "share": 0.25
+        "plays": 69,
+        "share": 0.28
       }
     },
     "7d": {
       "abroad": {
         "plays": 74,
-        "share": 0.31
+        "share": 0.3
       },
       "local": {
         "plays": 102,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 60,
-        "share": 0.25
+        "plays": 69,
+        "share": 0.28
       }
     },
     "90d": {
       "abroad": {
         "plays": 74,
-        "share": 0.31
+        "share": 0.3
       },
       "local": {
         "plays": 102,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 60,
-        "share": 0.25
+        "plays": 69,
+        "share": 0.28
       }
     },
     "all": {
       "abroad": {
         "plays": 74,
-        "share": 0.31
+        "share": 0.3
       },
       "local": {
         "plays": 102,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 60,
-        "share": 0.25
+        "plays": 69,
+        "share": 0.28
       }
     }
   },
@@ -749,11 +749,32 @@
           ]
         },
         {
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 21.05,
+          "name": "Avril Lavigne",
+          "plays": 6,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -774,7 +795,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -816,7 +837,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -837,7 +858,7 @@
           "minutes": 13.55,
           "name": "Diana Krall",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -857,27 +878,6 @@
           "id": "4ucwey7FxkHXkLK7jSfevU",
           "minutes": 13.44,
           "name": "Andra & The Backbone",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1427,11 +1427,32 @@
           ]
         },
         {
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 21.05,
+          "name": "Avril Lavigne",
+          "plays": 6,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1452,7 +1473,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1494,7 +1515,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1515,7 +1536,7 @@
           "minutes": 13.55,
           "name": "Diana Krall",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1535,27 +1556,6 @@
           "id": "4ucwey7FxkHXkLK7jSfevU",
           "minutes": 13.44,
           "name": "Andra & The Backbone",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2105,11 +2105,32 @@
           ]
         },
         {
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 21.05,
+          "name": "Avril Lavigne",
+          "plays": 6,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2130,7 +2151,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2172,7 +2193,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2193,7 +2214,7 @@
           "minutes": 13.55,
           "name": "Diana Krall",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2213,27 +2234,6 @@
           "id": "4ucwey7FxkHXkLK7jSfevU",
           "minutes": 13.44,
           "name": "Andra & The Backbone",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2783,11 +2783,32 @@
           ]
         },
         {
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 21.05,
+          "name": "Avril Lavigne",
+          "plays": 6,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2808,7 +2829,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2850,7 +2871,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2871,7 +2892,7 @@
           "minutes": 13.55,
           "name": "Diana Krall",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2891,27 +2912,6 @@
           "id": "4ucwey7FxkHXkLK7jSfevU",
           "minutes": 13.44,
           "name": "Andra & The Backbone",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3461,11 +3461,32 @@
           ]
         },
         {
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 21.05,
+          "name": "Avril Lavigne",
+          "plays": 6,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3486,7 +3507,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,7 @@
           "minutes": 15.95,
           "name": "Padi",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3528,7 +3549,7 @@
           "minutes": 14.5,
           "name": "Once Mekel",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3549,7 +3570,7 @@
           "minutes": 13.55,
           "name": "Diana Krall",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3569,27 +3590,6 @@
           "id": "4ucwey7FxkHXkLK7jSfevU",
           "minutes": 13.44,
           "name": "Andra & The Backbone",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "minutes": 12.57,
-          "name": "Rnjb Beats",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,87 @@
   },
   "recent": [
     {
+      "album": "Avril Lavigne (Expanded Edition)",
+      "album_id": "7qjA5gbagHWVbqKUgVt49l",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T10:51:51.655000Z",
+      "track": "Let Me Go (feat. Chad Kroeger)",
+      "track_id": "2o0V0AATmWmCmMOAFWDuEV"
+    },
+    {
+      "album": "Under My Skin",
+      "album_id": "7851Vsjv3apS52sXUik6iF",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T10:47:23.241000Z",
+      "track": "Nobody's Home",
+      "track_id": "0cZDC7uxNK8lqQ3GgyvCnD"
+    },
+    {
+      "album": "Love Sux",
+      "album_id": "7hH7rqTATIJ9DaYwWEdNLb",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T10:43:50.255000Z",
+      "track": "Bois Lie (feat. Machine Gun Kelly)",
+      "track_id": "2lHktSigIAZqf7BkA7NRS7"
+    },
+    {
+      "album": "Nobody's Home",
+      "album_id": "3lcqYhgY599FdXetGtNElV",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T10:41:06.437000Z",
+      "track": "Knockin' on Heaven's Door - Studio Version",
+      "track_id": "6xF5RkVUNl7YkNapPCk2Ds"
+    },
+    {
+      "album": "Internet Killed The Rockstar",
+      "album_id": "2XeTY6zdUIUfItgZxXKsiO",
+      "artist": "MOD SUN",
+      "artist_id": "3u2R8st1bb6zfBqNWceRXG",
+      "played_at": "2026-12-20T10:38:15.453000Z",
+      "track": "Flames (feat. Avril Lavigne)",
+      "track_id": "4nEYidcaoFBLj9veMFc0Qf"
+    },
+    {
+      "album": "Let Go",
+      "album_id": "3zXjR3y2dUWklKmmp6lEhy",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T10:35:42.921000Z",
+      "track": "Complicated",
+      "track_id": "5xEM5hIgJ1jjgcEBfpkt2F"
+    },
+    {
+      "album": "Helplessness Blues",
+      "album_id": "7D0rCfJjFj9x0bdgRKtvzb",
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "played_at": "2026-12-20T10:27:46.021000Z",
+      "track": "Montezuma",
+      "track_id": "5Civg4JEWHLe2gqMG5vW6E"
+    },
+    {
+      "album": "Time Without Consequence",
+      "album_id": "5fmaU892kTASSOqHyk1May",
+      "artist": "Alexi Murdoch",
+      "artist_id": "25mrbNwFzoqPWyYXLhiDRw",
+      "played_at": "2026-12-20T10:24:08.913000Z",
+      "track": "All My Days",
+      "track_id": "5NwpfDSHmNc7gu23GQK5DF"
+    },
+    {
+      "album": "Cease To Begin",
+      "album_id": "0zWsqSsamm615uHbVj7uiZ",
+      "artist": "Band of Horses",
+      "artist_id": "0OdUWJ0sBjDrqHygGUXeCF",
+      "played_at": "2026-12-20T10:19:11.056000Z",
+      "track": "No One's Gonna Love You",
+      "track_id": "2IvNxLl01CTAfCOA103Tgx"
+    },
+    {
       "album": "Our Endless Numbered Days (Deluxe Edition)",
       "album_id": "169vCBCFaW2na816P8Ir7m",
       "artist": "Iron & Wine",
@@ -3851,87 +3932,6 @@
       "played_at": "2026-12-20T10:15:33.254000Z",
       "track": "Naked as We Came",
       "track_id": "6UIxGIqWlO5wsddY44AV1R"
-    },
-    {
-      "album": "Brand New Eyes",
-      "album_id": "27UqZoE1kV6sIV6uQcI28A",
-      "artist": "Paramore",
-      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
-      "played_at": "2026-12-19T23:47:27.121000Z",
-      "track": "Playing God",
-      "track_id": "7hInOqJnlEayXao08yVYAn"
-    },
-    {
-      "album": "Let Go",
-      "album_id": "3zXjR3y2dUWklKmmp6lEhy",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-19T23:34:25.937000Z",
-      "track": "Sk8er Boi",
-      "track_id": "00Mb3DuaIH1kjrwOku9CGU"
-    },
-    {
-      "album": "A Twist In My Story",
-      "album_id": "5gZWshCxaxuim3bSyRIc6n",
-      "artist": "Secondhand Serenade",
-      "artist_id": "6eouuqqGggqDlYRV63cgPo",
-      "played_at": "2026-12-19T23:31:01.431000Z",
-      "track": "Fall For You",
-      "track_id": "0bJ7Fs6uqdILGFy8O7Stz7"
-    },
-    {
-      "album": "Audioslave",
-      "album_id": "7ysDeat0kDelEE7M6MUwXZ",
-      "artist": "Audioslave",
-      "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-      "played_at": "2026-12-19T23:27:57.336000Z",
-      "track": "Like a Stone",
-      "track_id": "2xt2piJx6jlFkjS77YiqpL"
-    },
-    {
-      "album": "07 Des",
-      "album_id": "59MdGM9vovHOEqp40fpthI",
-      "artist": "Sheila On 7",
-      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
-      "played_at": "2026-12-19T23:23:02.875000Z",
-      "track": "Tentang Hidup",
-      "track_id": "6ZpVPGKuSrAYQEEkYYCAF6"
-    },
-    {
-      "album": "From Under The Cork Tree (20th Anniversary Deluxe)",
-      "album_id": "3mcEMwTAA2eJUDsUgsdCbc",
-      "artist": "Fall Out Boy",
-      "artist_id": "4UXqAaa6dQYAk18Lv7PEgX",
-      "played_at": "2026-12-19T23:18:32.340000Z",
-      "track": "Sugar, We're Goin Down",
-      "track_id": "29g8TANm3twLJM2oFw90uI"
-    },
-    {
-      "album": "Sing When You're Winning",
-      "album_id": "11DmTQm7WPeSXih1FPuaXL",
-      "artist": "Robbie Williams",
-      "artist_id": "2HcwFjNelS49kFbfvMxQYw",
-      "played_at": "2026-12-19T23:14:42.701000Z",
-      "track": "Better Man",
-      "track_id": "4w2Yq2cklbssmUtUy5Vh6H"
-    },
-    {
-      "album": "More Than You Think You Are",
-      "album_id": "7fv4OVYUiixcwCGDRwvcH8",
-      "artist": "Matchbox Twenty",
-      "artist_id": "3Ngh2zDBRPEriyxQDAMKd1",
-      "played_at": "2026-12-19T23:11:19.582000Z",
-      "track": "Unwell",
-      "track_id": "6Bm6qUCSatPAqkQllFL7oA"
-    },
-    {
-      "album": "A Rush of Blood to the Head",
-      "album_id": "0RHX9XECH8IVI3LNgWDpmQ",
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "played_at": "2026-12-19T23:07:30.317000Z",
-      "track": "In My Place",
-      "track_id": "2nvC4i2aMo4CzRjRflysah"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 206,
+      "plays": 215,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 206,
+      "plays": 215,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 198,
-    "artists": 154,
+    "albums": 206,
+    "artists": 158,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 969.25,
-    "plays": 236,
-    "tracks": 225
+    "minutes": 1001.62,
+    "plays": 245,
+    "tracks": 234
   }
 }

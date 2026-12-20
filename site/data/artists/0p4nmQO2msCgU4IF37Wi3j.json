@@ -1,0 +1,84 @@
+{
+  "albums": 5,
+  "best_chart_rank": 4,
+  "days_played": 1,
+  "first_played_at": "2026-12-19T23:34:25.937000Z",
+  "id": "0p4nmQO2msCgU4IF37Wi3j",
+  "last_played_at": "2026-12-20T10:51:51.655000Z",
+  "minutes": 21.05,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 6
+    }
+  ],
+  "name": "Avril Lavigne",
+  "peak_week": {
+    "plays": 6,
+    "week": "2026-W51"
+  },
+  "plays": 6,
+  "rank": 4,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "3zXjR3y2dUWklKmmp6lEhy",
+      "name": "Let Go",
+      "plays": 2
+    },
+    {
+      "id": "7qjA5gbagHWVbqKUgVt49l",
+      "name": "Avril Lavigne (Expanded Edition)",
+      "plays": 1
+    },
+    {
+      "id": "7851Vsjv3apS52sXUik6iF",
+      "name": "Under My Skin",
+      "plays": 1
+    },
+    {
+      "id": "7hH7rqTATIJ9DaYwWEdNLb",
+      "name": "Love Sux",
+      "plays": 1
+    },
+    {
+      "id": "3lcqYhgY599FdXetGtNElV",
+      "name": "Nobody's Home",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "2o0V0AATmWmCmMOAFWDuEV",
+      "name": "Let Me Go (feat. Chad Kroeger)",
+      "plays": 1
+    },
+    {
+      "id": "0cZDC7uxNK8lqQ3GgyvCnD",
+      "name": "Nobody's Home",
+      "plays": 1
+    },
+    {
+      "id": "2lHktSigIAZqf7BkA7NRS7",
+      "name": "Bois Lie (feat. Machine Gun Kelly)",
+      "plays": 1
+    },
+    {
+      "id": "6xF5RkVUNl7YkNapPCk2Ds",
+      "name": "Knockin' on Heaven's Door - Studio Version",
+      "plays": 1
+    },
+    {
+      "id": "5xEM5hIgJ1jjgcEBfpkt2F",
+      "name": "Complicated",
+      "plays": 1
+    },
+    {
+      "id": "00Mb3DuaIH1kjrwOku9CGU",
+      "name": "Sk8er Boi",
+      "plays": 1
+    }
+  ],
+  "tracks": 6,
+  "weeks_on_chart": 1
+}
