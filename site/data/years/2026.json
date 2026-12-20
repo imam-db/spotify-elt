@@ -1,5 +1,5 @@
 {
-  "albums": 206,
+  "albums": 207,
   "artists": 158,
   "busiest_day": {
     "date": "2026-12-19",
@@ -26,15 +26,15 @@
     20,
     7,
     15,
-    16,
+    17,
     14,
     37,
     15,
     14,
     0
   ],
-  "last_played_at": "2026-12-20T10:51:51.655000Z",
-  "minutes": 1001.62,
+  "last_played_at": "2026-12-20T11:59:56.819000Z",
+  "minutes": 1004.75,
   "monthly": [
     {
       "month": "2026-01",
@@ -94,7 +94,7 @@
     {
       "month": "2026-12",
       "new_artists": 158,
-      "plays": 245
+      "plays": 246
     }
   ],
   "origin": {
@@ -105,10 +105,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     },
@@ -183,7 +183,7 @@
         "abroad": 74,
         "local": 102,
         "month": "2026-12",
-        "unknown": 69
+        "unknown": 70
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 245,
+  "plays": 246,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 245,
+    "dated_plays": 246,
     "decades": [
       {
         "decade": 1960,
@@ -286,11 +286,11 @@
       },
       {
         "decade": 2020,
-        "plays": 58,
+        "plays": 59,
         "share": 0.24
       }
     ],
-    "mean_age_years": 17.3,
+    "mean_age_years": 17.2,
     "median_age_years": 18.0,
     "monthly": [
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 245,
+        "dated_plays": 246,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
@@ -482,7 +482,7 @@
     {
       "id": "0p4nmQO2msCgU4IF37Wi3j",
       "name": "Avril Lavigne",
-      "plays": 6,
+      "plays": 7,
       "rank": 4
     },
     {
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 234,
+  "tracks": 235,
   "year": 2026
 }

@@ -1,23 +1,23 @@
 {
-  "albums": 5,
+  "albums": 6,
   "best_chart_rank": 4,
   "days_played": 1,
   "first_played_at": "2026-12-19T23:34:25.937000Z",
   "id": "0p4nmQO2msCgU4IF37Wi3j",
-  "last_played_at": "2026-12-20T10:51:51.655000Z",
-  "minutes": 21.05,
+  "last_played_at": "2026-12-20T11:59:56.819000Z",
+  "minutes": 24.18,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 6
+      "plays": 7
     }
   ],
   "name": "Avril Lavigne",
   "peak_week": {
-    "plays": 6,
+    "plays": 7,
     "week": "2026-W51"
   },
-  "plays": 6,
+  "plays": 7,
   "rank": 4,
   "schema_version": 2,
   "top_albums": [
@@ -25,6 +25,11 @@
       "id": "3zXjR3y2dUWklKmmp6lEhy",
       "name": "Let Go",
       "plays": 2
+    },
+    {
+      "id": "7kpLyQOiE4j9bNCZhKvWBr",
+      "name": "I’m a Mess (with YUNGBLUD)",
+      "plays": 1
     },
     {
       "id": "7qjA5gbagHWVbqKUgVt49l",
@@ -48,6 +53,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "1yvArCvZLTHiawRdWKSAWj",
+      "name": "I’m a Mess (with YUNGBLUD)",
+      "plays": 1
+    },
     {
       "id": "2o0V0AATmWmCmMOAFWDuEV",
       "name": "Let Me Go (feat. Chad Kroeger)",
@@ -79,6 +89,6 @@
       "plays": 1
     }
   ],
-  "tracks": 6,
+  "tracks": 7,
   "weeks_on_chart": 1
 }

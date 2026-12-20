@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 245,
+      "dated_plays": 246,
       "median_age_years": 18.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 245,
+      "dated_plays": 246,
       "median_age_years": 18.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 245,
+      "dated_plays": 246,
       "median_age_years": 18.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 245,
+      "dated_plays": 246,
       "median_age_years": 18.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 245,
+      "dated_plays": 246,
       "median_age_years": 18.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T10:51:51.655000Z",
+  "as_of": "2026-12-20T11:59:56.819000Z",
   "chart": {
     "albums": [
       {
@@ -186,7 +186,7 @@
         "movement": "new",
         "name": "Avril Lavigne",
         "peak_rank": 4,
-        "plays": 6,
+        "plays": 7,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
@@ -386,10 +386,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     },
@@ -400,10 +400,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     },
@@ -414,10 +414,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     },
@@ -428,10 +428,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     },
@@ -442,10 +442,10 @@
       },
       "local": {
         "plays": 102,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 69,
+        "plays": 70,
         "share": 0.28
       }
     }
@@ -750,9 +750,9 @@
         },
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 21.05,
+          "minutes": 24.18,
           "name": "Avril Lavigne",
-          "plays": 6,
+          "plays": 7,
           "rank": 4,
           "spark": [
             0,
@@ -766,7 +766,7 @@
             0,
             0,
             0,
-            6
+            7
           ]
         },
         {
@@ -1428,9 +1428,9 @@
         },
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 21.05,
+          "minutes": 24.18,
           "name": "Avril Lavigne",
-          "plays": 6,
+          "plays": 7,
           "rank": 4,
           "spark": [
             0,
@@ -1444,7 +1444,7 @@
             0,
             0,
             0,
-            6
+            7
           ]
         },
         {
@@ -2106,9 +2106,9 @@
         },
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 21.05,
+          "minutes": 24.18,
           "name": "Avril Lavigne",
-          "plays": 6,
+          "plays": 7,
           "rank": 4,
           "spark": [
             0,
@@ -2122,7 +2122,7 @@
             0,
             0,
             0,
-            6
+            7
           ]
         },
         {
@@ -2784,9 +2784,9 @@
         },
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 21.05,
+          "minutes": 24.18,
           "name": "Avril Lavigne",
-          "plays": 6,
+          "plays": 7,
           "rank": 4,
           "spark": [
             0,
@@ -2800,7 +2800,7 @@
             0,
             0,
             0,
-            6
+            7
           ]
         },
         {
@@ -3462,9 +3462,9 @@
         },
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 21.05,
+          "minutes": 24.18,
           "name": "Avril Lavigne",
-          "plays": 6,
+          "plays": 7,
           "rank": 4,
           "spark": [
             0,
@@ -3478,7 +3478,7 @@
             0,
             0,
             0,
-            6
+            7
           ]
         },
         {
@@ -3844,6 +3844,15 @@
   },
   "recent": [
     {
+      "album": "I’m a Mess (with YUNGBLUD)",
+      "album_id": "7kpLyQOiE4j9bNCZhKvWBr",
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "played_at": "2026-12-20T11:59:56.819000Z",
+      "track": "I’m a Mess (with YUNGBLUD)",
+      "track_id": "1yvArCvZLTHiawRdWKSAWj"
+    },
+    {
       "album": "Avril Lavigne (Expanded Edition)",
       "album_id": "7qjA5gbagHWVbqKUgVt49l",
       "artist": "Avril Lavigne",
@@ -3923,15 +3932,6 @@
       "played_at": "2026-12-20T10:19:11.056000Z",
       "track": "No One's Gonna Love You",
       "track_id": "2IvNxLl01CTAfCOA103Tgx"
-    },
-    {
-      "album": "Our Endless Numbered Days (Deluxe Edition)",
-      "album_id": "169vCBCFaW2na816P8Ir7m",
-      "artist": "Iron & Wine",
-      "artist_id": "4M5nCE77Qaxayuhp3fVn4V",
-      "played_at": "2026-12-20T10:15:33.254000Z",
-      "track": "Naked as We Came",
-      "track_id": "6UIxGIqWlO5wsddY44AV1R"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 215,
+      "plays": 216,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 215,
+      "plays": 216,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 206,
+    "albums": 207,
     "artists": 158,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1001.62,
-    "plays": 245,
-    "tracks": 234
+    "minutes": 1004.75,
+    "plays": 246,
+    "tracks": 235
   }
 }
