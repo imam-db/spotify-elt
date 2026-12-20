@@ -1,6 +1,6 @@
 {
-  "albums": 228,
-  "artists": 172,
+  "albums": 231,
+  "artists": 175,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -29,12 +29,12 @@
     17,
     21,
     51,
-    18,
+    23,
     14,
     0
   ],
-  "last_played_at": "2026-12-20T14:12:58.253000Z",
-  "minutes": 1111.21,
+  "last_played_at": "2026-12-20T14:34:49.898000Z",
+  "minutes": 1133.03,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 172,
-      "plays": 270
+      "new_artists": 175,
+      "plays": 275
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     },
@@ -180,34 +180,34 @@
         "unknown": 0
       },
       {
-        "abroad": 75,
-        "local": 117,
+        "abroad": 76,
+        "local": 119,
         "month": "2026-12",
-        "unknown": 78
+        "unknown": 80
       }
     ],
     "top_local_artists": [
       {
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "name": "Base Jam",
+        "plays": 5,
+        "rank": 1
+      },
+      {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
         "plays": 4,
-        "rank": 1
+        "rank": 2
       },
       {
         "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "name": "Padi",
         "plays": 4,
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "48bKH1ugFBhERC1rdojP9d",
         "name": "Dewa 19",
-        "plays": 4,
-        "rank": 3
-      },
-      {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
-        "name": "Base Jam",
         "plays": 4,
         "rank": 4
       },
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 270,
+  "plays": 275,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 270,
+    "dated_plays": 275,
     "decades": [
       {
         "decade": 1960,
@@ -271,8 +271,8 @@
       },
       {
         "decade": 1990,
-        "plays": 58,
-        "share": 0.21
+        "plays": 63,
+        "share": 0.23
       },
       {
         "decade": 2000,
@@ -287,10 +287,10 @@
       {
         "decade": 2020,
         "plays": 59,
-        "share": 0.22
+        "share": 0.21
       }
     ],
-    "mean_age_years": 18.2,
+    "mean_age_years": 18.4,
     "median_age_years": 20.0,
     "monthly": [
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 270,
+        "dated_plays": 275,
         "low_sample": false,
         "median_age_years": 20.0,
         "month": "2026-12"
@@ -486,26 +486,26 @@
       "rank": 4
     },
     {
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "name": "Base Jam",
+      "plays": 5,
+      "rank": 5
+    },
+    {
       "id": "14kOlzXpWXGqpmhb05NcyU",
       "name": "Kla Project",
       "plays": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 4,
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "48bKH1ugFBhERC1rdojP9d",
       "name": "Dewa 19",
-      "plays": 4,
-      "rank": 7
-    },
-    {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "name": "Base Jam",
       "plays": 4,
       "rank": 8
     },
@@ -580,12 +580,20 @@
       "rank": 7
     },
     {
+      "artist": "Eric Martin",
+      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+      "id": "6RW5iCYkTOmfuDn53yqOiZ",
+      "name": "I Love The Way You Love Me",
+      "plays": 2,
+      "rank": 8
+    },
+    {
       "artist": "Alexa",
       "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
       "id": "2A0O5BDYaSrrEcDKvF9Aoo",
       "name": "Sampai Kapan",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "POTRET",
@@ -593,17 +601,9 @@
       "id": "70JTKMRMXueCMdBmvfCnPY",
       "name": "Salah",
       "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Orkes Pensil Alis",
-      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-      "id": "0UymVZCHlAqzoX66OC0Qx8",
-      "name": "Mata Roda",
-      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 258,
+  "tracks": 262,
   "year": 2026
 }

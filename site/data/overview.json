@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 270,
+      "dated_plays": 275,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 270,
+      "dated_plays": 275,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 270,
+      "dated_plays": 275,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 270,
+      "dated_plays": 275,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 270,
+      "dated_plays": 275,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T14:12:58.253000Z",
+  "as_of": "2026-12-20T14:34:49.898000Z",
   "chart": {
     "albums": [
       {
@@ -192,19 +192,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Base Jam",
         "peak_rank": 5,
-        "plays": 4,
+        "plays": 5,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Padi",
+        "name": "Kla Project",
         "peak_rank": 6,
         "plays": 4,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Padi",
         "peak_rank": 7,
         "plays": 4,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Base Jam",
+        "name": "Dewa 19",
         "peak_rank": 8,
         "plays": 4,
         "previous_rank": null,
@@ -338,15 +338,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Eric Martin",
+        "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+        "id": "6RW5iCYkTOmfuDn53yqOiZ",
+        "movement": "new",
+        "name": "I Love The Way You Love Me",
+        "peak_rank": 8,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Alexa",
         "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
         "id": "2A0O5BDYaSrrEcDKvF9Aoo",
         "movement": "new",
         "name": "Sampai Kapan",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "70JTKMRMXueCMdBmvfCnPY",
         "movement": "new",
         "name": "Salah",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Orkes Pensil Alis",
-        "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-        "id": "0UymVZCHlAqzoX66OC0Qx8",
-        "movement": "new",
-        "name": "Mata Roda",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -381,71 +381,71 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     },
     "365d": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     },
     "7d": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     },
     "90d": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     },
     "all": {
       "abroad": {
-        "plays": 75,
+        "plays": 76,
         "share": 0.28
       },
       "local": {
-        "plays": 117,
+        "plays": 119,
         "share": 0.43
       },
       "unknown": {
-        "plays": 78,
+        "plays": 80,
         "share": 0.29
       }
     }
@@ -770,11 +770,32 @@
           ]
         },
         {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 19.94,
+          "name": "Base Jam",
+          "plays": 5,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 21.23,
           "name": "Kla Project",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,7 @@
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -815,27 +836,6 @@
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 15.6,
-          "name": "Base Jam",
           "plays": 4,
           "rank": 8,
           "spark": [
@@ -1059,13 +1059,36 @@
           ]
         },
         {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Alexa",
           "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1087,29 +1110,6 @@
           "id": "70JTKMRMXueCMdBmvfCnPY",
           "minutes": 6.77,
           "name": "Salah",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Orkes Pensil Alis",
-          "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-          "id": "0UymVZCHlAqzoX66OC0Qx8",
-          "minutes": 6.43,
-          "name": "Mata Roda",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1448,11 +1448,32 @@
           ]
         },
         {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 19.94,
+          "name": "Base Jam",
+          "plays": 5,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 21.23,
           "name": "Kla Project",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,7 @@
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1493,27 +1514,6 @@
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 15.6,
-          "name": "Base Jam",
           "plays": 4,
           "rank": 8,
           "spark": [
@@ -1737,13 +1737,36 @@
           ]
         },
         {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Alexa",
           "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1765,29 +1788,6 @@
           "id": "70JTKMRMXueCMdBmvfCnPY",
           "minutes": 6.77,
           "name": "Salah",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Orkes Pensil Alis",
-          "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-          "id": "0UymVZCHlAqzoX66OC0Qx8",
-          "minutes": 6.43,
-          "name": "Mata Roda",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2126,11 +2126,32 @@
           ]
         },
         {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 19.94,
+          "name": "Base Jam",
+          "plays": 5,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 21.23,
           "name": "Kla Project",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,7 @@
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2171,27 +2192,6 @@
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 15.6,
-          "name": "Base Jam",
           "plays": 4,
           "rank": 8,
           "spark": [
@@ -2415,13 +2415,36 @@
           ]
         },
         {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Alexa",
           "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "70JTKMRMXueCMdBmvfCnPY",
           "minutes": 6.77,
           "name": "Salah",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Orkes Pensil Alis",
-          "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-          "id": "0UymVZCHlAqzoX66OC0Qx8",
-          "minutes": 6.43,
-          "name": "Mata Roda",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2804,11 +2804,32 @@
           ]
         },
         {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 19.94,
+          "name": "Base Jam",
+          "plays": 5,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 21.23,
           "name": "Kla Project",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,7 @@
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2849,27 +2870,6 @@
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 15.6,
-          "name": "Base Jam",
           "plays": 4,
           "rank": 8,
           "spark": [
@@ -3093,13 +3093,36 @@
           ]
         },
         {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Alexa",
           "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3121,29 +3144,6 @@
           "id": "70JTKMRMXueCMdBmvfCnPY",
           "minutes": 6.77,
           "name": "Salah",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Orkes Pensil Alis",
-          "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-          "id": "0UymVZCHlAqzoX66OC0Qx8",
-          "minutes": 6.43,
-          "name": "Mata Roda",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3482,11 +3482,32 @@
           ]
         },
         {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 19.94,
+          "name": "Base Jam",
+          "plays": 5,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 21.23,
           "name": "Kla Project",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,7 @@
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3527,27 +3548,6 @@
           "id": "48bKH1ugFBhERC1rdojP9d",
           "minutes": 18.55,
           "name": "Dewa 19",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 15.6,
-          "name": "Base Jam",
           "plays": 4,
           "rank": 8,
           "spark": [
@@ -3771,13 +3771,36 @@
           ]
         },
         {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Alexa",
           "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,29 +3823,6 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Orkes Pensil Alis",
-          "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-          "id": "0UymVZCHlAqzoX66OC0Qx8",
-          "minutes": 6.43,
-          "name": "Mata Roda",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3843,6 +3843,51 @@
     }
   },
   "recent": [
+    {
+      "album": "Base Jam 2",
+      "album_id": "47oVfzFx2G0GvcWqlArdt8",
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "played_at": "2026-12-20T14:34:49.898000Z",
+      "track": "Rindu",
+      "track_id": "0IBAoGjKwjoHCDToDvghZa"
+    },
+    {
+      "album": "Somewhere In The Middle",
+      "album_id": "7KdMIsje0OZjIwvi6IjibD",
+      "artist": "Eric Martin",
+      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+      "played_at": "2026-12-20T14:30:28.889000Z",
+      "track": "I Love The Way You Love Me",
+      "track_id": "6RW5iCYkTOmfuDn53yqOiZ"
+    },
+    {
+      "album": "Selamanya Cinta",
+      "album_id": "29fCaoyPjyl7y4w1kvD8JF",
+      "artist": "Yana Julio",
+      "artist_id": "1P5ZkOEU00s2RZrKiFRhAj",
+      "played_at": "2026-12-20T14:26:51.383000Z",
+      "track": "Selamanya Cinta",
+      "track_id": "2qYqhTgcbMOkYAs7SJ6QXb"
+    },
+    {
+      "album": "Daydream",
+      "album_id": "1ibYM4abQtSVQFQWvDSo4J",
+      "artist": "Mariah Carey",
+      "artist_id": "4iHNK0tOyZPYnBU7nGAgpQ",
+      "played_at": "2026-12-20T14:21:42.298000Z",
+      "track": "Fantasy",
+      "track_id": "6xkryXuiZU360Lngd4sx13"
+    },
+    {
+      "album": "Duophonic",
+      "album_id": "2qSjYxNL8dN8QCTTQyuNOA",
+      "artist": "Charles & Eddie",
+      "artist_id": "5rIhaCHkbFVvLJpKHWwOJD",
+      "played_at": "2026-12-20T14:17:38.328000Z",
+      "track": "Would I Lie To You?",
+      "track_id": "3PkvYP6223QO3xlW2THd1x"
+    },
     {
       "album": "Best Of",
       "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
@@ -3887,51 +3932,6 @@
       "played_at": "2026-12-20T13:53:47.941000Z",
       "track": "Sanggupkah",
       "track_id": "1S85j7oHptnHawNHuIzHgG"
-    },
-    {
-      "album": "Potret",
-      "album_id": "4TDF7qrpp511E591mWxQnv",
-      "artist": "POTRET",
-      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-      "played_at": "2026-12-20T13:49:12.186000Z",
-      "track": "Terbujuk",
-      "track_id": "62xgCMZyLnH7JJTSJlGiCD"
-    },
-    {
-      "album": "Best Of",
-      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
-      "artist": "Anggun",
-      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-      "played_at": "2026-12-20T13:45:08.090000Z",
-      "track": "Bayang-Bayang Ilusi",
-      "track_id": "3hefnaOaBImnPDGgnXYLSQ"
-    },
-    {
-      "album": "Pasir Putih",
-      "album_id": "3leTNmfsNuX3nqnu9s1m5A",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-20T13:40:22.087000Z",
-      "track": "Belahan Jiwa",
-      "track_id": "6XljlXVa4RwDlmSRalfhF8"
-    },
-    {
-      "album": "No Need To Argue (2025 Remastered)",
-      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
-      "artist": "The Cranberries",
-      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
-      "played_at": "2026-12-20T13:34:49.497000Z",
-      "track": "Ode To My Family - 2025 Remastered",
-      "track_id": "3k8qSv5e8ALW6tA9cpY9mm"
-    },
-    {
-      "album": "Glenn",
-      "album_id": "6EjTmTTutTprtNjfwJquCe",
-      "artist": "Glenn Fredly",
-      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
-      "played_at": "2026-12-20T13:30:18.396000Z",
-      "track": "Esok Kan Masih Ada",
-      "track_id": "5CPjScFT4kp0qlyRNUCMrz"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 240,
+      "plays": 245,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 240,
+      "plays": 245,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 228,
-    "artists": 172,
+    "albums": 231,
+    "artists": 175,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1111.21,
-    "plays": 270,
-    "tracks": 258
+    "minutes": 1133.03,
+    "plays": 275,
+    "tracks": 262
   }
 }
