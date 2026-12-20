@@ -181,15 +181,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "id": "27UqZoE1kV6sIV6uQcI28A",
+      "movement": "new",
+      "name": "Brand New Eyes",
+      "peak_rank": 16,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Of Monsters and Men",
       "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "id": "2uPzmLNiwogDAiyKfl7HX5",
       "movement": "new",
       "name": "LIVE FROM VATNAGARÐAR",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -198,10 +210,10 @@
       "id": "7BXEn7MbcnB0KUEyaiVUUz",
       "movement": "new",
       "name": "Alexa Special Edition",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -210,10 +222,10 @@
       "id": "721GzAQ3io1Koz4v0HMEur",
       "movement": "new",
       "name": "Time After Time",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -222,18 +234,6 @@
       "id": "31IoksqFlfWn3P6r5U3o6F",
       "movement": "new",
       "name": "Potret II",
-      "peak_rank": 19,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Orkes Pensil Alis",
-      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
-      "id": "1WP2z2APltSSXR4GUsLsR0",
-      "movement": "new",
-      "name": "Mata Roda",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,
@@ -383,19 +383,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "74XFHRwlV6OrjEM0A2NCMF",
       "movement": "new",
-      "name": "Avenged Sevenfold",
+      "name": "Paramore",
       "peak_rank": 15,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 15,
       "weeks_on_chart": 1
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "0nmQIMXWTXfhgOBdNzhGOs",
       "movement": "new",
-      "name": "Kla Project",
+      "name": "Avenged Sevenfold",
       "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
       "movement": "new",
-      "name": "Chrisye",
+      "name": "Kla Project",
       "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "2NteKKMj3takKR3ABTd279",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Chrisye",
       "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Ahmad Band",
+      "name": "Rafika Duri",
       "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6DoH7ywD5BcQvjloe9OcIj",
+      "id": "5YgSS2wjwdK1AwdWRDBjRa",
       "movement": "new",
-      "name": "Ray LaMontagne",
+      "name": "Ahmad Band",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,

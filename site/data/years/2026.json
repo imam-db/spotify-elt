@@ -1,6 +1,6 @@
 {
-  "albums": 197,
-  "artists": 153,
+  "albums": 198,
+  "artists": 154,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -14,7 +14,7 @@
     0,
     0,
     11,
-    15,
+    16,
     4,
     5,
     0,
@@ -25,7 +25,7 @@
     23,
     20,
     7,
-    5,
+    6,
     16,
     14,
     37,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-19T23:34:25.937000Z",
-  "minutes": 963.66,
+  "last_played_at": "2026-12-20T10:15:33.254000Z",
+  "minutes": 969.25,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 153,
-      "plays": 234
+      "new_artists": 154,
+      "plays": 236
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     },
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 73,
+        "abroad": 74,
         "local": 102,
         "month": "2026-12",
-        "unknown": 59
+        "unknown": 60
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 234,
+  "plays": 236,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 234,
+    "dated_plays": 236,
     "decades": [
       {
         "decade": 1960,
@@ -276,8 +276,8 @@
       },
       {
         "decade": 2000,
-        "plays": 83,
-        "share": 0.35
+        "plays": 85,
+        "share": 0.36
       },
       {
         "decade": 2010,
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 234,
+        "dated_plays": 236,
         "low_sample": false,
         "median_age_years": 18.0,
         "month": "2026-12"
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 223,
+  "tracks": 225,
   "year": 2026
 }

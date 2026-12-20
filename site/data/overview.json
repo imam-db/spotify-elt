@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 234,
+      "dated_plays": 236,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "365d": {
-      "dated_plays": 234,
+      "dated_plays": 236,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "7d": {
-      "dated_plays": 234,
+      "dated_plays": 236,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "90d": {
-      "dated_plays": 234,
+      "dated_plays": 236,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     },
     "all": {
-      "dated_plays": 234,
+      "dated_plays": 236,
       "median_age_years": 18.0,
       "new_music_share": 0.06
     }
   },
-  "as_of": "2026-12-19T23:34:25.937000Z",
+  "as_of": "2026-12-20T10:15:33.254000Z",
   "chart": {
     "albums": [
       {
@@ -381,71 +381,71 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     },
     "365d": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     },
     "7d": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     },
     "90d": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     },
     "all": {
       "abroad": {
-        "plays": 73,
+        "plays": 74,
         "share": 0.31
       },
       "local": {
         "plays": 102,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 59,
+        "plays": 60,
         "share": 0.25
       }
     }
@@ -3844,6 +3844,24 @@
   },
   "recent": [
     {
+      "album": "Our Endless Numbered Days (Deluxe Edition)",
+      "album_id": "169vCBCFaW2na816P8Ir7m",
+      "artist": "Iron & Wine",
+      "artist_id": "4M5nCE77Qaxayuhp3fVn4V",
+      "played_at": "2026-12-20T10:15:33.254000Z",
+      "track": "Naked as We Came",
+      "track_id": "6UIxGIqWlO5wsddY44AV1R"
+    },
+    {
+      "album": "Brand New Eyes",
+      "album_id": "27UqZoE1kV6sIV6uQcI28A",
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "played_at": "2026-12-19T23:47:27.121000Z",
+      "track": "Playing God",
+      "track_id": "7hInOqJnlEayXao08yVYAn"
+    },
+    {
       "album": "Let Go",
       "album_id": "3zXjR3y2dUWklKmmp6lEhy",
       "artist": "Avril Lavigne",
@@ -3914,24 +3932,6 @@
       "played_at": "2026-12-19T23:07:30.317000Z",
       "track": "In My Place",
       "track_id": "2nvC4i2aMo4CzRjRflysah"
-    },
-    {
-      "album": "Bleed American",
-      "album_id": "0UJhhj5bn5AGAjryFnhueP",
-      "artist": "Jimmy Eat World",
-      "artist_id": "3Ayl7mCk0nScecqOzvNp6s",
-      "played_at": "2026-12-19T23:03:43.135000Z",
-      "track": "The Middle",
-      "track_id": "6GG73Jik4jUlQCkKg9JuGO"
-    },
-    {
-      "album": "Too Blind to Hear",
-      "album_id": "4wxiFbSYIVrqi4E0puqPmo",
-      "artist": "Budapest",
-      "artist_id": "5YlxkQVXVioESz27HnltnS",
-      "played_at": "2026-12-19T23:00:56.822000Z",
-      "track": "Is This the Best It Gets?",
-      "track_id": "5jJLanI6c7RVjn0yNGgh71"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 204,
+      "plays": 206,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 204,
+      "plays": 206,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 197,
-    "artists": 153,
+    "albums": 198,
+    "artists": 154,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 963.66,
-    "plays": 234,
-    "tracks": 223
+    "minutes": 969.25,
+    "plays": 236,
+    "tracks": 225
   }
 }

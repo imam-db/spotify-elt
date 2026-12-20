@@ -1,6 +1,24 @@
 {
   "plays": [
     {
+      "album": "Our Endless Numbered Days (Deluxe Edition)",
+      "album_id": "169vCBCFaW2na816P8Ir7m",
+      "artist": "Iron & Wine",
+      "artist_id": "4M5nCE77Qaxayuhp3fVn4V",
+      "played_at": "2026-12-20T10:15:33.254000Z",
+      "track": "Naked as We Came",
+      "track_id": "6UIxGIqWlO5wsddY44AV1R"
+    },
+    {
+      "album": "Brand New Eyes",
+      "album_id": "27UqZoE1kV6sIV6uQcI28A",
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "played_at": "2026-12-19T23:47:27.121000Z",
+      "track": "Playing God",
+      "track_id": "7hInOqJnlEayXao08yVYAn"
+    },
+    {
       "album": "Let Go",
       "album_id": "3zXjR3y2dUWklKmmp6lEhy",
       "artist": "Avril Lavigne",
@@ -881,24 +899,6 @@
       "played_at": "2026-12-19T01:18:18.889000Z",
       "track": "About a Girl",
       "track_id": "5johpJIVjqU2Ki03DOA7Jr"
-    },
-    {
-      "album": "Collide With The Sky",
-      "album_id": "661Hz0qJK8WIp7vAWsqKvk",
-      "artist": "Pierce The Veil",
-      "artist_id": "4iJLPqClelZOBCBifm8Fzv",
-      "played_at": "2026-12-19T01:14:47.995000Z",
-      "track": "Hold On Till May",
-      "track_id": "5u2FOoFhp495GIj5BJC77J"
-    },
-    {
-      "album": "American Idiot",
-      "album_id": "5dN7F9DV0Qg1XRdIgW8rke",
-      "artist": "Green Day",
-      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
-      "played_at": "2026-12-19T01:10:08.894000Z",
-      "track": "Give Me Novacaine / She's a Rebel",
-      "track_id": "11I3KKHv7g2pXiuqRDabRA"
     }
   ],
   "schema_version": 2
