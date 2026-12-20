@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 258,
-      "median_age_years": 19.0,
+      "dated_plays": 270,
+      "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 258,
-      "median_age_years": 19.0,
+      "dated_plays": 270,
+      "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 258,
-      "median_age_years": 19.0,
+      "dated_plays": 270,
+      "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 258,
-      "median_age_years": 19.0,
+      "dated_plays": 270,
+      "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 258,
-      "median_age_years": 19.0,
+      "dated_plays": 270,
+      "median_age_years": 20.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T13:16:48.046000Z",
+  "as_of": "2026-12-20T14:12:58.253000Z",
   "chart": {
     "albums": [
       {
@@ -66,15 +66,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Anggun",
+        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+        "id": "1ZaJ0s1WB4e0OlwmQu332v",
+        "movement": "new",
+        "name": "Best Of",
+        "peak_rank": 4,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Padi",
         "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
         "id": "0nDCPJisoeMqIPBZu8L2Z1",
         "movement": "new",
         "name": "Lain Dunia",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 3,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "4wbSuyTH7N2J9bEcQICdw3",
         "movement": "new",
         "name": "Season 2",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 3,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "7HR1fm1dJEryGWTo2pTDTA",
         "movement": "new",
         "name": "Last Chapter",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "2gR5VChCr7aKQ2Ybk6vpf3",
         "movement": "new",
         "name": "Continuum",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "3jk6oyfKCny48ZYb1CPjLa",
         "movement": "new",
         "name": "FEVER DREAM",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "55tK4Ab7XHTOKkw0xDz3AA",
         "movement": "new",
         "name": "City of Evil",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Coldplay",
-        "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-        "id": "3cfAM8b8KqJRoIzt3zLKqw",
-        "movement": "new",
-        "name": "A Head Full of Dreams",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -192,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Padi",
+        "name": "Kla Project",
         "peak_rank": 5,
         "plays": 4,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Padi",
         "peak_rank": 6,
         "plays": 4,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6fNmOWQzfOVyHLQ2UqUQew",
+        "id": "48bKH1ugFBhERC1rdojP9d",
         "movement": "new",
-        "name": "Eva Cassidy",
+        "name": "Dewa 19",
         "peak_rank": 7,
         "plays": 4,
         "previous_rank": null,
@@ -222,29 +222,29 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2NteKKMj3takKR3ABTd279",
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "movement": "new",
-        "name": "Chrisye",
+        "name": "Base Jam",
         "peak_rank": 8,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 8,
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "6fNmOWQzfOVyHLQ2UqUQew",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Eva Cassidy",
         "peak_rank": 9,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "3ahVFszO9ucf8JQLCNQeYA",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Anggun",
         "peak_rank": 10,
         "plays": 3,
         "previous_rank": null,
@@ -266,15 +266,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Anggun",
+        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+        "id": "3OBfA30SZZcnxvunS4NtOU",
+        "movement": "new",
+        "name": "Mimpi",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Padi",
         "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
         "id": "0GI6KBji23F1191IABn0FL",
         "movement": "new",
         "name": "Begitu Indah",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +295,10 @@
         "id": "0BunGQl83pcs99Gx6YgGNX",
         "movement": "new",
         "name": "Semesra Pesona",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +307,10 @@
         "id": "0YXvBsyi6PWxVva36Ducsa",
         "movement": "new",
         "name": "Aku Cinta Kau dan Dia",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +319,10 @@
         "id": "5p1DHBFL8o3NZRJFsnE4c1",
         "movement": "new",
         "name": "Wanita",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "7GboXuQoFbERuCVdujXuHP",
         "movement": "new",
         "name": "Back to Reality",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "2A0O5BDYaSrrEcDKvF9Aoo",
         "movement": "new",
         "name": "Sampai Kapan",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "70JTKMRMXueCMdBmvfCnPY",
         "movement": "new",
         "name": "Salah",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "0UymVZCHlAqzoX66OC0Qx8",
         "movement": "new",
         "name": "Mata Roda",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Norah Jones",
-        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-        "id": "3HuLpW8NmFFO5GKY8andY2",
-        "movement": "new",
-        "name": "The Nearness Of You",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -382,70 +382,70 @@
     "30d": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     },
     "365d": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     },
     "7d": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     },
     "90d": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     },
     "all": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     }
@@ -523,13 +523,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 16.03,
+          "name": "Best Of",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -552,7 +575,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -575,7 +598,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -643,29 +666,6 @@
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "3cfAM8b8KqJRoIzt3zLKqw",
-          "minutes": 10.57,
-          "name": "A Head Full of Dreams",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -770,11 +770,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 21.23,
+          "name": "Kla Project",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -795,7 +816,28 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 15.6,
+          "name": "Base Jam",
+          "plays": 4,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -816,7 +858,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -833,51 +875,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 15.78,
-          "name": "Chrisye",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 15.7,
-          "name": "Kla Project",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "57rIw0vk3eEuJlVblR4CrE",
-          "minutes": 14.5,
-          "name": "Once Mekel",
+          "id": "3ahVFszO9ucf8JQLCNQeYA",
+          "minutes": 16.03,
+          "name": "Anggun",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -921,13 +921,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "3OBfA30SZZcnxvunS4NtOU",
+          "minutes": 11.27,
+          "name": "Mimpi",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -950,7 +973,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -973,7 +996,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -996,7 +1019,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1019,7 +1042,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,7 +1065,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1087,29 +1110,6 @@
           "id": "0UymVZCHlAqzoX66OC0Qx8",
           "minutes": 6.43,
           "name": "Mata Roda",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1201,13 +1201,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 16.03,
+          "name": "Best Of",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1230,7 +1253,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1253,7 +1276,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1321,29 +1344,6 @@
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "3cfAM8b8KqJRoIzt3zLKqw",
-          "minutes": 10.57,
-          "name": "A Head Full of Dreams",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1448,11 +1448,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 21.23,
+          "name": "Kla Project",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1473,7 +1494,28 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 15.6,
+          "name": "Base Jam",
+          "plays": 4,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1494,7 +1536,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1511,51 +1553,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 15.78,
-          "name": "Chrisye",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 15.7,
-          "name": "Kla Project",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "57rIw0vk3eEuJlVblR4CrE",
-          "minutes": 14.5,
-          "name": "Once Mekel",
+          "id": "3ahVFszO9ucf8JQLCNQeYA",
+          "minutes": 16.03,
+          "name": "Anggun",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1599,13 +1599,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "3OBfA30SZZcnxvunS4NtOU",
+          "minutes": 11.27,
+          "name": "Mimpi",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1628,7 +1651,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1651,7 +1674,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1674,7 +1697,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1697,7 +1720,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,7 +1743,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1765,29 +1788,6 @@
           "id": "0UymVZCHlAqzoX66OC0Qx8",
           "minutes": 6.43,
           "name": "Mata Roda",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1879,13 +1879,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 16.03,
+          "name": "Best Of",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1908,7 +1931,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1931,7 +1954,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1954,7 +1977,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1999,29 +2022,6 @@
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "3cfAM8b8KqJRoIzt3zLKqw",
-          "minutes": 10.57,
-          "name": "A Head Full of Dreams",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2126,11 +2126,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 21.23,
+          "name": "Kla Project",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,28 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 15.6,
+          "name": "Base Jam",
+          "plays": 4,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2172,7 +2214,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2189,51 +2231,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 15.78,
-          "name": "Chrisye",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 15.7,
-          "name": "Kla Project",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "57rIw0vk3eEuJlVblR4CrE",
-          "minutes": 14.5,
-          "name": "Once Mekel",
+          "id": "3ahVFszO9ucf8JQLCNQeYA",
+          "minutes": 16.03,
+          "name": "Anggun",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2277,13 +2277,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "3OBfA30SZZcnxvunS4NtOU",
+          "minutes": 11.27,
+          "name": "Mimpi",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2306,7 +2329,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2329,7 +2352,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2352,7 +2375,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2375,7 +2398,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2398,7 +2421,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "0UymVZCHlAqzoX66OC0Qx8",
           "minutes": 6.43,
           "name": "Mata Roda",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2557,13 +2557,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 16.03,
+          "name": "Best Of",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2586,7 +2609,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2609,7 +2632,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2677,29 +2700,6 @@
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "3cfAM8b8KqJRoIzt3zLKqw",
-          "minutes": 10.57,
-          "name": "A Head Full of Dreams",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2804,11 +2804,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 21.23,
+          "name": "Kla Project",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2829,7 +2850,28 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 15.6,
+          "name": "Base Jam",
+          "plays": 4,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2850,7 +2892,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2867,51 +2909,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 15.78,
-          "name": "Chrisye",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 15.7,
-          "name": "Kla Project",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "57rIw0vk3eEuJlVblR4CrE",
-          "minutes": 14.5,
-          "name": "Once Mekel",
+          "id": "3ahVFszO9ucf8JQLCNQeYA",
+          "minutes": 16.03,
+          "name": "Anggun",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2955,13 +2955,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "3OBfA30SZZcnxvunS4NtOU",
+          "minutes": 11.27,
+          "name": "Mimpi",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2984,7 +3007,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3007,7 +3030,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3030,7 +3053,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3053,7 +3076,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,7 +3099,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3121,29 +3144,6 @@
           "id": "0UymVZCHlAqzoX66OC0Qx8",
           "minutes": 6.43,
           "name": "Mata Roda",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3235,13 +3235,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 16.03,
+          "name": "Best Of",
+          "plays": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3264,7 +3287,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3287,7 +3310,7 @@
           "minutes": 12.57,
           "name": "Last Chapter",
           "plays": 3,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3355,29 +3378,6 @@
           "id": "55tK4Ab7XHTOKkw0xDz3AA",
           "minutes": 17.55,
           "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Coldplay",
-          "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "id": "3cfAM8b8KqJRoIzt3zLKqw",
-          "minutes": 10.57,
-          "name": "A Head Full of Dreams",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3482,11 +3482,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 21.23,
+          "name": "Kla Project",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 20.15,
           "name": "Padi",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3507,7 +3528,28 @@
           "minutes": 18.55,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 15.6,
+          "name": "Base Jam",
+          "plays": 4,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3528,7 +3570,7 @@
           "minutes": 15.58,
           "name": "Eva Cassidy",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3545,51 +3587,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 15.78,
-          "name": "Chrisye",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 15.7,
-          "name": "Kla Project",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "57rIw0vk3eEuJlVblR4CrE",
-          "minutes": 14.5,
-          "name": "Once Mekel",
+          "id": "3ahVFszO9ucf8JQLCNQeYA",
+          "minutes": 16.03,
+          "name": "Anggun",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3633,13 +3633,36 @@
           ]
         },
         {
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "3OBfA30SZZcnxvunS4NtOU",
+          "minutes": 11.27,
+          "name": "Mimpi",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0GI6KBji23F1191IABn0FL",
           "minutes": 10.29,
           "name": "Begitu Indah",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3662,7 +3685,7 @@
           "minutes": 9.66,
           "name": "Semesra Pesona",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3685,7 +3708,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3708,7 +3731,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3731,7 +3754,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,7 +3777,7 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 6.77,
           "name": "Salah",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,29 +3823,6 @@
           "minutes": 6.43,
           "name": "Mata Roda",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Incesticide",
-      "album_id": "6ICrBzsbHVluGHP8wGK4Y3",
-      "artist": "Nirvana",
-      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
-      "played_at": "2026-12-20T13:16:48.046000Z",
-      "track": "Sliver",
-      "track_id": "3BtHClmMmURD8UHF2fiyxt"
+      "album": "Best Of",
+      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "played_at": "2026-12-20T14:12:58.253000Z",
+      "track": "Mimpi",
+      "track_id": "3OBfA30SZZcnxvunS4NtOU"
     },
     {
-      "album": "Sixpence None The Richer",
-      "album_id": "0PrcwzkQVEy4y6JPvT5bix",
-      "artist": "Sixpence None The Richer",
-      "artist_id": "0lJlKQvuM2Sd9DPPyUXcHg",
-      "played_at": "2026-12-20T13:14:31.020000Z",
-      "track": "Kiss Me",
-      "track_id": "754kgU5rWscRTfvlsuEwFp"
+      "album": "Katon Bagaskara",
+      "album_id": "4nHbXUT1dj3GB9dBw8SGcy",
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "played_at": "2026-12-20T14:07:19.639000Z",
+      "track": "Dinda, Dimana",
+      "track_id": "5vw4kVuPFfAOXRB1k1HtKg"
     },
     {
-      "album": "Dizzy up the Girl",
-      "album_id": "4UMjBXcRqIgMZ1XumU2x5T",
-      "artist": "The Goo Goo Dolls",
-      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
-      "played_at": "2026-12-20T13:11:01.879000Z",
-      "track": "Iris",
-      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs"
+      "album": "Retro Active",
+      "album_id": "51JMDhly9GKYXgFrOekyIR",
+      "artist": "Def Leppard",
+      "artist_id": "6H1RjVyNruCmrBEWRbD0VZ",
+      "played_at": "2026-12-20T14:02:25.351000Z",
+      "track": "Two Steps Behind - String / Acoustic Version",
+      "track_id": "0hJnqEmo8DeMmRhh6mwAof"
     },
     {
-      "album": "Pablo Honey",
-      "album_id": "3gBVdu4a1MMJVMy6vwPEb8",
-      "artist": "Radiohead",
-      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "played_at": "2026-12-20T13:06:11.797000Z",
-      "track": "Creep",
-      "track_id": "70LcF31zb1H0PyJoS1Sx1r"
+      "album": "Rasa Cintaku",
+      "album_id": "2jjM0XLupCKIC8yRd2wEQs",
+      "artist": "Mayang Sari",
+      "artist_id": "6bhLnfkKiudS5Hyn9OErVP",
+      "played_at": "2026-12-20T13:58:08.397000Z",
+      "track": "Rasa Cintaku",
+      "track_id": "4LgNta7Ptccevof5zZBDkV"
     },
     {
-      "album": "Ratu",
-      "album_id": "6ZphLdXaFF5144OU8Ph9rL",
-      "artist": "Sheila Majid",
-      "artist_id": "6ccyDNcfDQR2yDbF3JV0xl",
-      "played_at": "2026-12-20T13:02:12.671000Z",
-      "track": "Hadirmu",
-      "track_id": "6Q8jU793gPlIorzo7ziOv2"
+      "album": "Misteri",
+      "album_id": "0LeytpCwj0y8HBqGxTMry7",
+      "artist": "Andy Liany",
+      "artist_id": "6r3MHyL0bFdOlXVcIXNS2J",
+      "played_at": "2026-12-20T13:53:47.941000Z",
+      "track": "Sanggupkah",
+      "track_id": "1S85j7oHptnHawNHuIzHgG"
     },
     {
-      "album": "Chrisye \"Untukku\"",
-      "album_id": "722HewL3X30mON5kLw8HJR",
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "played_at": "2026-12-20T12:56:46.473000Z",
-      "track": "Kala Cinta Menggoda",
-      "track_id": "5VsdyGSPzQkL18KKHLmZbj"
+      "album": "Potret",
+      "album_id": "4TDF7qrpp511E591mWxQnv",
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "played_at": "2026-12-20T13:49:12.186000Z",
+      "track": "Terbujuk",
+      "track_id": "62xgCMZyLnH7JJTSJlGiCD"
     },
     {
-      "album": "Sahabat Lama",
-      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "played_at": "2026-12-20T12:51:25.197000Z",
-      "track": "Bersama",
-      "track_id": "764kjTp5BboOQdRY8cb4ql"
+      "album": "Best Of",
+      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "played_at": "2026-12-20T13:45:08.090000Z",
+      "track": "Bayang-Bayang Ilusi",
+      "track_id": "3hefnaOaBImnPDGgnXYLSQ"
     },
     {
-      "album": "Sublime",
-      "album_id": "14eK347GdWO4mBBx78tsut",
-      "artist": "Sublime",
-      "artist_id": "0EdvGhlC1FkGItLOWQzG4J",
-      "played_at": "2026-12-20T12:47:12.498000Z",
-      "track": "Santeria",
-      "track_id": "2hnMS47jN0etwvFPzYk11f"
-    },
-    {
-      "album": "KLakustik #1",
-      "album_id": "0FxKCfhRvRWOmGWhZ1NDQV",
+      "album": "Pasir Putih",
+      "album_id": "3leTNmfsNuX3nqnu9s1m5A",
       "artist": "Kla Project",
       "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-20T12:44:09.198000Z",
-      "track": "Gerimis (Klakustik)",
-      "track_id": "6lAHOdZU7xlQmbjXDpNWxs"
+      "played_at": "2026-12-20T13:40:22.087000Z",
+      "track": "Belahan Jiwa",
+      "track_id": "6XljlXVa4RwDlmSRalfhF8"
     },
     {
-      "album": "Lain Dunia",
-      "album_id": "0nDCPJisoeMqIPBZu8L2Z1",
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "played_at": "2026-12-20T12:39:13.482000Z",
-      "track": "Mahadewi",
-      "track_id": "2YiMdiqqE2fWIYuwH8Djk3"
+      "album": "No Need To Argue (2025 Remastered)",
+      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "played_at": "2026-12-20T13:34:49.497000Z",
+      "track": "Ode To My Family - 2025 Remastered",
+      "track_id": "3k8qSv5e8ALW6tA9cpY9mm"
+    },
+    {
+      "album": "Glenn",
+      "album_id": "6EjTmTTutTprtNjfwJquCe",
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "played_at": "2026-12-20T13:30:18.396000Z",
+      "track": "Esok Kan Masih Ada",
+      "track_id": "5CPjScFT4kp0qlyRNUCMrz"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 228,
+      "plays": 240,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 228,
+      "plays": 240,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 218,
-    "artists": 166,
+    "albums": 228,
+    "artists": 172,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1055.14,
-    "plays": 258,
-    "tracks": 247
+    "minutes": 1111.21,
+    "plays": 270,
+    "tracks": 258
   }
 }

@@ -1,6 +1,114 @@
 {
   "plays": [
     {
+      "album": "Best Of",
+      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "played_at": "2026-12-20T14:12:58.253000Z",
+      "track": "Mimpi",
+      "track_id": "3OBfA30SZZcnxvunS4NtOU"
+    },
+    {
+      "album": "Katon Bagaskara",
+      "album_id": "4nHbXUT1dj3GB9dBw8SGcy",
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "played_at": "2026-12-20T14:07:19.639000Z",
+      "track": "Dinda, Dimana",
+      "track_id": "5vw4kVuPFfAOXRB1k1HtKg"
+    },
+    {
+      "album": "Retro Active",
+      "album_id": "51JMDhly9GKYXgFrOekyIR",
+      "artist": "Def Leppard",
+      "artist_id": "6H1RjVyNruCmrBEWRbD0VZ",
+      "played_at": "2026-12-20T14:02:25.351000Z",
+      "track": "Two Steps Behind - String / Acoustic Version",
+      "track_id": "0hJnqEmo8DeMmRhh6mwAof"
+    },
+    {
+      "album": "Rasa Cintaku",
+      "album_id": "2jjM0XLupCKIC8yRd2wEQs",
+      "artist": "Mayang Sari",
+      "artist_id": "6bhLnfkKiudS5Hyn9OErVP",
+      "played_at": "2026-12-20T13:58:08.397000Z",
+      "track": "Rasa Cintaku",
+      "track_id": "4LgNta7Ptccevof5zZBDkV"
+    },
+    {
+      "album": "Misteri",
+      "album_id": "0LeytpCwj0y8HBqGxTMry7",
+      "artist": "Andy Liany",
+      "artist_id": "6r3MHyL0bFdOlXVcIXNS2J",
+      "played_at": "2026-12-20T13:53:47.941000Z",
+      "track": "Sanggupkah",
+      "track_id": "1S85j7oHptnHawNHuIzHgG"
+    },
+    {
+      "album": "Potret",
+      "album_id": "4TDF7qrpp511E591mWxQnv",
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "played_at": "2026-12-20T13:49:12.186000Z",
+      "track": "Terbujuk",
+      "track_id": "62xgCMZyLnH7JJTSJlGiCD"
+    },
+    {
+      "album": "Best Of",
+      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "played_at": "2026-12-20T13:45:08.090000Z",
+      "track": "Bayang-Bayang Ilusi",
+      "track_id": "3hefnaOaBImnPDGgnXYLSQ"
+    },
+    {
+      "album": "Pasir Putih",
+      "album_id": "3leTNmfsNuX3nqnu9s1m5A",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-20T13:40:22.087000Z",
+      "track": "Belahan Jiwa",
+      "track_id": "6XljlXVa4RwDlmSRalfhF8"
+    },
+    {
+      "album": "No Need To Argue (2025 Remastered)",
+      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "played_at": "2026-12-20T13:34:49.497000Z",
+      "track": "Ode To My Family - 2025 Remastered",
+      "track_id": "3k8qSv5e8ALW6tA9cpY9mm"
+    },
+    {
+      "album": "Glenn",
+      "album_id": "6EjTmTTutTprtNjfwJquCe",
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "played_at": "2026-12-20T13:30:18.396000Z",
+      "track": "Esok Kan Masih Ada",
+      "track_id": "5CPjScFT4kp0qlyRNUCMrz"
+    },
+    {
+      "album": "Bermimpi",
+      "album_id": "4J4BJrPxNwjDfHy8wNxaeO",
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "played_at": "2026-12-20T13:25:40.198000Z",
+      "track": "Bermimpi",
+      "track_id": "49pW7GKv7sY7FJTTNDAh8b"
+    },
+    {
+      "album": "Biarlah Sepi",
+      "album_id": "1iTGMIOARhzFtKsbtuyie7",
+      "artist": "Sahara",
+      "artist_id": "2k7tmFcua8QWDMZUNPMjAq",
+      "played_at": "2026-12-20T13:21:26.177000Z",
+      "track": "Biarlah Sepi",
+      "track_id": "57j5HiGfZ69nCXbp8VWaGz"
+    },
+    {
       "album": "Incesticide",
       "album_id": "6ICrBzsbHVluGHP8wGK4Y3",
       "artist": "Nirvana",
@@ -791,114 +899,6 @@
       "played_at": "2026-12-19T11:20:10.155000Z",
       "track": "Slow Dancing in a Burning Room",
       "track_id": "75zIfJpcYFYHSBMVlmdiYc"
-    },
-    {
-      "album": "Corinne Bailey Rae",
-      "album_id": "141Mp3P2VKHQMhtkW1DyQg",
-      "artist": "Corinne Bailey Rae",
-      "artist_id": "29WzbAQtDnBJF09es0uddn",
-      "played_at": "2026-12-19T11:16:07.703000Z",
-      "track": "Trouble Sleeping",
-      "track_id": "7m8PDR3PRg5lPhWMdYrktc"
-    },
-    {
-      "album": "Greatest Hits",
-      "album_id": "6UadJ2GvNZBAIRZadmbii4",
-      "artist": "Tracy Chapman",
-      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
-      "played_at": "2026-12-19T11:12:38.465000Z",
-      "track": "Stand by Me - Live at the Late Show with David Letterman",
-      "track_id": "2gs8HVC6KXOQe76XggzZH5"
-    },
-    {
-      "album": "Fun Machine EP",
-      "album_id": "0fhggG3ywOi3jav209WMoI",
-      "artist": "Lake Street Dive",
-      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
-      "played_at": "2026-12-19T11:09:48.958000Z",
-      "track": "I Want You Back",
-      "track_id": "6xsJn5g4oc2GYax11iFwCS"
-    },
-    {
-      "album": "Breakfast on the Morning Tram (Bonus Edition)",
-      "album_id": "6XmdcBZamVqXAQflgp9ksR",
-      "artist": "Stacey Kent",
-      "artist_id": "03EYBMnqSchCMp5D9qmFXi",
-      "played_at": "2026-12-19T11:05:29.228000Z",
-      "track": "What a Wonderful World",
-      "track_id": "7a4zmOB89TE5AC3nAMwhMN"
-    },
-    {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T11:00:51.456000Z",
-      "track": "Feelin' The Same Way",
-      "track_id": "57Uj1R74XAM4cSkgSWgAF7"
-    },
-    {
-      "album": "Wallflower",
-      "album_id": "6xUodRTpBiWXfQwPVZ5hIN",
-      "artist": "Diana Krall",
-      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
-      "played_at": "2026-12-19T10:57:53.548000Z",
-      "track": "Alone Again (Naturally)",
-      "track_id": "0JCfVb2qlq79Q479BUb0jK"
-    },
-    {
-      "album": "Here Where There Is Love",
-      "album_id": "1I5H0kXxePgiHJMFNhJws3",
-      "artist": "Dionne Warwick",
-      "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
-      "played_at": "2026-12-19T10:54:02.342000Z",
-      "track": "What the World Needs Now (Is Love)",
-      "track_id": "6QhJngmKqelOcCc3bUiKYY"
-    },
-    {
-      "album": "Time After Time",
-      "album_id": "721GzAQ3io1Koz4v0HMEur",
-      "artist": "Eva Cassidy",
-      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "played_at": "2026-12-19T10:50:51.956000Z",
-      "track": "Time After Time (Time After Time)",
-      "track_id": "7ExSGiqt0W5xu3XoAwjnDm"
-    },
-    {
-      "album": "Woodland",
-      "album_id": "1lq6KMHFACcE6GQZysxnSZ",
-      "artist": "The Paper Kites",
-      "artist_id": "79hrYiudVcFyyxyJW0ipTy",
-      "played_at": "2026-12-19T10:46:51.456000Z",
-      "track": "Bloom - Bonus Track",
-      "track_id": "1HMQmOWrkieKYWlFsjUP3D"
-    },
-    {
-      "album": "Feels Like Home",
-      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T10:43:20.856000Z",
-      "track": "Sunrise",
-      "track_id": "7zkLpY72g6lKQbiHDqri1S"
-    },
-    {
-      "album": "Feels Like Home",
-      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T09:11:28.948000Z",
-      "track": "Those Sweet Words",
-      "track_id": "2MKLbFPQ3QDXpQ0KnS06Kl"
-    },
-    {
-      "album": "Live In Paris",
-      "album_id": "5VarMGaR1VFP4vlmzZsKgV",
-      "artist": "Diana Krall",
-      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
-      "played_at": "2026-12-19T09:00:11.107000Z",
-      "track": "Just The Way You Are",
-      "track_id": "1GGK81j5LaThJjnJHhfGDq"
     }
   ],
   "schema_version": 2

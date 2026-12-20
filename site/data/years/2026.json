@@ -1,6 +1,6 @@
 {
-  "albums": 218,
-  "artists": 166,
+  "albums": 228,
+  "artists": 172,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -28,13 +28,13 @@
     15,
     17,
     21,
-    42,
-    15,
+    51,
+    18,
     14,
     0
   ],
-  "last_played_at": "2026-12-20T13:16:48.046000Z",
-  "minutes": 1055.14,
+  "last_played_at": "2026-12-20T14:12:58.253000Z",
+  "minutes": 1111.21,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 166,
-      "plays": 258
+      "new_artists": 172,
+      "plays": 270
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 75,
-        "share": 0.29
+        "share": 0.28
       },
       "local": {
-        "plays": 108,
-        "share": 0.42
+        "plays": 117,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 75,
+        "plays": 78,
         "share": 0.29
       }
     },
@@ -181,78 +181,78 @@
       },
       {
         "abroad": 75,
-        "local": 108,
+        "local": 117,
         "month": "2026-12",
-        "unknown": 75
+        "unknown": 78
       }
     ],
     "top_local_artists": [
       {
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "name": "Kla Project",
+        "plays": 4,
+        "rank": 1
+      },
+      {
         "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "name": "Padi",
         "plays": 4,
-        "rank": 1
+        "rank": 2
       },
       {
         "id": "48bKH1ugFBhERC1rdojP9d",
         "name": "Dewa 19",
         "plays": 4,
-        "rank": 2
+        "rank": 3
+      },
+      {
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "name": "Base Jam",
+        "plays": 4,
+        "rank": 4
+      },
+      {
+        "id": "3ahVFszO9ucf8JQLCNQeYA",
+        "name": "Anggun",
+        "plays": 3,
+        "rank": 5
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 3,
-        "rank": 3
-      },
-      {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
-        "name": "Kla Project",
-        "plays": 3,
-        "rank": 4
+        "rank": 6
       },
       {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 5
+        "rank": 7
       },
       {
         "id": "4ucwey7FxkHXkLK7jSfevU",
         "name": "Andra & The Backbone",
         "plays": 3,
-        "rank": 6
+        "rank": 8
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 3,
-        "rank": 7
-      },
-      {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
-        "name": "Base Jam",
-        "plays": 3,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 3,
-        "rank": 9
-      },
-      {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
-        "name": "Rafika Duri",
-        "plays": 2,
         "rank": 10
       }
     ]
   },
-  "plays": 258,
+  "plays": 270,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 258,
+    "dated_plays": 270,
     "decades": [
       {
         "decade": 1960,
@@ -271,27 +271,27 @@
       },
       {
         "decade": 1990,
-        "plays": 48,
-        "share": 0.19
+        "plays": 58,
+        "share": 0.21
       },
       {
         "decade": 2000,
         "plays": 90,
-        "share": 0.35
+        "share": 0.33
       },
       {
         "decade": 2010,
-        "plays": 52,
+        "plays": 54,
         "share": 0.2
       },
       {
         "decade": 2020,
         "plays": 59,
-        "share": 0.23
+        "share": 0.22
       }
     ],
-    "mean_age_years": 17.8,
-    "median_age_years": 19.0,
+    "mean_age_years": 18.2,
+    "median_age_years": 20.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 258,
+        "dated_plays": 270,
         "low_sample": false,
-        "median_age_years": 19.0,
+        "median_age_years": 20.0,
         "month": "2026-12"
       }
     ],
@@ -404,12 +404,20 @@
       "rank": 3
     },
     {
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "1ZaJ0s1WB4e0OlwmQu332v",
+      "name": "Best Of",
+      "plays": 3,
+      "rank": 4
+    },
+    {
       "artist": "Padi",
       "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
       "plays": 3,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Andra & The Backbone",
@@ -417,7 +425,7 @@
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Rnjb Beats",
@@ -425,7 +433,7 @@
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 3,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "John Mayer",
@@ -433,7 +441,7 @@
       "id": "2gR5VChCr7aKQ2Ybk6vpf3",
       "name": "Continuum",
       "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Of Monsters and Men",
@@ -441,21 +449,13 @@
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
       "plays": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Avenged Sevenfold",
       "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
       "id": "55tK4Ab7XHTOKkw0xDz3AA",
       "name": "City of Evil",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "3cfAM8b8KqJRoIzt3zLKqw",
-      "name": "A Head Full of Dreams",
       "plays": 2,
       "rank": 10
     }
@@ -486,38 +486,38 @@
       "rank": 4
     },
     {
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "name": "Kla Project",
+      "plays": 4,
+      "rank": 5
+    },
+    {
       "id": "6PL8FkAt5nOZwYpPIhuAJg",
       "name": "Padi",
       "plays": 4,
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "48bKH1ugFBhERC1rdojP9d",
       "name": "Dewa 19",
       "plays": 4,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "name": "Base Jam",
+      "plays": 4,
+      "rank": 8
     },
     {
       "id": "6fNmOWQzfOVyHLQ2UqUQew",
       "name": "Eva Cassidy",
       "plays": 4,
-      "rank": 7
-    },
-    {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
-      "plays": 3,
-      "rank": 8
-    },
-    {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
-      "name": "Kla Project",
-      "plays": 3,
       "rank": 9
     },
     {
-      "id": "57rIw0vk3eEuJlVblR4CrE",
-      "name": "Once Mekel",
+      "id": "3ahVFszO9ucf8JQLCNQeYA",
+      "name": "Anggun",
       "plays": 3,
       "rank": 10
     }
@@ -532,12 +532,20 @@
       "rank": 1
     },
     {
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "3OBfA30SZZcnxvunS4NtOU",
+      "name": "Mimpi",
+      "plays": 2,
+      "rank": 2
+    },
+    {
       "artist": "Padi",
       "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
       "id": "0GI6KBji23F1191IABn0FL",
       "name": "Begitu Indah",
       "plays": 2,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Rafika Duri",
@@ -545,7 +553,7 @@
       "id": "0BunGQl83pcs99Gx6YgGNX",
       "name": "Semesra Pesona",
       "plays": 2,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Ahmad Band",
@@ -553,7 +561,7 @@
       "id": "0YXvBsyi6PWxVva36Ducsa",
       "name": "Aku Cinta Kau dan Dia",
       "plays": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Tarrarin",
@@ -561,7 +569,7 @@
       "id": "5p1DHBFL8o3NZRJFsnE4c1",
       "name": "Wanita",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Rnjb Beats",
@@ -569,7 +577,7 @@
       "id": "7GboXuQoFbERuCVdujXuHP",
       "name": "Back to Reality",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Alexa",
@@ -577,7 +585,7 @@
       "id": "2A0O5BDYaSrrEcDKvF9Aoo",
       "name": "Sampai Kapan",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "POTRET",
@@ -585,7 +593,7 @@
       "id": "70JTKMRMXueCMdBmvfCnPY",
       "name": "Salah",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Orkes Pensil Alis",
@@ -593,17 +601,9 @@
       "id": "0UymVZCHlAqzoX66OC0Qx8",
       "name": "Mata Roda",
       "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "id": "3HuLpW8NmFFO5GKY8andY2",
-      "name": "The Nearness Of You",
-      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 247,
+  "tracks": 258,
   "year": 2026
 }
