@@ -1,6 +1,6 @@
 {
-  "albums": 212,
-  "artists": 162,
+  "albums": 218,
+  "artists": 166,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -27,14 +27,14 @@
     7,
     15,
     17,
-    20,
-    37,
+    21,
+    42,
     15,
     14,
     0
   ],
-  "last_played_at": "2026-12-20T12:51:25.197000Z",
-  "minutes": 1029.81,
+  "last_played_at": "2026-12-20T13:16:48.046000Z",
+  "minutes": 1055.14,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 162,
-      "plays": 252
+      "new_artists": 166,
+      "plays": 258
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 74,
-        "local": 107,
+        "abroad": 75,
+        "local": 108,
         "month": "2026-12",
-        "unknown": 71
+        "unknown": 75
       }
     ],
     "top_local_artists": [
@@ -200,45 +200,45 @@
         "rank": 2
       },
       {
+        "id": "2NteKKMj3takKR3ABTd279",
+        "name": "Chrisye",
+        "plays": 3,
+        "rank": 3
+      },
+      {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
         "plays": 3,
-        "rank": 3
+        "rank": 4
       },
       {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 4
+        "rank": 5
       },
       {
         "id": "4ucwey7FxkHXkLK7jSfevU",
         "name": "Andra & The Backbone",
         "plays": 3,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 3,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
         "plays": 3,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 3,
-        "rank": 8
-      },
-      {
-        "id": "2NteKKMj3takKR3ABTd279",
-        "name": "Chrisye",
-        "plays": 2,
         "rank": 9
       },
       {
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 252,
+  "plays": 258,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 252,
+    "dated_plays": 258,
     "decades": [
       {
         "decade": 1960,
@@ -271,18 +271,18 @@
       },
       {
         "decade": 1990,
-        "plays": 42,
-        "share": 0.17
+        "plays": 48,
+        "share": 0.19
       },
       {
         "decade": 2000,
         "plays": 90,
-        "share": 0.36
+        "share": 0.35
       },
       {
         "decade": 2010,
         "plays": 52,
-        "share": 0.21
+        "share": 0.2
       },
       {
         "decade": 2020,
@@ -290,8 +290,8 @@
         "share": 0.23
       }
     ],
-    "mean_age_years": 17.5,
-    "median_age_years": 18.5,
+    "mean_age_years": 17.8,
+    "median_age_years": 19.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 252,
+        "dated_plays": 258,
         "low_sample": false,
-        "median_age_years": 18.5,
+        "median_age_years": 19.0,
         "month": "2026-12"
       }
     ],
@@ -504,20 +504,20 @@
       "rank": 7
     },
     {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
-      "name": "Kla Project",
+      "id": "2NteKKMj3takKR3ABTd279",
+      "name": "Chrisye",
       "plays": 3,
       "rank": 8
     },
     {
-      "id": "57rIw0vk3eEuJlVblR4CrE",
-      "name": "Once Mekel",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "name": "Kla Project",
       "plays": 3,
       "rank": 9
     },
     {
-      "id": "5z1VAFwT35EVvCp1XlZZuL",
-      "name": "Diana Krall",
+      "id": "57rIw0vk3eEuJlVblR4CrE",
+      "name": "Once Mekel",
       "plays": 3,
       "rank": 10
     }
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 241,
+  "tracks": 247,
   "year": 2026
 }

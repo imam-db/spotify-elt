@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 252,
-      "median_age_years": 18.5,
+      "dated_plays": 258,
+      "median_age_years": 19.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 252,
-      "median_age_years": 18.5,
+      "dated_plays": 258,
+      "median_age_years": 19.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 252,
-      "median_age_years": 18.5,
+      "dated_plays": 258,
+      "median_age_years": 19.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 252,
-      "median_age_years": 18.5,
+      "dated_plays": 258,
+      "median_age_years": 19.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 252,
-      "median_age_years": 18.5,
+      "dated_plays": 258,
+      "median_age_years": 19.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T12:51:25.197000Z",
+  "as_of": "2026-12-20T13:16:48.046000Z",
   "chart": {
     "albums": [
       {
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "2NteKKMj3takKR3ABTd279",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Chrisye",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "57rIw0vk3eEuJlVblR4CrE",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "new",
-        "name": "Once Mekel",
+        "name": "Kla Project",
         "peak_rank": 9,
         "plays": 3,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5z1VAFwT35EVvCp1XlZZuL",
+        "id": "57rIw0vk3eEuJlVblR4CrE",
         "movement": "new",
-        "name": "Diana Krall",
+        "name": "Once Mekel",
         "peak_rank": 10,
         "plays": 3,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     },
     "365d": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     },
     "7d": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     },
     "90d": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     },
     "all": {
       "abroad": {
-        "plays": 74,
+        "plays": 75,
         "share": 0.29
       },
       "local": {
-        "plays": 107,
+        "plays": 108,
         "share": 0.42
       },
       "unknown": {
-        "plays": 71,
-        "share": 0.28
+        "plays": 75,
+        "share": 0.29
       }
     }
   },
@@ -833,11 +833,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 15.78,
+          "name": "Chrisye",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 15.7,
           "name": "Kla Project",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -857,27 +878,6 @@
           "id": "57rIw0vk3eEuJlVblR4CrE",
           "minutes": 14.5,
           "name": "Once Mekel",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "5z1VAFwT35EVvCp1XlZZuL",
-          "minutes": 13.55,
-          "name": "Diana Krall",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1511,11 +1511,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 15.78,
+          "name": "Chrisye",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 15.7,
           "name": "Kla Project",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1535,27 +1556,6 @@
           "id": "57rIw0vk3eEuJlVblR4CrE",
           "minutes": 14.5,
           "name": "Once Mekel",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "5z1VAFwT35EVvCp1XlZZuL",
-          "minutes": 13.55,
-          "name": "Diana Krall",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2189,11 +2189,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 15.78,
+          "name": "Chrisye",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 15.7,
           "name": "Kla Project",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2213,27 +2234,6 @@
           "id": "57rIw0vk3eEuJlVblR4CrE",
           "minutes": 14.5,
           "name": "Once Mekel",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "5z1VAFwT35EVvCp1XlZZuL",
-          "minutes": 13.55,
-          "name": "Diana Krall",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2867,11 +2867,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 15.78,
+          "name": "Chrisye",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 15.7,
           "name": "Kla Project",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2891,27 +2912,6 @@
           "id": "57rIw0vk3eEuJlVblR4CrE",
           "minutes": 14.5,
           "name": "Once Mekel",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "5z1VAFwT35EVvCp1XlZZuL",
-          "minutes": 13.55,
-          "name": "Diana Krall",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3545,11 +3545,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 15.78,
+          "name": "Chrisye",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "id": "14kOlzXpWXGqpmhb05NcyU",
           "minutes": 15.7,
           "name": "Kla Project",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3569,27 +3590,6 @@
           "id": "57rIw0vk3eEuJlVblR4CrE",
           "minutes": 14.5,
           "name": "Once Mekel",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "id": "5z1VAFwT35EVvCp1XlZZuL",
-          "minutes": 13.55,
-          "name": "Diana Krall",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Incesticide",
+      "album_id": "6ICrBzsbHVluGHP8wGK4Y3",
+      "artist": "Nirvana",
+      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
+      "played_at": "2026-12-20T13:16:48.046000Z",
+      "track": "Sliver",
+      "track_id": "3BtHClmMmURD8UHF2fiyxt"
+    },
+    {
+      "album": "Sixpence None The Richer",
+      "album_id": "0PrcwzkQVEy4y6JPvT5bix",
+      "artist": "Sixpence None The Richer",
+      "artist_id": "0lJlKQvuM2Sd9DPPyUXcHg",
+      "played_at": "2026-12-20T13:14:31.020000Z",
+      "track": "Kiss Me",
+      "track_id": "754kgU5rWscRTfvlsuEwFp"
+    },
+    {
+      "album": "Dizzy up the Girl",
+      "album_id": "4UMjBXcRqIgMZ1XumU2x5T",
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "played_at": "2026-12-20T13:11:01.879000Z",
+      "track": "Iris",
+      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs"
+    },
+    {
+      "album": "Pablo Honey",
+      "album_id": "3gBVdu4a1MMJVMy6vwPEb8",
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "played_at": "2026-12-20T13:06:11.797000Z",
+      "track": "Creep",
+      "track_id": "70LcF31zb1H0PyJoS1Sx1r"
+    },
+    {
+      "album": "Ratu",
+      "album_id": "6ZphLdXaFF5144OU8Ph9rL",
+      "artist": "Sheila Majid",
+      "artist_id": "6ccyDNcfDQR2yDbF3JV0xl",
+      "played_at": "2026-12-20T13:02:12.671000Z",
+      "track": "Hadirmu",
+      "track_id": "6Q8jU793gPlIorzo7ziOv2"
+    },
+    {
+      "album": "Chrisye \"Untukku\"",
+      "album_id": "722HewL3X30mON5kLw8HJR",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2026-12-20T12:56:46.473000Z",
+      "track": "Kala Cinta Menggoda",
+      "track_id": "5VsdyGSPzQkL18KKHLmZbj"
+    },
+    {
       "album": "Sahabat Lama",
       "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
       "artist": "Humania",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-20T12:39:13.482000Z",
       "track": "Mahadewi",
       "track_id": "2YiMdiqqE2fWIYuwH8Djk3"
-    },
-    {
-      "album": "Journey",
-      "album_id": "0GIQP7S9kO5BVUT9TAdPtX",
-      "artist": "Ten2Five",
-      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
-      "played_at": "2026-12-20T12:35:01.098000Z",
-      "track": "She Wants To",
-      "track_id": "1Kl3enI6gh7RLUg4RaTwn0"
-    },
-    {
-      "album": "Kuingin Kembali",
-      "album_id": "6csTMn4GNFA9KwMTnlFW3C",
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "played_at": "2026-12-20T12:31:19.091000Z",
-      "track": "Kuingin Kembali",
-      "track_id": "5HA2YM7QOZDj0BCKb06skG"
-    },
-    {
-      "album": "I’m a Mess (with YUNGBLUD)",
-      "album_id": "7kpLyQOiE4j9bNCZhKvWBr",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T11:59:56.819000Z",
-      "track": "I’m a Mess (with YUNGBLUD)",
-      "track_id": "1yvArCvZLTHiawRdWKSAWj"
-    },
-    {
-      "album": "Avril Lavigne (Expanded Edition)",
-      "album_id": "7qjA5gbagHWVbqKUgVt49l",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T10:51:51.655000Z",
-      "track": "Let Me Go (feat. Chad Kroeger)",
-      "track_id": "2o0V0AATmWmCmMOAFWDuEV"
-    },
-    {
-      "album": "Under My Skin",
-      "album_id": "7851Vsjv3apS52sXUik6iF",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T10:47:23.241000Z",
-      "track": "Nobody's Home",
-      "track_id": "0cZDC7uxNK8lqQ3GgyvCnD"
-    },
-    {
-      "album": "Love Sux",
-      "album_id": "7hH7rqTATIJ9DaYwWEdNLb",
-      "artist": "Avril Lavigne",
-      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
-      "played_at": "2026-12-20T10:43:50.255000Z",
-      "track": "Bois Lie (feat. Machine Gun Kelly)",
-      "track_id": "2lHktSigIAZqf7BkA7NRS7"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 222,
+      "plays": 228,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 222,
+      "plays": 228,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 212,
-    "artists": 162,
+    "albums": 218,
+    "artists": 166,
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1029.81,
-    "plays": 252,
-    "tracks": 241
+    "minutes": 1055.14,
+    "plays": 258,
+    "tracks": 247
   }
 }
