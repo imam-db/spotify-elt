@@ -1,6 +1,51 @@
 {
   "plays": [
     {
+      "album": "Cintapuccino (Original Motion Picture Soundtrack)",
+      "album_id": "7k8RMO0sL8EGvaPh77e4eW",
+      "artist": "D'Cinnamons",
+      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
+      "played_at": "2026-12-21T12:36:36.375000Z",
+      "track": "Selamanya Cinta",
+      "track_id": "4DX8Ejmm8dMRklWeSnOckn"
+    },
+    {
+      "album": "3",
+      "album_id": "5lS0BsCqEGtkCeU9Hyfz68",
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "played_at": "2026-12-21T12:31:36.723000Z",
+      "track": "Hanya Untuk-Mu",
+      "track_id": "6nvGrb4m89DNunTWOVHtaI"
+    },
+    {
+      "album": "Nada & Apresiasi",
+      "album_id": "3zesJLnMIr1jcObjyOhv3d",
+      "artist": "Utha Likumahuwa",
+      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
+      "played_at": "2026-12-21T12:28:05.392000Z",
+      "track": "Tersiksa Lagi",
+      "track_id": "1FgpaesxEW8wfOJDCEEEOg"
+    },
+    {
+      "album": "Hitam Ke Putih",
+      "album_id": "0LzYXnbacy3hhW55nbFmiq",
+      "artist": "Oppie Andaresta",
+      "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
+      "played_at": "2026-12-21T12:23:06.618000Z",
+      "track": "Hanya Kau Yang Bisa",
+      "track_id": "691vNcEaQ42kP6GdBUqTiP"
+    },
+    {
+      "album": "The Best Of Andre Hehanussa",
+      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
+      "artist": "Andre Hehanussa",
+      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
+      "played_at": "2026-12-21T12:17:16.843000Z",
+      "track": "Kuta Bali",
+      "track_id": "32FowAZyZNaOuC64N6h9Q8"
+    },
+    {
       "album": "Good Morning",
       "album_id": "10vBwIVGdlkpXMageTvFn9",
       "artist": "D'Cinnamons",
@@ -854,51 +899,6 @@
       "played_at": "2026-12-19T13:34:45.744000Z",
       "track": "One Fine Day - Remastered",
       "track_id": "2CA4geWmbThuxj1BDaeBfy"
-    },
-    {
-      "album": "The Look Of Love",
-      "album_id": "4nmjBh2Td9I9x9JDncrQr3",
-      "artist": "Diana Krall",
-      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
-      "played_at": "2026-12-19T13:31:58.056000Z",
-      "track": "The Look Of Love",
-      "track_id": "3CDHydgW0ssTh59f0jy1y3"
-    },
-    {
-      "album": "Make this moment",
-      "album_id": "4NaucYV5XP8jadj2GftgLY",
-      "artist": "Inger Marie Gundersen",
-      "artist_id": "1J2TFd0Li2fs50iJBS5MOq",
-      "played_at": "2026-12-19T13:27:15.537000Z",
-      "track": "Will you still love me tomorrow",
-      "track_id": "2pzhO7ZJ3tQGnnkxI6sc5o"
-    },
-    {
-      "album": "Someday We'll All Be Free",
-      "album_id": "6kWqwXiHxRwvLKFScZbbdS",
-      "artist": "Donny Hathaway",
-      "artist_id": "0HU0U9kdXEHZVxUNbuQe8S",
-      "played_at": "2026-12-19T13:22:27.421000Z",
-      "track": "Jealous Guy",
-      "track_id": "4ZMofBIe1948b23GZJriAd"
-    },
-    {
-      "album": "Harvest Moon",
-      "album_id": "0tdm853TNWjVVChbJRbu3Q",
-      "artist": "Neil Young",
-      "artist_id": "6v8FB84lnmJs434UJf2Mrm",
-      "played_at": "2026-12-19T13:19:18.756000Z",
-      "track": "Harvest Moon",
-      "track_id": "5l9c6bJmzvftumhz4TMPgk"
-    },
-    {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T13:14:15.056000Z",
-      "track": "Shoot The Moon",
-      "track_id": "6Ji1sHZczmntLaTrQa1uLg"
     }
   ],
   "schema_version": 2
