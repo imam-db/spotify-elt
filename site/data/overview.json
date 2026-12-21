@@ -1,44 +1,56 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 284,
+      "dated_plays": 285,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 284,
+      "dated_plays": 285,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 284,
+      "dated_plays": 285,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 284,
+      "dated_plays": 285,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 284,
+      "dated_plays": 285,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-21T05:54:00.092000Z",
+  "as_of": "2026-12-21T08:19:57.875000Z",
   "chart": {
     "albums": [
+      {
+        "artist": "Danar",
+        "artist_id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "4kM1iRXUWBgL3jYCRR5aZB",
+        "movement": "new",
+        "name": "Nuansa Romansa",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
       {
         "artist": "Riri Mestica",
         "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
         "id": "0MreJ054WU7zfLsQPR8vfz",
         "movement": "new",
         "name": "Rusty Guitar",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 1,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -47,10 +59,10 @@
         "id": "4T5I1okNyZ5BKLUa51UEYa",
         "movement": "new",
         "name": "Memori Hit",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,10 +71,10 @@
         "id": "6wEqBiTDvjLqqff79FASCD",
         "movement": "new",
         "name": "No. Satu",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,18 +83,6 @@
         "id": "1usPXtpNIwIZwsO1plstz0",
         "movement": "new",
         "name": "Bossanova Jawa II",
-        "peak_rank": 4,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Danar",
-        "artist_id": "324cP6fYaUtaQiGyc2UViq",
-        "id": "4kM1iRXUWBgL3jYCRR5aZB",
-        "movement": "new",
-        "name": "Nuansa Romansa",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -128,19 +128,19 @@
     ],
     "artists": [
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "Danar",
         "peak_rank": 1,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Nora",
+        "name": "Riri Mestica",
         "peak_rank": 2,
         "plays": 1,
         "previous_rank": null,
@@ -148,9 +148,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "6SjcUon0IVBu3SwvwyXlkb",
         "movement": "new",
-        "name": "Ratu",
+        "name": "Nora",
         "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
@@ -158,9 +158,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "44XAmn8OQeCCeigsJuju7D",
         "movement": "new",
-        "name": "Widya",
+        "name": "Ratu",
         "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
@@ -168,9 +168,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "1J5FRGnTQHfy4WLZgOP8OY",
         "movement": "new",
-        "name": "Danar",
+        "name": "Widya",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -210,15 +210,27 @@
     ],
     "tracks": [
       {
+        "artist": "Danar",
+        "artist_id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "3LwX0Ikils12jvt5sWsAmo",
+        "movement": "new",
+        "name": "Nuansa Romansa",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Riri Mestica",
         "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
         "id": "4HEfDVLEUYkU1XVpHZICvs",
         "movement": "new",
         "name": "Rusty Guitar 2018",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 1,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -227,10 +239,10 @@
         "id": "0enUXoZNWeWfeHWA6KLmqh",
         "movement": "new",
         "name": "Di Persimpangan Dilema",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -239,10 +251,10 @@
         "id": "7hVEbkNPvMhhKM1R6UMnJK",
         "movement": "new",
         "name": "Semakin Hari Semakin Cinta",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -251,18 +263,6 @@
         "id": "6hRy885HAjfFXJXgOuaKcb",
         "movement": "new",
         "name": "Gambang Semarang",
-        "peak_rank": 4,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Danar",
-        "artist_id": "324cP6fYaUtaQiGyc2UViq",
-        "id": "3LwX0Ikils12jvt5sWsAmo",
-        "movement": "new",
-        "name": "Nuansa Romansa",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -321,7 +321,7 @@
         "share": 0.43
       },
       "unknown": {
-        "plays": 85,
+        "plays": 86,
         "share": 0.3
       }
     },
@@ -335,7 +335,7 @@
         "share": 0.43
       },
       "unknown": {
-        "plays": 85,
+        "plays": 86,
         "share": 0.3
       }
     },
@@ -349,7 +349,7 @@
         "share": 0.43
       },
       "unknown": {
-        "plays": 85,
+        "plays": 86,
         "share": 0.3
       }
     },
@@ -363,7 +363,7 @@
         "share": 0.43
       },
       "unknown": {
-        "plays": 85,
+        "plays": 86,
         "share": 0.3
       }
     },
@@ -377,7 +377,7 @@
         "share": 0.43
       },
       "unknown": {
-        "plays": 85,
+        "plays": 86,
         "share": 0.3
       }
     }
@@ -1014,11 +1014,11 @@
           ]
         },
         {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
+          "artist": "Danar",
+          "artist_id": "324cP6fYaUtaQiGyc2UViq",
+          "id": "3LwX0Ikils12jvt5sWsAmo",
+          "minutes": 8.0,
+          "name": "Nuansa Romansa",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -1032,16 +1032,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Alexa",
-          "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-          "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-          "minutes": 7.0,
-          "name": "Sampai Kapan",
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1692,11 +1692,11 @@
           ]
         },
         {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
+          "artist": "Danar",
+          "artist_id": "324cP6fYaUtaQiGyc2UViq",
+          "id": "3LwX0Ikils12jvt5sWsAmo",
+          "minutes": 8.0,
+          "name": "Nuansa Romansa",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -1710,16 +1710,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Alexa",
-          "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-          "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-          "minutes": 7.0,
-          "name": "Sampai Kapan",
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2370,11 +2370,11 @@
           ]
         },
         {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
+          "artist": "Danar",
+          "artist_id": "324cP6fYaUtaQiGyc2UViq",
+          "id": "3LwX0Ikils12jvt5sWsAmo",
+          "minutes": 8.0,
+          "name": "Nuansa Romansa",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -2388,16 +2388,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Alexa",
-          "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-          "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-          "minutes": 7.0,
-          "name": "Sampai Kapan",
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3048,11 +3048,11 @@
           ]
         },
         {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
+          "artist": "Danar",
+          "artist_id": "324cP6fYaUtaQiGyc2UViq",
+          "id": "3LwX0Ikils12jvt5sWsAmo",
+          "minutes": 8.0,
+          "name": "Nuansa Romansa",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -3066,16 +3066,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Alexa",
-          "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-          "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-          "minutes": 7.0,
-          "name": "Sampai Kapan",
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3726,11 +3726,11 @@
           ]
         },
         {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
+          "artist": "Danar",
+          "artist_id": "324cP6fYaUtaQiGyc2UViq",
+          "id": "3LwX0Ikils12jvt5sWsAmo",
+          "minutes": 8.0,
+          "name": "Nuansa Romansa",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -3744,16 +3744,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Alexa",
-          "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-          "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-          "minutes": 7.0,
-          "name": "Sampai Kapan",
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3775,6 +3775,15 @@
     }
   },
   "recent": [
+    {
+      "album": "Nuansa Romansa",
+      "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "played_at": "2026-12-21T08:19:57.875000Z",
+      "track": "Nuansa Romansa",
+      "track_id": "3LwX0Ikils12jvt5sWsAmo"
+    },
     {
       "album": "Nuansa Romansa",
       "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
@@ -3855,15 +3864,6 @@
       "played_at": "2026-12-20T14:47:54.340000Z",
       "track": "Kisah",
       "track_id": "2y9L7Aibzu9wvVUhWYERvg"
-    },
-    {
-      "album": "Base Jam 2",
-      "album_id": "47oVfzFx2G0GvcWqlArdt8",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-20T14:34:49.898000Z",
-      "track": "Rindu",
-      "track_id": "0IBAoGjKwjoHCDToDvghZa"
     }
   ],
   "schema_version": 2,
@@ -3885,13 +3885,13 @@
     "current": {
       "days": 5,
       "end": "2026-12-21",
-      "plays": 254,
+      "plays": 255,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 5,
       "end": "2026-12-21",
-      "plays": 254,
+      "plays": 255,
       "start": "2026-12-17"
     }
   },
@@ -3902,8 +3902,8 @@
     "days_played": 6,
     "first_day": "2026-12-15",
     "last_day": "2026-12-21",
-    "minutes": 1174.67,
-    "plays": 284,
+    "minutes": 1178.67,
+    "plays": 285,
     "tracks": 270
   }
 }

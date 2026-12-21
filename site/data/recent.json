@@ -5,6 +5,15 @@
       "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
       "artist": "Danar",
       "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "played_at": "2026-12-21T08:19:57.875000Z",
+      "track": "Nuansa Romansa",
+      "track_id": "3LwX0Ikils12jvt5sWsAmo"
+    },
+    {
+      "album": "Nuansa Romansa",
+      "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
       "played_at": "2026-12-21T05:54:00.092000Z",
       "track": "Nuansa Romansa",
       "track_id": "3LwX0Ikils12jvt5sWsAmo"
@@ -890,15 +899,6 @@
       "played_at": "2026-12-19T12:22:03.457000Z",
       "track": "You've Got a Friend - 2019 Remaster",
       "track_id": "6zV8IpLvw0tkRSVCFQJB1y"
-    },
-    {
-      "album": "Declaration Of Dependence",
-      "album_id": "6HdLcKjSVbImVaqAduttER",
-      "artist": "Kings of Convenience",
-      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
-      "played_at": "2026-12-19T12:17:33.786000Z",
-      "track": "Mrs. Cold",
-      "track_id": "3iQH0cryu5TRe2GMhF9ZFZ"
     }
   ],
   "schema_version": 2

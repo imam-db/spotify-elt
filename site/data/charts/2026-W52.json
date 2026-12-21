@@ -1,15 +1,27 @@
 {
   "albums": [
     {
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "id": "4kM1iRXUWBgL3jYCRR5aZB",
+      "movement": "new",
+      "name": "Nuansa Romansa",
+      "peak_rank": 1,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 1,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Riri Mestica",
       "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
       "id": "0MreJ054WU7zfLsQPR8vfz",
       "movement": "new",
       "name": "Rusty Guitar",
-      "peak_rank": 1,
+      "peak_rank": 2,
       "plays": 1,
       "previous_rank": null,
-      "rank": 1,
+      "rank": 2,
       "weeks_on_chart": 1
     },
     {
@@ -18,10 +30,10 @@
       "id": "4T5I1okNyZ5BKLUa51UEYa",
       "movement": "new",
       "name": "Memori Hit",
-      "peak_rank": 2,
+      "peak_rank": 3,
       "plays": 1,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 3,
       "weeks_on_chart": 1
     },
     {
@@ -30,10 +42,10 @@
       "id": "6wEqBiTDvjLqqff79FASCD",
       "movement": "new",
       "name": "No. Satu",
-      "peak_rank": 3,
+      "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 4,
       "weeks_on_chart": 1
     },
     {
@@ -42,18 +54,6 @@
       "id": "1usPXtpNIwIZwsO1plstz0",
       "movement": "new",
       "name": "Bossanova Jawa II",
-      "peak_rank": 4,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 4,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Danar",
-      "artist_id": "324cP6fYaUtaQiGyc2UViq",
-      "id": "4kM1iRXUWBgL3jYCRR5aZB",
-      "movement": "new",
-      "name": "Nuansa Romansa",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
@@ -99,19 +99,19 @@
   ],
   "artists": [
     {
-      "id": "0RzC1yc3iBGr5Vqr8WHz41",
+      "id": "324cP6fYaUtaQiGyc2UViq",
       "movement": "new",
-      "name": "Riri Mestica",
+      "name": "Danar",
       "peak_rank": 1,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 1,
       "weeks_on_chart": 1
     },
     {
-      "id": "6SjcUon0IVBu3SwvwyXlkb",
+      "id": "0RzC1yc3iBGr5Vqr8WHz41",
       "movement": "new",
-      "name": "Nora",
+      "name": "Riri Mestica",
       "peak_rank": 2,
       "plays": 1,
       "previous_rank": null,
@@ -119,9 +119,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "44XAmn8OQeCCeigsJuju7D",
+      "id": "6SjcUon0IVBu3SwvwyXlkb",
       "movement": "new",
-      "name": "Ratu",
+      "name": "Nora",
       "peak_rank": 3,
       "plays": 1,
       "previous_rank": null,
@@ -129,9 +129,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "id": "44XAmn8OQeCCeigsJuju7D",
       "movement": "new",
-      "name": "Widya",
+      "name": "Ratu",
       "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
@@ -139,9 +139,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "324cP6fYaUtaQiGyc2UViq",
+      "id": "1J5FRGnTQHfy4WLZgOP8OY",
       "movement": "new",
-      "name": "Danar",
+      "name": "Widya",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
@@ -184,15 +184,27 @@
   "schema_version": 2,
   "tracks": [
     {
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "id": "3LwX0Ikils12jvt5sWsAmo",
+      "movement": "new",
+      "name": "Nuansa Romansa",
+      "peak_rank": 1,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 1,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Riri Mestica",
       "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
       "id": "4HEfDVLEUYkU1XVpHZICvs",
       "movement": "new",
       "name": "Rusty Guitar 2018",
-      "peak_rank": 1,
+      "peak_rank": 2,
       "plays": 1,
       "previous_rank": null,
-      "rank": 1,
+      "rank": 2,
       "weeks_on_chart": 1
     },
     {
@@ -201,10 +213,10 @@
       "id": "0enUXoZNWeWfeHWA6KLmqh",
       "movement": "new",
       "name": "Di Persimpangan Dilema",
-      "peak_rank": 2,
+      "peak_rank": 3,
       "plays": 1,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 3,
       "weeks_on_chart": 1
     },
     {
@@ -213,10 +225,10 @@
       "id": "7hVEbkNPvMhhKM1R6UMnJK",
       "movement": "new",
       "name": "Semakin Hari Semakin Cinta",
-      "peak_rank": 3,
+      "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 4,
       "weeks_on_chart": 1
     },
     {
@@ -225,18 +237,6 @@
       "id": "6hRy885HAjfFXJXgOuaKcb",
       "movement": "new",
       "name": "Gambang Semarang",
-      "peak_rank": 4,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 4,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Danar",
-      "artist_id": "324cP6fYaUtaQiGyc2UViq",
-      "id": "3LwX0Ikils12jvt5sWsAmo",
-      "movement": "new",
-      "name": "Nuansa Romansa",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
