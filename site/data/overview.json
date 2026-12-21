@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 285,
+      "dated_plays": 293,
       "median_age_years": 20.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.04
     },
     "365d": {
-      "dated_plays": 285,
+      "dated_plays": 293,
       "median_age_years": 20.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.04
     },
     "7d": {
-      "dated_plays": 285,
+      "dated_plays": 293,
       "median_age_years": 20.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.04
     },
     "90d": {
-      "dated_plays": 285,
+      "dated_plays": 293,
       "median_age_years": 20.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.04
     },
     "all": {
-      "dated_plays": 285,
+      "dated_plays": 293,
       "median_age_years": 20.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.04
     }
   },
-  "as_of": "2026-12-21T08:19:57.875000Z",
+  "as_of": "2026-12-21T09:46:50.206000Z",
   "chart": {
     "albums": [
       {
@@ -78,11 +78,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Widya",
-        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
-        "id": "1usPXtpNIwIZwsO1plstz0",
+        "artist": "Radical Face",
+        "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+        "id": "3kN131kyymtaEFQo14tfLr",
         "movement": "new",
-        "name": "Bossanova Jawa II",
+        "name": "Ghost",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -90,11 +90,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Pinkan Mambo",
-        "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
-        "id": "4PpoArvsp1dNygh0VdNoVA",
+        "artist": "Widya",
+        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "1usPXtpNIwIZwsO1plstz0",
         "movement": "new",
-        "name": "Aku Tau Rasanya",
+        "name": "Bossanova Jawa II",
         "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
@@ -102,11 +102,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dreane",
-        "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-        "id": "69ftN9B8qgkkoGIClNGTj4",
+        "artist": "fun.",
+        "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+        "id": "7m7F7SQ3BXvIpvOgjW51Gp",
         "movement": "new",
-        "name": "Take Me",
+        "name": "Some Nights",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -114,15 +114,39 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Matter Mos",
-        "artist_id": "3BdGivzytiHhSHQ7VF58jL",
-        "id": "4OPGTU6h0zwNjPYVEDMev1",
+        "artist": "Hollow Coves",
+        "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+        "id": "37yGR6auNK3W1XbcDYfSjw",
         "movement": "new",
-        "name": "Aturan Cinta",
+        "name": "Wanderlust",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
         "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Kings of Leon",
+        "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+        "id": "5CZR6ljD0x9fTiS4mh9wMp",
+        "movement": "new",
+        "name": "Only By The Night",
+        "peak_rank": 9,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 9,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "MGMT",
+        "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+        "id": "6mm1Skz3JE6AXneya9Nyiv",
+        "movement": "new",
+        "name": "Oracular Spectacular",
+        "peak_rank": 10,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 10,
         "weeks_on_chart": 1
       }
     ],
@@ -168,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "5EM6xJN2QNk0cL7EEm9HR9",
         "movement": "new",
-        "name": "Widya",
+        "name": "Radical Face",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -178,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0x2UsqHWuuMOm3UV4kyzpZ",
+        "id": "1J5FRGnTQHfy4WLZgOP8OY",
         "movement": "new",
-        "name": "Pinkan Mambo",
+        "name": "Widya",
         "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
@@ -188,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3jGBrkfigCO8a21DpyiOMa",
+        "id": "5nCi3BB41mBaMH9gfr6Su0",
         "movement": "new",
-        "name": "Dreane",
+        "name": "fun.",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -198,13 +222,33 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3BdGivzytiHhSHQ7VF58jL",
+        "id": "7IAFAOtc9kTYNTizhLSWM6",
         "movement": "new",
-        "name": "Matter Mos",
+        "name": "Hollow Coves",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
         "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "2qk9voo8llSGYcZ6xrBzKx",
+        "movement": "new",
+        "name": "Kings of Leon",
+        "peak_rank": 9,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 9,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "0SwO7SWeDHJijQ3XNS7xEE",
+        "movement": "new",
+        "name": "MGMT",
+        "peak_rank": 10,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 10,
         "weeks_on_chart": 1
       }
     ],
@@ -258,11 +302,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Widya",
-        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
-        "id": "6hRy885HAjfFXJXgOuaKcb",
+        "artist": "Radical Face",
+        "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+        "id": "6HTVZeVQ9J6Uiq6tHESxU9",
         "movement": "new",
-        "name": "Gambang Semarang",
+        "name": "Welcome Home, Son",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -270,11 +314,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Pinkan Mambo",
-        "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
-        "id": "1qlmjwK10E5WyevBuOgT8J",
+        "artist": "Widya",
+        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "6hRy885HAjfFXJXgOuaKcb",
         "movement": "new",
-        "name": "Kasmaran",
+        "name": "Gambang Semarang",
         "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
@@ -282,11 +326,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dreane",
-        "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-        "id": "0VuFk53c4raMOONjMCvT8E",
+        "artist": "fun.",
+        "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+        "id": "5rgy6ghBq1eRApCkeUdJXf",
         "movement": "new",
-        "name": "Take Me",
+        "name": "We Are Young (feat. Janelle Monáe)",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -294,15 +338,39 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Matter Mos",
-        "artist_id": "3BdGivzytiHhSHQ7VF58jL",
-        "id": "41uRMOLg22R2CgQfPiF00L",
+        "artist": "Hollow Coves",
+        "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+        "id": "4sDbdBjuYQVdNNB4PiHUPo",
         "movement": "new",
-        "name": "Aturan Cinta",
+        "name": "Coastline",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
         "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Kings of Leon",
+        "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+        "id": "5VGlqQANWDKJFl0MBG3sg2",
+        "movement": "new",
+        "name": "Use Somebody",
+        "peak_rank": 9,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 9,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "MGMT",
+        "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+        "id": "3FtYbEfBqAlGO46NUDQSAt",
+        "movement": "new",
+        "name": "Electric Feel",
+        "peak_rank": 10,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 10,
         "weeks_on_chart": 1
       }
     ],
@@ -314,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 76,
-        "share": 0.27
+        "share": 0.26
       },
       "local": {
         "plays": 123,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 86,
-        "share": 0.3
+        "plays": 94,
+        "share": 0.32
       }
     },
     "365d": {
       "abroad": {
         "plays": 76,
-        "share": 0.27
+        "share": 0.26
       },
       "local": {
         "plays": 123,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 86,
-        "share": 0.3
+        "plays": 94,
+        "share": 0.32
       }
     },
     "7d": {
       "abroad": {
         "plays": 76,
-        "share": 0.27
+        "share": 0.26
       },
       "local": {
         "plays": 123,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 86,
-        "share": 0.3
+        "plays": 94,
+        "share": 0.32
       }
     },
     "90d": {
       "abroad": {
         "plays": 76,
-        "share": 0.27
+        "share": 0.26
       },
       "local": {
         "plays": 123,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 86,
-        "share": 0.3
+        "plays": 94,
+        "share": 0.32
       }
     },
     "all": {
       "abroad": {
         "plays": 76,
-        "share": 0.27
+        "share": 0.26
       },
       "local": {
         "plays": 123,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 86,
-        "share": 0.3
+        "plays": 94,
+        "share": 0.32
       }
     }
   },
@@ -3776,6 +3844,78 @@
   },
   "recent": [
     {
+      "album": "Wanderlust",
+      "album_id": "37yGR6auNK3W1XbcDYfSjw",
+      "artist": "Hollow Coves",
+      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+      "played_at": "2026-12-21T09:46:50.206000Z",
+      "track": "Coastline",
+      "track_id": "4sDbdBjuYQVdNNB4PiHUPo"
+    },
+    {
+      "album": "In A Tidal Wave of Mystery",
+      "album_id": "3rLiil7YBkoGXLrFtwYcju",
+      "artist": "Capital Cities",
+      "artist_id": "4gwpcMTbLWtBUlOijbVpuu",
+      "played_at": "2026-12-21T09:42:55.760000Z",
+      "track": "Safe and Sound",
+      "track_id": "5JVbvCHX10U2pLa5DEqGav"
+    },
+    {
+      "album": "Plans",
+      "album_id": "4guW5WPxFzHrXg04FPC9v9",
+      "artist": "Death Cab for Cutie",
+      "artist_id": "0YrtvWJMgSdVrk3SfNjTbx",
+      "played_at": "2026-12-21T09:39:42.451000Z",
+      "track": "I Will Follow You into the Dark",
+      "track_id": "2ndWbjiiNBEOrlfToKlABE"
+    },
+    {
+      "album": "Ghost",
+      "album_id": "3kN131kyymtaEFQo14tfLr",
+      "artist": "Radical Face",
+      "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "played_at": "2026-12-21T09:36:32.559000Z",
+      "track": "Welcome Home, Son",
+      "track_id": "6HTVZeVQ9J6Uiq6tHESxU9"
+    },
+    {
+      "album": "Some Nights",
+      "album_id": "7m7F7SQ3BXvIpvOgjW51Gp",
+      "artist": "fun.",
+      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+      "played_at": "2026-12-21T09:31:44.475000Z",
+      "track": "We Are Young (feat. Janelle Monáe)",
+      "track_id": "5rgy6ghBq1eRApCkeUdJXf"
+    },
+    {
+      "album": "Oracular Spectacular",
+      "album_id": "6mm1Skz3JE6AXneya9Nyiv",
+      "artist": "MGMT",
+      "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "played_at": "2026-12-21T09:27:29.380000Z",
+      "track": "Electric Feel",
+      "track_id": "3FtYbEfBqAlGO46NUDQSAt"
+    },
+    {
+      "album": "Fleet Foxes",
+      "album_id": "5GRnydamKvIeG46dycID6v",
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "played_at": "2026-12-21T09:23:39.267000Z",
+      "track": "White Winter Hymnal",
+      "track_id": "0GegHVxeozw3rdjte45Bfx"
+    },
+    {
+      "album": "Only By The Night",
+      "album_id": "5CZR6ljD0x9fTiS4mh9wMp",
+      "artist": "Kings of Leon",
+      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+      "played_at": "2026-12-21T09:21:11.677000Z",
+      "track": "Use Somebody",
+      "track_id": "5VGlqQANWDKJFl0MBG3sg2"
+    },
+    {
       "album": "Nuansa Romansa",
       "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
       "artist": "Danar",
@@ -3792,78 +3932,6 @@
       "played_at": "2026-12-21T05:54:00.092000Z",
       "track": "Nuansa Romansa",
       "track_id": "3LwX0Ikils12jvt5sWsAmo"
-    },
-    {
-      "album": "Bossanova Jawa II",
-      "album_id": "1usPXtpNIwIZwsO1plstz0",
-      "artist": "Widya",
-      "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
-      "played_at": "2026-12-21T05:43:30.910000Z",
-      "track": "Gambang Semarang",
-      "track_id": "6hRy885HAjfFXJXgOuaKcb"
-    },
-    {
-      "album": "Memori Hit",
-      "album_id": "4T5I1okNyZ5BKLUa51UEYa",
-      "artist": "Nora",
-      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
-      "played_at": "2026-12-21T05:38:53.141000Z",
-      "track": "Di Persimpangan Dilema",
-      "track_id": "0enUXoZNWeWfeHWA6KLmqh"
-    },
-    {
-      "album": "Aturan Cinta",
-      "album_id": "4OPGTU6h0zwNjPYVEDMev1",
-      "artist": "Matter Mos",
-      "artist_id": "3BdGivzytiHhSHQ7VF58jL",
-      "played_at": "2026-12-21T05:33:33.866000Z",
-      "track": "Aturan Cinta",
-      "track_id": "41uRMOLg22R2CgQfPiF00L"
-    },
-    {
-      "album": "Aku Tau Rasanya",
-      "album_id": "4PpoArvsp1dNygh0VdNoVA",
-      "artist": "Pinkan Mambo",
-      "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
-      "played_at": "2026-12-21T05:30:50.753000Z",
-      "track": "Kasmaran",
-      "track_id": "1qlmjwK10E5WyevBuOgT8J"
-    },
-    {
-      "album": "No. Satu",
-      "album_id": "6wEqBiTDvjLqqff79FASCD",
-      "artist": "Ratu",
-      "artist_id": "44XAmn8OQeCCeigsJuju7D",
-      "played_at": "2026-12-21T05:27:03.694000Z",
-      "track": "Semakin Hari Semakin Cinta",
-      "track_id": "7hVEbkNPvMhhKM1R6UMnJK"
-    },
-    {
-      "album": "Take Me",
-      "album_id": "69ftN9B8qgkkoGIClNGTj4",
-      "artist": "Dreane",
-      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-      "played_at": "2026-12-21T05:21:56.366000Z",
-      "track": "Take Me",
-      "track_id": "0VuFk53c4raMOONjMCvT8E"
-    },
-    {
-      "album": "Rusty Guitar",
-      "album_id": "0MreJ054WU7zfLsQPR8vfz",
-      "artist": "Riri Mestica",
-      "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
-      "played_at": "2026-12-21T05:18:17.067000Z",
-      "track": "Rusty Guitar 2018",
-      "track_id": "4HEfDVLEUYkU1XVpHZICvs"
-    },
-    {
-      "album": "K.O.",
-      "album_id": "0fNR1kZbbC4qOIgOp1zuk3",
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "played_at": "2026-12-20T14:47:54.340000Z",
-      "track": "Kisah",
-      "track_id": "2y9L7Aibzu9wvVUhWYERvg"
     }
   ],
   "schema_version": 2,
@@ -3885,25 +3953,25 @@
     "current": {
       "days": 5,
       "end": "2026-12-21",
-      "plays": 255,
+      "plays": 263,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 5,
       "end": "2026-12-21",
-      "plays": 255,
+      "plays": 263,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 239,
-    "artists": 182,
+    "albums": 247,
+    "artists": 189,
     "days_played": 6,
     "first_day": "2026-12-15",
     "last_day": "2026-12-21",
-    "minutes": 1178.67,
-    "plays": 285,
-    "tracks": 270
+    "minutes": 1208.04,
+    "plays": 293,
+    "tracks": 278
   }
 }

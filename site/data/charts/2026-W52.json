@@ -49,15 +49,75 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Radical Face",
+      "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "id": "3kN131kyymtaEFQo14tfLr",
+      "movement": "new",
+      "name": "Ghost",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Widya",
       "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
       "id": "1usPXtpNIwIZwsO1plstz0",
       "movement": "new",
       "name": "Bossanova Jawa II",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "fun.",
+      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "7m7F7SQ3BXvIpvOgjW51Gp",
+      "movement": "new",
+      "name": "Some Nights",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Hollow Coves",
+      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+      "id": "37yGR6auNK3W1XbcDYfSjw",
+      "movement": "new",
+      "name": "Wanderlust",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kings of Leon",
+      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+      "id": "5CZR6ljD0x9fTiS4mh9wMp",
+      "movement": "new",
+      "name": "Only By The Night",
+      "peak_rank": 9,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "MGMT",
+      "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "id": "6mm1Skz3JE6AXneya9Nyiv",
+      "movement": "new",
+      "name": "Oracular Spectacular",
+      "peak_rank": 10,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -66,10 +126,10 @@
       "id": "4PpoArvsp1dNygh0VdNoVA",
       "movement": "new",
       "name": "Aku Tau Rasanya",
-      "peak_rank": 6,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +138,34 @@
       "id": "69ftN9B8qgkkoGIClNGTj4",
       "movement": "new",
       "name": "Take Me",
-      "peak_rank": 7,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Capital Cities",
+      "artist_id": "4gwpcMTbLWtBUlOijbVpuu",
+      "id": "3rLiil7YBkoGXLrFtwYcju",
+      "movement": "new",
+      "name": "In A Tidal Wave of Mystery",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Death Cab for Cutie",
+      "artist_id": "0YrtvWJMgSdVrk3SfNjTbx",
+      "id": "4guW5WPxFzHrXg04FPC9v9",
+      "movement": "new",
+      "name": "Plans",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +174,22 @@
       "id": "4OPGTU6h0zwNjPYVEDMev1",
       "movement": "new",
       "name": "Aturan Cinta",
-      "peak_rank": 8,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "id": "5GRnydamKvIeG46dycID6v",
+      "movement": "new",
+      "name": "Fleet Foxes",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
       "weeks_on_chart": 1
     }
   ],
@@ -139,9 +235,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "id": "5EM6xJN2QNk0cL7EEm9HR9",
       "movement": "new",
-      "name": "Widya",
+      "name": "Radical Face",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
@@ -149,9 +245,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "id": "1J5FRGnTQHfy4WLZgOP8OY",
       "movement": "new",
-      "name": "Pinkan Mambo",
+      "name": "Widya",
       "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
@@ -159,9 +255,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3jGBrkfigCO8a21DpyiOMa",
+      "id": "5nCi3BB41mBaMH9gfr6Su0",
       "movement": "new",
-      "name": "Dreane",
+      "name": "fun.",
       "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
@@ -169,13 +265,93 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3BdGivzytiHhSHQ7VF58jL",
+      "id": "7IAFAOtc9kTYNTizhLSWM6",
       "movement": "new",
-      "name": "Matter Mos",
+      "name": "Hollow Coves",
       "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
       "rank": 8,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "2qk9voo8llSGYcZ6xrBzKx",
+      "movement": "new",
+      "name": "Kings of Leon",
+      "peak_rank": 9,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "movement": "new",
+      "name": "MGMT",
+      "peak_rank": 10,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "movement": "new",
+      "name": "Pinkan Mambo",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "3jGBrkfigCO8a21DpyiOMa",
+      "movement": "new",
+      "name": "Dreane",
+      "peak_rank": 12,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "4gwpcMTbLWtBUlOijbVpuu",
+      "movement": "new",
+      "name": "Capital Cities",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "0YrtvWJMgSdVrk3SfNjTbx",
+      "movement": "new",
+      "name": "Death Cab for Cutie",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "3BdGivzytiHhSHQ7VF58jL",
+      "movement": "new",
+      "name": "Matter Mos",
+      "peak_rank": 15,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "movement": "new",
+      "name": "Fleet Foxes",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
       "weeks_on_chart": 1
     }
   ],
@@ -232,15 +408,75 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Radical Face",
+      "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "id": "6HTVZeVQ9J6Uiq6tHESxU9",
+      "movement": "new",
+      "name": "Welcome Home, Son",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Widya",
       "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
       "id": "6hRy885HAjfFXJXgOuaKcb",
       "movement": "new",
       "name": "Gambang Semarang",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "fun.",
+      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "5rgy6ghBq1eRApCkeUdJXf",
+      "movement": "new",
+      "name": "We Are Young (feat. Janelle Monáe)",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Hollow Coves",
+      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+      "id": "4sDbdBjuYQVdNNB4PiHUPo",
+      "movement": "new",
+      "name": "Coastline",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kings of Leon",
+      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+      "id": "5VGlqQANWDKJFl0MBG3sg2",
+      "movement": "new",
+      "name": "Use Somebody",
+      "peak_rank": 9,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "MGMT",
+      "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "id": "3FtYbEfBqAlGO46NUDQSAt",
+      "movement": "new",
+      "name": "Electric Feel",
+      "peak_rank": 10,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -249,10 +485,10 @@
       "id": "1qlmjwK10E5WyevBuOgT8J",
       "movement": "new",
       "name": "Kasmaran",
-      "peak_rank": 6,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -261,10 +497,34 @@
       "id": "0VuFk53c4raMOONjMCvT8E",
       "movement": "new",
       "name": "Take Me",
-      "peak_rank": 7,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Capital Cities",
+      "artist_id": "4gwpcMTbLWtBUlOijbVpuu",
+      "id": "5JVbvCHX10U2pLa5DEqGav",
+      "movement": "new",
+      "name": "Safe and Sound",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Death Cab for Cutie",
+      "artist_id": "0YrtvWJMgSdVrk3SfNjTbx",
+      "id": "2ndWbjiiNBEOrlfToKlABE",
+      "movement": "new",
+      "name": "I Will Follow You into the Dark",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -273,10 +533,22 @@
       "id": "41uRMOLg22R2CgQfPiF00L",
       "movement": "new",
       "name": "Aturan Cinta",
-      "peak_rank": 8,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "id": "0GegHVxeozw3rdjte45Bfx",
+      "movement": "new",
+      "name": "White Winter Hymnal",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
       "weeks_on_chart": 1
     }
   ],
