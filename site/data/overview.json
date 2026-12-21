@@ -1,452 +1,384 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 276,
+      "dated_plays": 284,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 276,
+      "dated_plays": 284,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 276,
+      "dated_plays": 284,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 276,
+      "dated_plays": 284,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 276,
+      "dated_plays": 284,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T14:47:54.340000Z",
+  "as_of": "2026-12-21T05:54:00.092000Z",
   "chart": {
     "albums": [
       {
-        "artist": "Norah Jones",
-        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-        "id": "3ArSFkv4OQOosOvYTrZNIl",
+        "artist": "Riri Mestica",
+        "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "0MreJ054WU7zfLsQPR8vfz",
         "movement": "new",
-        "name": "Come Away With Me (Super Deluxe Edition)",
+        "name": "Rusty Guitar",
         "peak_rank": 1,
-        "plays": 9,
+        "plays": 1,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Of Monsters and Men",
-        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-        "id": "3EFTmIZhmh99NqPm85vn8b",
+        "artist": "Nora",
+        "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "4T5I1okNyZ5BKLUa51UEYa",
         "movement": "new",
-        "name": "All is Love and Pain in the Mouse Parade",
+        "name": "Memori Hit",
         "peak_rank": 2,
-        "plays": 5,
+        "plays": 1,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Norah Jones",
-        "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-        "id": "7GaAXgbFSpcJOiLlFGYyOL",
+        "artist": "Ratu",
+        "artist_id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "6wEqBiTDvjLqqff79FASCD",
         "movement": "new",
-        "name": "Feels Like Home",
+        "name": "No. Satu",
         "peak_rank": 3,
-        "plays": 4,
+        "plays": 1,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Anggun",
-        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-        "id": "1ZaJ0s1WB4e0OlwmQu332v",
+        "artist": "Widya",
+        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "1usPXtpNIwIZwsO1plstz0",
         "movement": "new",
-        "name": "Best Of",
+        "name": "Bossanova Jawa II",
         "peak_rank": 4,
-        "plays": 3,
+        "plays": 1,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Padi",
-        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "id": "0nDCPJisoeMqIPBZu8L2Z1",
+        "artist": "Danar",
+        "artist_id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "4kM1iRXUWBgL3jYCRR5aZB",
         "movement": "new",
-        "name": "Lain Dunia",
+        "name": "Nuansa Romansa",
         "peak_rank": 5,
-        "plays": 3,
+        "plays": 1,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Andra & The Backbone",
-        "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-        "id": "4wbSuyTH7N2J9bEcQICdw3",
+        "artist": "Pinkan Mambo",
+        "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
+        "id": "4PpoArvsp1dNygh0VdNoVA",
         "movement": "new",
-        "name": "Season 2",
+        "name": "Aku Tau Rasanya",
         "peak_rank": 6,
-        "plays": 3,
+        "plays": 1,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Rnjb Beats",
-        "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-        "id": "7HR1fm1dJEryGWTo2pTDTA",
+        "artist": "Dreane",
+        "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+        "id": "69ftN9B8qgkkoGIClNGTj4",
         "movement": "new",
-        "name": "Last Chapter",
+        "name": "Take Me",
         "peak_rank": 7,
-        "plays": 3,
+        "plays": 1,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "artist": "John Mayer",
-        "artist_id": "0hEurMDQu99nJRq8pTxO14",
-        "id": "2gR5VChCr7aKQ2Ybk6vpf3",
+        "artist": "Matter Mos",
+        "artist_id": "3BdGivzytiHhSHQ7VF58jL",
+        "id": "4OPGTU6h0zwNjPYVEDMev1",
         "movement": "new",
-        "name": "Continuum",
+        "name": "Aturan Cinta",
         "peak_rank": 8,
-        "plays": 3,
+        "plays": 1,
         "previous_rank": null,
         "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Of Monsters and Men",
-        "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-        "id": "3jk6oyfKCny48ZYb1CPjLa",
-        "movement": "new",
-        "name": "FEVER DREAM",
-        "peak_rank": 9,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Avenged Sevenfold",
-        "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-        "id": "55tK4Ab7XHTOKkw0xDz3AA",
-        "movement": "new",
-        "name": "City of Evil",
-        "peak_rank": 10,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 10,
         "weeks_on_chart": 1
       }
     ],
     "artists": [
       {
-        "id": "2Kx7MNY7cI1ENniW7vT30N",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Norah Jones",
+        "name": "Riri Mestica",
         "peak_rank": 1,
-        "plays": 18,
+        "plays": 1,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "id": "4dwdTW1Lfiq0cM8nBAqIIz",
+        "id": "6SjcUon0IVBu3SwvwyXlkb",
         "movement": "new",
-        "name": "Of Monsters and Men",
+        "name": "Nora",
         "peak_rank": 2,
-        "plays": 15,
+        "plays": 1,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "id": "4gzpq5DPGxSnKTe4SA8HAU",
+        "id": "44XAmn8OQeCCeigsJuju7D",
         "movement": "new",
-        "name": "Coldplay",
+        "name": "Ratu",
         "peak_rank": 3,
-        "plays": 10,
+        "plays": 1,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "id": "0p4nmQO2msCgU4IF37Wi3j",
+        "id": "1J5FRGnTQHfy4WLZgOP8OY",
         "movement": "new",
-        "name": "Avril Lavigne",
+        "name": "Widya",
         "peak_rank": 4,
-        "plays": 7,
+        "plays": 1,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "Base Jam",
+        "name": "Danar",
         "peak_rank": 5,
-        "plays": 5,
+        "plays": 1,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "0x2UsqHWuuMOm3UV4kyzpZ",
         "movement": "new",
-        "name": "Kla Project",
+        "name": "Pinkan Mambo",
         "peak_rank": 6,
-        "plays": 4,
+        "plays": 1,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "id": "3jGBrkfigCO8a21DpyiOMa",
         "movement": "new",
-        "name": "Padi",
+        "name": "Dreane",
         "peak_rank": 7,
-        "plays": 4,
+        "plays": 1,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "id": "48bKH1ugFBhERC1rdojP9d",
+        "id": "3BdGivzytiHhSHQ7VF58jL",
         "movement": "new",
-        "name": "Dewa 19",
+        "name": "Matter Mos",
         "peak_rank": 8,
-        "plays": 4,
+        "plays": 1,
         "previous_rank": null,
         "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "6fNmOWQzfOVyHLQ2UqUQew",
-        "movement": "new",
-        "name": "Eva Cassidy",
-        "peak_rank": 9,
-        "plays": 4,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "3ahVFszO9ucf8JQLCNQeYA",
-        "movement": "new",
-        "name": "Anggun",
-        "peak_rank": 10,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 10,
         "weeks_on_chart": 1
       }
     ],
     "tracks": [
       {
-        "artist": "Avenged Sevenfold",
-        "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-        "id": "3PrvYgv97s5U752pIpDMNf",
+        "artist": "Riri Mestica",
+        "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "4HEfDVLEUYkU1XVpHZICvs",
         "movement": "new",
-        "name": "M.I.A.",
+        "name": "Rusty Guitar 2018",
         "peak_rank": 1,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Anggun",
-        "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-        "id": "3OBfA30SZZcnxvunS4NtOU",
+        "artist": "Nora",
+        "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "0enUXoZNWeWfeHWA6KLmqh",
         "movement": "new",
-        "name": "Mimpi",
+        "name": "Di Persimpangan Dilema",
         "peak_rank": 2,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Padi",
-        "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "id": "0GI6KBji23F1191IABn0FL",
+        "artist": "Ratu",
+        "artist_id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "7hVEbkNPvMhhKM1R6UMnJK",
         "movement": "new",
-        "name": "Begitu Indah",
+        "name": "Semakin Hari Semakin Cinta",
         "peak_rank": 3,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Rafika Duri",
-        "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-        "id": "0BunGQl83pcs99Gx6YgGNX",
+        "artist": "Widya",
+        "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+        "id": "6hRy885HAjfFXJXgOuaKcb",
         "movement": "new",
-        "name": "Semesra Pesona",
+        "name": "Gambang Semarang",
         "peak_rank": 4,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Boomerang",
-        "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-        "id": "2y9L7Aibzu9wvVUhWYERvg",
+        "artist": "Danar",
+        "artist_id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "3LwX0Ikils12jvt5sWsAmo",
         "movement": "new",
-        "name": "Kisah",
+        "name": "Nuansa Romansa",
         "peak_rank": 5,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Ahmad Band",
-        "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-        "id": "0YXvBsyi6PWxVva36Ducsa",
+        "artist": "Pinkan Mambo",
+        "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
+        "id": "1qlmjwK10E5WyevBuOgT8J",
         "movement": "new",
-        "name": "Aku Cinta Kau dan Dia",
+        "name": "Kasmaran",
         "peak_rank": 6,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Tarrarin",
-        "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-        "id": "5p1DHBFL8o3NZRJFsnE4c1",
+        "artist": "Dreane",
+        "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+        "id": "0VuFk53c4raMOONjMCvT8E",
         "movement": "new",
-        "name": "Wanita",
+        "name": "Take Me",
         "peak_rank": 7,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Rnjb Beats",
-        "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-        "id": "7GboXuQoFbERuCVdujXuHP",
+        "artist": "Matter Mos",
+        "artist_id": "3BdGivzytiHhSHQ7VF58jL",
+        "id": "41uRMOLg22R2CgQfPiF00L",
         "movement": "new",
-        "name": "Back to Reality",
+        "name": "Aturan Cinta",
         "peak_rank": 8,
-        "plays": 2,
+        "plays": 1,
         "previous_rank": null,
         "rank": 8,
         "weeks_on_chart": 1
-      },
-      {
-        "artist": "Eric Martin",
-        "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-        "id": "6RW5iCYkTOmfuDn53yqOiZ",
-        "movement": "new",
-        "name": "I Love The Way You Love Me",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Alexa",
-        "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
-        "id": "2A0O5BDYaSrrEcDKvF9Aoo",
-        "movement": "new",
-        "name": "Sampai Kapan",
-        "peak_rank": 10,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 10,
-        "weeks_on_chart": 1
       }
     ],
-    "week": "2026-W51",
-    "week_end": "2026-12-20",
-    "week_start": "2026-12-14"
+    "week": "2026-W52",
+    "week_end": "2026-12-27",
+    "week_start": "2026-12-21"
   },
   "origin": {
     "30d": {
       "abroad": {
         "plays": 76,
-        "share": 0.28
+        "share": 0.27
       },
       "local": {
-        "plays": 120,
+        "plays": 123,
         "share": 0.43
       },
       "unknown": {
-        "plays": 80,
-        "share": 0.29
+        "plays": 85,
+        "share": 0.3
       }
     },
     "365d": {
       "abroad": {
         "plays": 76,
-        "share": 0.28
+        "share": 0.27
       },
       "local": {
-        "plays": 120,
+        "plays": 123,
         "share": 0.43
       },
       "unknown": {
-        "plays": 80,
-        "share": 0.29
+        "plays": 85,
+        "share": 0.3
       }
     },
     "7d": {
       "abroad": {
         "plays": 76,
-        "share": 0.28
+        "share": 0.27
       },
       "local": {
-        "plays": 120,
+        "plays": 123,
         "share": 0.43
       },
       "unknown": {
-        "plays": 80,
-        "share": 0.29
+        "plays": 85,
+        "share": 0.3
       }
     },
     "90d": {
       "abroad": {
         "plays": 76,
-        "share": 0.28
+        "share": 0.27
       },
       "local": {
-        "plays": 120,
+        "plays": 123,
         "share": 0.43
       },
       "unknown": {
-        "plays": 80,
-        "share": 0.29
+        "plays": 85,
+        "share": 0.3
       }
     },
     "all": {
       "abroad": {
         "plays": 76,
-        "share": 0.28
+        "share": 0.27
       },
       "local": {
-        "plays": 120,
+        "plays": 123,
         "share": 0.43
       },
       "unknown": {
-        "plays": 80,
-        "share": 0.29
+        "plays": 85,
+        "share": 0.3
       }
     }
   },
@@ -472,8 +404,8 @@
             0,
             0,
             0,
-            0,
-            9
+            9,
+            0
           ]
         },
         {
@@ -495,8 +427,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -518,8 +450,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -541,8 +473,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -564,8 +496,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -587,8 +519,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -610,8 +542,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -633,8 +565,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -656,8 +588,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -679,8 +611,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ],
@@ -702,8 +634,8 @@
             0,
             0,
             0,
-            0,
-            18
+            18,
+            0
           ]
         },
         {
@@ -723,8 +655,8 @@
             0,
             0,
             0,
-            0,
-            15
+            15,
+            0
           ]
         },
         {
@@ -744,8 +676,8 @@
             0,
             0,
             0,
-            0,
-            10
+            10,
+            0
           ]
         },
         {
@@ -765,8 +697,8 @@
             0,
             0,
             0,
-            0,
-            7
+            7,
+            0
           ]
         },
         {
@@ -786,8 +718,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -807,8 +739,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -828,8 +760,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -849,8 +781,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -870,8 +802,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -891,8 +823,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -916,8 +848,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -939,8 +871,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -962,8 +894,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -985,8 +917,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1008,8 +940,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1031,8 +963,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1054,8 +986,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1077,8 +1009,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1100,8 +1032,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1123,8 +1055,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ]
@@ -1150,8 +1082,8 @@
             0,
             0,
             0,
-            0,
-            9
+            9,
+            0
           ]
         },
         {
@@ -1173,8 +1105,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -1196,8 +1128,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1219,8 +1151,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1242,8 +1174,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1265,8 +1197,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1288,8 +1220,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1311,8 +1243,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1334,8 +1266,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1357,8 +1289,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ],
@@ -1380,8 +1312,8 @@
             0,
             0,
             0,
-            0,
-            18
+            18,
+            0
           ]
         },
         {
@@ -1401,8 +1333,8 @@
             0,
             0,
             0,
-            0,
-            15
+            15,
+            0
           ]
         },
         {
@@ -1422,8 +1354,8 @@
             0,
             0,
             0,
-            0,
-            10
+            10,
+            0
           ]
         },
         {
@@ -1443,8 +1375,8 @@
             0,
             0,
             0,
-            0,
-            7
+            7,
+            0
           ]
         },
         {
@@ -1464,8 +1396,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -1485,8 +1417,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1506,8 +1438,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1527,8 +1459,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1548,8 +1480,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1569,8 +1501,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -1594,8 +1526,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1617,8 +1549,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1640,8 +1572,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1663,8 +1595,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1686,8 +1618,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1709,8 +1641,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1732,8 +1664,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1755,8 +1687,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1778,8 +1710,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -1801,8 +1733,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ]
@@ -1828,8 +1760,8 @@
             0,
             0,
             0,
-            0,
-            9
+            9,
+            0
           ]
         },
         {
@@ -1851,8 +1783,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -1874,8 +1806,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -1897,8 +1829,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1920,8 +1852,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1943,8 +1875,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1966,8 +1898,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -1989,8 +1921,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2012,8 +1944,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2035,8 +1967,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ],
@@ -2058,8 +1990,8 @@
             0,
             0,
             0,
-            0,
-            18
+            18,
+            0
           ]
         },
         {
@@ -2079,8 +2011,8 @@
             0,
             0,
             0,
-            0,
-            15
+            15,
+            0
           ]
         },
         {
@@ -2100,8 +2032,8 @@
             0,
             0,
             0,
-            0,
-            10
+            10,
+            0
           ]
         },
         {
@@ -2121,8 +2053,8 @@
             0,
             0,
             0,
-            0,
-            7
+            7,
+            0
           ]
         },
         {
@@ -2142,8 +2074,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -2163,8 +2095,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2184,8 +2116,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2205,8 +2137,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2226,8 +2158,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2247,8 +2179,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -2272,8 +2204,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2295,8 +2227,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2318,8 +2250,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2341,8 +2273,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2364,8 +2296,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2387,8 +2319,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2410,8 +2342,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2433,8 +2365,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2456,8 +2388,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2479,8 +2411,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ]
@@ -2506,8 +2438,8 @@
             0,
             0,
             0,
-            0,
-            9
+            9,
+            0
           ]
         },
         {
@@ -2529,8 +2461,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -2552,8 +2484,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2575,8 +2507,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2598,8 +2530,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2621,8 +2553,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2644,8 +2576,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2667,8 +2599,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2690,8 +2622,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -2713,8 +2645,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ],
@@ -2736,8 +2668,8 @@
             0,
             0,
             0,
-            0,
-            18
+            18,
+            0
           ]
         },
         {
@@ -2757,8 +2689,8 @@
             0,
             0,
             0,
-            0,
-            15
+            15,
+            0
           ]
         },
         {
@@ -2778,8 +2710,8 @@
             0,
             0,
             0,
-            0,
-            10
+            10,
+            0
           ]
         },
         {
@@ -2799,8 +2731,8 @@
             0,
             0,
             0,
-            0,
-            7
+            7,
+            0
           ]
         },
         {
@@ -2820,8 +2752,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -2841,8 +2773,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2862,8 +2794,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2883,8 +2815,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2904,8 +2836,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -2925,8 +2857,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -2950,8 +2882,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2973,8 +2905,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -2996,8 +2928,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3019,8 +2951,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3042,8 +2974,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3065,8 +2997,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3088,8 +3020,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3111,8 +3043,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3134,8 +3066,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3157,8 +3089,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ]
@@ -3184,8 +3116,8 @@
             0,
             0,
             0,
-            0,
-            9
+            9,
+            0
           ]
         },
         {
@@ -3207,8 +3139,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -3230,8 +3162,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -3253,8 +3185,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3276,8 +3208,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3299,8 +3231,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3322,8 +3254,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3345,8 +3277,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3368,8 +3300,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         },
         {
@@ -3391,8 +3323,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ],
@@ -3414,8 +3346,8 @@
             0,
             0,
             0,
-            0,
-            18
+            18,
+            0
           ]
         },
         {
@@ -3435,8 +3367,8 @@
             0,
             0,
             0,
-            0,
-            15
+            15,
+            0
           ]
         },
         {
@@ -3456,8 +3388,8 @@
             0,
             0,
             0,
-            0,
-            10
+            10,
+            0
           ]
         },
         {
@@ -3477,8 +3409,8 @@
             0,
             0,
             0,
-            0,
-            7
+            7,
+            0
           ]
         },
         {
@@ -3498,8 +3430,8 @@
             0,
             0,
             0,
-            0,
-            5
+            5,
+            0
           ]
         },
         {
@@ -3519,8 +3451,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -3540,8 +3472,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -3561,8 +3493,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -3582,8 +3514,8 @@
             0,
             0,
             0,
-            0,
-            4
+            4,
+            0
           ]
         },
         {
@@ -3603,8 +3535,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -3628,8 +3560,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3651,8 +3583,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3674,8 +3606,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3697,8 +3629,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3720,8 +3652,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3743,8 +3675,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3766,8 +3698,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3789,8 +3721,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3812,8 +3744,8 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         },
         {
@@ -3835,14 +3767,86 @@
             0,
             0,
             0,
-            0,
-            2
+            2,
+            0
           ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "Nuansa Romansa",
+      "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "played_at": "2026-12-21T05:54:00.092000Z",
+      "track": "Nuansa Romansa",
+      "track_id": "3LwX0Ikils12jvt5sWsAmo"
+    },
+    {
+      "album": "Bossanova Jawa II",
+      "album_id": "1usPXtpNIwIZwsO1plstz0",
+      "artist": "Widya",
+      "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "played_at": "2026-12-21T05:43:30.910000Z",
+      "track": "Gambang Semarang",
+      "track_id": "6hRy885HAjfFXJXgOuaKcb"
+    },
+    {
+      "album": "Memori Hit",
+      "album_id": "4T5I1okNyZ5BKLUa51UEYa",
+      "artist": "Nora",
+      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
+      "played_at": "2026-12-21T05:38:53.141000Z",
+      "track": "Di Persimpangan Dilema",
+      "track_id": "0enUXoZNWeWfeHWA6KLmqh"
+    },
+    {
+      "album": "Aturan Cinta",
+      "album_id": "4OPGTU6h0zwNjPYVEDMev1",
+      "artist": "Matter Mos",
+      "artist_id": "3BdGivzytiHhSHQ7VF58jL",
+      "played_at": "2026-12-21T05:33:33.866000Z",
+      "track": "Aturan Cinta",
+      "track_id": "41uRMOLg22R2CgQfPiF00L"
+    },
+    {
+      "album": "Aku Tau Rasanya",
+      "album_id": "4PpoArvsp1dNygh0VdNoVA",
+      "artist": "Pinkan Mambo",
+      "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "played_at": "2026-12-21T05:30:50.753000Z",
+      "track": "Kasmaran",
+      "track_id": "1qlmjwK10E5WyevBuOgT8J"
+    },
+    {
+      "album": "No. Satu",
+      "album_id": "6wEqBiTDvjLqqff79FASCD",
+      "artist": "Ratu",
+      "artist_id": "44XAmn8OQeCCeigsJuju7D",
+      "played_at": "2026-12-21T05:27:03.694000Z",
+      "track": "Semakin Hari Semakin Cinta",
+      "track_id": "7hVEbkNPvMhhKM1R6UMnJK"
+    },
+    {
+      "album": "Take Me",
+      "album_id": "69ftN9B8qgkkoGIClNGTj4",
+      "artist": "Dreane",
+      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+      "played_at": "2026-12-21T05:21:56.366000Z",
+      "track": "Take Me",
+      "track_id": "0VuFk53c4raMOONjMCvT8E"
+    },
+    {
+      "album": "Rusty Guitar",
+      "album_id": "0MreJ054WU7zfLsQPR8vfz",
+      "artist": "Riri Mestica",
+      "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+      "played_at": "2026-12-21T05:18:17.067000Z",
+      "track": "Rusty Guitar 2018",
+      "track_id": "4HEfDVLEUYkU1XVpHZICvs"
+    },
     {
       "album": "K.O.",
       "album_id": "0fNR1kZbbC4qOIgOp1zuk3",
@@ -3860,83 +3864,10 @@
       "played_at": "2026-12-20T14:34:49.898000Z",
       "track": "Rindu",
       "track_id": "0IBAoGjKwjoHCDToDvghZa"
-    },
-    {
-      "album": "Somewhere In The Middle",
-      "album_id": "7KdMIsje0OZjIwvi6IjibD",
-      "artist": "Eric Martin",
-      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-      "played_at": "2026-12-20T14:30:28.889000Z",
-      "track": "I Love The Way You Love Me",
-      "track_id": "6RW5iCYkTOmfuDn53yqOiZ"
-    },
-    {
-      "album": "Selamanya Cinta",
-      "album_id": "29fCaoyPjyl7y4w1kvD8JF",
-      "artist": "Yana Julio",
-      "artist_id": "1P5ZkOEU00s2RZrKiFRhAj",
-      "played_at": "2026-12-20T14:26:51.383000Z",
-      "track": "Selamanya Cinta",
-      "track_id": "2qYqhTgcbMOkYAs7SJ6QXb"
-    },
-    {
-      "album": "Daydream",
-      "album_id": "1ibYM4abQtSVQFQWvDSo4J",
-      "artist": "Mariah Carey",
-      "artist_id": "4iHNK0tOyZPYnBU7nGAgpQ",
-      "played_at": "2026-12-20T14:21:42.298000Z",
-      "track": "Fantasy",
-      "track_id": "6xkryXuiZU360Lngd4sx13"
-    },
-    {
-      "album": "Duophonic",
-      "album_id": "2qSjYxNL8dN8QCTTQyuNOA",
-      "artist": "Charles & Eddie",
-      "artist_id": "5rIhaCHkbFVvLJpKHWwOJD",
-      "played_at": "2026-12-20T14:17:38.328000Z",
-      "track": "Would I Lie To You?",
-      "track_id": "3PkvYP6223QO3xlW2THd1x"
-    },
-    {
-      "album": "Best Of",
-      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
-      "artist": "Anggun",
-      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-      "played_at": "2026-12-20T14:12:58.253000Z",
-      "track": "Mimpi",
-      "track_id": "3OBfA30SZZcnxvunS4NtOU"
-    },
-    {
-      "album": "Katon Bagaskara",
-      "album_id": "4nHbXUT1dj3GB9dBw8SGcy",
-      "artist": "Katon Bagaskara",
-      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
-      "played_at": "2026-12-20T14:07:19.639000Z",
-      "track": "Dinda, Dimana",
-      "track_id": "5vw4kVuPFfAOXRB1k1HtKg"
-    },
-    {
-      "album": "Retro Active",
-      "album_id": "51JMDhly9GKYXgFrOekyIR",
-      "artist": "Def Leppard",
-      "artist_id": "6H1RjVyNruCmrBEWRbD0VZ",
-      "played_at": "2026-12-20T14:02:25.351000Z",
-      "track": "Two Steps Behind - String / Acoustic Version",
-      "track_id": "0hJnqEmo8DeMmRhh6mwAof"
-    },
-    {
-      "album": "Rasa Cintaku",
-      "album_id": "2jjM0XLupCKIC8yRd2wEQs",
-      "artist": "Mayang Sari",
-      "artist_id": "6bhLnfkKiudS5Hyn9OErVP",
-      "played_at": "2026-12-20T13:58:08.397000Z",
-      "track": "Rasa Cintaku",
-      "track_id": "4LgNta7Ptccevof5zZBDkV"
     }
   ],
   "schema_version": 2,
   "sparkline_weeks": [
-    "2026-W40",
     "2026-W41",
     "2026-W42",
     "2026-W43",
@@ -3947,31 +3878,32 @@
     "2026-W48",
     "2026-W49",
     "2026-W50",
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
   ],
   "streaks": {
     "current": {
-      "days": 4,
-      "end": "2026-12-20",
-      "plays": 246,
+      "days": 5,
+      "end": "2026-12-21",
+      "plays": 254,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 4,
-      "end": "2026-12-20",
-      "plays": 246,
+      "days": 5,
+      "end": "2026-12-21",
+      "plays": 254,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 231,
-    "artists": 175,
-    "days_played": 5,
+    "albums": 239,
+    "artists": 182,
+    "days_played": 6,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-20",
-    "minutes": 1137.84,
-    "plays": 276,
-    "tracks": 262
+    "last_day": "2026-12-21",
+    "minutes": 1174.67,
+    "plays": 284,
+    "tracks": 270
   }
 }

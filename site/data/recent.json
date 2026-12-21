@@ -1,6 +1,78 @@
 {
   "plays": [
     {
+      "album": "Nuansa Romansa",
+      "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "played_at": "2026-12-21T05:54:00.092000Z",
+      "track": "Nuansa Romansa",
+      "track_id": "3LwX0Ikils12jvt5sWsAmo"
+    },
+    {
+      "album": "Bossanova Jawa II",
+      "album_id": "1usPXtpNIwIZwsO1plstz0",
+      "artist": "Widya",
+      "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "played_at": "2026-12-21T05:43:30.910000Z",
+      "track": "Gambang Semarang",
+      "track_id": "6hRy885HAjfFXJXgOuaKcb"
+    },
+    {
+      "album": "Memori Hit",
+      "album_id": "4T5I1okNyZ5BKLUa51UEYa",
+      "artist": "Nora",
+      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
+      "played_at": "2026-12-21T05:38:53.141000Z",
+      "track": "Di Persimpangan Dilema",
+      "track_id": "0enUXoZNWeWfeHWA6KLmqh"
+    },
+    {
+      "album": "Aturan Cinta",
+      "album_id": "4OPGTU6h0zwNjPYVEDMev1",
+      "artist": "Matter Mos",
+      "artist_id": "3BdGivzytiHhSHQ7VF58jL",
+      "played_at": "2026-12-21T05:33:33.866000Z",
+      "track": "Aturan Cinta",
+      "track_id": "41uRMOLg22R2CgQfPiF00L"
+    },
+    {
+      "album": "Aku Tau Rasanya",
+      "album_id": "4PpoArvsp1dNygh0VdNoVA",
+      "artist": "Pinkan Mambo",
+      "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "played_at": "2026-12-21T05:30:50.753000Z",
+      "track": "Kasmaran",
+      "track_id": "1qlmjwK10E5WyevBuOgT8J"
+    },
+    {
+      "album": "No. Satu",
+      "album_id": "6wEqBiTDvjLqqff79FASCD",
+      "artist": "Ratu",
+      "artist_id": "44XAmn8OQeCCeigsJuju7D",
+      "played_at": "2026-12-21T05:27:03.694000Z",
+      "track": "Semakin Hari Semakin Cinta",
+      "track_id": "7hVEbkNPvMhhKM1R6UMnJK"
+    },
+    {
+      "album": "Take Me",
+      "album_id": "69ftN9B8qgkkoGIClNGTj4",
+      "artist": "Dreane",
+      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+      "played_at": "2026-12-21T05:21:56.366000Z",
+      "track": "Take Me",
+      "track_id": "0VuFk53c4raMOONjMCvT8E"
+    },
+    {
+      "album": "Rusty Guitar",
+      "album_id": "0MreJ054WU7zfLsQPR8vfz",
+      "artist": "Riri Mestica",
+      "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+      "played_at": "2026-12-21T05:18:17.067000Z",
+      "track": "Rusty Guitar 2018",
+      "track_id": "4HEfDVLEUYkU1XVpHZICvs"
+    },
+    {
       "album": "K.O.",
       "album_id": "0fNR1kZbbC4qOIgOp1zuk3",
       "artist": "Boomerang",
@@ -827,78 +899,6 @@
       "played_at": "2026-12-19T12:17:33.786000Z",
       "track": "Mrs. Cold",
       "track_id": "3iQH0cryu5TRe2GMhF9ZFZ"
-    },
-    {
-      "album": "On How Life Is",
-      "album_id": "50DkoLL4ArRVXhWx9ssQSe",
-      "artist": "Macy Gray",
-      "artist_id": "4ylR3zwA0zaapAu94fktwa",
-      "played_at": "2026-12-19T12:14:12.059000Z",
-      "track": "I Try",
-      "track_id": "5TAf4lnZCZTLlZHNZMLFLi"
-    },
-    {
-      "album": "American Tune",
-      "album_id": "1J0XIdXJbglxTJW65Jcsre",
-      "artist": "Eva Cassidy",
-      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
-      "played_at": "2026-12-19T12:10:12.157000Z",
-      "track": "True Colors (American Tune)",
-      "track_id": "7iYvpjSQ9OuXTAMGSRiLJZ"
-    },
-    {
-      "album": "Luck Of The Draw",
-      "album_id": "6blrkOZ0VmkhYPjfoD7eqf",
-      "artist": "Bonnie Raitt",
-      "artist_id": "4KDyYWR7IpxZ7xrdYbKrqY",
-      "played_at": "2026-12-19T12:05:20.859000Z",
-      "track": "I Can't Make You Love Me",
-      "track_id": "69uJi5QsBtqlYkGURTBli8"
-    },
-    {
-      "album": "Feels Like Home",
-      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-19T11:59:47.256000Z",
-      "track": "What Am I To You?",
-      "track_id": "0AMKZWRgdFfGYYTxiWrwwH"
-    },
-    {
-      "album": "Continuum",
-      "album_id": "2gR5VChCr7aKQ2Ybk6vpf3",
-      "artist": "John Mayer",
-      "artist_id": "0hEurMDQu99nJRq8pTxO14",
-      "played_at": "2026-12-19T11:56:16.756000Z",
-      "track": "Waiting On the World to Change",
-      "track_id": "1lRmQ9D6oNYiuCXdGlKCs0"
-    },
-    {
-      "album": "Trouble",
-      "album_id": "0YWVOgUZl59PurjohaioRw",
-      "artist": "Ray LaMontagne",
-      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
-      "played_at": "2026-12-19T11:52:55.657000Z",
-      "track": "Hold You in My Arms",
-      "track_id": "0OiCqRaoKK6nuSIty8zHjl"
-    },
-    {
-      "album": "The Stranger",
-      "album_id": "3IILMjMMnoN2sKzgesX8KV",
-      "artist": "Billy Joel",
-      "artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
-      "played_at": "2026-12-19T11:47:48.943000Z",
-      "track": "Just the Way You Are",
-      "track_id": "06RdYCp0UxsBtWsonHfSZz"
-    },
-    {
-      "album": "Fly Me to the Moon (Acoustic)",
-      "album_id": "1ovLgVpS60gnpjz8l5ebnw",
-      "artist": "Angelina Jordan",
-      "artist_id": "0iQDOaYEA5i9RAF0Z73iXb",
-      "played_at": "2026-12-19T11:42:57.921000Z",
-      "track": "Fly Me to the Moon - Acoustic",
-      "track_id": "3pPHbJUQ7BjG7FWXn1uLcD"
     }
   ],
   "schema_version": 2
