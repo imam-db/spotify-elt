@@ -1,15 +1,15 @@
 {
   "albums": 4,
   "best_chart_rank": 5,
-  "days_played": 2,
+  "days_played": 3,
   "first_played_at": "2026-12-17T07:40:54.211000Z",
   "id": "1cmNv6nRmcxsTGv3o8PHoB",
-  "last_played_at": "2026-12-20T14:34:49.898000Z",
-  "minutes": 19.94,
+  "last_played_at": "2026-12-21T11:58:42.292000Z",
+  "minutes": 24.1,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 6
     }
   ],
   "name": "Base Jam",
@@ -17,14 +17,14 @@
     "plays": 5,
     "week": "2026-W51"
   },
-  "plays": 5,
+  "plays": 6,
   "rank": 5,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "47oVfzFx2G0GvcWqlArdt8",
       "name": "Base Jam 2",
-      "plays": 2
+      "plays": 3
     },
     {
       "id": "4J4BJrPxNwjDfHy8wNxaeO",
@@ -44,6 +44,11 @@
   ],
   "top_tracks": [
     {
+      "id": "5bRMHG4XlYlbISP2EjSpx0",
+      "name": "Jatuh Cinta",
+      "plays": 2
+    },
+    {
       "id": "0IBAoGjKwjoHCDToDvghZa",
       "name": "Rindu",
       "plays": 1
@@ -59,16 +64,11 @@
       "plays": 1
     },
     {
-      "id": "5bRMHG4XlYlbISP2EjSpx0",
-      "name": "Jatuh Cinta",
-      "plays": 1
-    },
-    {
       "id": "7CmRsh8wYGHVdDdRCYPz0u",
       "name": "Bukan Pujangga",
       "plays": 1
     }
   ],
   "tracks": 5,
-  "weeks_on_chart": 1
+  "weeks_on_chart": 2
 }

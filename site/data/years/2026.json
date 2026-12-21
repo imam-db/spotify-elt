@@ -1,6 +1,6 @@
 {
-  "albums": 247,
-  "artists": 189,
+  "albums": 251,
+  "artists": 192,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -24,17 +24,17 @@
     11,
     23,
     21,
+    16,
     15,
-    15,
-    17,
-    21,
+    18,
+    24,
     51,
     24,
     14,
     0
   ],
-  "last_played_at": "2026-12-21T09:46:50.206000Z",
-  "minutes": 1208.04,
+  "last_played_at": "2026-12-21T12:11:34.054000Z",
+  "minutes": 1228.94,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 189,
-      "plays": 293
+      "new_artists": 192,
+      "plays": 298
     }
   ],
   "origin": {
@@ -104,11 +104,11 @@
         "share": 0.26
       },
       "local": {
-        "plays": 123,
+        "plays": 126,
         "share": 0.42
       },
       "unknown": {
-        "plays": 94,
+        "plays": 96,
         "share": 0.32
       }
     },
@@ -181,16 +181,16 @@
       },
       {
         "abroad": 76,
-        "local": 123,
+        "local": 126,
         "month": "2026-12",
-        "unknown": 94
+        "unknown": 96
       }
     ],
     "top_local_artists": [
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
-        "plays": 5,
+        "plays": 6,
         "rank": 1
       },
       {
@@ -224,35 +224,35 @@
         "rank": 6
       },
       {
+        "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+        "name": "Reza Artamevia",
+        "plays": 3,
+        "rank": 7
+      },
+      {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "4ucwey7FxkHXkLK7jSfevU",
         "name": "Andra & The Backbone",
         "plays": 3,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 3,
-        "rank": 9
-      },
-      {
-        "id": "1sqYIwXAmhrcSTsYmsTFAr",
-        "name": "Ari Lasso",
-        "plays": 3,
         "rank": 10
       }
     ]
   },
-  "plays": 293,
+  "plays": 298,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 293,
+    "dated_plays": 298,
     "decades": [
       {
         "decade": 1960,
@@ -271,27 +271,27 @@
       },
       {
         "decade": 1990,
-        "plays": 64,
+        "plays": 65,
         "share": 0.22
       },
       {
         "decade": 2000,
-        "plays": 99,
+        "plays": 102,
         "share": 0.34
       },
       {
         "decade": 2010,
         "plays": 58,
-        "share": 0.2
+        "share": 0.19
       },
       {
         "decade": 2020,
-        "plays": 63,
+        "plays": 64,
         "share": 0.21
       }
     ],
     "mean_age_years": 18.2,
-    "median_age_years": 20.0,
+    "median_age_years": 19.5,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 293,
+        "dated_plays": 298,
         "low_sample": false,
-        "median_age_years": 20.0,
+        "median_age_years": 19.5,
         "month": "2026-12"
       }
     ],
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.08
+    "reissue_share": 0.07
   },
   "top_albums": [
     {
@@ -428,12 +428,20 @@
       "rank": 6
     },
     {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "47oVfzFx2G0GvcWqlArdt8",
+      "name": "Base Jam 2",
+      "plays": 3,
+      "rank": 7
+    },
+    {
       "artist": "Rnjb Beats",
       "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
       "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "John Mayer",
@@ -441,7 +449,7 @@
       "id": "2gR5VChCr7aKQ2Ybk6vpf3",
       "name": "Continuum",
       "plays": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Of Monsters and Men",
@@ -449,14 +457,6 @@
       "id": "3jk6oyfKCny48ZYb1CPjLa",
       "name": "FEVER DREAM",
       "plays": 3,
-      "rank": 9
-    },
-    {
-      "artist": "Avenged Sevenfold",
-      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-      "id": "55tK4Ab7XHTOKkw0xDz3AA",
-      "name": "City of Evil",
-      "plays": 2,
       "rank": 10
     }
   ],
@@ -488,7 +488,7 @@
     {
       "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "name": "Base Jam",
-      "plays": 5,
+      "plays": 6,
       "rank": 5
     },
     {
@@ -588,22 +588,22 @@
       "rank": 8
     },
     {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "5bRMHG4XlYlbISP2EjSpx0",
+      "name": "Jatuh Cinta",
+      "plays": 2,
+      "rank": 9
+    },
+    {
       "artist": "Danar",
       "artist_id": "324cP6fYaUtaQiGyc2UViq",
       "id": "3LwX0Ikils12jvt5sWsAmo",
       "name": "Nuansa Romansa",
       "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Eric Martin",
-      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-      "id": "6RW5iCYkTOmfuDn53yqOiZ",
-      "name": "I Love The Way You Love Me",
-      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 278,
+  "tracks": 282,
   "year": 2026
 }
