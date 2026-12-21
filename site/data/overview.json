@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 275,
+      "dated_plays": 276,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 275,
+      "dated_plays": 276,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 275,
+      "dated_plays": 276,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 275,
+      "dated_plays": 276,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 275,
+      "dated_plays": 276,
       "median_age_years": 20.0,
       "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-20T14:34:49.898000Z",
+  "as_of": "2026-12-20T14:47:54.340000Z",
   "chart": {
     "albums": [
       {
@@ -302,15 +302,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Boomerang",
+        "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+        "id": "2y9L7Aibzu9wvVUhWYERvg",
+        "movement": "new",
+        "name": "Kisah",
+        "peak_rank": 5,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Ahmad Band",
         "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
         "id": "0YXvBsyi6PWxVva36Ducsa",
         "movement": "new",
         "name": "Aku Cinta Kau dan Dia",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "5p1DHBFL8o3NZRJFsnE4c1",
         "movement": "new",
         "name": "Wanita",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "7GboXuQoFbERuCVdujXuHP",
         "movement": "new",
         "name": "Back to Reality",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "6RW5iCYkTOmfuDn53yqOiZ",
         "movement": "new",
         "name": "I Love The Way You Love Me",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "2A0O5BDYaSrrEcDKvF9Aoo",
         "movement": "new",
         "name": "Sampai Kapan",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "POTRET",
-        "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-        "id": "70JTKMRMXueCMdBmvfCnPY",
-        "movement": "new",
-        "name": "Salah",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -385,7 +385,7 @@
         "share": 0.28
       },
       "local": {
-        "plays": 119,
+        "plays": 120,
         "share": 0.43
       },
       "unknown": {
@@ -399,7 +399,7 @@
         "share": 0.28
       },
       "local": {
-        "plays": 119,
+        "plays": 120,
         "share": 0.43
       },
       "unknown": {
@@ -413,7 +413,7 @@
         "share": 0.28
       },
       "local": {
-        "plays": 119,
+        "plays": 120,
         "share": 0.43
       },
       "unknown": {
@@ -427,7 +427,7 @@
         "share": 0.28
       },
       "local": {
-        "plays": 119,
+        "plays": 120,
         "share": 0.43
       },
       "unknown": {
@@ -441,7 +441,7 @@
         "share": 0.28
       },
       "local": {
-        "plays": 119,
+        "plays": 120,
         "share": 0.43
       },
       "unknown": {
@@ -990,13 +990,36 @@
           ]
         },
         {
+          "artist": "Boomerang",
+          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+          "id": "2y9L7Aibzu9wvVUhWYERvg",
+          "minutes": 9.63,
+          "name": "Kisah",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Ahmad Band",
           "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
           "id": "0YXvBsyi6PWxVva36Ducsa",
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1019,7 +1042,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,7 +1065,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1087,29 +1110,6 @@
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1668,13 +1668,36 @@
           ]
         },
         {
+          "artist": "Boomerang",
+          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+          "id": "2y9L7Aibzu9wvVUhWYERvg",
+          "minutes": 9.63,
+          "name": "Kisah",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Ahmad Band",
           "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
           "id": "0YXvBsyi6PWxVva36Ducsa",
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1697,7 +1720,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,7 +1743,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1765,29 +1788,6 @@
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2346,13 +2346,36 @@
           ]
         },
         {
+          "artist": "Boomerang",
+          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+          "id": "2y9L7Aibzu9wvVUhWYERvg",
+          "minutes": 9.63,
+          "name": "Kisah",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Ahmad Band",
           "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
           "id": "0YXvBsyi6PWxVva36Ducsa",
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2375,7 +2398,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2398,7 +2421,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3024,13 +3024,36 @@
           ]
         },
         {
+          "artist": "Boomerang",
+          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+          "id": "2y9L7Aibzu9wvVUhWYERvg",
+          "minutes": 9.63,
+          "name": "Kisah",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Ahmad Band",
           "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
           "id": "0YXvBsyi6PWxVva36Ducsa",
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3053,7 +3076,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,7 +3099,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3121,29 +3144,6 @@
           "id": "2A0O5BDYaSrrEcDKvF9Aoo",
           "minutes": 7.0,
           "name": "Sampai Kapan",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3702,13 +3702,36 @@
           ]
         },
         {
+          "artist": "Boomerang",
+          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+          "id": "2y9L7Aibzu9wvVUhWYERvg",
+          "minutes": 9.63,
+          "name": "Kisah",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Ahmad Band",
           "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
           "id": "0YXvBsyi6PWxVva36Ducsa",
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3731,7 +3754,7 @@
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,7 +3777,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,29 +3823,6 @@
           "minutes": 7.0,
           "name": "Sampai Kapan",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3843,6 +3843,15 @@
     }
   },
   "recent": [
+    {
+      "album": "K.O.",
+      "album_id": "0fNR1kZbbC4qOIgOp1zuk3",
+      "artist": "Boomerang",
+      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+      "played_at": "2026-12-20T14:47:54.340000Z",
+      "track": "Kisah",
+      "track_id": "2y9L7Aibzu9wvVUhWYERvg"
+    },
     {
       "album": "Base Jam 2",
       "album_id": "47oVfzFx2G0GvcWqlArdt8",
@@ -3923,15 +3932,6 @@
       "played_at": "2026-12-20T13:58:08.397000Z",
       "track": "Rasa Cintaku",
       "track_id": "4LgNta7Ptccevof5zZBDkV"
-    },
-    {
-      "album": "Misteri",
-      "album_id": "0LeytpCwj0y8HBqGxTMry7",
-      "artist": "Andy Liany",
-      "artist_id": "6r3MHyL0bFdOlXVcIXNS2J",
-      "played_at": "2026-12-20T13:53:47.941000Z",
-      "track": "Sanggupkah",
-      "track_id": "1S85j7oHptnHawNHuIzHgG"
     }
   ],
   "schema_version": 2,
@@ -3953,13 +3953,13 @@
     "current": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 245,
+      "plays": 246,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 4,
       "end": "2026-12-20",
-      "plays": 245,
+      "plays": 246,
       "start": "2026-12-17"
     }
   },
@@ -3970,8 +3970,8 @@
     "days_played": 5,
     "first_day": "2026-12-15",
     "last_day": "2026-12-20",
-    "minutes": 1133.03,
-    "plays": 275,
+    "minutes": 1137.84,
+    "plays": 276,
     "tracks": 262
   }
 }
