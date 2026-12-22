@@ -1,6 +1,42 @@
 {
   "plays": [
     {
+      "album": "Escape",
+      "album_id": "5q9YXahnDTibgOr4dAIqd7",
+      "artist": "Leanys",
+      "artist_id": "0e1Zih19iuVEnhZPOuqL9V",
+      "played_at": "2026-12-22T04:15:50.260000Z",
+      "track": "Escape",
+      "track_id": "0OjpKgvK8Z6ChtoyTs6cP0"
+    },
+    {
+      "album": "new year's kiss",
+      "album_id": "1OTxSjR3o25liirrcVyAcx",
+      "artist": "Zia Victoria",
+      "artist_id": "2nbcrlus9x9MaFzxi8nhNE",
+      "played_at": "2026-12-22T04:13:06.360000Z",
+      "track": "new year's kiss",
+      "track_id": "7mFjWEYOCaolF0EafTq9yQ"
+    },
+    {
+      "album": "My mess",
+      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
+      "artist": "Lucy Blue",
+      "artist_id": "2bhd3BPOa3430RfyyB6moo",
+      "played_at": "2026-12-22T04:09:52.360000Z",
+      "track": "My mess",
+      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "album": "Air",
+      "album_id": "215FYTmNOKLUh2O5ZPtVOG",
+      "artist": "Nugie",
+      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "played_at": "2026-12-21T12:48:06.626000Z",
+      "track": "Burung Gereja",
+      "track_id": "2vkCBcgqkGZniZmlAzi8JF"
+    },
+    {
       "album": "Cintapuccino (Original Motion Picture Soundtrack)",
       "album_id": "7k8RMO0sL8EGvaPh77e4eW",
       "artist": "D'Cinnamons",
@@ -863,42 +899,6 @@
       "played_at": "2026-12-19T13:48:10.547000Z",
       "track": "Cold Cold Heart",
       "track_id": "4cOtcRXI3a2v1gEsI1Meeo"
-    },
-    {
-      "album": "Growth",
-      "album_id": "4pCquj67SkPo5SNpJ5Rsjs",
-      "artist": "Olivia Dean",
-      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
-      "played_at": "2026-12-19T13:44:31.418000Z",
-      "track": "Float",
-      "track_id": "031T6v4JIcPlkbzOrpzOnv"
-    },
-    {
-      "album": "Undiscovered (International Version)",
-      "album_id": "0cHXj1g4NdFEQinwxj4soZ",
-      "artist": "James Morrison",
-      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
-      "played_at": "2026-12-19T13:41:27.555000Z",
-      "track": "You Give Me Something",
-      "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
-    },
-    {
-      "album": "In Motion Pictures",
-      "album_id": "2VNMoSXYKrjAAU4aqiTvtY",
-      "artist": "Elvis Costello",
-      "artist_id": "2BGRfQgtzikz1pzAD0kaEn",
-      "played_at": "2026-12-19T13:37:53.856000Z",
-      "track": "She",
-      "track_id": "31Tp5iKrVUayn65qhg06nE"
-    },
-    {
-      "album": "Retrospective 1990-2005 [Ltd. Deluxe Version]",
-      "album_id": "7HmJbm1e1f0BkwyjBwGiGJ",
-      "artist": "Natalie Merchant",
-      "artist_id": "73JEBdDEFeVaOLg3y0HhBD",
-      "played_at": "2026-12-19T13:34:45.744000Z",
-      "track": "One Fine Day - Remastered",
-      "track_id": "2CA4geWmbThuxj1BDaeBfy"
     }
   ],
   "schema_version": 2

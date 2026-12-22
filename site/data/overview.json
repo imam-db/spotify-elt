@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 303,
-      "median_age_years": 20.0,
-      "new_music_share": 0.04
+      "dated_plays": 307,
+      "median_age_years": 19.0,
+      "new_music_share": 0.05
     },
     "365d": {
-      "dated_plays": 303,
-      "median_age_years": 20.0,
-      "new_music_share": 0.04
+      "dated_plays": 307,
+      "median_age_years": 19.0,
+      "new_music_share": 0.05
     },
     "7d": {
-      "dated_plays": 303,
-      "median_age_years": 20.0,
-      "new_music_share": 0.04
+      "dated_plays": 307,
+      "median_age_years": 19.0,
+      "new_music_share": 0.05
     },
     "90d": {
-      "dated_plays": 303,
-      "median_age_years": 20.0,
-      "new_music_share": 0.04
+      "dated_plays": 307,
+      "median_age_years": 19.0,
+      "new_music_share": 0.05
     },
     "all": {
-      "dated_plays": 303,
-      "median_age_years": 20.0,
-      "new_music_share": 0.04
+      "dated_plays": 307,
+      "median_age_years": 19.0,
+      "new_music_share": 0.05
     }
   },
-  "as_of": "2026-12-21T12:36:36.375000Z",
+  "as_of": "2026-12-22T04:15:50.260000Z",
   "chart": {
     "albums": [
       {
@@ -90,15 +90,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Nugie",
+        "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+        "id": "215FYTmNOKLUh2O5ZPtVOG",
+        "movement": "new",
+        "name": "Air",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Nora",
         "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
         "id": "4T5I1okNyZ5BKLUa51UEYa",
         "movement": "new",
         "name": "Memori Hit",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "6wEqBiTDvjLqqff79FASCD",
         "movement": "new",
         "name": "No. Satu",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "7k8RMO0sL8EGvaPh77e4eW",
         "movement": "new",
         "name": "Cintapuccino (Original Motion Picture Soundtrack)",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "3zesJLnMIr1jcObjyOhv3d",
         "movement": "new",
         "name": "Nada & Apresiasi",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Radical Face",
-        "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
-        "id": "3kN131kyymtaEFQo14tfLr",
-        "movement": "new",
-        "name": "Ghost",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "1Oj7SCUvNSDZuRFQKeQlnq",
         "movement": "new",
-        "name": "Nora",
+        "name": "Nugie",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "6SjcUon0IVBu3SwvwyXlkb",
         "movement": "new",
-        "name": "Ratu",
+        "name": "Nora",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5CqfTDAytUttoCHfln3Wl9",
+        "id": "44XAmn8OQeCCeigsJuju7D",
         "movement": "new",
-        "name": "Utha Likumahuwa",
+        "name": "Ratu",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5EM6xJN2QNk0cL7EEm9HR9",
+        "id": "5CqfTDAytUttoCHfln3Wl9",
         "movement": "new",
-        "name": "Radical Face",
+        "name": "Utha Likumahuwa",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -314,15 +314,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Nugie",
+        "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+        "id": "2vkCBcgqkGZniZmlAzi8JF",
+        "movement": "new",
+        "name": "Burung Gereja",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Nora",
         "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
         "id": "0enUXoZNWeWfeHWA6KLmqh",
         "movement": "new",
         "name": "Di Persimpangan Dilema",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "7hVEbkNPvMhhKM1R6UMnJK",
         "movement": "new",
         "name": "Semakin Hari Semakin Cinta",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "4DX8Ejmm8dMRklWeSnOckn",
         "movement": "new",
         "name": "Selamanya Cinta",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "1FgpaesxEW8wfOJDCEEEOg",
         "movement": "new",
         "name": "Tersiksa Lagi",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Radical Face",
-        "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
-        "id": "6HTVZeVQ9J6Uiq6tHESxU9",
-        "movement": "new",
-        "name": "Welcome Home, Son",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -385,11 +385,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     },
@@ -399,11 +399,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     },
@@ -413,11 +413,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     },
@@ -427,11 +427,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     }
@@ -3844,6 +3844,42 @@
   },
   "recent": [
     {
+      "album": "Escape",
+      "album_id": "5q9YXahnDTibgOr4dAIqd7",
+      "artist": "Leanys",
+      "artist_id": "0e1Zih19iuVEnhZPOuqL9V",
+      "played_at": "2026-12-22T04:15:50.260000Z",
+      "track": "Escape",
+      "track_id": "0OjpKgvK8Z6ChtoyTs6cP0"
+    },
+    {
+      "album": "new year's kiss",
+      "album_id": "1OTxSjR3o25liirrcVyAcx",
+      "artist": "Zia Victoria",
+      "artist_id": "2nbcrlus9x9MaFzxi8nhNE",
+      "played_at": "2026-12-22T04:13:06.360000Z",
+      "track": "new year's kiss",
+      "track_id": "7mFjWEYOCaolF0EafTq9yQ"
+    },
+    {
+      "album": "My mess",
+      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
+      "artist": "Lucy Blue",
+      "artist_id": "2bhd3BPOa3430RfyyB6moo",
+      "played_at": "2026-12-22T04:09:52.360000Z",
+      "track": "My mess",
+      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "album": "Air",
+      "album_id": "215FYTmNOKLUh2O5ZPtVOG",
+      "artist": "Nugie",
+      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "played_at": "2026-12-21T12:48:06.626000Z",
+      "track": "Burung Gereja",
+      "track_id": "2vkCBcgqkGZniZmlAzi8JF"
+    },
+    {
       "album": "Cintapuccino (Original Motion Picture Soundtrack)",
       "album_id": "7k8RMO0sL8EGvaPh77e4eW",
       "artist": "D'Cinnamons",
@@ -3896,42 +3932,6 @@
       "played_at": "2026-12-21T12:11:34.054000Z",
       "track": "Kuyakin Cinta",
       "track_id": "41c2k5itZnYZ2irOFkIEDt"
-    },
-    {
-      "album": "Terbuka",
-      "album_id": "3k99MWgobORsn0zcT52rp3",
-      "artist": "M.E Voices",
-      "artist_id": "5KbHRNGU5YhwSsszd7iPsB",
-      "played_at": "2026-12-21T12:08:36.070000Z",
-      "track": "Inikah Cinta",
-      "track_id": "24ETDpSetzGcvY58alp1nG"
-    },
-    {
-      "album": "Keabadian",
-      "album_id": "0X3OW0qjBDc3I9I52w6cym",
-      "artist": "Reza Artamevia",
-      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "played_at": "2026-12-21T12:04:21.592000Z",
-      "track": "Cinta 'Kan Membawamu Kembali",
-      "track_id": "3U8WVBu4vhuEosVEXWZCrN"
-    },
-    {
-      "album": "Base Jam 2",
-      "album_id": "47oVfzFx2G0GvcWqlArdt8",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-21T11:58:42.292000Z",
-      "track": "Jatuh Cinta",
-      "track_id": "5bRMHG4XlYlbISP2EjSpx0"
-    },
-    {
-      "album": "Conditions",
-      "album_id": "6p9eMHBHyvHDGK1WIerBfh",
-      "artist": "The Temper Trap",
-      "artist_id": "4W48hZAnAHVOC2c8WH8pcq",
-      "played_at": "2026-12-21T09:59:32.984000Z",
-      "track": "Sweet Disposition",
-      "track_id": "1jUkHIMc7UaJQuzWe5Iop2"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 5,
-      "end": "2026-12-21",
-      "plays": 273,
+      "days": 6,
+      "end": "2026-12-22",
+      "plays": 277,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 5,
-      "end": "2026-12-21",
-      "plays": 273,
+      "days": 6,
+      "end": "2026-12-22",
+      "plays": 277,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 256,
-    "artists": 195,
-    "days_played": 6,
+    "albums": 260,
+    "artists": 199,
+    "days_played": 7,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-21",
-    "minutes": 1253.94,
-    "plays": 303,
-    "tracks": 287
+    "last_day": "2026-12-22",
+    "minutes": 1268.23,
+    "plays": 307,
+    "tracks": 291
   }
 }

@@ -1,11 +1,11 @@
 {
-  "albums": 256,
-  "artists": 195,
+  "albums": 260,
+  "artists": 199,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
   },
-  "days_played": 6,
+  "days_played": 7,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -19,7 +19,7 @@
     5,
     0,
     7,
-    17,
+    20,
     21,
     11,
     23,
@@ -27,14 +27,14 @@
     16,
     15,
     18,
-    29,
+    30,
     51,
     24,
     14,
     0
   ],
-  "last_played_at": "2026-12-21T12:36:36.375000Z",
-  "minutes": 1253.94,
+  "last_played_at": "2026-12-22T04:15:50.260000Z",
+  "minutes": 1268.23,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 195,
-      "plays": 303
+      "new_artists": 199,
+      "plays": 307
     }
   ],
   "origin": {
@@ -104,11 +104,11 @@
         "share": 0.25
       },
       "local": {
-        "plays": 131,
+        "plays": 132,
         "share": 0.43
       },
       "unknown": {
-        "plays": 96,
+        "plays": 99,
         "share": 0.32
       }
     },
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 76,
-        "local": 131,
+        "local": 132,
         "month": "2026-12",
-        "unknown": 96
+        "unknown": 99
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 303,
+  "plays": 307,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 303,
+    "dated_plays": 307,
     "decades": [
       {
         "decade": 1960,
@@ -271,7 +271,7 @@
       },
       {
         "decade": 1990,
-        "plays": 65,
+        "plays": 66,
         "share": 0.21
       },
       {
@@ -286,12 +286,12 @@
       },
       {
         "decade": 2020,
-        "plays": 64,
-        "share": 0.21
+        "plays": 67,
+        "share": 0.22
       }
     ],
-    "mean_age_years": 18.3,
-    "median_age_years": 20.0,
+    "mean_age_years": 18.2,
+    "median_age_years": 19.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 303,
+        "dated_plays": 307,
         "low_sample": false,
-        "median_age_years": 20.0,
+        "median_age_years": 19.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.04,
+    "new_music_share": 0.05,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 287,
+  "tracks": 291,
   "year": 2026
 }

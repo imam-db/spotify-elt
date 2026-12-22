@@ -61,15 +61,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Nugie",
+      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "id": "215FYTmNOKLUh2O5ZPtVOG",
+      "movement": "new",
+      "name": "Air",
+      "peak_rank": 6,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Nora",
       "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
       "id": "4T5I1okNyZ5BKLUa51UEYa",
       "movement": "new",
       "name": "Memori Hit",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +90,10 @@
       "id": "6wEqBiTDvjLqqff79FASCD",
       "movement": "new",
       "name": "No. Satu",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +102,10 @@
       "id": "7k8RMO0sL8EGvaPh77e4eW",
       "movement": "new",
       "name": "Cintapuccino (Original Motion Picture Soundtrack)",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +114,10 @@
       "id": "3zesJLnMIr1jcObjyOhv3d",
       "movement": "new",
       "name": "Nada & Apresiasi",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +126,10 @@
       "id": "3kN131kyymtaEFQo14tfLr",
       "movement": "new",
       "name": "Ghost",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +138,10 @@
       "id": "1usPXtpNIwIZwsO1plstz0",
       "movement": "new",
       "name": "Bossanova Jawa II",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +150,10 @@
       "id": "3k99MWgobORsn0zcT52rp3",
       "movement": "new",
       "name": "Terbuka",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +162,10 @@
       "id": "7m7F7SQ3BXvIpvOgjW51Gp",
       "movement": "new",
       "name": "Some Nights",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +174,10 @@
       "id": "47oVfzFx2G0GvcWqlArdt8",
       "movement": "up",
       "name": "Base Jam 2",
-      "peak_rank": 14,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": 17,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 2
     },
     {
@@ -174,10 +186,10 @@
       "id": "6p9eMHBHyvHDGK1WIerBfh",
       "movement": "new",
       "name": "Conditions",
-      "peak_rank": 15,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -186,10 +198,10 @@
       "id": "37yGR6auNK3W1XbcDYfSjw",
       "movement": "new",
       "name": "Wanderlust",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -198,10 +210,10 @@
       "id": "5CZR6ljD0x9fTiS4mh9wMp",
       "movement": "new",
       "name": "Only By The Night",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -210,10 +222,10 @@
       "id": "6mm1Skz3JE6AXneya9Nyiv",
       "movement": "new",
       "name": "Oracular Spectacular",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -222,18 +234,6 @@
       "id": "4PpoArvsp1dNygh0VdNoVA",
       "movement": "new",
       "name": "Aku Tau Rasanya",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Dreane",
-      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-      "id": "69ftN9B8qgkkoGIClNGTj4",
-      "movement": "new",
-      "name": "Take Me",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -303,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6SjcUon0IVBu3SwvwyXlkb",
+      "id": "1Oj7SCUvNSDZuRFQKeQlnq",
       "movement": "new",
-      "name": "Nora",
+      "name": "Nugie",
       "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
@@ -313,9 +313,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "44XAmn8OQeCCeigsJuju7D",
+      "id": "6SjcUon0IVBu3SwvwyXlkb",
       "movement": "new",
-      "name": "Ratu",
+      "name": "Nora",
       "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
@@ -323,9 +323,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5CqfTDAytUttoCHfln3Wl9",
+      "id": "44XAmn8OQeCCeigsJuju7D",
       "movement": "new",
-      "name": "Utha Likumahuwa",
+      "name": "Ratu",
       "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "id": "5CqfTDAytUttoCHfln3Wl9",
       "movement": "new",
-      "name": "Radical Face",
+      "name": "Utha Likumahuwa",
       "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "id": "5EM6xJN2QNk0cL7EEm9HR9",
       "movement": "new",
-      "name": "Widya",
+      "name": "Radical Face",
       "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5KbHRNGU5YhwSsszd7iPsB",
+      "id": "1J5FRGnTQHfy4WLZgOP8OY",
       "movement": "new",
-      "name": "M.E Voices",
+      "name": "Widya",
       "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
@@ -363,13 +363,23 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "5KbHRNGU5YhwSsszd7iPsB",
       "movement": "new",
-      "name": "fun.",
+      "name": "M.E Voices",
       "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
       "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "5nCi3BB41mBaMH9gfr6Su0",
+      "movement": "new",
+      "name": "fun.",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -379,23 +389,13 @@
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": 5,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 2
     },
     {
       "id": "4W48hZAnAHVOC2c8WH8pcq",
       "movement": "new",
       "name": "The Temper Trap",
-      "peak_rank": 15,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 15,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "7IAFAOtc9kTYNTizhLSWM6",
-      "movement": "new",
-      "name": "Hollow Coves",
       "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "2qk9voo8llSGYcZ6xrBzKx",
+      "id": "7IAFAOtc9kTYNTizhLSWM6",
       "movement": "new",
-      "name": "Kings of Leon",
+      "name": "Hollow Coves",
       "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "id": "2qk9voo8llSGYcZ6xrBzKx",
       "movement": "new",
-      "name": "MGMT",
+      "name": "Kings of Leon",
       "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "id": "0SwO7SWeDHJijQ3XNS7xEE",
       "movement": "new",
-      "name": "Pinkan Mambo",
+      "name": "MGMT",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3jGBrkfigCO8a21DpyiOMa",
+      "id": "0x2UsqHWuuMOm3UV4kyzpZ",
       "movement": "new",
-      "name": "Dreane",
+      "name": "Pinkan Mambo",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -508,15 +508,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Nugie",
+      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "id": "2vkCBcgqkGZniZmlAzi8JF",
+      "movement": "new",
+      "name": "Burung Gereja",
+      "peak_rank": 6,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Nora",
       "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
       "id": "0enUXoZNWeWfeHWA6KLmqh",
       "movement": "new",
       "name": "Di Persimpangan Dilema",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -525,10 +537,10 @@
       "id": "7hVEbkNPvMhhKM1R6UMnJK",
       "movement": "new",
       "name": "Semakin Hari Semakin Cinta",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -537,10 +549,10 @@
       "id": "4DX8Ejmm8dMRklWeSnOckn",
       "movement": "new",
       "name": "Selamanya Cinta",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -549,10 +561,10 @@
       "id": "1FgpaesxEW8wfOJDCEEEOg",
       "movement": "new",
       "name": "Tersiksa Lagi",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -561,10 +573,10 @@
       "id": "6HTVZeVQ9J6Uiq6tHESxU9",
       "movement": "new",
       "name": "Welcome Home, Son",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +585,10 @@
       "id": "6hRy885HAjfFXJXgOuaKcb",
       "movement": "new",
       "name": "Gambang Semarang",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +597,10 @@
       "id": "24ETDpSetzGcvY58alp1nG",
       "movement": "new",
       "name": "Inikah Cinta",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +609,10 @@
       "id": "5rgy6ghBq1eRApCkeUdJXf",
       "movement": "new",
       "name": "We Are Young (feat. Janelle Monáe)",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +621,10 @@
       "id": "5bRMHG4XlYlbISP2EjSpx0",
       "movement": "new",
       "name": "Jatuh Cinta",
-      "peak_rank": 14,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +633,10 @@
       "id": "1jUkHIMc7UaJQuzWe5Iop2",
       "movement": "new",
       "name": "Sweet Disposition",
-      "peak_rank": 15,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -633,10 +645,10 @@
       "id": "4sDbdBjuYQVdNNB4PiHUPo",
       "movement": "new",
       "name": "Coastline",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -645,10 +657,10 @@
       "id": "5VGlqQANWDKJFl0MBG3sg2",
       "movement": "new",
       "name": "Use Somebody",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -657,10 +669,10 @@
       "id": "3FtYbEfBqAlGO46NUDQSAt",
       "movement": "new",
       "name": "Electric Feel",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -669,18 +681,6 @@
       "id": "1qlmjwK10E5WyevBuOgT8J",
       "movement": "new",
       "name": "Kasmaran",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Dreane",
-      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-      "id": "0VuFk53c4raMOONjMCvT8E",
-      "movement": "new",
-      "name": "Take Me",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
