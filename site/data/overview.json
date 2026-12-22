@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 343,
-      "median_age_years": 18.0,
-      "new_music_share": 0.15
+      "dated_plays": 348,
+      "median_age_years": 17.5,
+      "new_music_share": 0.16
     },
     "365d": {
-      "dated_plays": 343,
-      "median_age_years": 18.0,
-      "new_music_share": 0.15
+      "dated_plays": 348,
+      "median_age_years": 17.5,
+      "new_music_share": 0.16
     },
     "7d": {
-      "dated_plays": 313,
+      "dated_plays": 318,
       "median_age_years": 19.0,
-      "new_music_share": 0.14
+      "new_music_share": 0.16
     },
     "90d": {
-      "dated_plays": 343,
-      "median_age_years": 18.0,
-      "new_music_share": 0.15
+      "dated_plays": 348,
+      "median_age_years": 17.5,
+      "new_music_share": 0.16
     },
     "all": {
-      "dated_plays": 343,
-      "median_age_years": 18.0,
-      "new_music_share": 0.15
+      "dated_plays": 348,
+      "median_age_years": 17.5,
+      "new_music_share": 0.16
     }
   },
-  "as_of": "2026-12-22T15:15:21.070000Z",
+  "as_of": "2026-12-22T15:33:56.689000Z",
   "chart": {
     "albums": [
       {
@@ -385,12 +385,12 @@
         "share": 0.5
       },
       "local": {
-        "plays": 145,
+        "plays": 146,
         "share": 0.42
       },
       "unknown": {
-        "plays": 25,
-        "share": 0.07
+        "plays": 29,
+        "share": 0.08
       }
     },
     "365d": {
@@ -399,26 +399,26 @@
         "share": 0.5
       },
       "local": {
-        "plays": 145,
+        "plays": 146,
         "share": 0.42
       },
       "unknown": {
-        "plays": 25,
-        "share": 0.07
+        "plays": 29,
+        "share": 0.08
       }
     },
     "7d": {
       "abroad": {
         "plays": 173,
-        "share": 0.55
+        "share": 0.54
       },
       "local": {
-        "plays": 115,
-        "share": 0.37
+        "plays": 116,
+        "share": 0.36
       },
       "unknown": {
-        "plays": 25,
-        "share": 0.08
+        "plays": 29,
+        "share": 0.09
       }
     },
     "90d": {
@@ -427,12 +427,12 @@
         "share": 0.5
       },
       "local": {
-        "plays": 145,
+        "plays": 146,
         "share": 0.42
       },
       "unknown": {
-        "plays": 25,
-        "share": 0.07
+        "plays": 29,
+        "share": 0.08
       }
     },
     "all": {
@@ -441,12 +441,12 @@
         "share": 0.5
       },
       "local": {
-        "plays": 145,
+        "plays": 146,
         "share": 0.42
       },
       "unknown": {
-        "plays": 25,
-        "share": 0.07
+        "plays": 29,
+        "share": 0.08
       }
     }
   },
@@ -2415,13 +2415,36 @@
           ]
         },
         {
+          "artist": "Semora",
+          "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
+          "id": "6AwLOdadRBnVUre8IeBinh",
+          "minutes": 7.63,
+          "name": "Sinting",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Eric Martin",
           "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
           "id": "6RW5iCYkTOmfuDn53yqOiZ",
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "70JTKMRMXueCMdBmvfCnPY",
           "minutes": 6.77,
           "name": "Salah",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,51 @@
   },
   "recent": [
     {
+      "album": "Winter Special Single 'Snowball'",
+      "album_id": "7FUDqcLBA1GHLSGBFGnVHU",
+      "artist": "N.Flying",
+      "artist_id": "2ZmXexIJAD7PgABrj0qQRb",
+      "played_at": "2026-12-22T15:33:56.689000Z",
+      "track": "Snowball",
+      "track_id": "5V6mifJFHI5xr9Ywi9rg0f"
+    },
+    {
+      "album": "Hilang",
+      "album_id": "7isn47UifjojY9FyFClVV3",
+      "artist": "Putri Jasmin",
+      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
+      "played_at": "2026-12-22T15:30:37.193000Z",
+      "track": "Hilang",
+      "track_id": "6x6W3pWIZllA2C8vWfEfgd"
+    },
+    {
+      "album": "Sinting",
+      "album_id": "1BSAoIN24X3k6KpY6WXasg",
+      "artist": "Semora",
+      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
+      "played_at": "2026-12-22T15:26:11.252000Z",
+      "track": "Sinting",
+      "track_id": "6AwLOdadRBnVUre8IeBinh"
+    },
+    {
+      "album": "Morning Acid Rain",
+      "album_id": "2QcPs93S8H9cvmWAGK2qfr",
+      "artist": "HOME",
+      "artist_id": "05TvJ2uTExkaxykVebDcJB",
+      "played_at": "2026-12-22T15:22:21.741000Z",
+      "track": "Morning Acid Rain",
+      "track_id": "2XZ9DAIxYZJjLBesJMxugt"
+    },
+    {
+      "album": "Savanna",
+      "album_id": "7EJonBdF0Hmx4NsydKfGpA",
+      "artist": "Bialystocks",
+      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
+      "played_at": "2026-12-22T15:19:36.074000Z",
+      "track": "Flashback",
+      "track_id": "4T6NQ91roe1SKvAOn2rY2F"
+    },
+    {
       "album": "Cigarette Daydreams",
       "album_id": "2SzuXWVRNbWxMWIOOiVMNi",
       "artist": "colby!",
@@ -3887,51 +3932,6 @@
       "played_at": "2026-12-22T14:58:48.685000Z",
       "track": "Persona",
       "track_id": "7xmNDKlS6vsEQ6FTRlUZuk"
-    },
-    {
-      "album": "Eat (feat. valknee)",
-      "album_id": "5XqYOieHuil5uSSBS2XOgl",
-      "artist": "CHAMELEON LIME WHOOPIEPIE",
-      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
-      "played_at": "2026-12-22T14:54:53.431000Z",
-      "track": "Eat (feat. valknee)",
-      "track_id": "5BNkwtGOGR6NCLPvVZ7Mp9"
-    },
-    {
-      "album": "Signal: Part 2 (Original Television Soundtrack), Pt. 2",
-      "album_id": "7GvDowlGSn2vY9Ss4A0AwD",
-      "artist": "WONPIL",
-      "artist_id": "3XGQthj0oqc8xGx3wRe4hP",
-      "played_at": "2026-12-22T14:50:14.761000Z",
-      "track": "Echoes of You",
-      "track_id": "6VPQYcN1GdyzW4xU6QsJUO"
-    },
-    {
-      "album": "EZ(MNY)",
-      "album_id": "5vgNk6RcsndPJ2IKXJKxY0",
-      "artist": "EZMNY",
-      "artist_id": "0HZkAiKdcDbVNHvsWsHudM",
-      "played_at": "2026-12-22T14:46:19.242000Z",
-      "track": "EZ(MNY)",
-      "track_id": "1WNavBsDtX3SrXKcuWvx4L"
-    },
-    {
-      "album": "Cara",
-      "album_id": "7EyRgul3QXPuZ68pvRoLKD",
-      "artist": "Last Child",
-      "artist_id": "1v1khTmozNfxB2ET1Ep288",
-      "played_at": "2026-12-22T14:43:47.344000Z",
-      "track": "Cara",
-      "track_id": "3nN7eP8QQLq33eL6PkaorG"
-    },
-    {
-      "album": "How Did You Save Me (from Maxton Hall)",
-      "album_id": "0TbcUlnAXKlHQaUv9NJpQT",
-      "artist": "SYML",
-      "artist_id": "6AyATGg7mDgBlZ4N5uNog0",
-      "played_at": "2026-12-22T14:39:40.556000Z",
-      "track": "How Did You Save Me - from Maxton Hall",
-      "track_id": "7moeXg3AnDh87iX6iWZaWx"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 313,
+      "plays": 318,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 313,
+      "plays": 318,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 296,
-    "artists": 235,
+    "albums": 300,
+    "artists": 239,
     "days_played": 7,
     "first_day": "2026-12-15",
     "last_day": "2026-12-22",
-    "minutes": 1399.02,
-    "plays": 343,
-    "tracks": 327
+    "minutes": 1417.58,
+    "plays": 348,
+    "tracks": 331
   }
 }

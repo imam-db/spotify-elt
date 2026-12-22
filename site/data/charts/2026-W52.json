@@ -193,15 +193,39 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Putri Jasmin",
+      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
+      "id": "7isn47UifjojY9FyFClVV3",
+      "movement": "new",
+      "name": "Hilang",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Putri Ariani",
       "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
       "id": "3rJ9ExLolwIQV00hzp4AGg",
       "movement": "new",
       "name": "TOO LATE",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Bialystocks",
+      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
+      "id": "7EJonBdF0Hmx4NsydKfGpA",
+      "movement": "new",
+      "name": "Savanna",
+      "peak_rank": 19,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -210,35 +234,11 @@
       "id": "3k99MWgobORsn0zcT52rp3",
       "movement": "new",
       "name": "Terbuka",
-      "peak_rank": 18,
+      "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "fun.",
-      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
-      "id": "7m7F7SQ3BXvIpvOgjW51Gp",
-      "movement": "new",
-      "name": "Some Nights",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "id": "47oVfzFx2G0GvcWqlArdt8",
-      "movement": "down",
-      "name": "Base Jam 2",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": 17,
       "rank": 20,
-      "weeks_on_chart": 2
+      "weeks_on_chart": 1
     }
   ],
   "artists": [
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "6Pl3FO3ZfzNMhQtHWnXe1O",
       "movement": "new",
-      "name": "Putri Ariani",
+      "name": "Putri Jasmin",
       "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5KbHRNGU5YhwSsszd7iPsB",
+      "id": "5ZLrUYtJDZYWQXicVVO8On",
       "movement": "new",
-      "name": "M.E Voices",
+      "name": "Putri Ariani",
       "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "3y24PAHjsJ3rWvMWERM7Oe",
       "movement": "new",
-      "name": "fun.",
+      "name": "Bialystocks",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -433,14 +433,14 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "movement": "down",
-      "name": "Base Jam",
-      "peak_rank": 5,
+      "id": "5KbHRNGU5YhwSsszd7iPsB",
+      "movement": "new",
+      "name": "M.E Voices",
+      "peak_rank": 20,
       "plays": 1,
-      "previous_rank": 5,
+      "previous_rank": null,
       "rank": 20,
-      "weeks_on_chart": 2
+      "weeks_on_chart": 1
     }
   ],
   "newer_week": null,
@@ -640,15 +640,39 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Putri Jasmin",
+      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
+      "id": "6x6W3pWIZllA2C8vWfEfgd",
+      "movement": "new",
+      "name": "Hilang",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Putri Ariani",
       "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
       "id": "38qM3oUtXQrx8F8o8cwheQ",
       "movement": "new",
       "name": "TOO LATE",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Bialystocks",
+      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
+      "id": "4T6NQ91roe1SKvAOn2rY2F",
+      "movement": "new",
+      "name": "Flashback",
+      "peak_rank": 19,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -657,30 +681,6 @@
       "id": "24ETDpSetzGcvY58alp1nG",
       "movement": "new",
       "name": "Inikah Cinta",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "fun.",
-      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
-      "id": "5rgy6ghBq1eRApCkeUdJXf",
-      "movement": "new",
-      "name": "We Are Young (feat. Janelle Monáe)",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "id": "5bRMHG4XlYlbISP2EjSpx0",
-      "movement": "new",
-      "name": "Jatuh Cinta",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
