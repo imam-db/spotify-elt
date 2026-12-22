@@ -1,6 +1,7 @@
 // When the site's Worker starts the ingest (ADR 0010, 0012). Run with: node --test tests/site/*.test.*
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { triggerFor, workflowFor, HOURLY_CRON, ORIGINS_CRON } from "../../site/_worker.js";
 
 const BACKUP_CRON = "*/10 * * * *";
@@ -35,4 +36,14 @@ test("the Monday cron starts origins.yml, the others the ingest", () => {
   assert.equal(workflowFor(ORIGINS_CRON), "origins.yml");
   assert.equal(workflowFor(HOURLY_CRON), "ingest.yml");
   assert.equal(workflowFor(BACKUP_CRON), "ingest.yml");
+});
+
+// The Worker picks the workflow by the exact cron text, so both files must agree. Weekdays go by
+// name: 1 is Sunday to Cloudflare but Monday to GitHub, which ran origins.yml a day early (#42).
+test("wrangler.jsonc has the Worker's crons, with weekdays by name", () => {
+  const config = readFileSync(new URL("../../wrangler.jsonc", import.meta.url), "utf8");
+  const crons = JSON.parse(/"crons":\s*(\[[^\]]*\])/.exec(config)[1]);
+  assert.deepEqual([...crons].sort(), [HOURLY_CRON, BACKUP_CRON, ORIGINS_CRON].sort());
+  for (const cron of crons) assert.doesNotMatch(cron.split(" ")[4], /\d/);
+  assert.equal(ORIGINS_CRON.split(" ")[4], "MON");
 });

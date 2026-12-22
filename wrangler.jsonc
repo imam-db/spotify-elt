@@ -15,8 +15,8 @@
   // Needed by `wrangler preview`, which Workers Builds runs for pull requests.
   "previews": {},
   // :17 every hour starts the ingest; every 10 minutes a backup starts it if nothing ran for 70 minutes;
-  // Mondays 01:37 UTC start the weekly origin suggestions (origins.yml).
-  "triggers": { "crons": ["17 * * * *", "*/10 * * * *", "37 1 * * 1"] },
+  // Mondays 01:37 UTC start the weekly origin suggestions (origins.yml). Name the weekday: to Cloudflare 1 is Sunday.
+  "triggers": { "crons": ["17 * * * *", "*/10 * * * *", "37 1 * * MON"] },
   "assets": {
     "directory": "./site",
     "binding": "ASSETS",
