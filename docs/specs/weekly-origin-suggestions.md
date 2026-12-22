@@ -10,7 +10,7 @@ New artists show up as "Not yet known" on the site until the owner gives them an
 
 ### Workflow `.github/workflows/origins.yml`
 
-- Triggers: `workflow_dispatch`, from the site's Worker on Mondays at 01:37 UTC (08:37 WIB) or by hand, and `schedule` at 04:37 UTC as a fallback. GitHub's schedule ran only a fraction of its hourly slots on 2026-12-18 and 19 (ADR 0012), so it cannot be the main trigger even for a weekly job (changed in #40). When both run, the second finds the pull request open, or nothing new, and stops.
+- Triggers: `workflow_dispatch`, from the site's Worker on Mondays at 01:37 UTC (08:37 WIB; cron `37 1 * * MON`, by name because 1 is Sunday to Cloudflare) or by hand, and `schedule` at 04:37 UTC as a fallback. GitHub's schedule ran only a fraction of its hourly slots on 2026-12-18 and 19 (ADR 0012), so it cannot be the main trigger even for a weekly job (changed in #40). When both run, the second finds the pull request open, or nothing new, and stops.
 - Permissions: `contents: write`, `pull-requests: write`.
 - Steps:
   1. If an open pull request from the branch `bot/origin-suggestions` exists, stop: the owner has not finished last week's, and their edits on that branch must not be overwritten.
@@ -45,4 +45,4 @@ A pull request opened with the workflow's `GITHUB_TOKEN` does not start other wo
 
 - [x] `--report` and `pipeline/origin_pr.py` with tests.
 - [x] `origins.yml` merged.
-- [ ] The owner has turned on the repo setting, and a run by hand either opens a pull request or reports that nothing is new.
+- [x] The owner has turned on the repo setting, and a run by hand either opens a pull request or reports that nothing is new (2026-12-22: opened #41).

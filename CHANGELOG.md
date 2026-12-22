@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-22 | [#42](https://github.com/imam-db/spotify-elt/pull/42) | The weekly origins job runs on Mondays, not Sundays | [Spec](docs/specs/weekly-origin-suggestions.md) |
 | 2026-12-22 | [#41](https://github.com/imam-db/spotify-elt/pull/41) | Seed: 113 artists without an origin from the weekly job, 74 with a MusicBrainz suggestion; `origin` filled for 104 after review, 9 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#40](https://github.com/imam-db/spotify-elt/pull/40) | The Worker starts the weekly origins job on Mondays; GitHub's schedule for it becomes a fallback three hours later | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) |
 | 2026-12-19 | [#39](https://github.com/imam-db/spotify-elt/pull/39) | Weekly workflow that opens a pull request with origin suggestions for new artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -45,6 +46,17 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-22: the origins job runs on Mondays ([#42](https://github.com/imam-db/spotify-elt/pull/42))
+
+### Fixed
+- `site/_worker.js` and `wrangler.jsonc`: the weekly cron is now `37 1 * * MON`. Cloudflare counts weekdays from 1 = Sunday, so `37 1 * * 1` from #40 ran on Sunday 2026-12-20. GitHub's fallback in `origins.yml` stays `37 4 * * 1`, where 1 is Monday.
+
+### Added
+- `tests/site/worker.test.mjs`: the crons in `wrangler.jsonc` match the Worker's, and weekdays are written by name.
+
+### Changed
+- Spec and roadmap: the repo setting is on, and a run by hand opened the first pull request (#41).
 
 ## 2026-12-22: weekly origin suggestions ([#41](https://github.com/imam-db/spotify-elt/pull/41))
 

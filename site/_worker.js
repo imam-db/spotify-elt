@@ -8,7 +8,7 @@
 //                  the backup often runs at :00 to :10, and a longer gap would skip every hour.
 //   "*/10 * * * *" the backup (ADR 0010): only when nothing ran in the last 70 minutes, for when
 //                  the hourly call itself failed.
-//   "37 1 * * 1"   Mondays 08:37 WIB: starts origins.yml, the weekly pull request with origin
+//   "37 1 * * MON" Mondays 08:37 WIB (by name: 1 is Sunday to Cloudflare, Monday to GitHub): starts origins.yml, the weekly pull request with origin
 //                  suggestions (spec weekly-origin-suggestions). That workflow skips the week
 //                  itself when last week's pull request is still open.
 // GitHub's schedule stays in ingest.yml every three hours and in origins.yml on Mondays three
@@ -21,7 +21,7 @@ const NEW_HOST = "listening.vvizh.com";
 const WORKFLOWS_URL = "https://api.github.com/repos/imam-db/spotify-elt/actions/workflows/";
 const MINUTE = 60 * 1000;
 export const HOURLY_CRON = "17 * * * *";
-export const ORIGINS_CRON = "37 1 * * 1";
+export const ORIGINS_CRON = "37 1 * * MON";
 
 // Which workflow a cron starts.
 export function workflowFor(cron) {
