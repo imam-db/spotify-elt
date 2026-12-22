@@ -4,7 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
-| 2026-12-22 | [#41](https://github.com/imam-db/spotify-elt/pull/41) | Seed: 113 artists without an origin from the weekly job, 74 with a MusicBrainz suggestion | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
+| 2026-12-22 | [#41](https://github.com/imam-db/spotify-elt/pull/41) | Seed: 113 artists without an origin from the weekly job, 74 with a MusicBrainz suggestion; `origin` filled for 104 after review, 9 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#40](https://github.com/imam-db/spotify-elt/pull/40) | The Worker starts the weekly origins job on Mondays; GitHub's schedule for it becomes a fallback three hours later | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) |
 | 2026-12-19 | [#39](https://github.com/imam-db/spotify-elt/pull/39) | Weekly workflow that opens a pull request with origin suggestions for new artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#38](https://github.com/imam-db/spotify-elt/pull/38) | The hourly trigger skips only for a run from the last 5 minutes, not 30, so the backup cannot keep it from ever running | [ADR 0013](docs/adr/0013-hourly-trigger-five-minute-gap.md) |
@@ -49,7 +49,8 @@ Notable changes to spotify-elt, newest first.
 ## 2026-12-22: weekly origin suggestions ([#41](https://github.com/imam-db/spotify-elt/pull/41))
 
 ### Changed
-- `dbt_spotify/seeds/artist_origin.csv`: `.github/workflows/origins.yml` found 113 artists with plays and no origin and added the new ones; 74 got a MusicBrainz suggestion in `note`. `origin` is filled by the owner before merging.
+- `dbt_spotify/seeds/artist_origin.csv`: `.github/workflows/origins.yml` found 113 artists with plays and no origin and added the new ones; 74 got a MusicBrainz suggestion in `note`. `origin` was filled by the owner before merging.
+- `origin` filled for 104 of them after review: 26 Indonesian, 78 from abroad. Aaron Rowe is `IE`, not the `US` MusicBrainz gives. Nine stay empty because their origin could not be confirmed: CLAUDIA, dearest, Julia Campbell, Leanys, noatress, Pandawa, Ronia, sriyam and violet. Unknown plays drop from 35% to 2%.
 
 ## 2026-12-19: Cloudflare starts the weekly origins job ([#40](https://github.com/imam-db/spotify-elt/pull/40))
 
