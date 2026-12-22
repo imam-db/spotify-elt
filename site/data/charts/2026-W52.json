@@ -145,15 +145,63 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Rafli Pradanto",
+      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
+      "id": "75d12LrXYbRZaIoBl0obra",
+      "movement": "new",
+      "name": "Relung Hangat Lara",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "CHAMELEON LIME WHOOPIEPIE",
+      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
+      "id": "5XqYOieHuil5uSSBS2XOgl",
+      "movement": "new",
+      "name": "Eat (feat. valknee)",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Widya",
       "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
       "id": "1usPXtpNIwIZwsO1plstz0",
       "movement": "new",
       "name": "Bossanova Jawa II",
-      "peak_rank": 13,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Holy City Rollers",
+      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
+      "id": "5DxHC3AydY16KG7raLTd0X",
+      "movement": "new",
+      "name": "Mystery of Sound",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "3rJ9ExLolwIQV00hzp4AGg",
+      "movement": "new",
+      "name": "TOO LATE",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +210,10 @@
       "id": "3k99MWgobORsn0zcT52rp3",
       "movement": "new",
       "name": "Terbuka",
-      "peak_rank": 14,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -174,54 +222,6 @@
       "id": "7m7F7SQ3BXvIpvOgjW51Gp",
       "movement": "new",
       "name": "Some Nights",
-      "peak_rank": 15,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 15,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "id": "47oVfzFx2G0GvcWqlArdt8",
-      "movement": "up",
-      "name": "Base Jam 2",
-      "peak_rank": 16,
-      "plays": 1,
-      "previous_rank": 17,
-      "rank": 16,
-      "weeks_on_chart": 2
-    },
-    {
-      "artist": "Faye Wong",
-      "artist_id": "3df3XLKuqTQ6iOSmi0K3Wp",
-      "id": "6Kn6EW0c75Og1hkaN86Mxy",
-      "movement": "new",
-      "name": "是名王菲",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Baby Nova",
-      "artist_id": "2dvThKiNFqpd5CVFCtJuFf",
-      "id": "4RktlIKIyrUydoDUNSxawh",
-      "movement": "new",
-      "name": "...And The Band Plays On",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "The Temper Trap",
-      "artist_id": "4W48hZAnAHVOC2c8WH8pcq",
-      "id": "6p9eMHBHyvHDGK1WIerBfh",
-      "movement": "new",
-      "name": "Conditions",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -229,16 +229,16 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Hollow Coves",
-      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
-      "id": "37yGR6auNK3W1XbcDYfSjw",
-      "movement": "new",
-      "name": "Wanderlust",
-      "peak_rank": 20,
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "47oVfzFx2G0GvcWqlArdt8",
+      "movement": "down",
+      "name": "Base Jam 2",
+      "peak_rank": 17,
       "plays": 1,
-      "previous_rank": null,
+      "previous_rank": 17,
       "rank": 20,
-      "weeks_on_chart": 1
+      "weeks_on_chart": 2
     }
   ],
   "artists": [
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "id": "0izdWpzfkXzgI7IZqpj1xX",
       "movement": "new",
-      "name": "Widya",
+      "name": "Rafli Pradanto",
       "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5KbHRNGU5YhwSsszd7iPsB",
+      "id": "1uP5mPkWII7Tcxp7xtqPmj",
       "movement": "new",
-      "name": "M.E Voices",
+      "name": "CHAMELEON LIME WHOOPIEPIE",
       "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
@@ -383,13 +383,53 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "1J5FRGnTQHfy4WLZgOP8OY",
       "movement": "new",
-      "name": "fun.",
+      "name": "Widya",
       "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
       "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "1xX7RmaDFxsvVtR9l8qJ4v",
+      "movement": "new",
+      "name": "Holy City Rollers",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "5ZLrUYtJDZYWQXicVVO8On",
+      "movement": "new",
+      "name": "Putri Ariani",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "5KbHRNGU5YhwSsszd7iPsB",
+      "movement": "new",
+      "name": "M.E Voices",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "5nCi3BB41mBaMH9gfr6Su0",
+      "movement": "new",
+      "name": "fun.",
+      "peak_rank": 19,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -399,48 +439,8 @@
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": 5,
-      "rank": 16,
-      "weeks_on_chart": 2
-    },
-    {
-      "id": "3df3XLKuqTQ6iOSmi0K3Wp",
-      "movement": "new",
-      "name": "Faye Wong",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "2dvThKiNFqpd5CVFCtJuFf",
-      "movement": "new",
-      "name": "Baby Nova",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "4W48hZAnAHVOC2c8WH8pcq",
-      "movement": "new",
-      "name": "The Temper Trap",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "7IAFAOtc9kTYNTizhLSWM6",
-      "movement": "new",
-      "name": "Hollow Coves",
-      "peak_rank": 20,
-      "plays": 1,
-      "previous_rank": null,
       "rank": 20,
-      "weeks_on_chart": 1
+      "weeks_on_chart": 2
     }
   ],
   "newer_week": null,
@@ -592,15 +592,63 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Rafli Pradanto",
+      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
+      "id": "1Q4xq8s8841rPPnTooplFK",
+      "movement": "new",
+      "name": "Relung Hangat Lara",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "CHAMELEON LIME WHOOPIEPIE",
+      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
+      "id": "5BNkwtGOGR6NCLPvVZ7Mp9",
+      "movement": "new",
+      "name": "Eat (feat. valknee)",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Widya",
       "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
       "id": "6hRy885HAjfFXJXgOuaKcb",
       "movement": "new",
       "name": "Gambang Semarang",
-      "peak_rank": 13,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Holy City Rollers",
+      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
+      "id": "7s87ztOAmHZXue3EpXKvkz",
+      "movement": "new",
+      "name": "It's Only A Dream",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "38qM3oUtXQrx8F8o8cwheQ",
+      "movement": "new",
+      "name": "TOO LATE",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +657,10 @@
       "id": "24ETDpSetzGcvY58alp1nG",
       "movement": "new",
       "name": "Inikah Cinta",
-      "peak_rank": 14,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +669,10 @@
       "id": "5rgy6ghBq1eRApCkeUdJXf",
       "movement": "new",
       "name": "We Are Young (feat. Janelle Monáe)",
-      "peak_rank": 15,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -633,54 +681,6 @@
       "id": "5bRMHG4XlYlbISP2EjSpx0",
       "movement": "new",
       "name": "Jatuh Cinta",
-      "peak_rank": 16,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 16,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Faye Wong",
-      "artist_id": "3df3XLKuqTQ6iOSmi0K3Wp",
-      "id": "1GpPvnWbKUWAGxrNaJ3kDs",
-      "movement": "new",
-      "name": "不無非",
-      "peak_rank": 17,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 17,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Baby Nova",
-      "artist_id": "2dvThKiNFqpd5CVFCtJuFf",
-      "id": "71iKv8tOzcyVSRbeYAeepM",
-      "movement": "new",
-      "name": "...And The Band Plays On",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "The Temper Trap",
-      "artist_id": "4W48hZAnAHVOC2c8WH8pcq",
-      "id": "1jUkHIMc7UaJQuzWe5Iop2",
-      "movement": "new",
-      "name": "Sweet Disposition",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Hollow Coves",
-      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
-      "id": "4sDbdBjuYQVdNNB4PiHUPo",
-      "movement": "new",
-      "name": "Coastline",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

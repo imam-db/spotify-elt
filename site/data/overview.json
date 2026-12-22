@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 328,
+      "dated_plays": 343,
       "median_age_years": 18.0,
-      "new_music_share": 0.11
+      "new_music_share": 0.15
     },
     "365d": {
-      "dated_plays": 328,
+      "dated_plays": 343,
       "median_age_years": 18.0,
-      "new_music_share": 0.11
+      "new_music_share": 0.15
     },
     "7d": {
-      "dated_plays": 298,
-      "median_age_years": 20.0,
-      "new_music_share": 0.1
+      "dated_plays": 313,
+      "median_age_years": 19.0,
+      "new_music_share": 0.14
     },
     "90d": {
-      "dated_plays": 328,
+      "dated_plays": 343,
       "median_age_years": 18.0,
-      "new_music_share": 0.11
+      "new_music_share": 0.15
     },
     "all": {
-      "dated_plays": 328,
+      "dated_plays": 343,
       "median_age_years": 18.0,
-      "new_music_share": 0.11
+      "new_music_share": 0.15
     }
   },
-  "as_of": "2026-12-22T14:16:25.136000Z",
+  "as_of": "2026-12-22T15:15:21.070000Z",
   "chart": {
     "albums": [
       {
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 173,
-        "share": 0.53
+        "share": 0.5
       },
       "local": {
-        "plays": 141,
-        "share": 0.43
+        "plays": 145,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.04
+        "plays": 25,
+        "share": 0.07
       }
     },
     "365d": {
       "abroad": {
         "plays": 173,
-        "share": 0.53
+        "share": 0.5
       },
       "local": {
-        "plays": 141,
-        "share": 0.43
+        "plays": 145,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.04
+        "plays": 25,
+        "share": 0.07
       }
     },
     "7d": {
       "abroad": {
         "plays": 173,
-        "share": 0.58
+        "share": 0.55
       },
       "local": {
-        "plays": 111,
+        "plays": 115,
         "share": 0.37
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.05
+        "plays": 25,
+        "share": 0.08
       }
     },
     "90d": {
       "abroad": {
         "plays": 173,
-        "share": 0.53
+        "share": 0.5
       },
       "local": {
-        "plays": 141,
-        "share": 0.43
+        "plays": 145,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.04
+        "plays": 25,
+        "share": 0.07
       }
     },
     "all": {
       "abroad": {
         "plays": 173,
-        "share": 0.53
+        "share": 0.5
       },
       "local": {
-        "plays": 141,
-        "share": 0.43
+        "plays": 145,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.04
+        "plays": 25,
+        "share": 0.07
       }
     }
   },
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "是名王菲",
-      "album_id": "6Kn6EW0c75Og1hkaN86Mxy",
-      "artist": "Faye Wong",
-      "artist_id": "3df3XLKuqTQ6iOSmi0K3Wp",
-      "played_at": "2026-12-22T14:16:25.136000Z",
-      "track": "不無非",
-      "track_id": "1GpPvnWbKUWAGxrNaJ3kDs"
+      "album": "Cigarette Daydreams",
+      "album_id": "2SzuXWVRNbWxMWIOOiVMNi",
+      "artist": "colby!",
+      "artist_id": "7hIwzGVyJCBJqYust8VyDl",
+      "played_at": "2026-12-22T15:15:21.070000Z",
+      "track": "Cigarette Daydreams",
+      "track_id": "6vG2jwdsDUIg3S0jxSYrG5"
     },
     {
-      "album": "Kite",
-      "album_id": "7n3xdeiN7W0XUZMLpSCxys",
-      "artist": "Arash Buana",
-      "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
-      "played_at": "2026-12-22T14:12:22.977000Z",
-      "track": "Kite",
-      "track_id": "5llewQ2x7CSqysYj4lWGZG"
+      "album": "Mystery of Sound",
+      "album_id": "5DxHC3AydY16KG7raLTd0X",
+      "artist": "Holy City Rollers",
+      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
+      "played_at": "2026-12-22T15:11:51.077000Z",
+      "track": "It's Only A Dream",
+      "track_id": "7s87ztOAmHZXue3EpXKvkz"
     },
     {
-      "album": "Lagi dan Lagi",
-      "album_id": "09qYxNEhykvPaC4XuxUVE8",
-      "artist": "Wayang",
-      "artist_id": "5V9J1S3UkLy41GPRi0Kvx2",
-      "played_at": "2026-12-22T14:06:54.760000Z",
-      "track": "Lagi dan Lagi",
-      "track_id": "2dIRZeRlFcKOxaHSAoIec4"
+      "album": "Relung Hangat Lara",
+      "album_id": "75d12LrXYbRZaIoBl0obra",
+      "artist": "Rafli Pradanto",
+      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
+      "played_at": "2026-12-22T15:07:16.578000Z",
+      "track": "Relung Hangat Lara",
+      "track_id": "1Q4xq8s8841rPPnTooplFK"
     },
     {
-      "album": "Jadi Orang Baik",
-      "album_id": "6QqqIVdBuWvIHd769eb3Fy",
-      "artist": "Astrid",
-      "artist_id": "6GxmlugWFw4hmhUQ5uP93l",
-      "played_at": "2026-12-22T14:03:35.946000Z",
-      "track": "Jadi Orang Baik",
-      "track_id": "0SrMk8U7ItJ9ewbAIWuWou"
+      "album": "Crater in My Heart",
+      "album_id": "0pmaTqkgiNRECd1ywF6lck",
+      "artist": "WAYF BOYS",
+      "artist_id": "1jTKZZY2LPLQxovKq7vIFC",
+      "played_at": "2026-12-22T15:02:37.176000Z",
+      "track": "Crater in My Heart",
+      "track_id": "4P4fxUZA1OPWSbzl6TGUH0"
     },
     {
-      "album": "How Do You Know",
-      "album_id": "7fxhVj4tvjEE180UppMngu",
-      "artist": "IDER",
-      "artist_id": "2LOwKJMjuv7VsprtYaFzl0",
-      "played_at": "2026-12-22T14:00:32.972000Z",
-      "track": "How Do You Know",
-      "track_id": "0g55aHuZdref5hQlXUOZEX"
+      "album": "Persona",
+      "album_id": "3fiay4bqi4w8hebyKjOoi7",
+      "artist": "Rain Premiera",
+      "artist_id": "5rK3miz7KZTAujUlqXQJCM",
+      "played_at": "2026-12-22T14:58:48.685000Z",
+      "track": "Persona",
+      "track_id": "7xmNDKlS6vsEQ6FTRlUZuk"
     },
     {
-      "album": "Algorithm (Deluxe)",
-      "album_id": "3aNvkltAeSZwj1ohmGyg1V",
-      "artist": "Natalie Imbruglia",
-      "artist_id": "0dlOr0VIysztGWvU1dpjmP",
-      "played_at": "2026-12-22T13:56:38.861000Z",
-      "track": "Darling There's Another Me",
-      "track_id": "5oFha7qrlyy6QEV1c77VLG"
+      "album": "Eat (feat. valknee)",
+      "album_id": "5XqYOieHuil5uSSBS2XOgl",
+      "artist": "CHAMELEON LIME WHOOPIEPIE",
+      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
+      "played_at": "2026-12-22T14:54:53.431000Z",
+      "track": "Eat (feat. valknee)",
+      "track_id": "5BNkwtGOGR6NCLPvVZ7Mp9"
     },
     {
-      "album": "Mitsubishi",
-      "album_id": "2YfhqE39VRMHtgJStHe7BF",
-      "artist": "Friedberg",
-      "artist_id": "0lqPfG8vAR30UX3cWDbCEn",
-      "played_at": "2026-12-22T05:33:04.185000Z",
-      "track": "Mitsubishi",
-      "track_id": "5XYQSJNuTtZYcndBeWWBcy"
+      "album": "Signal: Part 2 (Original Television Soundtrack), Pt. 2",
+      "album_id": "7GvDowlGSn2vY9Ss4A0AwD",
+      "artist": "WONPIL",
+      "artist_id": "3XGQthj0oqc8xGx3wRe4hP",
+      "played_at": "2026-12-22T14:50:14.761000Z",
+      "track": "Echoes of You",
+      "track_id": "6VPQYcN1GdyzW4xU6QsJUO"
     },
     {
-      "album": "Long Way Home",
-      "album_id": "0pe1IhCBa259ryvQITblYO",
-      "artist": "GUZO",
-      "artist_id": "5kYNsgbRhmiRs9FZxwaFwV",
-      "played_at": "2026-12-22T05:11:03.959000Z",
-      "track": "I Hate Endings",
-      "track_id": "3lDXbWPcHuIC0nqIpiyQk7"
+      "album": "EZ(MNY)",
+      "album_id": "5vgNk6RcsndPJ2IKXJKxY0",
+      "artist": "EZMNY",
+      "artist_id": "0HZkAiKdcDbVNHvsWsHudM",
+      "played_at": "2026-12-22T14:46:19.242000Z",
+      "track": "EZ(MNY)",
+      "track_id": "1WNavBsDtX3SrXKcuWvx4L"
     },
     {
-      "album": "JUST ENOUGH OF YOU (TO GET ME BY)",
-      "album_id": "2fyQNd6aclJSZ0UScCunRO",
-      "artist": "Julia Campbell",
-      "artist_id": "0WiKqOGwY43CFTWlz23Yud",
-      "played_at": "2026-12-22T04:59:07.359000Z",
-      "track": "JUST ENOUGH OF YOU (TO GET ME BY)",
-      "track_id": "7ovXa6X91yNWK1Zpse2WYs"
+      "album": "Cara",
+      "album_id": "7EyRgul3QXPuZ68pvRoLKD",
+      "artist": "Last Child",
+      "artist_id": "1v1khTmozNfxB2ET1Ep288",
+      "played_at": "2026-12-22T14:43:47.344000Z",
+      "track": "Cara",
+      "track_id": "3nN7eP8QQLq33eL6PkaorG"
     },
     {
-      "album": "King Street",
-      "album_id": "2eibZ6DViTSTSnyYPwDfiu",
-      "artist": "Ronia",
-      "artist_id": "4L4QpdKFBYczH54017Zh3Z",
-      "played_at": "2026-12-22T04:55:47.956000Z",
-      "track": "King Street",
-      "track_id": "2Oxy6BOQ67zYz2LXqnAjfx"
+      "album": "How Did You Save Me (from Maxton Hall)",
+      "album_id": "0TbcUlnAXKlHQaUv9NJpQT",
+      "artist": "SYML",
+      "artist_id": "6AyATGg7mDgBlZ4N5uNog0",
+      "played_at": "2026-12-22T14:39:40.556000Z",
+      "track": "How Did You Save Me - from Maxton Hall",
+      "track_id": "7moeXg3AnDh87iX6iWZaWx"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 298,
+      "plays": 313,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 298,
+      "plays": 313,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 281,
-    "artists": 220,
+    "albums": 296,
+    "artists": 235,
     "days_played": 7,
     "first_day": "2026-12-15",
     "last_day": "2026-12-22",
-    "minutes": 1340.22,
-    "plays": 328,
-    "tracks": 312
+    "minutes": 1399.02,
+    "plays": 343,
+    "tracks": 327
   }
 }
