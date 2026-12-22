@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 307,
+      "dated_plays": 321,
       "median_age_years": 19.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.09
     },
     "365d": {
-      "dated_plays": 307,
+      "dated_plays": 321,
       "median_age_years": 19.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.09
     },
     "7d": {
-      "dated_plays": 307,
+      "dated_plays": 311,
       "median_age_years": 19.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 307,
+      "dated_plays": 321,
       "median_age_years": 19.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.09
     },
     "all": {
-      "dated_plays": 307,
+      "dated_plays": 321,
       "median_age_years": 19.0,
-      "new_music_share": 0.05
+      "new_music_share": 0.09
     }
   },
-  "as_of": "2026-12-22T04:15:50.260000Z",
+  "as_of": "2026-12-22T05:11:03.959000Z",
   "chart": {
     "albums": [
       {
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 76,
-        "share": 0.25
+        "share": 0.24
       },
       "local": {
         "plays": 132,
-        "share": 0.43
+        "share": 0.41
       },
       "unknown": {
-        "plays": 99,
-        "share": 0.32
+        "plays": 113,
+        "share": 0.35
       }
     },
     "365d": {
       "abroad": {
         "plays": 76,
-        "share": 0.25
+        "share": 0.24
       },
       "local": {
         "plays": 132,
-        "share": 0.43
+        "share": 0.41
       },
       "unknown": {
-        "plays": 99,
-        "share": 0.32
+        "plays": 113,
+        "share": 0.35
       }
     },
     "7d": {
       "abroad": {
         "plays": 76,
-        "share": 0.25
+        "share": 0.24
       },
       "local": {
-        "plays": 132,
-        "share": 0.43
+        "plays": 122,
+        "share": 0.39
       },
       "unknown": {
-        "plays": 99,
-        "share": 0.32
+        "plays": 113,
+        "share": 0.36
       }
     },
     "90d": {
       "abroad": {
         "plays": 76,
-        "share": 0.25
+        "share": 0.24
       },
       "local": {
         "plays": 132,
-        "share": 0.43
+        "share": 0.41
       },
       "unknown": {
-        "plays": 99,
-        "share": 0.32
+        "plays": 113,
+        "share": 0.35
       }
     },
     "all": {
       "abroad": {
         "plays": 76,
-        "share": 0.25
+        "share": 0.24
       },
       "local": {
         "plays": 132,
-        "share": 0.43
+        "share": 0.41
       },
       "unknown": {
-        "plays": 99,
-        "share": 0.32
+        "plays": 113,
+        "share": 0.35
       }
     }
   },
@@ -1971,36 +1971,13 @@
           ]
         },
         {
-          "artist": "Rnjb Beats",
-          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "id": "7HR1fm1dJEryGWTo2pTDTA",
-          "minutes": 12.57,
-          "name": "Last Chapter",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
           "artist": "John Mayer",
           "artist_id": "0hEurMDQu99nJRq8pTxO14",
           "id": "2gR5VChCr7aKQ2Ybk6vpf3",
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 9,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2023,7 +2000,7 @@
           "minutes": 10.98,
           "name": "FEVER DREAM",
           "plays": 3,
-          "rank": 10,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2036,6 +2013,29 @@
             0,
             0,
             3,
+            0
+          ]
+        },
+        {
+          "artist": "Avenged Sevenfold",
+          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+          "id": "55tK4Ab7XHTOKkw0xDz3AA",
+          "minutes": 17.55,
+          "name": "City of Evil",
+          "plays": 2,
+          "rank": 10,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
             0
           ]
         }
@@ -2323,36 +2323,13 @@
           ]
         },
         {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
           "artist": "Boomerang",
           "artist_id": "38WNCkKE1yfMPShLzqvSDR",
           "id": "2y9L7Aibzu9wvVUhWYERvg",
           "minutes": 9.63,
           "name": "Kisah",
           "plays": 2,
-          "rank": 5,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2375,53 +2352,7 @@
           "minutes": 9.62,
           "name": "Aku Cinta Kau dan Dia",
           "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Tarrarin",
-          "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
-          "id": "5p1DHBFL8o3NZRJFsnE4c1",
-          "minutes": 8.72,
-          "name": "Wanita",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Rnjb Beats",
-          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-          "id": "7GboXuQoFbERuCVdujXuHP",
-          "minutes": 8.66,
-          "name": "Back to Reality",
-          "plays": 2,
-          "rank": 8,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2444,7 +2375,7 @@
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 9,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2467,7 +2398,7 @@
           "minutes": 8.0,
           "name": "Nuansa Romansa",
           "plays": 2,
-          "rank": 10,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2481,6 +2412,75 @@
             0,
             0,
             2
+          ]
+        },
+        {
+          "artist": "Eric Martin",
+          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+          "id": "6RW5iCYkTOmfuDn53yqOiZ",
+          "minutes": 7.23,
+          "name": "I Love The Way You Love Me",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "artist": "POTRET",
+          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+          "id": "70JTKMRMXueCMdBmvfCnPY",
+          "minutes": 6.77,
+          "name": "Salah",
+          "plays": 2,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "3HuLpW8NmFFO5GKY8andY2",
+          "minutes": 6.26,
+          "name": "The Nearness Of You",
+          "plays": 2,
+          "rank": 10,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
           ]
         }
       ]
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Escape",
-      "album_id": "5q9YXahnDTibgOr4dAIqd7",
-      "artist": "Leanys",
-      "artist_id": "0e1Zih19iuVEnhZPOuqL9V",
-      "played_at": "2026-12-22T04:15:50.260000Z",
-      "track": "Escape",
-      "track_id": "0OjpKgvK8Z6ChtoyTs6cP0"
+      "album": "Long Way Home",
+      "album_id": "0pe1IhCBa259ryvQITblYO",
+      "artist": "GUZO",
+      "artist_id": "5kYNsgbRhmiRs9FZxwaFwV",
+      "played_at": "2026-12-22T05:11:03.959000Z",
+      "track": "I Hate Endings",
+      "track_id": "3lDXbWPcHuIC0nqIpiyQk7"
     },
     {
-      "album": "new year's kiss",
-      "album_id": "1OTxSjR3o25liirrcVyAcx",
-      "artist": "Zia Victoria",
-      "artist_id": "2nbcrlus9x9MaFzxi8nhNE",
-      "played_at": "2026-12-22T04:13:06.360000Z",
-      "track": "new year's kiss",
-      "track_id": "7mFjWEYOCaolF0EafTq9yQ"
+      "album": "JUST ENOUGH OF YOU (TO GET ME BY)",
+      "album_id": "2fyQNd6aclJSZ0UScCunRO",
+      "artist": "Julia Campbell",
+      "artist_id": "0WiKqOGwY43CFTWlz23Yud",
+      "played_at": "2026-12-22T04:59:07.359000Z",
+      "track": "JUST ENOUGH OF YOU (TO GET ME BY)",
+      "track_id": "7ovXa6X91yNWK1Zpse2WYs"
     },
     {
-      "album": "My mess",
-      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
-      "artist": "Lucy Blue",
-      "artist_id": "2bhd3BPOa3430RfyyB6moo",
-      "played_at": "2026-12-22T04:09:52.360000Z",
-      "track": "My mess",
-      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
+      "album": "King Street",
+      "album_id": "2eibZ6DViTSTSnyYPwDfiu",
+      "artist": "Ronia",
+      "artist_id": "4L4QpdKFBYczH54017Zh3Z",
+      "played_at": "2026-12-22T04:55:47.956000Z",
+      "track": "King Street",
+      "track_id": "2Oxy6BOQ67zYz2LXqnAjfx"
     },
     {
-      "album": "Air",
-      "album_id": "215FYTmNOKLUh2O5ZPtVOG",
-      "artist": "Nugie",
-      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
-      "played_at": "2026-12-21T12:48:06.626000Z",
-      "track": "Burung Gereja",
-      "track_id": "2vkCBcgqkGZniZmlAzi8JF"
+      "album": "LA I Love and Hate You",
+      "album_id": "3ka1qOJIp1vsyHUlpgRehf",
+      "artist": "Seb Torgus",
+      "artist_id": "39fzQ0Vv8BJ3J8bkf1VFUz",
+      "played_at": "2026-12-22T04:52:00.460000Z",
+      "track": "One Night Stand",
+      "track_id": "2VFl3biwGCDj2q3i5vPmnn"
     },
     {
-      "album": "Cintapuccino (Original Motion Picture Soundtrack)",
-      "album_id": "7k8RMO0sL8EGvaPh77e4eW",
-      "artist": "D'Cinnamons",
-      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-      "played_at": "2026-12-21T12:36:36.375000Z",
-      "track": "Selamanya Cinta",
-      "track_id": "4DX8Ejmm8dMRklWeSnOckn"
+      "album": "Steps (Soundtrack from the Netflix Film)",
+      "album_id": "5QR57qRfOJVqqieBL1I0sW",
+      "artist": "Emei",
+      "artist_id": "7E2aQQjErJocovYFjYLzWU",
+      "played_at": "2026-12-22T04:48:43.599000Z",
+      "track": "The Understudy",
+      "track_id": "0IKeyxXtkLIYBNMOM4cO0n"
     },
     {
-      "album": "3",
-      "album_id": "5lS0BsCqEGtkCeU9Hyfz68",
-      "artist": "Ten2Five",
-      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
-      "played_at": "2026-12-21T12:31:36.723000Z",
-      "track": "Hanya Untuk-Mu",
-      "track_id": "6nvGrb4m89DNunTWOVHtaI"
+      "album": "First Time",
+      "album_id": "4c5efNzQHTSeyP2ri8RgTR",
+      "artist": "violet",
+      "artist_id": "68OwxpDzPPFefjTPcViAf8",
+      "played_at": "2026-12-22T04:45:36.972000Z",
+      "track": "First Time",
+      "track_id": "1sFquUokpPc1Ac74XrLwju"
     },
     {
-      "album": "Nada & Apresiasi",
-      "album_id": "3zesJLnMIr1jcObjyOhv3d",
-      "artist": "Utha Likumahuwa",
-      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-      "played_at": "2026-12-21T12:28:05.392000Z",
-      "track": "Tersiksa Lagi",
-      "track_id": "1FgpaesxEW8wfOJDCEEEOg"
+      "album": "What A Life",
+      "album_id": "2YuEdS8MwVRjnRiHvG4JNg",
+      "artist": "Aaron Rowe",
+      "artist_id": "1wskVZXoUsbxB5mBhR9Oke",
+      "played_at": "2026-12-22T04:42:37.060000Z",
+      "track": "What A Life",
+      "track_id": "5I7ZR8Nk04WGoDXEmeq68k"
     },
     {
-      "album": "Hitam Ke Putih",
-      "album_id": "0LzYXnbacy3hhW55nbFmiq",
-      "artist": "Oppie Andaresta",
-      "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
-      "played_at": "2026-12-21T12:23:06.618000Z",
-      "track": "Hanya Kau Yang Bisa",
-      "track_id": "691vNcEaQ42kP6GdBUqTiP"
+      "album": "...And The Band Plays On",
+      "album_id": "4RktlIKIyrUydoDUNSxawh",
+      "artist": "Baby Nova",
+      "artist_id": "2dvThKiNFqpd5CVFCtJuFf",
+      "played_at": "2026-12-22T04:38:52.659000Z",
+      "track": "...And The Band Plays On",
+      "track_id": "71iKv8tOzcyVSRbeYAeepM"
     },
     {
-      "album": "The Best Of Andre Hehanussa",
-      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
-      "artist": "Andre Hehanussa",
-      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-      "played_at": "2026-12-21T12:17:16.843000Z",
-      "track": "Kuta Bali",
-      "track_id": "32FowAZyZNaOuC64N6h9Q8"
+      "album": "MOSHIER★PIT",
+      "album_id": "2ecEytzbKg0ffuTHlXgX9d",
+      "artist": "MARIS",
+      "artist_id": "4s4sHVaj6CRcClZ7SFSKzE",
+      "played_at": "2026-12-22T04:34:54.059000Z",
+      "track": "KM$",
+      "track_id": "1A21VRW2dCMgJiyOljFQbV"
     },
     {
-      "album": "Good Morning",
-      "album_id": "10vBwIVGdlkpXMageTvFn9",
-      "artist": "D'Cinnamons",
-      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-      "played_at": "2026-12-21T12:11:34.054000Z",
-      "track": "Kuyakin Cinta",
-      "track_id": "41c2k5itZnYZ2irOFkIEDt"
+      "album": "Appetite",
+      "album_id": "2FZovpMkbG4tUa03NphvGc",
+      "artist": "CLAUDIA",
+      "artist_id": "2kUBwtoPkA9ZoJxcQUtL2P",
+      "played_at": "2026-12-22T04:32:20.690000Z",
+      "track": "tell me what u came here for",
+      "track_id": "7HUTlR9mMvMzsUaC6DGpSH"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 277,
+      "plays": 291,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 277,
+      "plays": 291,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 260,
-    "artists": 199,
+    "albums": 274,
+    "artists": 213,
     "days_played": 7,
     "first_day": "2026-12-15",
     "last_day": "2026-12-22",
-    "minutes": 1268.23,
-    "plays": 307,
-    "tracks": 291
+    "minutes": 1314.56,
+    "plays": 321,
+    "tracks": 305
   }
 }
