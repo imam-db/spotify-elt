@@ -1,6 +1,6 @@
 {
-  "albums": 274,
-  "artists": 213,
+  "albums": 275,
+  "artists": 214,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -20,7 +20,7 @@
     0,
     7,
     33,
-    22,
+    23,
     11,
     23,
     21,
@@ -33,8 +33,8 @@
     14,
     0
   ],
-  "last_played_at": "2026-12-22T05:11:03.959000Z",
-  "minutes": 1314.56,
+  "last_played_at": "2026-12-22T05:33:04.185000Z",
+  "minutes": 1317.18,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 213,
-      "plays": 321
+      "new_artists": 214,
+      "plays": 322
     }
   ],
   "origin": {
@@ -108,7 +108,7 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 113,
+        "plays": 114,
         "share": 0.35
       }
     },
@@ -183,7 +183,7 @@
         "abroad": 76,
         "local": 132,
         "month": "2026-12",
-        "unknown": 113
+        "unknown": 114
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 321,
+  "plays": 322,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 321,
+    "dated_plays": 322,
     "decades": [
       {
         "decade": 1960,
@@ -272,7 +272,7 @@
       {
         "decade": 1990,
         "plays": 66,
-        "share": 0.21
+        "share": 0.2
       },
       {
         "decade": 2000,
@@ -286,11 +286,11 @@
       },
       {
         "decade": 2020,
-        "plays": 81,
+        "plays": 82,
         "share": 0.25
       }
     ],
-    "mean_age_years": 17.4,
+    "mean_age_years": 17.3,
     "median_age_years": 19.0,
     "monthly": [
       {
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 321,
+        "dated_plays": 322,
         "low_sample": false,
         "median_age_years": 19.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.09,
+    "new_music_share": 0.1,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 305,
+  "tracks": 306,
   "year": 2026
 }

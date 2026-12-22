@@ -1,6 +1,15 @@
 {
   "plays": [
     {
+      "album": "Mitsubishi",
+      "album_id": "2YfhqE39VRMHtgJStHe7BF",
+      "artist": "Friedberg",
+      "artist_id": "0lqPfG8vAR30UX3cWDbCEn",
+      "played_at": "2026-12-22T05:33:04.185000Z",
+      "track": "Mitsubishi",
+      "track_id": "5XYQSJNuTtZYcndBeWWBcy"
+    },
+    {
       "album": "Long Way Home",
       "album_id": "0pe1IhCBa259ryvQITblYO",
       "artist": "GUZO",
@@ -890,15 +899,6 @@
       "played_at": "2026-12-19T22:51:11.216000Z",
       "track": "Snow (Hey Oh)",
       "track_id": "2aibwv5hGXSgw7Yru8IYTO"
-    },
-    {
-      "album": "Ocean Eyes",
-      "album_id": "3vf65wfk1EEjVhy6BjENsS",
-      "artist": "Owl City",
-      "artist_id": "07QEuhtrNmmZ0zEcqE9SF6",
-      "played_at": "2026-12-19T22:45:36.035000Z",
-      "track": "Fireflies",
-      "track_id": "3DamFFqW32WihKkTVlwTYQ"
     }
   ],
   "schema_version": 2

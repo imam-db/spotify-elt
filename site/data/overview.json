@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 321,
+      "dated_plays": 322,
       "median_age_years": 19.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.1
     },
     "365d": {
-      "dated_plays": 321,
+      "dated_plays": 322,
       "median_age_years": 19.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.1
     },
     "7d": {
-      "dated_plays": 311,
+      "dated_plays": 307,
       "median_age_years": 19.0,
       "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 321,
+      "dated_plays": 322,
       "median_age_years": 19.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.1
     },
     "all": {
-      "dated_plays": 321,
+      "dated_plays": 322,
       "median_age_years": 19.0,
-      "new_music_share": 0.09
+      "new_music_share": 0.1
     }
   },
-  "as_of": "2026-12-22T05:11:03.959000Z",
+  "as_of": "2026-12-22T05:33:04.185000Z",
   "chart": {
     "albums": [
       {
@@ -389,7 +389,7 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 113,
+        "plays": 114,
         "share": 0.35
       }
     },
@@ -403,22 +403,22 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 113,
+        "plays": 114,
         "share": 0.35
       }
     },
     "7d": {
       "abroad": {
         "plays": 76,
-        "share": 0.24
+        "share": 0.25
       },
       "local": {
-        "plays": 122,
-        "share": 0.39
+        "plays": 117,
+        "share": 0.38
       },
       "unknown": {
-        "plays": 113,
-        "share": 0.36
+        "plays": 114,
+        "share": 0.37
       }
     },
     "90d": {
@@ -431,7 +431,7 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 113,
+        "plays": 114,
         "share": 0.35
       }
     },
@@ -445,7 +445,7 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 113,
+        "plays": 114,
         "share": 0.35
       }
     }
@@ -3844,6 +3844,15 @@
   },
   "recent": [
     {
+      "album": "Mitsubishi",
+      "album_id": "2YfhqE39VRMHtgJStHe7BF",
+      "artist": "Friedberg",
+      "artist_id": "0lqPfG8vAR30UX3cWDbCEn",
+      "played_at": "2026-12-22T05:33:04.185000Z",
+      "track": "Mitsubishi",
+      "track_id": "5XYQSJNuTtZYcndBeWWBcy"
+    },
+    {
       "album": "Long Way Home",
       "album_id": "0pe1IhCBa259ryvQITblYO",
       "artist": "GUZO",
@@ -3923,15 +3932,6 @@
       "played_at": "2026-12-22T04:34:54.059000Z",
       "track": "KM$",
       "track_id": "1A21VRW2dCMgJiyOljFQbV"
-    },
-    {
-      "album": "Appetite",
-      "album_id": "2FZovpMkbG4tUa03NphvGc",
-      "artist": "CLAUDIA",
-      "artist_id": "2kUBwtoPkA9ZoJxcQUtL2P",
-      "played_at": "2026-12-22T04:32:20.690000Z",
-      "track": "tell me what u came here for",
-      "track_id": "7HUTlR9mMvMzsUaC6DGpSH"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 291,
+      "plays": 292,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 291,
+      "plays": 292,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 274,
-    "artists": 213,
+    "albums": 275,
+    "artists": 214,
     "days_played": 7,
     "first_day": "2026-12-15",
     "last_day": "2026-12-22",
-    "minutes": 1314.56,
-    "plays": 321,
-    "tracks": 305
+    "minutes": 1317.18,
+    "plays": 322,
+    "tracks": 306
   }
 }
