@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 322,
-      "median_age_years": 19.0,
-      "new_music_share": 0.1
+      "dated_plays": 328,
+      "median_age_years": 18.0,
+      "new_music_share": 0.11
     },
     "365d": {
-      "dated_plays": 322,
-      "median_age_years": 19.0,
-      "new_music_share": 0.1
+      "dated_plays": 328,
+      "median_age_years": 18.0,
+      "new_music_share": 0.11
     },
     "7d": {
-      "dated_plays": 307,
-      "median_age_years": 19.0,
-      "new_music_share": 0.09
+      "dated_plays": 298,
+      "median_age_years": 20.0,
+      "new_music_share": 0.1
     },
     "90d": {
-      "dated_plays": 322,
-      "median_age_years": 19.0,
-      "new_music_share": 0.1
+      "dated_plays": 328,
+      "median_age_years": 18.0,
+      "new_music_share": 0.11
     },
     "all": {
-      "dated_plays": 322,
-      "median_age_years": 19.0,
-      "new_music_share": 0.1
+      "dated_plays": 328,
+      "median_age_years": 18.0,
+      "new_music_share": 0.11
     }
   },
-  "as_of": "2026-12-22T05:33:04.185000Z",
+  "as_of": "2026-12-22T14:16:25.136000Z",
   "chart": {
     "albums": [
       {
@@ -90,15 +90,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Arash Buana",
+        "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
+        "id": "7n3xdeiN7W0XUZMLpSCxys",
+        "movement": "new",
+        "name": "Kite",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Nugie",
         "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
         "id": "215FYTmNOKLUh2O5ZPtVOG",
         "movement": "new",
         "name": "Air",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "4T5I1okNyZ5BKLUa51UEYa",
         "movement": "new",
         "name": "Memori Hit",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "6wEqBiTDvjLqqff79FASCD",
         "movement": "new",
         "name": "No. Satu",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "7k8RMO0sL8EGvaPh77e4eW",
         "movement": "new",
         "name": "Cintapuccino (Original Motion Picture Soundtrack)",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Utha Likumahuwa",
-        "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-        "id": "3zesJLnMIr1jcObjyOhv3d",
-        "movement": "new",
-        "name": "Nada & Apresiasi",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1Oj7SCUvNSDZuRFQKeQlnq",
+        "id": "3OFUmiZcD0AWtjOYFJVpwM",
         "movement": "new",
-        "name": "Nugie",
+        "name": "Arash Buana",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "1Oj7SCUvNSDZuRFQKeQlnq",
         "movement": "new",
-        "name": "Nora",
+        "name": "Nugie",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "6SjcUon0IVBu3SwvwyXlkb",
         "movement": "new",
-        "name": "Ratu",
+        "name": "Nora",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5CqfTDAytUttoCHfln3Wl9",
+        "id": "44XAmn8OQeCCeigsJuju7D",
         "movement": "new",
-        "name": "Utha Likumahuwa",
+        "name": "Ratu",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -314,15 +314,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Arash Buana",
+        "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
+        "id": "5llewQ2x7CSqysYj4lWGZG",
+        "movement": "new",
+        "name": "Kite",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Nugie",
         "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
         "id": "2vkCBcgqkGZniZmlAzi8JF",
         "movement": "new",
         "name": "Burung Gereja",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "0enUXoZNWeWfeHWA6KLmqh",
         "movement": "new",
         "name": "Di Persimpangan Dilema",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "7hVEbkNPvMhhKM1R6UMnJK",
         "movement": "new",
         "name": "Semakin Hari Semakin Cinta",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "4DX8Ejmm8dMRklWeSnOckn",
         "movement": "new",
         "name": "Selamanya Cinta",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Utha Likumahuwa",
-        "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-        "id": "1FgpaesxEW8wfOJDCEEEOg",
-        "movement": "new",
-        "name": "Tersiksa Lagi",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 76,
-        "share": 0.24
+        "plays": 173,
+        "share": 0.53
       },
       "local": {
-        "plays": 132,
-        "share": 0.41
+        "plays": 141,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 114,
-        "share": 0.35
+        "plays": 14,
+        "share": 0.04
       }
     },
     "365d": {
       "abroad": {
-        "plays": 76,
-        "share": 0.24
+        "plays": 173,
+        "share": 0.53
       },
       "local": {
-        "plays": 132,
-        "share": 0.41
+        "plays": 141,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 114,
-        "share": 0.35
+        "plays": 14,
+        "share": 0.04
       }
     },
     "7d": {
       "abroad": {
-        "plays": 76,
-        "share": 0.25
+        "plays": 173,
+        "share": 0.58
       },
       "local": {
-        "plays": 117,
-        "share": 0.38
+        "plays": 111,
+        "share": 0.37
       },
       "unknown": {
-        "plays": 114,
-        "share": 0.37
+        "plays": 14,
+        "share": 0.05
       }
     },
     "90d": {
       "abroad": {
-        "plays": 76,
-        "share": 0.24
+        "plays": 173,
+        "share": 0.53
       },
       "local": {
-        "plays": 132,
-        "share": 0.41
+        "plays": 141,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 114,
-        "share": 0.35
+        "plays": 14,
+        "share": 0.04
       }
     },
     "all": {
       "abroad": {
-        "plays": 76,
-        "share": 0.24
+        "plays": 173,
+        "share": 0.53
       },
       "local": {
-        "plays": 132,
-        "share": 0.41
+        "plays": 141,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 114,
-        "share": 0.35
+        "plays": 14,
+        "share": 0.04
       }
     }
   },
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "是名王菲",
+      "album_id": "6Kn6EW0c75Og1hkaN86Mxy",
+      "artist": "Faye Wong",
+      "artist_id": "3df3XLKuqTQ6iOSmi0K3Wp",
+      "played_at": "2026-12-22T14:16:25.136000Z",
+      "track": "不無非",
+      "track_id": "1GpPvnWbKUWAGxrNaJ3kDs"
+    },
+    {
+      "album": "Kite",
+      "album_id": "7n3xdeiN7W0XUZMLpSCxys",
+      "artist": "Arash Buana",
+      "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
+      "played_at": "2026-12-22T14:12:22.977000Z",
+      "track": "Kite",
+      "track_id": "5llewQ2x7CSqysYj4lWGZG"
+    },
+    {
+      "album": "Lagi dan Lagi",
+      "album_id": "09qYxNEhykvPaC4XuxUVE8",
+      "artist": "Wayang",
+      "artist_id": "5V9J1S3UkLy41GPRi0Kvx2",
+      "played_at": "2026-12-22T14:06:54.760000Z",
+      "track": "Lagi dan Lagi",
+      "track_id": "2dIRZeRlFcKOxaHSAoIec4"
+    },
+    {
+      "album": "Jadi Orang Baik",
+      "album_id": "6QqqIVdBuWvIHd769eb3Fy",
+      "artist": "Astrid",
+      "artist_id": "6GxmlugWFw4hmhUQ5uP93l",
+      "played_at": "2026-12-22T14:03:35.946000Z",
+      "track": "Jadi Orang Baik",
+      "track_id": "0SrMk8U7ItJ9ewbAIWuWou"
+    },
+    {
+      "album": "How Do You Know",
+      "album_id": "7fxhVj4tvjEE180UppMngu",
+      "artist": "IDER",
+      "artist_id": "2LOwKJMjuv7VsprtYaFzl0",
+      "played_at": "2026-12-22T14:00:32.972000Z",
+      "track": "How Do You Know",
+      "track_id": "0g55aHuZdref5hQlXUOZEX"
+    },
+    {
+      "album": "Algorithm (Deluxe)",
+      "album_id": "3aNvkltAeSZwj1ohmGyg1V",
+      "artist": "Natalie Imbruglia",
+      "artist_id": "0dlOr0VIysztGWvU1dpjmP",
+      "played_at": "2026-12-22T13:56:38.861000Z",
+      "track": "Darling There's Another Me",
+      "track_id": "5oFha7qrlyy6QEV1c77VLG"
+    },
+    {
       "album": "Mitsubishi",
       "album_id": "2YfhqE39VRMHtgJStHe7BF",
       "artist": "Friedberg",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-22T04:55:47.956000Z",
       "track": "King Street",
       "track_id": "2Oxy6BOQ67zYz2LXqnAjfx"
-    },
-    {
-      "album": "LA I Love and Hate You",
-      "album_id": "3ka1qOJIp1vsyHUlpgRehf",
-      "artist": "Seb Torgus",
-      "artist_id": "39fzQ0Vv8BJ3J8bkf1VFUz",
-      "played_at": "2026-12-22T04:52:00.460000Z",
-      "track": "One Night Stand",
-      "track_id": "2VFl3biwGCDj2q3i5vPmnn"
-    },
-    {
-      "album": "Steps (Soundtrack from the Netflix Film)",
-      "album_id": "5QR57qRfOJVqqieBL1I0sW",
-      "artist": "Emei",
-      "artist_id": "7E2aQQjErJocovYFjYLzWU",
-      "played_at": "2026-12-22T04:48:43.599000Z",
-      "track": "The Understudy",
-      "track_id": "0IKeyxXtkLIYBNMOM4cO0n"
-    },
-    {
-      "album": "First Time",
-      "album_id": "4c5efNzQHTSeyP2ri8RgTR",
-      "artist": "violet",
-      "artist_id": "68OwxpDzPPFefjTPcViAf8",
-      "played_at": "2026-12-22T04:45:36.972000Z",
-      "track": "First Time",
-      "track_id": "1sFquUokpPc1Ac74XrLwju"
-    },
-    {
-      "album": "What A Life",
-      "album_id": "2YuEdS8MwVRjnRiHvG4JNg",
-      "artist": "Aaron Rowe",
-      "artist_id": "1wskVZXoUsbxB5mBhR9Oke",
-      "played_at": "2026-12-22T04:42:37.060000Z",
-      "track": "What A Life",
-      "track_id": "5I7ZR8Nk04WGoDXEmeq68k"
-    },
-    {
-      "album": "...And The Band Plays On",
-      "album_id": "4RktlIKIyrUydoDUNSxawh",
-      "artist": "Baby Nova",
-      "artist_id": "2dvThKiNFqpd5CVFCtJuFf",
-      "played_at": "2026-12-22T04:38:52.659000Z",
-      "track": "...And The Band Plays On",
-      "track_id": "71iKv8tOzcyVSRbeYAeepM"
-    },
-    {
-      "album": "MOSHIER★PIT",
-      "album_id": "2ecEytzbKg0ffuTHlXgX9d",
-      "artist": "MARIS",
-      "artist_id": "4s4sHVaj6CRcClZ7SFSKzE",
-      "played_at": "2026-12-22T04:34:54.059000Z",
-      "track": "KM$",
-      "track_id": "1A21VRW2dCMgJiyOljFQbV"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 292,
+      "plays": 298,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 6,
       "end": "2026-12-22",
-      "plays": 292,
+      "plays": 298,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 275,
-    "artists": 214,
+    "albums": 281,
+    "artists": 220,
     "days_played": 7,
     "first_day": "2026-12-15",
     "last_day": "2026-12-22",
-    "minutes": 1317.18,
-    "plays": 322,
-    "tracks": 306
+    "minutes": 1340.22,
+    "plays": 328,
+    "tracks": 312
   }
 }
