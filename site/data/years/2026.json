@@ -1,6 +1,6 @@
 {
-  "albums": 316,
-  "artists": 250,
+  "albums": 321,
+  "artists": 255,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -21,20 +21,20 @@
     7,
     33,
     32,
-    18,
+    19,
     23,
     21,
     16,
     15,
     18,
     30,
-    52,
+    56,
     40,
     23,
     0
   ],
-  "last_played_at": "2026-12-23T06:35:40.199000Z",
-  "minutes": 1497.78,
+  "last_played_at": "2026-12-23T13:12:56.394000Z",
+  "minutes": 1516.83,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 250,
-      "plays": 365
+      "new_artists": 255,
+      "plays": 370
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 174,
-        "share": 0.48
+        "share": 0.47
       },
       "local": {
-        "plays": 155,
+        "plays": 156,
         "share": 0.42
       },
       "unknown": {
-        "plays": 36,
-        "share": 0.1
+        "plays": 40,
+        "share": 0.11
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 174,
-        "local": 155,
+        "local": 156,
         "month": "2026-12",
-        "unknown": 36
+        "unknown": 40
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 365,
+  "plays": 370,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 365,
+    "dated_plays": 370,
     "decades": [
       {
         "decade": 1960,
@@ -277,7 +277,7 @@
       {
         "decade": 2000,
         "plays": 109,
-        "share": 0.3
+        "share": 0.29
       },
       {
         "decade": 2010,
@@ -286,11 +286,11 @@
       },
       {
         "decade": 2020,
-        "plays": 116,
-        "share": 0.32
+        "plays": 121,
+        "share": 0.33
       }
     ],
-    "mean_age_years": 15.9,
+    "mean_age_years": 15.7,
     "median_age_years": 17.0,
     "monthly": [
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 365,
+        "dated_plays": 370,
         "low_sample": false,
         "median_age_years": 17.0,
         "month": "2026-12"
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 347,
+  "tracks": 352,
   "year": 2026
 }
