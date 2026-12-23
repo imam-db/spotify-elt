@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 361,
+      "dated_plays": 365,
       "median_age_years": 17.0,
       "new_music_share": 0.16
     },
     "365d": {
-      "dated_plays": 361,
+      "dated_plays": 365,
       "median_age_years": 17.0,
       "new_music_share": 0.16
     },
     "7d": {
-      "dated_plays": 331,
+      "dated_plays": 335,
       "median_age_years": 18.0,
       "new_music_share": 0.15
     },
     "90d": {
-      "dated_plays": 361,
+      "dated_plays": 365,
       "median_age_years": 17.0,
       "new_music_share": 0.16
     },
     "all": {
-      "dated_plays": 361,
+      "dated_plays": 365,
       "median_age_years": 17.0,
       "new_music_share": 0.16
     }
   },
-  "as_of": "2026-12-23T06:15:35.631000Z",
+  "as_of": "2026-12-23T06:35:40.199000Z",
   "chart": {
     "albums": [
       {
@@ -78,15 +78,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Dua Empat",
+        "artist_id": "5dPAU1hj01l7evl47KdU9L",
+        "id": "2ClkxUky5wBksrYUcehueD",
+        "movement": "new",
+        "name": "Two of a Kind",
+        "peak_rank": 5,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Tompi",
         "artist_id": "3FxQst3IlItxaNPGzjl17G",
         "id": "62rTiBMQVHYQDcck1DIFzb",
         "movement": "new",
         "name": "Sedari Awal 03-12",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "233jUL0zXvoTrTws5GCFaH",
         "movement": "new",
         "name": "Bossanova Indonesia",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "0LzYXnbacy3hhW55nbFmiq",
         "movement": "new",
         "name": "Hitam Ke Putih",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "3Y2EhVB5y5EhZ8arApRoas",
         "movement": "new",
         "name": "The Best Of Andre Hehanussa",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "0X3OW0qjBDc3I9I52w6cym",
         "movement": "new",
         "name": "Keabadian",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Arash Buana",
-        "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
-        "id": "7n3xdeiN7W0XUZMLpSCxys",
-        "movement": "new",
-        "name": "Kite",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -152,9 +152,9 @@
     ],
     "artists": [
       {
-        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+        "id": "5CqfTDAytUttoCHfln3Wl9",
         "movement": "new",
-        "name": "Ten2Five",
+        "name": "Utha Likumahuwa",
         "peak_rank": 1,
         "plays": 2,
         "previous_rank": null,
@@ -162,9 +162,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
         "movement": "new",
-        "name": "Danar",
+        "name": "Ten2Five",
         "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
@@ -172,9 +172,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7mW0FqPhqBN7ixFImDMEYA",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "D'Cinnamons",
+        "name": "Danar",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -182,19 +182,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "7mW0FqPhqBN7ixFImDMEYA",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "D'Cinnamons",
         "peak_rank": 4,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Eldhy Victor",
+        "name": "Riri Mestica",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3uml27dlkZH4fmfJnMOty7",
+        "id": "1M2r6drZKKx40iwgn7EEdJ",
         "movement": "new",
-        "name": "Karimata",
+        "name": "Eldhy Victor",
         "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3FxQst3IlItxaNPGzjl17G",
+        "id": "3uml27dlkZH4fmfJnMOty7",
         "movement": "new",
-        "name": "Tompi",
+        "name": "Karimata",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "5dPAU1hj01l7evl47KdU9L",
         "movement": "new",
-        "name": "Rafika Duri",
+        "name": "Dua Empat",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1iMVhtvdTb9TEQ7NLM9KB9",
+        "id": "3FxQst3IlItxaNPGzjl17G",
         "movement": "new",
-        "name": "Oppie Andaresta",
+        "name": "Tompi",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "76uP2Wqg5YSfW8JLOQk4Qb",
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
         "movement": "new",
-        "name": "Andre Hehanussa",
+        "name": "Rafika Duri",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -302,15 +302,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Dua Empat",
+        "artist_id": "5dPAU1hj01l7evl47KdU9L",
+        "id": "7xQBqTQbsrKmF8l2SE2c6m",
+        "movement": "new",
+        "name": "For a Moment",
+        "peak_rank": 5,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Tompi",
         "artist_id": "3FxQst3IlItxaNPGzjl17G",
         "id": "6nVbQC4CpoynzALFmjWah0",
         "movement": "new",
         "name": "Selalu Denganmu",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "7dMI4ZnDnmFU7MvBBYm4tn",
         "movement": "new",
         "name": "Tersiksa Lagi",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "691vNcEaQ42kP6GdBUqTiP",
         "movement": "new",
         "name": "Hanya Kau Yang Bisa",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "32FowAZyZNaOuC64N6h9Q8",
         "movement": "new",
         "name": "Kuta Bali",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "3U8WVBu4vhuEosVEXWZCrN",
         "movement": "new",
         "name": "Cinta 'Kan Membawamu Kembali",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Arash Buana",
-        "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
-        "id": "5llewQ2x7CSqysYj4lWGZG",
-        "movement": "new",
-        "name": "Kite",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -385,11 +385,11 @@
         "share": 0.48
       },
       "local": {
-        "plays": 152,
+        "plays": 155,
         "share": 0.42
       },
       "unknown": {
-        "plays": 35,
+        "plays": 36,
         "share": 0.1
       }
     },
@@ -399,25 +399,25 @@
         "share": 0.48
       },
       "local": {
-        "plays": 152,
+        "plays": 155,
         "share": 0.42
       },
       "unknown": {
-        "plays": 35,
+        "plays": 36,
         "share": 0.1
       }
     },
     "7d": {
       "abroad": {
         "plays": 174,
-        "share": 0.53
+        "share": 0.52
       },
       "local": {
-        "plays": 122,
+        "plays": 125,
         "share": 0.37
       },
       "unknown": {
-        "plays": 35,
+        "plays": 36,
         "share": 0.11
       }
     },
@@ -427,11 +427,11 @@
         "share": 0.48
       },
       "local": {
-        "plays": 152,
+        "plays": 155,
         "share": 0.42
       },
       "unknown": {
-        "plays": 35,
+        "plays": 36,
         "share": 0.1
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.48
       },
       "local": {
-        "plays": 152,
+        "plays": 155,
         "share": 0.42
       },
       "unknown": {
-        "plays": 35,
+        "plays": 36,
         "share": 0.1
       }
     }
@@ -3844,6 +3844,42 @@
   },
   "recent": [
     {
+      "album": "Friends",
+      "album_id": "4UktwuqbTJJFnsuDhkf7kb",
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "played_at": "2026-12-23T06:35:40.199000Z",
+      "track": "Swing It Bob!",
+      "track_id": "0njlZ3O5tHVc3COQJ6B4Jw"
+    },
+    {
+      "album": "Bersatu Dalam Damai",
+      "album_id": "4yHOe38qGB5wF87CPlxdgp",
+      "artist": "Utha Likumahuwa",
+      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
+      "played_at": "2026-12-23T06:32:16.063000Z",
+      "track": "Esok Kan Masih Ada",
+      "track_id": "45O0iH1FpCfbPHKSlc5v71"
+    },
+    {
+      "album": "Good Spell",
+      "album_id": "3T7ErEDeVAjXbfleeSaTYo",
+      "artist": "Barry Likumahuwa",
+      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
+      "played_at": "2026-12-23T06:28:06.173000Z",
+      "track": "Aku & Hadirmu",
+      "track_id": "1C418Ja0Nq4ukC43WSmffS"
+    },
+    {
+      "album": "Two of a Kind",
+      "album_id": "2ClkxUky5wBksrYUcehueD",
+      "artist": "Dua Empat",
+      "artist_id": "5dPAU1hj01l7evl47KdU9L",
+      "played_at": "2026-12-23T06:21:41.964000Z",
+      "track": "For a Moment",
+      "track_id": "7xQBqTQbsrKmF8l2SE2c6m"
+    },
+    {
       "album": "Garden Of Mimosa",
       "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
       "artist": "Muthia Nadhira",
@@ -3896,42 +3932,6 @@
       "played_at": "2026-12-23T05:45:16.803000Z",
       "track": "Sio Nona",
       "track_id": "3NeXQoh5xzwjUQMrvd2GCC"
-    },
-    {
-      "album": "Bossanova Indonesia",
-      "album_id": "233jUL0zXvoTrTws5GCFaH",
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "played_at": "2026-12-23T05:41:46.775000Z",
-      "track": "Tersiksa Lagi",
-      "track_id": "7dMI4ZnDnmFU7MvBBYm4tn"
-    },
-    {
-      "album": "Live from EG Music Center",
-      "album_id": "0bRwMWtVhnrTQnghNbOrur",
-      "artist": "Erwin Gutawa",
-      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
-      "played_at": "2026-12-23T05:35:55.704000Z",
-      "track": "Melayang - Live",
-      "track_id": "4gcvbJosfuTkuBDoiK3zL7"
-    },
-    {
-      "album": "Little Things from the Heart",
-      "album_id": "4M5WsPSGSbZZHf9QHuT3SZ",
-      "artist": "Indra Lesmana",
-      "artist_id": "4DnkJItO6woQAeq1eEv6c7",
-      "played_at": "2026-12-23T05:30:36.004000Z",
-      "track": "Sedalam Cintamu",
-      "track_id": "24qduxpF51czPXza8q6ymP"
-    },
-    {
-      "album": "Kau",
-      "album_id": "6gaX7RdxIPi8ZYVwa30Cs0",
-      "artist": "Ten2Five",
-      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
-      "played_at": "2026-12-23T05:26:19.555000Z",
-      "track": "Kau",
-      "track_id": "7HYdjS3uRAoW2nUVvv0QMU"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 331,
+      "plays": 335,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 331,
+      "plays": 335,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 312,
-    "artists": 247,
+    "albums": 316,
+    "artists": 250,
     "days_played": 8,
     "first_day": "2026-12-15",
     "last_day": "2026-12-23",
-    "minutes": 1479.2,
-    "plays": 361,
-    "tracks": 343
+    "minutes": 1497.78,
+    "plays": 365,
+    "tracks": 347
   }
 }

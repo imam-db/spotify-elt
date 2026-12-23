@@ -49,15 +49,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Dua Empat",
+      "artist_id": "5dPAU1hj01l7evl47KdU9L",
+      "id": "2ClkxUky5wBksrYUcehueD",
+      "movement": "new",
+      "name": "Two of a Kind",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Tompi",
       "artist_id": "3FxQst3IlItxaNPGzjl17G",
       "id": "62rTiBMQVHYQDcck1DIFzb",
       "movement": "new",
       "name": "Sedari Awal 03-12",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
       "weeks_on_chart": 1
     },
     {
@@ -66,10 +78,10 @@
       "id": "233jUL0zXvoTrTws5GCFaH",
       "movement": "new",
       "name": "Bossanova Indonesia",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +90,10 @@
       "id": "0LzYXnbacy3hhW55nbFmiq",
       "movement": "new",
       "name": "Hitam Ke Putih",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -90,10 +102,10 @@
       "id": "3Y2EhVB5y5EhZ8arApRoas",
       "movement": "new",
       "name": "The Best Of Andre Hehanussa",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -102,10 +114,10 @@
       "id": "0X3OW0qjBDc3I9I52w6cym",
       "movement": "new",
       "name": "Keabadian",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -114,10 +126,10 @@
       "id": "7n3xdeiN7W0XUZMLpSCxys",
       "movement": "new",
       "name": "Kite",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -126,10 +138,10 @@
       "id": "215FYTmNOKLUh2O5ZPtVOG",
       "movement": "new",
       "name": "Air",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -138,10 +150,10 @@
       "id": "0bRwMWtVhnrTQnghNbOrur",
       "movement": "new",
       "name": "Live from EG Music Center",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -150,10 +162,10 @@
       "id": "4T5I1okNyZ5BKLUa51UEYa",
       "movement": "new",
       "name": "Memori Hit",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -162,10 +174,10 @@
       "id": "6wEqBiTDvjLqqff79FASCD",
       "movement": "new",
       "name": "No. Satu",
-      "peak_rank": 14,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -174,10 +186,10 @@
       "id": "7k8RMO0sL8EGvaPh77e4eW",
       "movement": "new",
       "name": "Cintapuccino (Original Motion Picture Soundtrack)",
-      "peak_rank": 15,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -186,10 +198,22 @@
       "id": "3zesJLnMIr1jcObjyOhv3d",
       "movement": "new",
       "name": "Nada & Apresiasi",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Barry Likumahuwa",
+      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
+      "id": "3T7ErEDeVAjXbfleeSaTYo",
+      "movement": "new",
+      "name": "Good Spell",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -198,10 +222,10 @@
       "id": "6gaX7RdxIPi8ZYVwa30Cs0",
       "movement": "new",
       "name": "Kau",
-      "peak_rank": 17,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -210,30 +234,6 @@
       "id": "3kN131kyymtaEFQo14tfLr",
       "movement": "new",
       "name": "Ghost",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Rafli Pradanto",
-      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
-      "id": "75d12LrXYbRZaIoBl0obra",
-      "movement": "new",
-      "name": "Relung Hangat Lara",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "CHAMELEON LIME WHOOPIEPIE",
-      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
-      "id": "5XqYOieHuil5uSSBS2XOgl",
-      "movement": "new",
-      "name": "Eat (feat. valknee)",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -243,9 +243,9 @@
   ],
   "artists": [
     {
-      "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "id": "5CqfTDAytUttoCHfln3Wl9",
       "movement": "new",
-      "name": "Ten2Five",
+      "name": "Utha Likumahuwa",
       "peak_rank": 1,
       "plays": 2,
       "previous_rank": null,
@@ -253,9 +253,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "324cP6fYaUtaQiGyc2UViq",
+      "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
       "movement": "new",
-      "name": "Danar",
+      "name": "Ten2Five",
       "peak_rank": 2,
       "plays": 2,
       "previous_rank": null,
@@ -263,9 +263,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "7mW0FqPhqBN7ixFImDMEYA",
+      "id": "324cP6fYaUtaQiGyc2UViq",
       "movement": "new",
-      "name": "D'Cinnamons",
+      "name": "Danar",
       "peak_rank": 3,
       "plays": 2,
       "previous_rank": null,
@@ -273,19 +273,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0RzC1yc3iBGr5Vqr8WHz41",
+      "id": "7mW0FqPhqBN7ixFImDMEYA",
       "movement": "new",
-      "name": "Riri Mestica",
+      "name": "D'Cinnamons",
       "peak_rank": 4,
-      "plays": 1,
+      "plays": 2,
       "previous_rank": null,
       "rank": 4,
       "weeks_on_chart": 1
     },
     {
-      "id": "1M2r6drZKKx40iwgn7EEdJ",
+      "id": "0RzC1yc3iBGr5Vqr8WHz41",
       "movement": "new",
-      "name": "Eldhy Victor",
+      "name": "Riri Mestica",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
@@ -293,9 +293,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3uml27dlkZH4fmfJnMOty7",
+      "id": "1M2r6drZKKx40iwgn7EEdJ",
       "movement": "new",
-      "name": "Karimata",
+      "name": "Eldhy Victor",
       "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
@@ -303,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "3uml27dlkZH4fmfJnMOty7",
       "movement": "new",
-      "name": "Tompi",
+      "name": "Karimata",
       "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
@@ -313,9 +313,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "5dPAU1hj01l7evl47KdU9L",
       "movement": "new",
-      "name": "Rafika Duri",
+      "name": "Dua Empat",
       "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
@@ -323,9 +323,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1iMVhtvdTb9TEQ7NLM9KB9",
+      "id": "3FxQst3IlItxaNPGzjl17G",
       "movement": "new",
-      "name": "Oppie Andaresta",
+      "name": "Tompi",
       "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
@@ -333,9 +333,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "76uP2Wqg5YSfW8JLOQk4Qb",
+      "id": "3ErcfJwO96HGsKIyGOjvfI",
       "movement": "new",
-      "name": "Andre Hehanussa",
+      "name": "Rafika Duri",
       "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
@@ -343,9 +343,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "1iMVhtvdTb9TEQ7NLM9KB9",
       "movement": "new",
-      "name": "Reza Artamevia",
+      "name": "Oppie Andaresta",
       "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
@@ -353,9 +353,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3OFUmiZcD0AWtjOYFJVpwM",
+      "id": "76uP2Wqg5YSfW8JLOQk4Qb",
       "movement": "new",
-      "name": "Arash Buana",
+      "name": "Andre Hehanussa",
       "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
@@ -363,9 +363,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "id": "6ZKqWNmLTzV5kMwIh3VeVF",
       "movement": "new",
-      "name": "Nugie",
+      "name": "Reza Artamevia",
       "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
@@ -373,9 +373,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0WlOmBhUcwcMtzJd0GLwWN",
+      "id": "3OFUmiZcD0AWtjOYFJVpwM",
       "movement": "new",
-      "name": "Erwin Gutawa",
+      "name": "Arash Buana",
       "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
@@ -383,9 +383,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "6SjcUon0IVBu3SwvwyXlkb",
+      "id": "1Oj7SCUvNSDZuRFQKeQlnq",
       "movement": "new",
-      "name": "Nora",
+      "name": "Nugie",
       "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
@@ -393,9 +393,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "44XAmn8OQeCCeigsJuju7D",
+      "id": "0WlOmBhUcwcMtzJd0GLwWN",
       "movement": "new",
-      "name": "Ratu",
+      "name": "Erwin Gutawa",
       "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
@@ -403,9 +403,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5CqfTDAytUttoCHfln3Wl9",
+      "id": "6SjcUon0IVBu3SwvwyXlkb",
       "movement": "new",
-      "name": "Utha Likumahuwa",
+      "name": "Nora",
       "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
@@ -413,9 +413,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "id": "44XAmn8OQeCCeigsJuju7D",
       "movement": "new",
-      "name": "Radical Face",
+      "name": "Ratu",
       "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
@@ -423,9 +423,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0izdWpzfkXzgI7IZqpj1xX",
+      "id": "2AdFUyPR5XxpgOI6QYfVDz",
       "movement": "new",
-      "name": "Rafli Pradanto",
+      "name": "Barry Likumahuwa",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -433,9 +433,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1uP5mPkWII7Tcxp7xtqPmj",
+      "id": "5EM6xJN2QNk0cL7EEm9HR9",
       "movement": "new",
-      "name": "CHAMELEON LIME WHOOPIEPIE",
+      "name": "Radical Face",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -496,15 +496,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Dua Empat",
+      "artist_id": "5dPAU1hj01l7evl47KdU9L",
+      "id": "7xQBqTQbsrKmF8l2SE2c6m",
+      "movement": "new",
+      "name": "For a Moment",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Tompi",
       "artist_id": "3FxQst3IlItxaNPGzjl17G",
       "id": "6nVbQC4CpoynzALFmjWah0",
       "movement": "new",
       "name": "Selalu Denganmu",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
       "weeks_on_chart": 1
     },
     {
@@ -513,10 +525,10 @@
       "id": "7dMI4ZnDnmFU7MvBBYm4tn",
       "movement": "new",
       "name": "Tersiksa Lagi",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -525,10 +537,10 @@
       "id": "691vNcEaQ42kP6GdBUqTiP",
       "movement": "new",
       "name": "Hanya Kau Yang Bisa",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -537,10 +549,10 @@
       "id": "32FowAZyZNaOuC64N6h9Q8",
       "movement": "new",
       "name": "Kuta Bali",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -549,10 +561,10 @@
       "id": "3U8WVBu4vhuEosVEXWZCrN",
       "movement": "new",
       "name": "Cinta 'Kan Membawamu Kembali",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -561,10 +573,10 @@
       "id": "5llewQ2x7CSqysYj4lWGZG",
       "movement": "new",
       "name": "Kite",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 1,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +585,10 @@
       "id": "2vkCBcgqkGZniZmlAzi8JF",
       "movement": "new",
       "name": "Burung Gereja",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +597,10 @@
       "id": "4gcvbJosfuTkuBDoiK3zL7",
       "movement": "new",
       "name": "Melayang - Live",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 1,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +609,10 @@
       "id": "0enUXoZNWeWfeHWA6KLmqh",
       "movement": "new",
       "name": "Di Persimpangan Dilema",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +621,10 @@
       "id": "7hVEbkNPvMhhKM1R6UMnJK",
       "movement": "new",
       "name": "Semakin Hari Semakin Cinta",
-      "peak_rank": 14,
+      "peak_rank": 15,
       "plays": 1,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +633,10 @@
       "id": "4DX8Ejmm8dMRklWeSnOckn",
       "movement": "new",
       "name": "Selamanya Cinta",
-      "peak_rank": 15,
+      "peak_rank": 16,
       "plays": 1,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -633,10 +645,22 @@
       "id": "1FgpaesxEW8wfOJDCEEEOg",
       "movement": "new",
       "name": "Tersiksa Lagi",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Barry Likumahuwa",
+      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
+      "id": "1C418Ja0Nq4ukC43WSmffS",
+      "movement": "new",
+      "name": "Aku & Hadirmu",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -645,10 +669,10 @@
       "id": "7HYdjS3uRAoW2nUVvv0QMU",
       "movement": "new",
       "name": "Kau",
-      "peak_rank": 17,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -657,30 +681,6 @@
       "id": "6HTVZeVQ9J6Uiq6tHESxU9",
       "movement": "new",
       "name": "Welcome Home, Son",
-      "peak_rank": 18,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 18,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Rafli Pradanto",
-      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
-      "id": "1Q4xq8s8841rPPnTooplFK",
-      "movement": "new",
-      "name": "Relung Hangat Lara",
-      "peak_rank": 19,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "CHAMELEON LIME WHOOPIEPIE",
-      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
-      "id": "5BNkwtGOGR6NCLPvVZ7Mp9",
-      "movement": "new",
-      "name": "Eat (feat. valknee)",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,

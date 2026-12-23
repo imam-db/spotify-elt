@@ -1,6 +1,42 @@
 {
   "plays": [
     {
+      "album": "Friends",
+      "album_id": "4UktwuqbTJJFnsuDhkf7kb",
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "played_at": "2026-12-23T06:35:40.199000Z",
+      "track": "Swing It Bob!",
+      "track_id": "0njlZ3O5tHVc3COQJ6B4Jw"
+    },
+    {
+      "album": "Bersatu Dalam Damai",
+      "album_id": "4yHOe38qGB5wF87CPlxdgp",
+      "artist": "Utha Likumahuwa",
+      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
+      "played_at": "2026-12-23T06:32:16.063000Z",
+      "track": "Esok Kan Masih Ada",
+      "track_id": "45O0iH1FpCfbPHKSlc5v71"
+    },
+    {
+      "album": "Good Spell",
+      "album_id": "3T7ErEDeVAjXbfleeSaTYo",
+      "artist": "Barry Likumahuwa",
+      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
+      "played_at": "2026-12-23T06:28:06.173000Z",
+      "track": "Aku & Hadirmu",
+      "track_id": "1C418Ja0Nq4ukC43WSmffS"
+    },
+    {
+      "album": "Two of a Kind",
+      "album_id": "2ClkxUky5wBksrYUcehueD",
+      "artist": "Dua Empat",
+      "artist_id": "5dPAU1hj01l7evl47KdU9L",
+      "played_at": "2026-12-23T06:21:41.964000Z",
+      "track": "For a Moment",
+      "track_id": "7xQBqTQbsrKmF8l2SE2c6m"
+    },
+    {
       "album": "Garden Of Mimosa",
       "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
       "artist": "Muthia Nadhira",
@@ -863,42 +899,6 @@
       "played_at": "2026-12-20T13:53:47.941000Z",
       "track": "Sanggupkah",
       "track_id": "1S85j7oHptnHawNHuIzHgG"
-    },
-    {
-      "album": "Potret",
-      "album_id": "4TDF7qrpp511E591mWxQnv",
-      "artist": "POTRET",
-      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-      "played_at": "2026-12-20T13:49:12.186000Z",
-      "track": "Terbujuk",
-      "track_id": "62xgCMZyLnH7JJTSJlGiCD"
-    },
-    {
-      "album": "Best Of",
-      "album_id": "1ZaJ0s1WB4e0OlwmQu332v",
-      "artist": "Anggun",
-      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-      "played_at": "2026-12-20T13:45:08.090000Z",
-      "track": "Bayang-Bayang Ilusi",
-      "track_id": "3hefnaOaBImnPDGgnXYLSQ"
-    },
-    {
-      "album": "Pasir Putih",
-      "album_id": "3leTNmfsNuX3nqnu9s1m5A",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-20T13:40:22.087000Z",
-      "track": "Belahan Jiwa",
-      "track_id": "6XljlXVa4RwDlmSRalfhF8"
-    },
-    {
-      "album": "No Need To Argue (2025 Remastered)",
-      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
-      "artist": "The Cranberries",
-      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
-      "played_at": "2026-12-20T13:34:49.497000Z",
-      "track": "Ode To My Family - 2025 Remastered",
-      "track_id": "3k8qSv5e8ALW6tA9cpY9mm"
     }
   ],
   "schema_version": 2
