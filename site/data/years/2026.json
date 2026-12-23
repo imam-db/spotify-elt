@@ -1,6 +1,6 @@
 {
-  "albums": 301,
-  "artists": 240,
+  "albums": 312,
+  "artists": 247,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -20,8 +20,8 @@
     0,
     7,
     33,
-    23,
-    11,
+    32,
+    14,
     23,
     21,
     16,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-22T21:56:31.646000Z",
-  "minutes": 1420.37,
+  "last_played_at": "2026-12-23T06:15:35.631000Z",
+  "minutes": 1479.2,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 240,
-      "plays": 349
+      "new_artists": 247,
+      "plays": 361
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 173,
-        "share": 0.5
+        "plays": 174,
+        "share": 0.48
       },
       "local": {
-        "plays": 146,
+        "plays": 152,
         "share": 0.42
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.1
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 173,
-        "local": 146,
+        "abroad": 174,
+        "local": 152,
         "month": "2026-12",
-        "unknown": 30
+        "unknown": 35
       }
     ],
     "top_local_artists": [
@@ -224,35 +224,35 @@
         "rank": 6
       },
       {
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "name": "Rafika Duri",
+        "plays": 3,
+        "rank": 7
+      },
+      {
         "id": "6ZKqWNmLTzV5kMwIh3VeVF",
         "name": "Reza Artamevia",
         "plays": 3,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "4ucwey7FxkHXkLK7jSfevU",
         "name": "Andra & The Backbone",
         "plays": 3,
-        "rank": 9
-      },
-      {
-        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-        "name": "Rnjb Beats",
-        "plays": 3,
         "rank": 10
       }
     ]
   },
-  "plays": 349,
+  "plays": 361,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 349,
+    "dated_plays": 361,
     "decades": [
       {
         "decade": 1960,
@@ -266,31 +266,31 @@
       },
       {
         "decade": 1980,
-        "plays": 4,
+        "plays": 5,
         "share": 0.01
       },
       {
         "decade": 1990,
         "plays": 66,
-        "share": 0.19
+        "share": 0.18
       },
       {
         "decade": 2000,
-        "plays": 106,
+        "plays": 107,
         "share": 0.3
       },
       {
         "decade": 2010,
-        "plays": 58,
+        "plays": 61,
         "share": 0.17
       },
       {
         "decade": 2020,
-        "plays": 109,
-        "share": 0.31
+        "plays": 116,
+        "share": 0.32
       }
     ],
-    "mean_age_years": 16.0,
+    "mean_age_years": 15.8,
     "median_age_years": 17.0,
     "monthly": [
       {
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 349,
+        "dated_plays": 361,
         "low_sample": false,
         "median_age_years": 17.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.17,
+    "new_music_share": 0.16,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -384,7 +384,7 @@
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 9,
+      "plays": 10,
       "rank": 1
     },
     {
@@ -464,7 +464,7 @@
     {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
-      "plays": 18,
+      "plays": 19,
       "rank": 1
     },
     {
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 332,
+  "tracks": 343,
   "year": 2026
 }

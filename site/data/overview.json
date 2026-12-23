@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 349,
+      "dated_plays": 361,
       "median_age_years": 17.0,
-      "new_music_share": 0.17
-    },
-    "365d": {
-      "dated_plays": 349,
-      "median_age_years": 17.0,
-      "new_music_share": 0.17
-    },
-    "7d": {
-      "dated_plays": 319,
-      "median_age_years": 19.0,
       "new_music_share": 0.16
     },
-    "90d": {
-      "dated_plays": 349,
+    "365d": {
+      "dated_plays": 361,
       "median_age_years": 17.0,
-      "new_music_share": 0.17
+      "new_music_share": 0.16
+    },
+    "7d": {
+      "dated_plays": 331,
+      "median_age_years": 18.0,
+      "new_music_share": 0.15
+    },
+    "90d": {
+      "dated_plays": 361,
+      "median_age_years": 17.0,
+      "new_music_share": 0.16
     },
     "all": {
-      "dated_plays": 349,
+      "dated_plays": 361,
       "median_age_years": 17.0,
-      "new_music_share": 0.17
+      "new_music_share": 0.16
     }
   },
-  "as_of": "2026-12-22T21:56:31.646000Z",
+  "as_of": "2026-12-23T06:15:35.631000Z",
   "chart": {
     "albums": [
       {
@@ -54,15 +54,63 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Eldhy Victor",
+        "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "4KnRjfTYfFnDPQGdzyTZ7N",
+        "movement": "new",
+        "name": "Glenn Fredly The Movie (Original Soundtrack)",
+        "peak_rank": 3,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Karimata",
+        "artist_id": "3uml27dlkZH4fmfJnMOty7",
+        "id": "0izpKKnHqYsafWCdlTbrFi",
+        "movement": "new",
+        "name": "Jezz",
+        "peak_rank": 4,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Tompi",
+        "artist_id": "3FxQst3IlItxaNPGzjl17G",
+        "id": "62rTiBMQVHYQDcck1DIFzb",
+        "movement": "new",
+        "name": "Sedari Awal 03-12",
+        "peak_rank": 5,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Rafika Duri",
+        "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "233jUL0zXvoTrTws5GCFaH",
+        "movement": "new",
+        "name": "Bossanova Indonesia",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Oppie Andaresta",
         "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
         "id": "0LzYXnbacy3hhW55nbFmiq",
         "movement": "new",
         "name": "Hitam Ke Putih",
-        "peak_rank": 3,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -71,10 +119,10 @@
         "id": "3Y2EhVB5y5EhZ8arApRoas",
         "movement": "new",
         "name": "The Best Of Andre Hehanussa",
-        "peak_rank": 4,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +131,10 @@
         "id": "0X3OW0qjBDc3I9I52w6cym",
         "movement": "new",
         "name": "Keabadian",
-        "peak_rank": 5,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -95,54 +143,6 @@
         "id": "7n3xdeiN7W0XUZMLpSCxys",
         "movement": "new",
         "name": "Kite",
-        "peak_rank": 6,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Nugie",
-        "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
-        "id": "215FYTmNOKLUh2O5ZPtVOG",
-        "movement": "new",
-        "name": "Air",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Nora",
-        "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
-        "id": "4T5I1okNyZ5BKLUa51UEYa",
-        "movement": "new",
-        "name": "Memori Hit",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Ratu",
-        "artist_id": "44XAmn8OQeCCeigsJuju7D",
-        "id": "6wEqBiTDvjLqqff79FASCD",
-        "movement": "new",
-        "name": "No. Satu",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "D'Cinnamons",
-        "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-        "id": "7k8RMO0sL8EGvaPh77e4eW",
-        "movement": "new",
-        "name": "Cintapuccino (Original Motion Picture Soundtrack)",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -152,9 +152,9 @@
     ],
     "artists": [
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
         "movement": "new",
-        "name": "Danar",
+        "name": "Ten2Five",
         "peak_rank": 1,
         "plays": 2,
         "previous_rank": null,
@@ -162,9 +162,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7mW0FqPhqBN7ixFImDMEYA",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "D'Cinnamons",
+        "name": "Danar",
         "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
@@ -172,19 +172,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "7mW0FqPhqBN7ixFImDMEYA",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "D'Cinnamons",
         "peak_rank": 3,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "id": "1iMVhtvdTb9TEQ7NLM9KB9",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Oppie Andaresta",
+        "name": "Riri Mestica",
         "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
@@ -192,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "76uP2Wqg5YSfW8JLOQk4Qb",
+        "id": "1M2r6drZKKx40iwgn7EEdJ",
         "movement": "new",
-        "name": "Andre Hehanussa",
+        "name": "Eldhy Victor",
         "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6ZKqWNmLTzV5kMwIh3VeVF",
+        "id": "3uml27dlkZH4fmfJnMOty7",
         "movement": "new",
-        "name": "Reza Artamevia",
+        "name": "Karimata",
         "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3OFUmiZcD0AWtjOYFJVpwM",
+        "id": "3FxQst3IlItxaNPGzjl17G",
         "movement": "new",
-        "name": "Arash Buana",
+        "name": "Tompi",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1Oj7SCUvNSDZuRFQKeQlnq",
+        "id": "3ErcfJwO96HGsKIyGOjvfI",
         "movement": "new",
-        "name": "Nugie",
+        "name": "Rafika Duri",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6SjcUon0IVBu3SwvwyXlkb",
+        "id": "1iMVhtvdTb9TEQ7NLM9KB9",
         "movement": "new",
-        "name": "Nora",
+        "name": "Oppie Andaresta",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "44XAmn8OQeCCeigsJuju7D",
+        "id": "76uP2Wqg5YSfW8JLOQk4Qb",
         "movement": "new",
-        "name": "Ratu",
+        "name": "Andre Hehanussa",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -278,15 +278,63 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Eldhy Victor",
+        "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "0svWBYeyQLaSswqMDl9mkM",
+        "movement": "new",
+        "name": "You Are My Everything",
+        "peak_rank": 3,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Karimata",
+        "artist_id": "3uml27dlkZH4fmfJnMOty7",
+        "id": "0q95NH1xL4xUeyB0oNwUzg",
+        "movement": "new",
+        "name": "Rainy Days And You",
+        "peak_rank": 4,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Tompi",
+        "artist_id": "3FxQst3IlItxaNPGzjl17G",
+        "id": "6nVbQC4CpoynzALFmjWah0",
+        "movement": "new",
+        "name": "Selalu Denganmu",
+        "peak_rank": 5,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Rafika Duri",
+        "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "7dMI4ZnDnmFU7MvBBYm4tn",
+        "movement": "new",
+        "name": "Tersiksa Lagi",
+        "peak_rank": 6,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Oppie Andaresta",
         "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
         "id": "691vNcEaQ42kP6GdBUqTiP",
         "movement": "new",
         "name": "Hanya Kau Yang Bisa",
-        "peak_rank": 3,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +343,10 @@
         "id": "32FowAZyZNaOuC64N6h9Q8",
         "movement": "new",
         "name": "Kuta Bali",
-        "peak_rank": 4,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +355,10 @@
         "id": "3U8WVBu4vhuEosVEXWZCrN",
         "movement": "new",
         "name": "Cinta 'Kan Membawamu Kembali",
-        "peak_rank": 5,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -319,54 +367,6 @@
         "id": "5llewQ2x7CSqysYj4lWGZG",
         "movement": "new",
         "name": "Kite",
-        "peak_rank": 6,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Nugie",
-        "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
-        "id": "2vkCBcgqkGZniZmlAzi8JF",
-        "movement": "new",
-        "name": "Burung Gereja",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Nora",
-        "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
-        "id": "0enUXoZNWeWfeHWA6KLmqh",
-        "movement": "new",
-        "name": "Di Persimpangan Dilema",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Ratu",
-        "artist_id": "44XAmn8OQeCCeigsJuju7D",
-        "id": "7hVEbkNPvMhhKM1R6UMnJK",
-        "movement": "new",
-        "name": "Semakin Hari Semakin Cinta",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "D'Cinnamons",
-        "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-        "id": "4DX8Ejmm8dMRklWeSnOckn",
-        "movement": "new",
-        "name": "Selamanya Cinta",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 173,
-        "share": 0.5
+        "plays": 174,
+        "share": 0.48
       },
       "local": {
-        "plays": 146,
+        "plays": 152,
         "share": 0.42
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.1
       }
     },
     "365d": {
       "abroad": {
-        "plays": 173,
-        "share": 0.5
+        "plays": 174,
+        "share": 0.48
       },
       "local": {
-        "plays": 146,
+        "plays": 152,
         "share": 0.42
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.1
       }
     },
     "7d": {
       "abroad": {
-        "plays": 173,
-        "share": 0.54
+        "plays": 174,
+        "share": 0.53
       },
       "local": {
-        "plays": 116,
-        "share": 0.36
+        "plays": 122,
+        "share": 0.37
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.11
       }
     },
     "90d": {
       "abroad": {
-        "plays": 173,
-        "share": 0.5
+        "plays": 174,
+        "share": 0.48
       },
       "local": {
-        "plays": 146,
+        "plays": 152,
         "share": 0.42
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.1
       }
     },
     "all": {
       "abroad": {
-        "plays": 173,
-        "share": 0.5
+        "plays": 174,
+        "share": 0.48
       },
       "local": {
-        "plays": 146,
+        "plays": 152,
         "share": 0.42
       },
       "unknown": {
-        "plays": 30,
-        "share": 0.09
+        "plays": 35,
+        "share": 0.1
       }
     }
   },
@@ -457,9 +457,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 28.22,
+          "minutes": 31.32,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 9,
+          "plays": 10,
           "rank": 1,
           "spark": [
             0,
@@ -473,7 +473,7 @@
             0,
             0,
             9,
-            0
+            1
           ]
         },
         {
@@ -687,9 +687,9 @@
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 61.35,
+          "minutes": 64.46,
           "name": "Norah Jones",
-          "plays": 18,
+          "plays": 19,
           "rank": 1,
           "spark": [
             0,
@@ -703,7 +703,7 @@
             0,
             0,
             18,
-            0
+            1
           ]
         },
         {
@@ -1135,9 +1135,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 28.22,
+          "minutes": 31.32,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 9,
+          "plays": 10,
           "rank": 1,
           "spark": [
             0,
@@ -1151,7 +1151,7 @@
             0,
             0,
             9,
-            0
+            1
           ]
         },
         {
@@ -1365,9 +1365,9 @@
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 61.35,
+          "minutes": 64.46,
           "name": "Norah Jones",
-          "plays": 18,
+          "plays": 19,
           "rank": 1,
           "spark": [
             0,
@@ -1381,7 +1381,7 @@
             0,
             0,
             18,
-            0
+            1
           ]
         },
         {
@@ -1813,9 +1813,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 28.22,
+          "minutes": 31.32,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 9,
+          "plays": 10,
           "rank": 1,
           "spark": [
             0,
@@ -1829,7 +1829,7 @@
             0,
             0,
             9,
-            0
+            1
           ]
         },
         {
@@ -2043,9 +2043,9 @@
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 61.35,
+          "minutes": 64.46,
           "name": "Norah Jones",
-          "plays": 18,
+          "plays": 19,
           "rank": 1,
           "spark": [
             0,
@@ -2059,7 +2059,7 @@
             0,
             0,
             18,
-            0
+            1
           ]
         },
         {
@@ -2491,9 +2491,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 28.22,
+          "minutes": 31.32,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 9,
+          "plays": 10,
           "rank": 1,
           "spark": [
             0,
@@ -2507,7 +2507,7 @@
             0,
             0,
             9,
-            0
+            1
           ]
         },
         {
@@ -2721,9 +2721,9 @@
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 61.35,
+          "minutes": 64.46,
           "name": "Norah Jones",
-          "plays": 18,
+          "plays": 19,
           "rank": 1,
           "spark": [
             0,
@@ -2737,7 +2737,7 @@
             0,
             0,
             18,
-            0
+            1
           ]
         },
         {
@@ -3169,9 +3169,9 @@
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 28.22,
+          "minutes": 31.32,
           "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 9,
+          "plays": 10,
           "rank": 1,
           "spark": [
             0,
@@ -3185,7 +3185,7 @@
             0,
             0,
             9,
-            0
+            1
           ]
         },
         {
@@ -3399,9 +3399,9 @@
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 61.35,
+          "minutes": 64.46,
           "name": "Norah Jones",
-          "plays": 18,
+          "plays": 19,
           "rank": 1,
           "spark": [
             0,
@@ -3415,7 +3415,7 @@
             0,
             0,
             18,
-            0
+            1
           ]
         },
         {
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Pull Me Closer",
-      "album_id": "0HthdrOwkpvezpuTWJn6ie",
-      "artist": "Maharani",
-      "artist_id": "4JNHXMx2g1NYT92mzEiNXz",
-      "played_at": "2026-12-22T21:56:31.646000Z",
-      "track": "Pull Me Closer",
-      "track_id": "3n3T9ZDaSUMyYC6DOIwWuJ"
+      "album": "Garden Of Mimosa",
+      "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
+      "artist": "Muthia Nadhira",
+      "artist_id": "7wBJWyjzlqa8tcLeq4N3lh",
+      "played_at": "2026-12-23T06:15:35.631000Z",
+      "track": "Simpan Saja",
+      "track_id": "1SQsMiTpXb6X8fP6tiXfLs"
     },
     {
-      "album": "Winter Special Single 'Snowball'",
-      "album_id": "7FUDqcLBA1GHLSGBFGnVHU",
-      "artist": "N.Flying",
-      "artist_id": "2ZmXexIJAD7PgABrj0qQRb",
-      "played_at": "2026-12-22T15:33:56.689000Z",
-      "track": "Snowball",
-      "track_id": "5V6mifJFHI5xr9Ywi9rg0f"
+      "album": "20 Tahun Berkarya Krishna Balagita",
+      "album_id": "4gcnf8ZnxSArd3RjhQuVAP",
+      "artist": "Ricky Rantung",
+      "artist_id": "3qa1tJNaxHvJ8GyRilzMR6",
+      "played_at": "2026-12-23T06:09:35.104000Z",
+      "track": "Haruskah Ku Mati",
+      "track_id": "7A2C5M5abB5Q1lUHRSbudI"
     },
     {
-      "album": "Hilang",
-      "album_id": "7isn47UifjojY9FyFClVV3",
-      "artist": "Putri Jasmin",
-      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
-      "played_at": "2026-12-22T15:30:37.193000Z",
-      "track": "Hilang",
-      "track_id": "6x6W3pWIZllA2C8vWfEfgd"
+      "album": "Sedari Awal 03-12",
+      "album_id": "62rTiBMQVHYQDcck1DIFzb",
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "played_at": "2026-12-23T06:05:08.905000Z",
+      "track": "Selalu Denganmu",
+      "track_id": "6nVbQC4CpoynzALFmjWah0"
     },
     {
-      "album": "Sinting",
-      "album_id": "1BSAoIN24X3k6KpY6WXasg",
-      "artist": "Semora",
-      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
-      "played_at": "2026-12-22T15:26:11.252000Z",
-      "track": "Sinting",
-      "track_id": "6AwLOdadRBnVUre8IeBinh"
+      "album": "Jezz",
+      "album_id": "0izpKKnHqYsafWCdlTbrFi",
+      "artist": "Karimata",
+      "artist_id": "3uml27dlkZH4fmfJnMOty7",
+      "played_at": "2026-12-23T05:58:58.768000Z",
+      "track": "Rainy Days And You",
+      "track_id": "0q95NH1xL4xUeyB0oNwUzg"
     },
     {
-      "album": "Morning Acid Rain",
-      "album_id": "2QcPs93S8H9cvmWAGK2qfr",
-      "artist": "HOME",
-      "artist_id": "05TvJ2uTExkaxykVebDcJB",
-      "played_at": "2026-12-22T15:22:21.741000Z",
-      "track": "Morning Acid Rain",
-      "track_id": "2XZ9DAIxYZJjLBesJMxugt"
+      "album": "Glenn Fredly The Movie (Original Soundtrack)",
+      "album_id": "4KnRjfTYfFnDPQGdzyTZ7N",
+      "artist": "Eldhy Victor",
+      "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+      "played_at": "2026-12-23T05:52:19.105000Z",
+      "track": "You Are My Everything",
+      "track_id": "0svWBYeyQLaSswqMDl9mkM"
     },
     {
-      "album": "Savanna",
-      "album_id": "7EJonBdF0Hmx4NsydKfGpA",
-      "artist": "Bialystocks",
-      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
-      "played_at": "2026-12-22T15:19:36.074000Z",
-      "track": "Flashback",
-      "track_id": "4T6NQ91roe1SKvAOn2rY2F"
+      "album": "Prof Jo",
+      "album_id": "7z095HYTK1SgEbsg5RyqSE",
+      "artist": "Jo Soegono",
+      "artist_id": "4g10GFwD6GAtYbugb9Ur7p",
+      "played_at": "2026-12-23T05:45:16.803000Z",
+      "track": "Sio Nona",
+      "track_id": "3NeXQoh5xzwjUQMrvd2GCC"
     },
     {
-      "album": "Cigarette Daydreams",
-      "album_id": "2SzuXWVRNbWxMWIOOiVMNi",
-      "artist": "colby!",
-      "artist_id": "7hIwzGVyJCBJqYust8VyDl",
-      "played_at": "2026-12-22T15:15:21.070000Z",
-      "track": "Cigarette Daydreams",
-      "track_id": "6vG2jwdsDUIg3S0jxSYrG5"
+      "album": "Bossanova Indonesia",
+      "album_id": "233jUL0zXvoTrTws5GCFaH",
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "played_at": "2026-12-23T05:41:46.775000Z",
+      "track": "Tersiksa Lagi",
+      "track_id": "7dMI4ZnDnmFU7MvBBYm4tn"
     },
     {
-      "album": "Mystery of Sound",
-      "album_id": "5DxHC3AydY16KG7raLTd0X",
-      "artist": "Holy City Rollers",
-      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
-      "played_at": "2026-12-22T15:11:51.077000Z",
-      "track": "It's Only A Dream",
-      "track_id": "7s87ztOAmHZXue3EpXKvkz"
+      "album": "Live from EG Music Center",
+      "album_id": "0bRwMWtVhnrTQnghNbOrur",
+      "artist": "Erwin Gutawa",
+      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
+      "played_at": "2026-12-23T05:35:55.704000Z",
+      "track": "Melayang - Live",
+      "track_id": "4gcvbJosfuTkuBDoiK3zL7"
     },
     {
-      "album": "Relung Hangat Lara",
-      "album_id": "75d12LrXYbRZaIoBl0obra",
-      "artist": "Rafli Pradanto",
-      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
-      "played_at": "2026-12-22T15:07:16.578000Z",
-      "track": "Relung Hangat Lara",
-      "track_id": "1Q4xq8s8841rPPnTooplFK"
+      "album": "Little Things from the Heart",
+      "album_id": "4M5WsPSGSbZZHf9QHuT3SZ",
+      "artist": "Indra Lesmana",
+      "artist_id": "4DnkJItO6woQAeq1eEv6c7",
+      "played_at": "2026-12-23T05:30:36.004000Z",
+      "track": "Sedalam Cintamu",
+      "track_id": "24qduxpF51czPXza8q6ymP"
     },
     {
-      "album": "Crater in My Heart",
-      "album_id": "0pmaTqkgiNRECd1ywF6lck",
-      "artist": "WAYF BOYS",
-      "artist_id": "1jTKZZY2LPLQxovKq7vIFC",
-      "played_at": "2026-12-22T15:02:37.176000Z",
-      "track": "Crater in My Heart",
-      "track_id": "4P4fxUZA1OPWSbzl6TGUH0"
+      "album": "Kau",
+      "album_id": "6gaX7RdxIPi8ZYVwa30Cs0",
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "played_at": "2026-12-23T05:26:19.555000Z",
+      "track": "Kau",
+      "track_id": "7HYdjS3uRAoW2nUVvv0QMU"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 319,
+      "plays": 331,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 319,
+      "plays": 331,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 301,
-    "artists": 240,
+    "albums": 312,
+    "artists": 247,
     "days_played": 8,
     "first_day": "2026-12-15",
     "last_day": "2026-12-23",
-    "minutes": 1420.37,
-    "plays": 349,
-    "tracks": 332
+    "minutes": 1479.2,
+    "plays": 361,
+    "tracks": 343
   }
 }

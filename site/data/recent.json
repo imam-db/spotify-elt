@@ -1,6 +1,114 @@
 {
   "plays": [
     {
+      "album": "Garden Of Mimosa",
+      "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
+      "artist": "Muthia Nadhira",
+      "artist_id": "7wBJWyjzlqa8tcLeq4N3lh",
+      "played_at": "2026-12-23T06:15:35.631000Z",
+      "track": "Simpan Saja",
+      "track_id": "1SQsMiTpXb6X8fP6tiXfLs"
+    },
+    {
+      "album": "20 Tahun Berkarya Krishna Balagita",
+      "album_id": "4gcnf8ZnxSArd3RjhQuVAP",
+      "artist": "Ricky Rantung",
+      "artist_id": "3qa1tJNaxHvJ8GyRilzMR6",
+      "played_at": "2026-12-23T06:09:35.104000Z",
+      "track": "Haruskah Ku Mati",
+      "track_id": "7A2C5M5abB5Q1lUHRSbudI"
+    },
+    {
+      "album": "Sedari Awal 03-12",
+      "album_id": "62rTiBMQVHYQDcck1DIFzb",
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "played_at": "2026-12-23T06:05:08.905000Z",
+      "track": "Selalu Denganmu",
+      "track_id": "6nVbQC4CpoynzALFmjWah0"
+    },
+    {
+      "album": "Jezz",
+      "album_id": "0izpKKnHqYsafWCdlTbrFi",
+      "artist": "Karimata",
+      "artist_id": "3uml27dlkZH4fmfJnMOty7",
+      "played_at": "2026-12-23T05:58:58.768000Z",
+      "track": "Rainy Days And You",
+      "track_id": "0q95NH1xL4xUeyB0oNwUzg"
+    },
+    {
+      "album": "Glenn Fredly The Movie (Original Soundtrack)",
+      "album_id": "4KnRjfTYfFnDPQGdzyTZ7N",
+      "artist": "Eldhy Victor",
+      "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+      "played_at": "2026-12-23T05:52:19.105000Z",
+      "track": "You Are My Everything",
+      "track_id": "0svWBYeyQLaSswqMDl9mkM"
+    },
+    {
+      "album": "Prof Jo",
+      "album_id": "7z095HYTK1SgEbsg5RyqSE",
+      "artist": "Jo Soegono",
+      "artist_id": "4g10GFwD6GAtYbugb9Ur7p",
+      "played_at": "2026-12-23T05:45:16.803000Z",
+      "track": "Sio Nona",
+      "track_id": "3NeXQoh5xzwjUQMrvd2GCC"
+    },
+    {
+      "album": "Bossanova Indonesia",
+      "album_id": "233jUL0zXvoTrTws5GCFaH",
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "played_at": "2026-12-23T05:41:46.775000Z",
+      "track": "Tersiksa Lagi",
+      "track_id": "7dMI4ZnDnmFU7MvBBYm4tn"
+    },
+    {
+      "album": "Live from EG Music Center",
+      "album_id": "0bRwMWtVhnrTQnghNbOrur",
+      "artist": "Erwin Gutawa",
+      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
+      "played_at": "2026-12-23T05:35:55.704000Z",
+      "track": "Melayang - Live",
+      "track_id": "4gcvbJosfuTkuBDoiK3zL7"
+    },
+    {
+      "album": "Little Things from the Heart",
+      "album_id": "4M5WsPSGSbZZHf9QHuT3SZ",
+      "artist": "Indra Lesmana",
+      "artist_id": "4DnkJItO6woQAeq1eEv6c7",
+      "played_at": "2026-12-23T05:30:36.004000Z",
+      "track": "Sedalam Cintamu",
+      "track_id": "24qduxpF51czPXza8q6ymP"
+    },
+    {
+      "album": "Kau",
+      "album_id": "6gaX7RdxIPi8ZYVwa30Cs0",
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "played_at": "2026-12-23T05:26:19.555000Z",
+      "track": "Kau",
+      "track_id": "7HYdjS3uRAoW2nUVvv0QMU"
+    },
+    {
+      "album": "1st (Special Edition)",
+      "album_id": "0qG0Ij0WCn6JgWREX8eAaK",
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "played_at": "2026-12-23T05:21:27.443000Z",
+      "track": "Liil Thing",
+      "track_id": "4B7HlckUObfIFzhWHtfS6c"
+    },
+    {
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2026-12-23T05:17:41.353000Z",
+      "track": "Don't Know Why",
+      "track_id": "1zNXF2svmdlNxfS5XeNUgr"
+    },
+    {
       "album": "Pull Me Closer",
       "album_id": "0HthdrOwkpvezpuTWJn6ie",
       "artist": "Maharani",
@@ -791,114 +899,6 @@
       "played_at": "2026-12-20T13:34:49.497000Z",
       "track": "Ode To My Family - 2025 Remastered",
       "track_id": "3k8qSv5e8ALW6tA9cpY9mm"
-    },
-    {
-      "album": "Glenn",
-      "album_id": "6EjTmTTutTprtNjfwJquCe",
-      "artist": "Glenn Fredly",
-      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
-      "played_at": "2026-12-20T13:30:18.396000Z",
-      "track": "Esok Kan Masih Ada",
-      "track_id": "5CPjScFT4kp0qlyRNUCMrz"
-    },
-    {
-      "album": "Bermimpi",
-      "album_id": "4J4BJrPxNwjDfHy8wNxaeO",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-20T13:25:40.198000Z",
-      "track": "Bermimpi",
-      "track_id": "49pW7GKv7sY7FJTTNDAh8b"
-    },
-    {
-      "album": "Biarlah Sepi",
-      "album_id": "1iTGMIOARhzFtKsbtuyie7",
-      "artist": "Sahara",
-      "artist_id": "2k7tmFcua8QWDMZUNPMjAq",
-      "played_at": "2026-12-20T13:21:26.177000Z",
-      "track": "Biarlah Sepi",
-      "track_id": "57j5HiGfZ69nCXbp8VWaGz"
-    },
-    {
-      "album": "Incesticide",
-      "album_id": "6ICrBzsbHVluGHP8wGK4Y3",
-      "artist": "Nirvana",
-      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
-      "played_at": "2026-12-20T13:16:48.046000Z",
-      "track": "Sliver",
-      "track_id": "3BtHClmMmURD8UHF2fiyxt"
-    },
-    {
-      "album": "Sixpence None The Richer",
-      "album_id": "0PrcwzkQVEy4y6JPvT5bix",
-      "artist": "Sixpence None The Richer",
-      "artist_id": "0lJlKQvuM2Sd9DPPyUXcHg",
-      "played_at": "2026-12-20T13:14:31.020000Z",
-      "track": "Kiss Me",
-      "track_id": "754kgU5rWscRTfvlsuEwFp"
-    },
-    {
-      "album": "Dizzy up the Girl",
-      "album_id": "4UMjBXcRqIgMZ1XumU2x5T",
-      "artist": "The Goo Goo Dolls",
-      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
-      "played_at": "2026-12-20T13:11:01.879000Z",
-      "track": "Iris",
-      "track_id": "6Qyc6fS4DsZjB2mRW9DsQs"
-    },
-    {
-      "album": "Pablo Honey",
-      "album_id": "3gBVdu4a1MMJVMy6vwPEb8",
-      "artist": "Radiohead",
-      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "played_at": "2026-12-20T13:06:11.797000Z",
-      "track": "Creep",
-      "track_id": "70LcF31zb1H0PyJoS1Sx1r"
-    },
-    {
-      "album": "Ratu",
-      "album_id": "6ZphLdXaFF5144OU8Ph9rL",
-      "artist": "Sheila Majid",
-      "artist_id": "6ccyDNcfDQR2yDbF3JV0xl",
-      "played_at": "2026-12-20T13:02:12.671000Z",
-      "track": "Hadirmu",
-      "track_id": "6Q8jU793gPlIorzo7ziOv2"
-    },
-    {
-      "album": "Chrisye \"Untukku\"",
-      "album_id": "722HewL3X30mON5kLw8HJR",
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "played_at": "2026-12-20T12:56:46.473000Z",
-      "track": "Kala Cinta Menggoda",
-      "track_id": "5VsdyGSPzQkL18KKHLmZbj"
-    },
-    {
-      "album": "Sahabat Lama",
-      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "played_at": "2026-12-20T12:51:25.197000Z",
-      "track": "Bersama",
-      "track_id": "764kjTp5BboOQdRY8cb4ql"
-    },
-    {
-      "album": "Sublime",
-      "album_id": "14eK347GdWO4mBBx78tsut",
-      "artist": "Sublime",
-      "artist_id": "0EdvGhlC1FkGItLOWQzG4J",
-      "played_at": "2026-12-20T12:47:12.498000Z",
-      "track": "Santeria",
-      "track_id": "2hnMS47jN0etwvFPzYk11f"
-    },
-    {
-      "album": "KLakustik #1",
-      "album_id": "0FxKCfhRvRWOmGWhZ1NDQV",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-20T12:44:09.198000Z",
-      "track": "Gerimis (Klakustik)",
-      "track_id": "6lAHOdZU7xlQmbjXDpNWxs"
     }
   ],
   "schema_version": 2
