@@ -1,18 +1,18 @@
 {
-  "albums": 300,
-  "artists": 239,
+  "albums": 301,
+  "artists": 240,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
   },
-  "days_played": 7,
+  "days_played": 8,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
     0,
     0,
     0,
-    0,
+    1,
     11,
     16,
     4,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-22T15:33:56.689000Z",
-  "minutes": 1417.58,
+  "last_played_at": "2026-12-22T21:56:31.646000Z",
+  "minutes": 1420.37,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 239,
-      "plays": 348
+      "new_artists": 240,
+      "plays": 349
     }
   ],
   "origin": {
@@ -108,8 +108,8 @@
         "share": 0.42
       },
       "unknown": {
-        "plays": 29,
-        "share": 0.08
+        "plays": 30,
+        "share": 0.09
       }
     },
     "monthly": [
@@ -183,7 +183,7 @@
         "abroad": 173,
         "local": 146,
         "month": "2026-12",
-        "unknown": 29
+        "unknown": 30
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 348,
+  "plays": 349,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 348,
+    "dated_plays": 349,
     "decades": [
       {
         "decade": 1960,
@@ -286,12 +286,12 @@
       },
       {
         "decade": 2020,
-        "plays": 108,
+        "plays": 109,
         "share": 0.31
       }
     ],
     "mean_age_years": 16.0,
-    "median_age_years": 17.5,
+    "median_age_years": 17.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 348,
+        "dated_plays": 349,
         "low_sample": false,
-        "median_age_years": 17.5,
+        "median_age_years": 17.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.16,
+    "new_music_share": 0.17,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 331,
+  "tracks": 332,
   "year": 2026
 }
