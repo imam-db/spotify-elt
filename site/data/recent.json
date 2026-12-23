@@ -1,6 +1,132 @@
 {
   "plays": [
     {
+      "album": "Sekian, Terima Kasih",
+      "album_id": "6xqtDhaQjqdAT9W3hYfXbI",
+      "artist": "Lealona",
+      "artist_id": "2x1DNuXSksxjEjQK8UE3WD",
+      "played_at": "2026-12-23T14:13:19.903000Z",
+      "track": "Sekian, Terima Kasih",
+      "track_id": "41jLKrK1nJisuz8JJ2t09Y"
+    },
+    {
+      "album": "Negoro Angin",
+      "album_id": "473skY7alrmJfasO5CIeDm",
+      "artist": "Denny Caknan",
+      "artist_id": "3Gr3opnAGpJiTowsTyJFWG",
+      "played_at": "2026-12-23T14:08:21.678000Z",
+      "track": "Negoro Angin",
+      "track_id": "3kfVlzPUsy7x1MiPHRuFr0"
+    },
+    {
+      "album": "Seperti Seharusnya",
+      "album_id": "4EneY8crCrt61L7siIXtkS",
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "played_at": "2026-12-23T14:03:08.655000Z",
+      "track": "Separuh Aku",
+      "track_id": "4sJmv194lQKWjytpaxH1Vj"
+    },
+    {
+      "album": "Negoro Angin",
+      "album_id": "1bogPbnsyAUjFKuaUgIhPM",
+      "artist": "Muslih Fvnky",
+      "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
+      "played_at": "2026-12-23T13:58:41.848000Z",
+      "track": "Negoro Angin",
+      "track_id": "0RMd2sfxpmlZ9cP8XqP4LM"
+    },
+    {
+      "album": "iqro'",
+      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "played_at": "2026-12-23T13:52:48.775000Z",
+      "track": "Dunia Yang Nanti",
+      "track_id": "1sVQuuvFDKu6vklPVeiUXT"
+    },
+    {
+      "album": "Selalu Ada",
+      "album_id": "1WuTbzN9znyO2Bs0HpeaDq",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-23T13:49:26.175000Z",
+      "track": "Cinta Terakhir",
+      "track_id": "7gB98EWp4p9VKxOToaqrhM"
+    },
+    {
+      "album": "Indah",
+      "album_id": "6fh3HhlvwjU2JHaIoFzQ6q",
+      "artist": "Utopia",
+      "artist_id": "4oAZA3aniPjL9XINSvj7VP",
+      "played_at": "2026-12-23T13:45:28.053000Z",
+      "track": "Hujan",
+      "track_id": "30nitOpjzC3rV54QbLHTV8"
+    },
+    {
+      "album": "Nadhif",
+      "album_id": "19zDJ0Nd8Xfv7ctcQrlT5k",
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "played_at": "2026-12-23T13:41:31.693000Z",
+      "track": "penjaga hati",
+      "track_id": "6i9Ci0IN1q1GcnhdbKU7kZ"
+    },
+    {
+      "album": "King of Soundtrack",
+      "album_id": "2nFXZYwcFX49uehczLGoFM",
+      "artist": "Nidji",
+      "artist_id": "4sEWznAKWWNcicTuLxzb6d",
+      "played_at": "2026-12-23T13:37:10.795000Z",
+      "track": "Rahasia Hati",
+      "track_id": "6zrnrcry6OHVFo3EDt6PYa"
+    },
+    {
+      "album": "Doves, '25 on Blank Canvas",
+      "album_id": "6HiRRMXgflIyrpjCiPW8rU",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-23T13:32:59.593000Z",
+      "track": "everything u are",
+      "track_id": "5WOSNVChcadlsCRiqXE45K"
+    },
+    {
+      "album": "Teenage Dream",
+      "album_id": "06SY6Ke6mXzZHhURLVU57R",
+      "artist": "Katy Perry",
+      "artist_id": "6jJ0s89eD6GaHleKKya26X",
+      "played_at": "2026-12-23T13:29:02.641000Z",
+      "track": "The One That Got Away",
+      "track_id": "4uQY80TKE1u4ZQZQKHzVEi"
+    },
+    {
+      "album": "Titik Nadir",
+      "album_id": "0IpT1x2OIQoUuY320ayTyh",
+      "artist": "Kahitna",
+      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
+      "played_at": "2026-12-23T13:25:14.794000Z",
+      "track": "Titik Nadir (feat. Monita Tahalea)",
+      "track_id": "52m690jqpxP1tHHkRNdl5p"
+    },
+    {
+      "album": "iqro'",
+      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "played_at": "2026-12-23T13:21:08.848000Z",
+      "track": "Bersenja Gurau",
+      "track_id": "4DrJqdZgPBHoMNVG5iOLlG"
+    },
+    {
+      "album": "you seem pretty sad for a girl so in love",
+      "album_id": "3WZZF72ihlKPZBS4zSsNHl",
+      "artist": "Olivia Rodrigo",
+      "artist_id": "1McMsnEElThX1knmY4oliG",
+      "played_at": "2026-12-23T13:17:53.994000Z",
+      "track": "the cure",
+      "track_id": "55pBIZO1cqoldeqpp5WR7H"
+    },
+    {
       "album": "Resonance",
       "album_id": "6jWnV7LM5NukPD79MiXBj4",
       "artist": "Ifan Seventeen",
@@ -773,132 +899,6 @@
       "played_at": "2026-12-21T08:19:57.875000Z",
       "track": "Nuansa Romansa",
       "track_id": "3LwX0Ikils12jvt5sWsAmo"
-    },
-    {
-      "album": "Nuansa Romansa",
-      "album_id": "4kM1iRXUWBgL3jYCRR5aZB",
-      "artist": "Danar",
-      "artist_id": "324cP6fYaUtaQiGyc2UViq",
-      "played_at": "2026-12-21T05:54:00.092000Z",
-      "track": "Nuansa Romansa",
-      "track_id": "3LwX0Ikils12jvt5sWsAmo"
-    },
-    {
-      "album": "Bossanova Jawa II",
-      "album_id": "1usPXtpNIwIZwsO1plstz0",
-      "artist": "Widya",
-      "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
-      "played_at": "2026-12-21T05:43:30.910000Z",
-      "track": "Gambang Semarang",
-      "track_id": "6hRy885HAjfFXJXgOuaKcb"
-    },
-    {
-      "album": "Memori Hit",
-      "album_id": "4T5I1okNyZ5BKLUa51UEYa",
-      "artist": "Nora",
-      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
-      "played_at": "2026-12-21T05:38:53.141000Z",
-      "track": "Di Persimpangan Dilema",
-      "track_id": "0enUXoZNWeWfeHWA6KLmqh"
-    },
-    {
-      "album": "Aturan Cinta",
-      "album_id": "4OPGTU6h0zwNjPYVEDMev1",
-      "artist": "Matter Mos",
-      "artist_id": "3BdGivzytiHhSHQ7VF58jL",
-      "played_at": "2026-12-21T05:33:33.866000Z",
-      "track": "Aturan Cinta",
-      "track_id": "41uRMOLg22R2CgQfPiF00L"
-    },
-    {
-      "album": "Aku Tau Rasanya",
-      "album_id": "4PpoArvsp1dNygh0VdNoVA",
-      "artist": "Pinkan Mambo",
-      "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
-      "played_at": "2026-12-21T05:30:50.753000Z",
-      "track": "Kasmaran",
-      "track_id": "1qlmjwK10E5WyevBuOgT8J"
-    },
-    {
-      "album": "No. Satu",
-      "album_id": "6wEqBiTDvjLqqff79FASCD",
-      "artist": "Ratu",
-      "artist_id": "44XAmn8OQeCCeigsJuju7D",
-      "played_at": "2026-12-21T05:27:03.694000Z",
-      "track": "Semakin Hari Semakin Cinta",
-      "track_id": "7hVEbkNPvMhhKM1R6UMnJK"
-    },
-    {
-      "album": "Take Me",
-      "album_id": "69ftN9B8qgkkoGIClNGTj4",
-      "artist": "Dreane",
-      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
-      "played_at": "2026-12-21T05:21:56.366000Z",
-      "track": "Take Me",
-      "track_id": "0VuFk53c4raMOONjMCvT8E"
-    },
-    {
-      "album": "Rusty Guitar",
-      "album_id": "0MreJ054WU7zfLsQPR8vfz",
-      "artist": "Riri Mestica",
-      "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
-      "played_at": "2026-12-21T05:18:17.067000Z",
-      "track": "Rusty Guitar 2018",
-      "track_id": "4HEfDVLEUYkU1XVpHZICvs"
-    },
-    {
-      "album": "K.O.",
-      "album_id": "0fNR1kZbbC4qOIgOp1zuk3",
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "played_at": "2026-12-20T14:47:54.340000Z",
-      "track": "Kisah",
-      "track_id": "2y9L7Aibzu9wvVUhWYERvg"
-    },
-    {
-      "album": "Base Jam 2",
-      "album_id": "47oVfzFx2G0GvcWqlArdt8",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-20T14:34:49.898000Z",
-      "track": "Rindu",
-      "track_id": "0IBAoGjKwjoHCDToDvghZa"
-    },
-    {
-      "album": "Somewhere In The Middle",
-      "album_id": "7KdMIsje0OZjIwvi6IjibD",
-      "artist": "Eric Martin",
-      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-      "played_at": "2026-12-20T14:30:28.889000Z",
-      "track": "I Love The Way You Love Me",
-      "track_id": "6RW5iCYkTOmfuDn53yqOiZ"
-    },
-    {
-      "album": "Selamanya Cinta",
-      "album_id": "29fCaoyPjyl7y4w1kvD8JF",
-      "artist": "Yana Julio",
-      "artist_id": "1P5ZkOEU00s2RZrKiFRhAj",
-      "played_at": "2026-12-20T14:26:51.383000Z",
-      "track": "Selamanya Cinta",
-      "track_id": "2qYqhTgcbMOkYAs7SJ6QXb"
-    },
-    {
-      "album": "Daydream",
-      "album_id": "1ibYM4abQtSVQFQWvDSo4J",
-      "artist": "Mariah Carey",
-      "artist_id": "4iHNK0tOyZPYnBU7nGAgpQ",
-      "played_at": "2026-12-20T14:21:42.298000Z",
-      "track": "Fantasy",
-      "track_id": "6xkryXuiZU360Lngd4sx13"
-    },
-    {
-      "album": "Duophonic",
-      "album_id": "2qSjYxNL8dN8QCTTQyuNOA",
-      "artist": "Charles & Eddie",
-      "artist_id": "5rIhaCHkbFVvLJpKHWwOJD",
-      "played_at": "2026-12-20T14:17:38.328000Z",
-      "track": "Would I Lie To You?",
-      "track_id": "3PkvYP6223QO3xlW2THd1x"
     }
   ],
   "schema_version": 2

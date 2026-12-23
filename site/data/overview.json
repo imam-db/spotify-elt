@@ -1,44 +1,56 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 370,
-      "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "dated_plays": 384,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 370,
-      "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "dated_plays": 384,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 340,
-      "median_age_years": 18.0,
-      "new_music_share": 0.16
+      "dated_plays": 354,
+      "median_age_years": 17.0,
+      "new_music_share": 0.17
     },
     "90d": {
-      "dated_plays": 370,
-      "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "dated_plays": 384,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 370,
-      "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "dated_plays": 384,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     }
   },
-  "as_of": "2026-12-23T13:12:56.394000Z",
+  "as_of": "2026-12-23T14:13:19.903000Z",
   "chart": {
     "albums": [
+      {
+        "artist": "Raim Laode",
+        "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+        "id": "4FiZgqcHTC0jmfnnG2pDp0",
+        "movement": "new",
+        "name": "iqro'",
+        "peak_rank": 1,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
       {
         "artist": "Danar",
         "artist_id": "324cP6fYaUtaQiGyc2UViq",
         "id": "4kM1iRXUWBgL3jYCRR5aZB",
         "movement": "new",
         "name": "Nuansa Romansa",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -47,10 +59,10 @@
         "id": "0MreJ054WU7zfLsQPR8vfz",
         "movement": "new",
         "name": "Rusty Guitar",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,10 +71,10 @@
         "id": "4KnRjfTYfFnDPQGdzyTZ7N",
         "movement": "new",
         "name": "Glenn Fredly The Movie (Original Soundtrack)",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,10 +83,10 @@
         "id": "0izpKKnHqYsafWCdlTbrFi",
         "movement": "new",
         "name": "Jezz",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "2ClkxUky5wBksrYUcehueD",
         "movement": "new",
         "name": "Two of a Kind",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,22 @@
         "id": "62rTiBMQVHYQDcck1DIFzb",
         "movement": "new",
         "name": "Sedari Awal 03-12",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Muslih Fvnky",
+        "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
+        "id": "1bogPbnsyAUjFKuaUgIhPM",
+        "movement": "new",
+        "name": "Negoro Angin",
+        "peak_rank": 8,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +131,10 @@
         "id": "233jUL0zXvoTrTws5GCFaH",
         "movement": "new",
         "name": "Bossanova Indonesia",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -119,30 +143,6 @@
         "id": "0LzYXnbacy3hhW55nbFmiq",
         "movement": "new",
         "name": "Hitam Ke Putih",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Andre Hehanussa",
-        "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-        "id": "3Y2EhVB5y5EhZ8arApRoas",
-        "movement": "new",
-        "name": "The Best Of Andre Hehanussa",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Reza Artamevia",
-        "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-        "id": "0X3OW0qjBDc3I9I52w6cym",
-        "movement": "new",
-        "name": "Keabadian",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -152,19 +152,19 @@
     ],
     "artists": [
       {
-        "id": "5CqfTDAytUttoCHfln3Wl9",
+        "id": "5LcNPa8f8bRmZqELgoRFkN",
         "movement": "new",
-        "name": "Utha Likumahuwa",
+        "name": "Raim Laode",
         "peak_rank": 1,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 1,
         "weeks_on_chart": 1
       },
       {
-        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+        "id": "5CqfTDAytUttoCHfln3Wl9",
         "movement": "new",
-        "name": "Ten2Five",
+        "name": "Utha Likumahuwa",
         "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
@@ -172,9 +172,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "6UgERnTHmjk3qXM9x5vzyO",
         "movement": "new",
-        "name": "Danar",
+        "name": "Nadhif Basalamah",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -182,9 +182,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7mW0FqPhqBN7ixFImDMEYA",
+        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
         "movement": "new",
-        "name": "D'Cinnamons",
+        "name": "Ten2Five",
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
@@ -192,29 +192,29 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "Danar",
         "peak_rank": 5,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "7mW0FqPhqBN7ixFImDMEYA",
         "movement": "new",
-        "name": "Eldhy Victor",
+        "name": "D'Cinnamons",
         "peak_rank": 6,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "id": "3uml27dlkZH4fmfJnMOty7",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Karimata",
+        "name": "Riri Mestica",
         "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5dPAU1hj01l7evl47KdU9L",
+        "id": "1M2r6drZKKx40iwgn7EEdJ",
         "movement": "new",
-        "name": "Dua Empat",
+        "name": "Eldhy Victor",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3FxQst3IlItxaNPGzjl17G",
+        "id": "3uml27dlkZH4fmfJnMOty7",
         "movement": "new",
-        "name": "Tompi",
+        "name": "Karimata",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
+        "id": "5dPAU1hj01l7evl47KdU9L",
         "movement": "new",
-        "name": "Rafika Duri",
+        "name": "Dua Empat",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -326,15 +326,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Muslih Fvnky",
+        "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
+        "id": "0RMd2sfxpmlZ9cP8XqP4LM",
+        "movement": "new",
+        "name": "Negoro Angin",
+        "peak_rank": 7,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 7,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Rafika Duri",
         "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
         "id": "7dMI4ZnDnmFU7MvBBYm4tn",
         "movement": "new",
         "name": "Tersiksa Lagi",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "691vNcEaQ42kP6GdBUqTiP",
         "movement": "new",
         "name": "Hanya Kau Yang Bisa",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "32FowAZyZNaOuC64N6h9Q8",
         "movement": "new",
         "name": "Kuta Bali",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Reza Artamevia",
-        "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-        "id": "3U8WVBu4vhuEosVEXWZCrN",
-        "movement": "new",
-        "name": "Cinta 'Kan Membawamu Kembali",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.45
       },
       "local": {
-        "plays": 156,
+        "plays": 162,
         "share": 0.42
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.11
+        "plays": 48,
+        "share": 0.12
       }
     },
     "365d": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.45
       },
       "local": {
-        "plays": 156,
+        "plays": 162,
         "share": 0.42
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.11
+        "plays": 48,
+        "share": 0.12
       }
     },
     "7d": {
       "abroad": {
         "plays": 174,
-        "share": 0.51
+        "share": 0.49
       },
       "local": {
-        "plays": 126,
+        "plays": 132,
         "share": 0.37
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.12
+        "plays": 48,
+        "share": 0.14
       }
     },
     "90d": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.45
       },
       "local": {
-        "plays": 156,
+        "plays": 162,
         "share": 0.42
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.11
+        "plays": 48,
+        "share": 0.12
       }
     },
     "all": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.45
       },
       "local": {
-        "plays": 156,
+        "plays": 162,
         "share": 0.42
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.11
+        "plays": 48,
+        "share": 0.12
       }
     }
   },
@@ -875,10 +875,10 @@
           ]
         },
         {
-          "id": "3ahVFszO9ucf8JQLCNQeYA",
-          "minutes": 16.03,
-          "name": "Anggun",
-          "plays": 3,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 14.95,
+          "name": "Ari Lasso",
+          "plays": 4,
           "rank": 10,
           "spark": [
             0,
@@ -892,7 +892,7 @@
             0,
             0,
             3,
-            0
+            1
           ]
         }
       ],
@@ -1553,10 +1553,10 @@
           ]
         },
         {
-          "id": "3ahVFszO9ucf8JQLCNQeYA",
-          "minutes": 16.03,
-          "name": "Anggun",
-          "plays": 3,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 14.95,
+          "name": "Ari Lasso",
+          "plays": 4,
           "rank": 10,
           "spark": [
             0,
@@ -1570,7 +1570,7 @@
             0,
             0,
             3,
-            0
+            1
           ]
         }
       ],
@@ -2017,12 +2017,12 @@
           ]
         },
         {
-          "artist": "Avenged Sevenfold",
-          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "id": "55tK4Ab7XHTOKkw0xDz3AA",
-          "minutes": 17.55,
-          "name": "City of Evil",
-          "plays": 2,
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 10.51,
+          "name": "iqro'",
+          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -2035,8 +2035,8 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            3
           ]
         }
       ],
@@ -2231,10 +2231,10 @@
           ]
         },
         {
-          "id": "3ahVFszO9ucf8JQLCNQeYA",
-          "minutes": 16.03,
-          "name": "Anggun",
-          "plays": 3,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 14.95,
+          "name": "Ari Lasso",
+          "plays": 4,
           "rank": 10,
           "spark": [
             0,
@@ -2248,7 +2248,7 @@
             0,
             0,
             3,
-            0
+            1
           ]
         }
       ],
@@ -2909,10 +2909,10 @@
           ]
         },
         {
-          "id": "3ahVFszO9ucf8JQLCNQeYA",
-          "minutes": 16.03,
-          "name": "Anggun",
-          "plays": 3,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 14.95,
+          "name": "Ari Lasso",
+          "plays": 4,
           "rank": 10,
           "spark": [
             0,
@@ -2926,7 +2926,7 @@
             0,
             0,
             3,
-            0
+            1
           ]
         }
       ],
@@ -3587,10 +3587,10 @@
           ]
         },
         {
-          "id": "3ahVFszO9ucf8JQLCNQeYA",
-          "minutes": 16.03,
-          "name": "Anggun",
-          "plays": 3,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 14.95,
+          "name": "Ari Lasso",
+          "plays": 4,
           "rank": 10,
           "spark": [
             0,
@@ -3604,7 +3604,7 @@
             0,
             0,
             3,
-            0
+            1
           ]
         }
       ],
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Resonance",
-      "album_id": "6jWnV7LM5NukPD79MiXBj4",
-      "artist": "Ifan Seventeen",
-      "artist_id": "2vbWy0ntJGJ2H1erLJFMZZ",
-      "played_at": "2026-12-23T13:12:56.394000Z",
-      "track": "Jangan Paksa Rindu",
-      "track_id": "79tbBuciPV221EozY3RKQv"
+      "album": "Sekian, Terima Kasih",
+      "album_id": "6xqtDhaQjqdAT9W3hYfXbI",
+      "artist": "Lealona",
+      "artist_id": "2x1DNuXSksxjEjQK8UE3WD",
+      "played_at": "2026-12-23T14:13:19.903000Z",
+      "track": "Sekian, Terima Kasih",
+      "track_id": "41jLKrK1nJisuz8JJ2t09Y"
     },
     {
-      "album": "What If I Call",
-      "album_id": "4yazxGFraz7lO9omZNEues",
-      "artist": "Alex Crichton",
-      "artist_id": "25JtC3l1STnE2GptoHKXdD",
-      "played_at": "2026-12-23T13:08:50.691000Z",
-      "track": "What If I Call",
-      "track_id": "3zBdVzYsuqVPyMk1YFiPcg"
+      "album": "Negoro Angin",
+      "album_id": "473skY7alrmJfasO5CIeDm",
+      "artist": "Denny Caknan",
+      "artist_id": "3Gr3opnAGpJiTowsTyJFWG",
+      "played_at": "2026-12-23T14:08:21.678000Z",
+      "track": "Negoro Angin",
+      "track_id": "3kfVlzPUsy7x1MiPHRuFr0"
     },
     {
-      "album": "Nadhif (laman berikutnya)",
-      "album_id": "6QNFAeSYHkbEuTUtQMhlnC",
-      "artist": "Nadhif Basalamah",
-      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
-      "played_at": "2026-12-23T13:06:10.193000Z",
-      "track": "kota ini tak sama tanpamu",
-      "track_id": "13CwOTXUgBugeBByE9oIWb"
+      "album": "Seperti Seharusnya",
+      "album_id": "4EneY8crCrt61L7siIXtkS",
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "played_at": "2026-12-23T14:03:08.655000Z",
+      "track": "Separuh Aku",
+      "track_id": "4sJmv194lQKWjytpaxH1Vj"
+    },
+    {
+      "album": "Negoro Angin",
+      "album_id": "1bogPbnsyAUjFKuaUgIhPM",
+      "artist": "Muslih Fvnky",
+      "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
+      "played_at": "2026-12-23T13:58:41.848000Z",
+      "track": "Negoro Angin",
+      "track_id": "0RMd2sfxpmlZ9cP8XqP4LM"
     },
     {
       "album": "iqro'",
       "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
       "artist": "Raim Laode",
       "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-      "played_at": "2026-12-23T13:01:30.084000Z",
-      "track": "iqro'",
-      "track_id": "2ImWVGyYTRMi64861WCCcq"
+      "played_at": "2026-12-23T13:52:48.775000Z",
+      "track": "Dunia Yang Nanti",
+      "track_id": "1sVQuuvFDKu6vklPVeiUXT"
     },
     {
-      "album": "I Will Fly",
-      "album_id": "6l9VG3HVqQFkBSESH8F2br",
-      "artist": "Mirriam Eka",
-      "artist_id": "245kyQmT6Bi2pNLiOSewiW",
-      "played_at": "2026-12-23T06:49:10.425000Z",
-      "track": "I Will Fly",
-      "track_id": "23g0Wr4Zb4xUN4VqYI8UiB"
+      "album": "Selalu Ada",
+      "album_id": "1WuTbzN9znyO2Bs0HpeaDq",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-23T13:49:26.175000Z",
+      "track": "Cinta Terakhir",
+      "track_id": "7gB98EWp4p9VKxOToaqrhM"
     },
     {
-      "album": "Friends",
-      "album_id": "4UktwuqbTJJFnsuDhkf7kb",
-      "artist": "Mocca",
-      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
-      "played_at": "2026-12-23T06:35:40.199000Z",
-      "track": "Swing It Bob!",
-      "track_id": "0njlZ3O5tHVc3COQJ6B4Jw"
+      "album": "Indah",
+      "album_id": "6fh3HhlvwjU2JHaIoFzQ6q",
+      "artist": "Utopia",
+      "artist_id": "4oAZA3aniPjL9XINSvj7VP",
+      "played_at": "2026-12-23T13:45:28.053000Z",
+      "track": "Hujan",
+      "track_id": "30nitOpjzC3rV54QbLHTV8"
     },
     {
-      "album": "Bersatu Dalam Damai",
-      "album_id": "4yHOe38qGB5wF87CPlxdgp",
-      "artist": "Utha Likumahuwa",
-      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-      "played_at": "2026-12-23T06:32:16.063000Z",
-      "track": "Esok Kan Masih Ada",
-      "track_id": "45O0iH1FpCfbPHKSlc5v71"
+      "album": "Nadhif",
+      "album_id": "19zDJ0Nd8Xfv7ctcQrlT5k",
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "played_at": "2026-12-23T13:41:31.693000Z",
+      "track": "penjaga hati",
+      "track_id": "6i9Ci0IN1q1GcnhdbKU7kZ"
     },
     {
-      "album": "Good Spell",
-      "album_id": "3T7ErEDeVAjXbfleeSaTYo",
-      "artist": "Barry Likumahuwa",
-      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
-      "played_at": "2026-12-23T06:28:06.173000Z",
-      "track": "Aku & Hadirmu",
-      "track_id": "1C418Ja0Nq4ukC43WSmffS"
+      "album": "King of Soundtrack",
+      "album_id": "2nFXZYwcFX49uehczLGoFM",
+      "artist": "Nidji",
+      "artist_id": "4sEWznAKWWNcicTuLxzb6d",
+      "played_at": "2026-12-23T13:37:10.795000Z",
+      "track": "Rahasia Hati",
+      "track_id": "6zrnrcry6OHVFo3EDt6PYa"
     },
     {
-      "album": "Two of a Kind",
-      "album_id": "2ClkxUky5wBksrYUcehueD",
-      "artist": "Dua Empat",
-      "artist_id": "5dPAU1hj01l7evl47KdU9L",
-      "played_at": "2026-12-23T06:21:41.964000Z",
-      "track": "For a Moment",
-      "track_id": "7xQBqTQbsrKmF8l2SE2c6m"
-    },
-    {
-      "album": "Garden Of Mimosa",
-      "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
-      "artist": "Muthia Nadhira",
-      "artist_id": "7wBJWyjzlqa8tcLeq4N3lh",
-      "played_at": "2026-12-23T06:15:35.631000Z",
-      "track": "Simpan Saja",
-      "track_id": "1SQsMiTpXb6X8fP6tiXfLs"
+      "album": "Doves, '25 on Blank Canvas",
+      "album_id": "6HiRRMXgflIyrpjCiPW8rU",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-23T13:32:59.593000Z",
+      "track": "everything u are",
+      "track_id": "5WOSNVChcadlsCRiqXE45K"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 340,
+      "plays": 354,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 7,
       "end": "2026-12-23",
-      "plays": 340,
+      "plays": 354,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 321,
-    "artists": 255,
+    "albums": 333,
+    "artists": 262,
     "days_played": 8,
     "first_day": "2026-12-15",
     "last_day": "2026-12-23",
-    "minutes": 1516.83,
-    "plays": 370,
-    "tracks": 352
+    "minutes": 1577.11,
+    "plays": 384,
+    "tracks": 366
   }
 }

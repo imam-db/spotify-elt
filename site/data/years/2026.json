@@ -1,6 +1,6 @@
 {
-  "albums": 321,
-  "artists": 255,
+  "albums": 333,
+  "artists": 262,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -28,13 +28,13 @@
     15,
     18,
     30,
-    56,
-    40,
+    67,
+    43,
     23,
     0
   ],
-  "last_played_at": "2026-12-23T13:12:56.394000Z",
-  "minutes": 1516.83,
+  "last_played_at": "2026-12-23T14:13:19.903000Z",
+  "minutes": 1577.11,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 255,
-      "plays": 370
+      "new_artists": 262,
+      "plays": 384
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.45
       },
       "local": {
-        "plays": 156,
+        "plays": 162,
         "share": 0.42
       },
       "unknown": {
-        "plays": 40,
-        "share": 0.11
+        "plays": 48,
+        "share": 0.12
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 174,
-        "local": 156,
+        "local": 162,
         "month": "2026-12",
-        "unknown": 40
+        "unknown": 48
       }
     ],
     "top_local_artists": [
@@ -212,47 +212,47 @@
         "rank": 4
       },
       {
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "name": "Ari Lasso",
+        "plays": 4,
+        "rank": 5
+      },
+      {
         "id": "3ahVFszO9ucf8JQLCNQeYA",
         "name": "Anggun",
         "plays": 3,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 3,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "3ErcfJwO96HGsKIyGOjvfI",
         "name": "Rafika Duri",
         "plays": 3,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "6ZKqWNmLTzV5kMwIh3VeVF",
         "name": "Reza Artamevia",
         "plays": 3,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "57rIw0vk3eEuJlVblR4CrE",
         "name": "Once Mekel",
         "plays": 3,
-        "rank": 9
-      },
-      {
-        "id": "4ucwey7FxkHXkLK7jSfevU",
-        "name": "Andra & The Backbone",
-        "plays": 3,
         "rank": 10
       }
     ]
   },
-  "plays": 370,
+  "plays": 384,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 370,
+    "dated_plays": 384,
     "decades": [
       {
         "decade": 1960,
@@ -272,26 +272,26 @@
       {
         "decade": 1990,
         "plays": 66,
-        "share": 0.18
+        "share": 0.17
       },
       {
         "decade": 2000,
-        "plays": 109,
+        "plays": 111,
         "share": 0.29
       },
       {
         "decade": 2010,
-        "plays": 62,
+        "plays": 65,
         "share": 0.17
       },
       {
         "decade": 2020,
-        "plays": 121,
-        "share": 0.33
+        "plays": 130,
+        "share": 0.34
       }
     ],
-    "mean_age_years": 15.7,
-    "median_age_years": 17.0,
+    "mean_age_years": 15.3,
+    "median_age_years": 16.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 370,
+        "dated_plays": 384,
         "low_sample": false,
-        "median_age_years": 17.0,
+        "median_age_years": 16.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.16,
+    "new_music_share": 0.17,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -516,9 +516,9 @@
       "rank": 9
     },
     {
-      "id": "3ahVFszO9ucf8JQLCNQeYA",
-      "name": "Anggun",
-      "plays": 3,
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "name": "Ari Lasso",
+      "plays": 4,
       "rank": 10
     }
   ],
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 352,
+  "tracks": 366,
   "year": 2026
 }
