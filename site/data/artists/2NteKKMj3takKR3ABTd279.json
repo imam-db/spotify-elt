@@ -1,0 +1,79 @@
+{
+  "albums": 5,
+  "best_chart_rank": 7,
+  "days_played": 3,
+  "first_played_at": "2026-12-17T08:02:53.811000Z",
+  "id": "2NteKKMj3takKR3ABTd279",
+  "last_played_at": "2026-12-24T02:25:17.306000Z",
+  "minutes": 25.62,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Chrisye",
+  "peak_week": {
+    "plays": 3,
+    "week": "2026-W51"
+  },
+  "plays": 5,
+  "rank": 7,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "3LF0fckBvxIKjhBj7XYCAr",
+      "name": "Kisah Cintaku",
+      "plays": 1
+    },
+    {
+      "id": "7Ldp3d33SzfLCHLbfUCAcH",
+      "name": "Dekade",
+      "plays": 1
+    },
+    {
+      "id": "722HewL3X30mON5kLw8HJR",
+      "name": "Chrisye \"Untukku\"",
+      "plays": 1
+    },
+    {
+      "id": "6MBWUfbldeuQzExqpclMZl",
+      "name": "Pergilah Kasih",
+      "plays": 1
+    },
+    {
+      "id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "name": "AkustiChrisye",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "3X6FkQdkjjanaqc6SdvIDw",
+      "name": "Kisah Cintaku",
+      "plays": 1
+    },
+    {
+      "id": "5HrF8yLnr3CbK4Aap7YDGy",
+      "name": "Seperti Yang Kau Minta",
+      "plays": 1
+    },
+    {
+      "id": "5VsdyGSPzQkL18KKHLmZbj",
+      "name": "Kala Cinta Menggoda",
+      "plays": 1
+    },
+    {
+      "id": "7LJ0zta34UcEez8sIyGfWz",
+      "name": "Pergilah Kasih",
+      "plays": 1
+    },
+    {
+      "id": "62pM3uBfRYhAvJQzvJSFBQ",
+      "name": "Pagi",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 2
+}

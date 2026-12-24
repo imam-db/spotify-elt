@@ -1,0 +1,69 @@
+{
+  "albums": 3,
+  "best_chart_rank": 1,
+  "days_played": 3,
+  "first_played_at": "2026-12-17T07:22:20.011000Z",
+  "id": "6PL8FkAt5nOZwYpPIhuAJg",
+  "last_played_at": "2026-12-24T03:07:35.637000Z",
+  "minutes": 44.62,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 9
+    }
+  ],
+  "name": "Padi",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W52"
+  },
+  "plays": 9,
+  "rank": 4,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "0nDCPJisoeMqIPBZu8L2Z1",
+      "name": "Lain Dunia",
+      "plays": 5
+    },
+    {
+      "id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "name": "Sesuatu Yang Tertunda",
+      "plays": 3
+    },
+    {
+      "id": "6S2yoawbVJJtaxzupYNgDw",
+      "name": "Padi",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "0GI6KBji23F1191IABn0FL",
+      "name": "Begitu Indah",
+      "plays": 3
+    },
+    {
+      "id": "2YiMdiqqE2fWIYuwH8Djk3",
+      "name": "Mahadewi",
+      "plays": 2
+    },
+    {
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "name": "Semua Tak Sama",
+      "plays": 2
+    },
+    {
+      "id": "0ZiMNsLNdvq4KWSPBi71DK",
+      "name": "Menanti Sebuah Jawaban",
+      "plays": 1
+    },
+    {
+      "id": "1oAWbr6TXkRajJKgSm1vF5",
+      "name": "Kasih Tak Sampai",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 2
+}

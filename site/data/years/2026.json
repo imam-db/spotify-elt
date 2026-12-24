@@ -1,6 +1,6 @@
 {
-  "albums": 350,
-  "artists": 272,
+  "albums": 353,
+  "artists": 273,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -17,8 +17,8 @@
     16,
     8,
     19,
-    4,
-    7,
+    10,
+    8,
     33,
     32,
     19,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-24T02:15:28.811000Z",
-  "minutes": 1678.3,
+  "last_played_at": "2026-12-24T03:07:35.637000Z",
+  "minutes": 1712.57,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,19 +93,19 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 272,
-      "plays": 407
+      "new_artists": 273,
+      "plays": 414
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 174,
-        "share": 0.43
+        "share": 0.42
       },
       "local": {
-        "plays": 172,
-        "share": 0.42
+        "plays": 179,
+        "share": 0.43
       },
       "unknown": {
         "plays": 61,
@@ -181,33 +181,33 @@
       },
       {
         "abroad": 174,
-        "local": 172,
+        "local": 179,
         "month": "2026-12",
         "unknown": 61
       }
     ],
     "top_local_artists": [
       {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
-        "name": "Base Jam",
-        "plays": 6,
+        "id": "6PL8FkAt5nOZwYpPIhuAJg",
+        "name": "Padi",
+        "plays": 9,
         "rank": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
-        "name": "Kla Project",
-        "plays": 4,
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "name": "Base Jam",
+        "plays": 6,
         "rank": 2
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
-        "plays": 4,
+        "plays": 5,
         "rank": 3
       },
       {
-        "id": "6PL8FkAt5nOZwYpPIhuAJg",
-        "name": "Padi",
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "name": "Kla Project",
         "plays": 4,
         "rank": 4
       },
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 407,
+  "plays": 414,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 407,
+    "dated_plays": 414,
     "decades": [
       {
         "decade": 1960,
@@ -266,17 +266,17 @@
       },
       {
         "decade": 1980,
-        "plays": 6,
-        "share": 0.01
+        "plays": 7,
+        "share": 0.02
       },
       {
         "decade": 1990,
-        "plays": 66,
+        "plays": 68,
         "share": 0.16
       },
       {
         "decade": 2000,
-        "plays": 114,
+        "plays": 117,
         "share": 0.28
       },
       {
@@ -286,12 +286,12 @@
       },
       {
         "decade": 2020,
-        "plays": 148,
+        "plays": 149,
         "share": 0.36
       }
     ],
-    "mean_age_years": 14.7,
-    "median_age_years": 14.0,
+    "mean_age_years": 14.9,
+    "median_age_years": 14.5,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,9 +360,9 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 407,
+        "dated_plays": 414,
         "low_sample": false,
-        "median_age_years": 14.0,
+        "median_age_years": 14.5,
         "month": "2026-12"
       }
     ],
@@ -388,12 +388,20 @@
       "rank": 1
     },
     {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0nDCPJisoeMqIPBZu8L2Z1",
+      "name": "Lain Dunia",
+      "plays": 5,
+      "rank": 2
+    },
+    {
       "artist": "Of Monsters and Men",
       "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
       "id": "3EFTmIZhmh99NqPm85vn8b",
       "name": "All is Love and Pain in the Mouse Parade",
       "plays": 5,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Raim Laode",
@@ -401,7 +409,7 @@
       "id": "4FiZgqcHTC0jmfnnG2pDp0",
       "name": "iqro'",
       "plays": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Norah Jones",
@@ -409,7 +417,15 @@
       "id": "7GaAXgbFSpcJOiLlFGYyOL",
       "name": "Feels Like Home",
       "plays": 4,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "name": "Sesuatu Yang Tertunda",
+      "plays": 3,
+      "rank": 6
     },
     {
       "artist": "Anggun",
@@ -417,7 +433,7 @@
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "name": "Best Of",
       "plays": 3,
-      "rank": 5
+      "rank": 7
     },
     {
       "artist": "Perunggu",
@@ -425,15 +441,7 @@
       "id": "5kMUjEYuu9ms8xLlk2b0V4",
       "name": "Memorandum",
       "plays": 3,
-      "rank": 6
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0nDCPJisoeMqIPBZu8L2Z1",
-      "name": "Lain Dunia",
-      "plays": 3,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Andra & The Backbone",
@@ -441,21 +449,13 @@
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Base Jam",
       "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
       "id": "47oVfzFx2G0GvcWqlArdt8",
       "name": "Base Jam 2",
-      "plays": 3,
-      "rank": 9
-    },
-    {
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "id": "7HR1fm1dJEryGWTo2pTDTA",
-      "name": "Last Chapter",
       "plays": 3,
       "rank": 10
     }
@@ -480,32 +480,32 @@
       "rank": 3
     },
     {
+      "id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "name": "Padi",
+      "plays": 9,
+      "rank": 4
+    },
+    {
       "id": "0p4nmQO2msCgU4IF37Wi3j",
       "name": "Avril Lavigne",
       "plays": 7,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "name": "Base Jam",
       "plays": 6,
-      "rank": 5
-    },
-    {
-      "id": "14kOlzXpWXGqpmhb05NcyU",
-      "name": "Kla Project",
-      "plays": 4,
       "rank": 6
     },
     {
       "id": "2NteKKMj3takKR3ABTd279",
       "name": "Chrisye",
-      "plays": 4,
+      "plays": 5,
       "rank": 7
     },
     {
-      "id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "name": "Padi",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "name": "Kla Project",
       "plays": 4,
       "rank": 8
     },
@@ -524,12 +524,28 @@
   ],
   "top_tracks": [
     {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0GI6KBji23F1191IABn0FL",
+      "name": "Begitu Indah",
+      "plays": 3,
+      "rank": 1
+    },
+    {
       "artist": "Avenged Sevenfold",
       "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
       "id": "3PrvYgv97s5U752pIpDMNf",
       "name": "M.I.A.",
       "plays": 2,
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "name": "Semua Tak Sama",
+      "plays": 2,
+      "rank": 3
     },
     {
       "artist": "Anggun",
@@ -537,15 +553,7 @@
       "id": "3OBfA30SZZcnxvunS4NtOU",
       "name": "Mimpi",
       "plays": 2,
-      "rank": 2
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0GI6KBji23F1191IABn0FL",
-      "name": "Begitu Indah",
-      "plays": 2,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Rafika Duri",
@@ -553,7 +561,7 @@
       "id": "0BunGQl83pcs99Gx6YgGNX",
       "name": "Semesra Pesona",
       "plays": 2,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Boomerang",
@@ -561,7 +569,7 @@
       "id": "2y9L7Aibzu9wvVUhWYERvg",
       "name": "Kisah",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Ahmad Band",
@@ -569,7 +577,7 @@
       "id": "0YXvBsyi6PWxVva36Ducsa",
       "name": "Aku Cinta Kau dan Dia",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Tompi",
@@ -577,7 +585,7 @@
       "id": "59l92FgZxqRAAat5pc5P09",
       "name": "Sedari Dulu",
       "plays": 2,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Tarrarin",
@@ -585,7 +593,7 @@
       "id": "5p1DHBFL8o3NZRJFsnE4c1",
       "name": "Wanita",
       "plays": 2,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "Rnjb Beats",
@@ -593,17 +601,9 @@
       "id": "7GboXuQoFbERuCVdujXuHP",
       "name": "Back to Reality",
       "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "id": "5bRMHG4XlYlbISP2EjSpx0",
-      "name": "Jatuh Cinta",
-      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 387,
+  "tracks": 391,
   "year": 2026
 }
