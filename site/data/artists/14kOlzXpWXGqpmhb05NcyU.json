@@ -1,15 +1,15 @@
 {
-  "albums": 4,
-  "best_chart_rank": 6,
+  "albums": 5,
+  "best_chart_rank": 4,
   "days_played": 3,
   "first_played_at": "2026-12-17T13:42:34.126000Z",
   "id": "14kOlzXpWXGqpmhb05NcyU",
-  "last_played_at": "2026-12-24T06:16:16.948000Z",
-  "minutes": 25.97,
+  "last_played_at": "2026-12-24T06:56:08.917000Z",
+  "minutes": 35.21,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 7
     }
   ],
   "name": "Kla Project",
@@ -17,23 +17,28 @@
     "plays": 4,
     "week": "2026-W51"
   },
-  "plays": 5,
-  "rank": 8,
+  "plays": 7,
+  "rank": 5,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "0FxKCfhRvRWOmGWhZ1NDQV",
+      "name": "KLakustik #1",
+      "plays": 2
+    },
     {
       "id": "4IG85ecdfWPeECMX8N35xR",
       "name": "Best Cuts",
       "plays": 2
     },
     {
-      "id": "3leTNmfsNuX3nqnu9s1m5A",
-      "name": "Pasir Putih",
+      "id": "6EasipTahsUgpOjwTqcf2K",
+      "name": "Klasik",
       "plays": 1
     },
     {
-      "id": "0FxKCfhRvRWOmGWhZ1NDQV",
-      "name": "KLakustik #1",
+      "id": "3leTNmfsNuX3nqnu9s1m5A",
+      "name": "Pasir Putih",
       "plays": 1
     },
     {
@@ -44,6 +49,16 @@
   ],
   "top_tracks": [
     {
+      "id": "6lAHOdZU7xlQmbjXDpNWxs",
+      "name": "Gerimis (Klakustik)",
+      "plays": 2
+    },
+    {
+      "id": "4Dn5UlASnXcq1Bc95DqbWT",
+      "name": "Menjemput Impian",
+      "plays": 1
+    },
+    {
       "id": "5fJz517lST3WI1vYcex7cX",
       "name": "Tentang Kita",
       "plays": 1
@@ -51,11 +66,6 @@
     {
       "id": "6XljlXVa4RwDlmSRalfhF8",
       "name": "Belahan Jiwa",
-      "plays": 1
-    },
-    {
-      "id": "6lAHOdZU7xlQmbjXDpNWxs",
-      "name": "Gerimis (Klakustik)",
       "plays": 1
     },
     {
@@ -69,6 +79,6 @@
       "plays": 1
     }
   ],
-  "tracks": 5,
-  "weeks_on_chart": 1
+  "tracks": 6,
+  "weeks_on_chart": 2
 }
