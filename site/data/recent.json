@@ -1,6 +1,51 @@
 {
   "plays": [
     {
+      "album": "Selamat Pagi, Dunia!",
+      "album_id": "6O4DUdeq5zCALFTlHGcaNx",
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "played_at": "2026-12-24T02:15:28.811000Z",
+      "track": "Januari",
+      "track_id": "3h3BXv7Iq5CTTiN9CHgkNe"
+    },
+    {
+      "album": "Lagipula Hidup Akan Berakhir",
+      "album_id": "2kgo1jbmAmaANgE8EaIrKX",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-24T02:11:46.158000Z",
+      "track": "Cincin",
+      "track_id": "7J0isBrUxhIYZVdrBOOlIh"
+    },
+    {
+      "album": "Bahagia Lagi",
+      "album_id": "5Dwl7DzGeKt0iSXXwefCIX",
+      "artist": "Piche Kota",
+      "artist_id": "5zAYPlhV1TirCul0R4NKGM",
+      "played_at": "2026-12-24T02:07:19.325000Z",
+      "track": "Bahagia Lagi",
+      "track_id": "5tZaKZPJtiHh6teQfVEHB5"
+    },
+    {
+      "album": "Manusia",
+      "album_id": "3R4IAF9ApqYeUQrv1ddyoR",
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "played_at": "2026-12-24T02:03:31.411000Z",
+      "track": "Jatuh Suka",
+      "track_id": "6PqWdGIYq5xdLaa4zCZfRp"
+    },
+    {
+      "album": "My Happy Life",
+      "album_id": "26dXMvMY7SSrfGfvMYFmxe",
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "played_at": "2026-12-24T01:59:35.911000Z",
+      "track": "Sedari Dulu",
+      "track_id": "59l92FgZxqRAAat5pc5P09"
+    },
+    {
       "album": "Indonesian Song Book, Vol. 1",
       "album_id": "61v3ac0OnPs7v7Gsz9jSz2",
       "artist": "Ahmad Dhani",
@@ -854,51 +899,6 @@
       "played_at": "2026-12-22T04:19:16.459000Z",
       "track": "false fate",
       "track_id": "7r79YP2R0NwFRvDGNJ3lnI"
-    },
-    {
-      "album": "Escape",
-      "album_id": "5q9YXahnDTibgOr4dAIqd7",
-      "artist": "Leanys",
-      "artist_id": "0e1Zih19iuVEnhZPOuqL9V",
-      "played_at": "2026-12-22T04:15:50.260000Z",
-      "track": "Escape",
-      "track_id": "0OjpKgvK8Z6ChtoyTs6cP0"
-    },
-    {
-      "album": "new year's kiss",
-      "album_id": "1OTxSjR3o25liirrcVyAcx",
-      "artist": "Zia Victoria",
-      "artist_id": "2nbcrlus9x9MaFzxi8nhNE",
-      "played_at": "2026-12-22T04:13:06.360000Z",
-      "track": "new year's kiss",
-      "track_id": "7mFjWEYOCaolF0EafTq9yQ"
-    },
-    {
-      "album": "My mess",
-      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
-      "artist": "Lucy Blue",
-      "artist_id": "2bhd3BPOa3430RfyyB6moo",
-      "played_at": "2026-12-22T04:09:52.360000Z",
-      "track": "My mess",
-      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
-    },
-    {
-      "album": "Air",
-      "album_id": "215FYTmNOKLUh2O5ZPtVOG",
-      "artist": "Nugie",
-      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
-      "played_at": "2026-12-21T12:48:06.626000Z",
-      "track": "Burung Gereja",
-      "track_id": "2vkCBcgqkGZniZmlAzi8JF"
-    },
-    {
-      "album": "Cintapuccino (Original Motion Picture Soundtrack)",
-      "album_id": "7k8RMO0sL8EGvaPh77e4eW",
-      "artist": "D'Cinnamons",
-      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-      "played_at": "2026-12-21T12:36:36.375000Z",
-      "track": "Selamanya Cinta",
-      "track_id": "4DX8Ejmm8dMRklWeSnOckn"
     }
   ],
   "schema_version": 2

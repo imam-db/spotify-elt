@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 402,
+      "dated_plays": 407,
       "median_age_years": 14.0,
-      "new_music_share": 0.18
+      "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 402,
+      "dated_plays": 407,
       "median_age_years": 14.0,
-      "new_music_share": 0.18
+      "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 372,
+      "dated_plays": 377,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "90d": {
-      "dated_plays": 402,
+      "dated_plays": 407,
       "median_age_years": 14.0,
-      "new_music_share": 0.18
+      "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 402,
+      "dated_plays": 407,
       "median_age_years": 14.0,
-      "new_music_share": 0.18
+      "new_music_share": 0.17
     }
   },
-  "as_of": "2026-12-24T01:54:58.943000Z",
+  "as_of": "2026-12-24T02:15:28.811000Z",
   "chart": {
     "albums": [
       {
@@ -172,9 +172,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6UgERnTHmjk3qXM9x5vzyO",
+        "id": "51kyrUsAVqUBcoDEMFkX12",
         "movement": "new",
-        "name": "Nadhif Basalamah",
+        "name": "Hindia",
         "peak_rank": 3,
         "plays": 3,
         "previous_rank": null,
@@ -182,19 +182,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5CqfTDAytUttoCHfln3Wl9",
+        "id": "6UgERnTHmjk3qXM9x5vzyO",
         "movement": "new",
-        "name": "Utha Likumahuwa",
+        "name": "Nadhif Basalamah",
         "peak_rank": 4,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
       },
       {
-        "id": "51kyrUsAVqUBcoDEMFkX12",
+        "id": "3FxQst3IlItxaNPGzjl17G",
         "movement": "new",
-        "name": "Hindia",
+        "name": "Tompi",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+        "id": "5CqfTDAytUttoCHfln3Wl9",
         "movement": "new",
-        "name": "Ten2Five",
+        "name": "Utha Likumahuwa",
         "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "4rUYk0fV0Z4pOtwVbEAyK9",
         "movement": "new",
-        "name": "Danar",
+        "name": "Glenn Fredly",
         "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7mW0FqPhqBN7ixFImDMEYA",
+        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
         "movement": "new",
-        "name": "D'Cinnamons",
+        "name": "Ten2Five",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -232,21 +232,21 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "Danar",
         "peak_rank": 9,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "7mW0FqPhqBN7ixFImDMEYA",
         "movement": "new",
-        "name": "Eldhy Victor",
+        "name": "D'Cinnamons",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -385,11 +385,11 @@
         "share": 0.43
       },
       "local": {
-        "plays": 168,
+        "plays": 172,
         "share": 0.42
       },
       "unknown": {
-        "plays": 60,
+        "plays": 61,
         "share": 0.15
       }
     },
@@ -399,25 +399,25 @@
         "share": 0.43
       },
       "local": {
-        "plays": 168,
+        "plays": 172,
         "share": 0.42
       },
       "unknown": {
-        "plays": 60,
+        "plays": 61,
         "share": 0.15
       }
     },
     "7d": {
       "abroad": {
         "plays": 174,
-        "share": 0.47
+        "share": 0.46
       },
       "local": {
-        "plays": 138,
-        "share": 0.37
+        "plays": 142,
+        "share": 0.38
       },
       "unknown": {
-        "plays": 60,
+        "plays": 61,
         "share": 0.16
       }
     },
@@ -427,11 +427,11 @@
         "share": 0.43
       },
       "local": {
-        "plays": 168,
+        "plays": 172,
         "share": 0.42
       },
       "unknown": {
-        "plays": 60,
+        "plays": 61,
         "share": 0.15
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.43
       },
       "local": {
-        "plays": 168,
+        "plays": 172,
         "share": 0.42
       },
       "unknown": {
-        "plays": 60,
+        "plays": 61,
         "share": 0.15
       }
     }
@@ -1036,13 +1036,36 @@
           ]
         },
         {
+          "artist": "Tompi",
+          "artist_id": "3FxQst3IlItxaNPGzjl17G",
+          "id": "59l92FgZxqRAAat5pc5P09",
+          "minutes": 9.22,
+          "name": "Sedari Dulu",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Tarrarin",
           "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
           "id": "5p1DHBFL8o3NZRJFsnE4c1",
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1088,7 +1111,7 @@
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1102,29 +1125,6 @@
             0,
             1,
             1
-          ]
-        },
-        {
-          "artist": "Danar",
-          "artist_id": "324cP6fYaUtaQiGyc2UViq",
-          "id": "3LwX0Ikils12jvt5sWsAmo",
-          "minutes": 8.0,
-          "name": "Nuansa Romansa",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -1714,13 +1714,36 @@
           ]
         },
         {
+          "artist": "Tompi",
+          "artist_id": "3FxQst3IlItxaNPGzjl17G",
+          "id": "59l92FgZxqRAAat5pc5P09",
+          "minutes": 9.22,
+          "name": "Sedari Dulu",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Tarrarin",
           "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
           "id": "5p1DHBFL8o3NZRJFsnE4c1",
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1766,7 +1789,7 @@
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1780,29 +1803,6 @@
             0,
             1,
             1
-          ]
-        },
-        {
-          "artist": "Danar",
-          "artist_id": "324cP6fYaUtaQiGyc2UViq",
-          "id": "3LwX0Ikils12jvt5sWsAmo",
-          "minutes": 8.0,
-          "name": "Nuansa Romansa",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -2369,13 +2369,36 @@
           ]
         },
         {
+          "artist": "Tompi",
+          "artist_id": "3FxQst3IlItxaNPGzjl17G",
+          "id": "59l92FgZxqRAAat5pc5P09",
+          "minutes": 9.22,
+          "name": "Sedari Dulu",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Base Jam",
           "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
           "id": "5bRMHG4XlYlbISP2EjSpx0",
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2398,7 +2421,7 @@
           "minutes": 8.0,
           "name": "Nuansa Romansa",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 7.73,
           "name": "Ini Abadi",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2444,7 +2467,7 @@
           "minutes": 7.63,
           "name": "Sinting",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2458,29 +2481,6 @@
             0,
             1,
             1
-          ]
-        },
-        {
-          "artist": "Eric Martin",
-          "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
-          "id": "6RW5iCYkTOmfuDn53yqOiZ",
-          "minutes": 7.23,
-          "name": "I Love The Way You Love Me",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
           ]
         }
       ]
@@ -3070,13 +3070,36 @@
           ]
         },
         {
+          "artist": "Tompi",
+          "artist_id": "3FxQst3IlItxaNPGzjl17G",
+          "id": "59l92FgZxqRAAat5pc5P09",
+          "minutes": 9.22,
+          "name": "Sedari Dulu",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Tarrarin",
           "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
           "id": "5p1DHBFL8o3NZRJFsnE4c1",
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3122,7 +3145,7 @@
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3136,29 +3159,6 @@
             0,
             1,
             1
-          ]
-        },
-        {
-          "artist": "Danar",
-          "artist_id": "324cP6fYaUtaQiGyc2UViq",
-          "id": "3LwX0Ikils12jvt5sWsAmo",
-          "minutes": 8.0,
-          "name": "Nuansa Romansa",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -3748,13 +3748,36 @@
           ]
         },
         {
+          "artist": "Tompi",
+          "artist_id": "3FxQst3IlItxaNPGzjl17G",
+          "id": "59l92FgZxqRAAat5pc5P09",
+          "minutes": 9.22,
+          "name": "Sedari Dulu",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "artist": "Tarrarin",
           "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
           "id": "5p1DHBFL8o3NZRJFsnE4c1",
           "minutes": 8.72,
           "name": "Wanita",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 8.66,
           "name": "Back to Reality",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,7 +3823,7 @@
           "minutes": 8.33,
           "name": "Jatuh Cinta",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3815,34 +3838,56 @@
             1,
             1
           ]
-        },
-        {
-          "artist": "Danar",
-          "artist_id": "324cP6fYaUtaQiGyc2UViq",
-          "id": "3LwX0Ikils12jvt5sWsAmo",
-          "minutes": 8.0,
-          "name": "Nuansa Romansa",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "Selamat Pagi, Dunia!",
+      "album_id": "6O4DUdeq5zCALFTlHGcaNx",
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "played_at": "2026-12-24T02:15:28.811000Z",
+      "track": "Januari",
+      "track_id": "3h3BXv7Iq5CTTiN9CHgkNe"
+    },
+    {
+      "album": "Lagipula Hidup Akan Berakhir",
+      "album_id": "2kgo1jbmAmaANgE8EaIrKX",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-24T02:11:46.158000Z",
+      "track": "Cincin",
+      "track_id": "7J0isBrUxhIYZVdrBOOlIh"
+    },
+    {
+      "album": "Bahagia Lagi",
+      "album_id": "5Dwl7DzGeKt0iSXXwefCIX",
+      "artist": "Piche Kota",
+      "artist_id": "5zAYPlhV1TirCul0R4NKGM",
+      "played_at": "2026-12-24T02:07:19.325000Z",
+      "track": "Bahagia Lagi",
+      "track_id": "5tZaKZPJtiHh6teQfVEHB5"
+    },
+    {
+      "album": "Manusia",
+      "album_id": "3R4IAF9ApqYeUQrv1ddyoR",
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "played_at": "2026-12-24T02:03:31.411000Z",
+      "track": "Jatuh Suka",
+      "track_id": "6PqWdGIYq5xdLaa4zCZfRp"
+    },
+    {
+      "album": "My Happy Life",
+      "album_id": "26dXMvMY7SSrfGfvMYFmxe",
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "played_at": "2026-12-24T01:59:35.911000Z",
+      "track": "Sedari Dulu",
+      "track_id": "59l92FgZxqRAAat5pc5P09"
+    },
     {
       "album": "Indonesian Song Book, Vol. 1",
       "album_id": "61v3ac0OnPs7v7Gsz9jSz2",
@@ -3887,51 +3932,6 @@
       "played_at": "2026-12-24T01:36:43.714000Z",
       "track": "Seperti Yang Kau Minta",
       "track_id": "5HrF8yLnr3CbK4Aap7YDGy"
-    },
-    {
-      "album": "Nadhif (laman berikutnya)",
-      "album_id": "6QNFAeSYHkbEuTUtQMhlnC",
-      "artist": "Nadhif Basalamah",
-      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
-      "played_at": "2026-12-24T01:31:27.411000Z",
-      "track": "bergema sampai selamanya",
-      "track_id": "0ql6fgz8qk0pAEKrGeSppJ"
-    },
-    {
-      "album": "Romansa Ke Masa Depan",
-      "album_id": "3tGIAzI9CD4baBTo0ssron",
-      "artist": "Glenn Fredly",
-      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
-      "played_at": "2026-12-24T01:28:08.311000Z",
-      "track": "Romansa Ke Masa Depan",
-      "track_id": "4aGodOZLFHb6NfExt9nV0b"
-    },
-    {
-      "album": "Lagipula Hidup Akan Berakhir",
-      "album_id": "0DMdiWcqnutCi81EqBXkF8",
-      "artist": "Hindia",
-      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
-      "played_at": "2026-12-24T01:23:16.911000Z",
-      "track": "Kita Ke Sana",
-      "track_id": "5DqSZFvWvSWg5eyCDi0CuW"
-    },
-    {
-      "album": "Nalar",
-      "album_id": "6XVW3zoK1nmskW7drvHy9h",
-      "artist": "Fourtwnty",
-      "artist_id": "46cVq2dwPgzPE3X1VR9TMj",
-      "played_at": "2026-12-24T01:18:33.746000Z",
-      "track": "Mangu",
-      "track_id": "4e6TmHCC4PRUj75knNplNP"
-    },
-    {
-      "album": "MARKERS AND SUCH PENS FLASHDISKS",
-      "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
-      "artist": "Sal Priadi",
-      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
-      "played_at": "2026-12-24T01:14:12.182000Z",
-      "track": "Ada titik-titik di ujung doa",
-      "track_id": "1E7zLPDdqo0OvzVmGj5aoV"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 8,
       "end": "2026-12-24",
-      "plays": 372,
+      "plays": 377,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 8,
       "end": "2026-12-24",
-      "plays": 372,
+      "plays": 377,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 347,
-    "artists": 271,
+    "albums": 350,
+    "artists": 272,
     "days_played": 9,
     "first_day": "2026-12-15",
     "last_day": "2026-12-24",
-    "minutes": 1657.84,
-    "plays": 402,
-    "tracks": 383
+    "minutes": 1678.3,
+    "plays": 407,
+    "tracks": 387
   }
 }
