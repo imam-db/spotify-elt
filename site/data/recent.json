@@ -1,6 +1,87 @@
 {
   "plays": [
     {
+      "album": "Indonesian Song Book, Vol. 1",
+      "album_id": "61v3ac0OnPs7v7Gsz9jSz2",
+      "artist": "Ahmad Dhani",
+      "artist_id": "2TSeIynP2u22bqZOgKkbZm",
+      "played_at": "2026-12-24T01:54:58.943000Z",
+      "track": "Masih Ada",
+      "track_id": "6cUZcDFEMH31IGfaSDiTwj"
+    },
+    {
+      "album": "Semoga Hanya di Mimpi",
+      "album_id": "5DCtxBnBnAOhzScagNmDQz",
+      "artist": "Bernadya",
+      "artist_id": "47z98pKd71yIbgXwe9LPVC",
+      "played_at": "2026-12-24T01:50:36.887000Z",
+      "track": "Kita Buat Menyenangkan",
+      "track_id": "06g1HH10NwKAiHn8Kr68Fi"
+    },
+    {
+      "album": "Jalaran Sadrah",
+      "album_id": "65hiBZugUD4hPjDM4RurWC",
+      "artist": "Barasuara",
+      "artist_id": "5RbI1PF4n02wWKmgjk7hAE",
+      "played_at": "2026-12-24T01:46:26.411000Z",
+      "track": "Terbuang Dalam Waktu",
+      "track_id": "5fmyW3X3kncOOVlmcWhORH"
+    },
+    {
+      "album": "Dalam Dinamika",
+      "album_id": "1Mhq1R6xMuXuWUgbl6B6Iv",
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "played_at": "2026-12-24T01:41:44.710000Z",
+      "track": "Gemilang",
+      "track_id": "7EPJbZ3UygY2fqhOdqOSaT"
+    },
+    {
+      "album": "Dekade",
+      "album_id": "7Ldp3d33SzfLCHLbfUCAcH",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2026-12-24T01:36:43.714000Z",
+      "track": "Seperti Yang Kau Minta",
+      "track_id": "5HrF8yLnr3CbK4Aap7YDGy"
+    },
+    {
+      "album": "Nadhif (laman berikutnya)",
+      "album_id": "6QNFAeSYHkbEuTUtQMhlnC",
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "played_at": "2026-12-24T01:31:27.411000Z",
+      "track": "bergema sampai selamanya",
+      "track_id": "0ql6fgz8qk0pAEKrGeSppJ"
+    },
+    {
+      "album": "Romansa Ke Masa Depan",
+      "album_id": "3tGIAzI9CD4baBTo0ssron",
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "played_at": "2026-12-24T01:28:08.311000Z",
+      "track": "Romansa Ke Masa Depan",
+      "track_id": "4aGodOZLFHb6NfExt9nV0b"
+    },
+    {
+      "album": "Lagipula Hidup Akan Berakhir",
+      "album_id": "0DMdiWcqnutCi81EqBXkF8",
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "played_at": "2026-12-24T01:23:16.911000Z",
+      "track": "Kita Ke Sana",
+      "track_id": "5DqSZFvWvSWg5eyCDi0CuW"
+    },
+    {
+      "album": "Nalar",
+      "album_id": "6XVW3zoK1nmskW7drvHy9h",
+      "artist": "Fourtwnty",
+      "artist_id": "46cVq2dwPgzPE3X1VR9TMj",
+      "played_at": "2026-12-24T01:18:33.746000Z",
+      "track": "Mangu",
+      "track_id": "4e6TmHCC4PRUj75knNplNP"
+    },
+    {
       "album": "MARKERS AND SUCH PENS FLASHDISKS",
       "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
       "artist": "Sal Priadi",
@@ -818,87 +899,6 @@
       "played_at": "2026-12-21T12:36:36.375000Z",
       "track": "Selamanya Cinta",
       "track_id": "4DX8Ejmm8dMRklWeSnOckn"
-    },
-    {
-      "album": "3",
-      "album_id": "5lS0BsCqEGtkCeU9Hyfz68",
-      "artist": "Ten2Five",
-      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
-      "played_at": "2026-12-21T12:31:36.723000Z",
-      "track": "Hanya Untuk-Mu",
-      "track_id": "6nvGrb4m89DNunTWOVHtaI"
-    },
-    {
-      "album": "Nada & Apresiasi",
-      "album_id": "3zesJLnMIr1jcObjyOhv3d",
-      "artist": "Utha Likumahuwa",
-      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-      "played_at": "2026-12-21T12:28:05.392000Z",
-      "track": "Tersiksa Lagi",
-      "track_id": "1FgpaesxEW8wfOJDCEEEOg"
-    },
-    {
-      "album": "Hitam Ke Putih",
-      "album_id": "0LzYXnbacy3hhW55nbFmiq",
-      "artist": "Oppie Andaresta",
-      "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
-      "played_at": "2026-12-21T12:23:06.618000Z",
-      "track": "Hanya Kau Yang Bisa",
-      "track_id": "691vNcEaQ42kP6GdBUqTiP"
-    },
-    {
-      "album": "The Best Of Andre Hehanussa",
-      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
-      "artist": "Andre Hehanussa",
-      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-      "played_at": "2026-12-21T12:17:16.843000Z",
-      "track": "Kuta Bali",
-      "track_id": "32FowAZyZNaOuC64N6h9Q8"
-    },
-    {
-      "album": "Good Morning",
-      "album_id": "10vBwIVGdlkpXMageTvFn9",
-      "artist": "D'Cinnamons",
-      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
-      "played_at": "2026-12-21T12:11:34.054000Z",
-      "track": "Kuyakin Cinta",
-      "track_id": "41c2k5itZnYZ2irOFkIEDt"
-    },
-    {
-      "album": "Terbuka",
-      "album_id": "3k99MWgobORsn0zcT52rp3",
-      "artist": "M.E Voices",
-      "artist_id": "5KbHRNGU5YhwSsszd7iPsB",
-      "played_at": "2026-12-21T12:08:36.070000Z",
-      "track": "Inikah Cinta",
-      "track_id": "24ETDpSetzGcvY58alp1nG"
-    },
-    {
-      "album": "Keabadian",
-      "album_id": "0X3OW0qjBDc3I9I52w6cym",
-      "artist": "Reza Artamevia",
-      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
-      "played_at": "2026-12-21T12:04:21.592000Z",
-      "track": "Cinta 'Kan Membawamu Kembali",
-      "track_id": "3U8WVBu4vhuEosVEXWZCrN"
-    },
-    {
-      "album": "Base Jam 2",
-      "album_id": "47oVfzFx2G0GvcWqlArdt8",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2026-12-21T11:58:42.292000Z",
-      "track": "Jatuh Cinta",
-      "track_id": "5bRMHG4XlYlbISP2EjSpx0"
-    },
-    {
-      "album": "Conditions",
-      "album_id": "6p9eMHBHyvHDGK1WIerBfh",
-      "artist": "The Temper Trap",
-      "artist_id": "4W48hZAnAHVOC2c8WH8pcq",
-      "played_at": "2026-12-21T09:59:32.984000Z",
-      "track": "Sweet Disposition",
-      "track_id": "1jUkHIMc7UaJQuzWe5Iop2"
     }
   ],
   "schema_version": 2
