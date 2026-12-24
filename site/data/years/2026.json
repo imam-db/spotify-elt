@@ -1,11 +1,11 @@
 {
-  "albums": 333,
-  "artists": 262,
+  "albums": 339,
+  "artists": 267,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
   },
-  "days_played": 8,
+  "days_played": 9,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -15,8 +15,8 @@
     1,
     11,
     16,
-    4,
-    5,
+    8,
+    9,
     0,
     7,
     33,
@@ -29,12 +29,12 @@
     18,
     30,
     67,
-    43,
+    44,
     23,
     0
   ],
-  "last_played_at": "2026-12-23T14:13:19.903000Z",
-  "minutes": 1577.11,
+  "last_played_at": "2026-12-24T01:14:12.182000Z",
+  "minutes": 1617.59,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 262,
-      "plays": 384
+      "new_artists": 267,
+      "plays": 393
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 174,
-        "share": 0.45
+        "share": 0.44
       },
       "local": {
-        "plays": 162,
+        "plays": 164,
         "share": 0.42
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.12
+        "plays": 55,
+        "share": 0.14
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 174,
-        "local": 162,
+        "local": 164,
         "month": "2026-12",
-        "unknown": 48
+        "unknown": 55
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 384,
+  "plays": 393,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 384,
+    "dated_plays": 393,
     "decades": [
       {
         "decade": 1960,
@@ -277,7 +277,7 @@
       {
         "decade": 2000,
         "plays": 111,
-        "share": 0.29
+        "share": 0.28
       },
       {
         "decade": 2010,
@@ -286,12 +286,12 @@
       },
       {
         "decade": 2020,
-        "plays": 130,
-        "share": 0.34
+        "plays": 139,
+        "share": 0.35
       }
     ],
-    "mean_age_years": 15.3,
-    "median_age_years": 16.0,
+    "mean_age_years": 15.0,
+    "median_age_years": 15.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 384,
+        "dated_plays": 393,
         "low_sample": false,
-        "median_age_years": 16.0,
+        "median_age_years": 15.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.17,
+    "new_music_share": 0.18,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.07
+    "reissue_share": 0.06
   },
   "top_albums": [
     {
@@ -396,12 +396,20 @@
       "rank": 2
     },
     {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "name": "iqro'",
+      "plays": 4,
+      "rank": 3
+    },
+    {
       "artist": "Norah Jones",
       "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
       "id": "7GaAXgbFSpcJOiLlFGYyOL",
       "name": "Feels Like Home",
       "plays": 4,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Anggun",
@@ -409,7 +417,15 @@
       "id": "1ZaJ0s1WB4e0OlwmQu332v",
       "name": "Best Of",
       "plays": 3,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "name": "Memorandum",
+      "plays": 3,
+      "rank": 6
     },
     {
       "artist": "Padi",
@@ -417,7 +433,7 @@
       "id": "0nDCPJisoeMqIPBZu8L2Z1",
       "name": "Lain Dunia",
       "plays": 3,
-      "rank": 5
+      "rank": 7
     },
     {
       "artist": "Andra & The Backbone",
@@ -425,7 +441,7 @@
       "id": "4wbSuyTH7N2J9bEcQICdw3",
       "name": "Season 2",
       "plays": 3,
-      "rank": 6
+      "rank": 8
     },
     {
       "artist": "Base Jam",
@@ -433,29 +449,13 @@
       "id": "47oVfzFx2G0GvcWqlArdt8",
       "name": "Base Jam 2",
       "plays": 3,
-      "rank": 7
+      "rank": 9
     },
     {
       "artist": "Rnjb Beats",
       "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
       "id": "7HR1fm1dJEryGWTo2pTDTA",
       "name": "Last Chapter",
-      "plays": 3,
-      "rank": 8
-    },
-    {
-      "artist": "John Mayer",
-      "artist_id": "0hEurMDQu99nJRq8pTxO14",
-      "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-      "name": "Continuum",
-      "plays": 3,
-      "rank": 9
-    },
-    {
-      "artist": "Of Monsters and Men",
-      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-      "id": "3jk6oyfKCny48ZYb1CPjLa",
-      "name": "FEVER DREAM",
       "plays": 3,
       "rank": 10
     }
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 366,
+  "tracks": 374,
   "year": 2026
 }

@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 384,
-      "median_age_years": 16.0,
-      "new_music_share": 0.17
+      "dated_plays": 393,
+      "median_age_years": 15.0,
+      "new_music_share": 0.18
     },
     "365d": {
-      "dated_plays": 384,
-      "median_age_years": 16.0,
-      "new_music_share": 0.17
+      "dated_plays": 393,
+      "median_age_years": 15.0,
+      "new_music_share": 0.18
     },
     "7d": {
-      "dated_plays": 354,
+      "dated_plays": 363,
       "median_age_years": 17.0,
       "new_music_share": 0.17
     },
     "90d": {
-      "dated_plays": 384,
-      "median_age_years": 16.0,
-      "new_music_share": 0.17
+      "dated_plays": 393,
+      "median_age_years": 15.0,
+      "new_music_share": 0.18
     },
     "all": {
-      "dated_plays": 384,
-      "median_age_years": 16.0,
-      "new_music_share": 0.17
+      "dated_plays": 393,
+      "median_age_years": 15.0,
+      "new_music_share": 0.18
     }
   },
-  "as_of": "2026-12-23T14:13:19.903000Z",
+  "as_of": "2026-12-24T01:14:12.182000Z",
   "chart": {
     "albums": [
       {
@@ -36,9 +36,21 @@
         "movement": "new",
         "name": "iqro'",
         "peak_rank": 1,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Perunggu",
+        "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+        "id": "5kMUjEYuu9ms8xLlk2b0V4",
+        "movement": "new",
+        "name": "Memorandum",
+        "peak_rank": 2,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -47,10 +59,10 @@
         "id": "4kM1iRXUWBgL3jYCRR5aZB",
         "movement": "new",
         "name": "Nuansa Romansa",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,10 +71,10 @@
         "id": "0MreJ054WU7zfLsQPR8vfz",
         "movement": "new",
         "name": "Rusty Guitar",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,10 +83,10 @@
         "id": "4KnRjfTYfFnDPQGdzyTZ7N",
         "movement": "new",
         "name": "Glenn Fredly The Movie (Original Soundtrack)",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "0izpKKnHqYsafWCdlTbrFi",
         "movement": "new",
         "name": "Jezz",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "2ClkxUky5wBksrYUcehueD",
         "movement": "new",
         "name": "Two of a Kind",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "62rTiBMQVHYQDcck1DIFzb",
         "movement": "new",
         "name": "Sedari Awal 03-12",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "1bogPbnsyAUjFKuaUgIhPM",
         "movement": "new",
         "name": "Negoro Angin",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "233jUL0zXvoTrTws5GCFaH",
         "movement": "new",
         "name": "Bossanova Indonesia",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Oppie Andaresta",
-        "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
-        "id": "0LzYXnbacy3hhW55nbFmiq",
-        "movement": "new",
-        "name": "Hitam Ke Putih",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -156,25 +156,25 @@
         "movement": "new",
         "name": "Raim Laode",
         "peak_rank": 1,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "0NbKRRBuiIUwS9irPvi7wD",
+        "movement": "new",
+        "name": "Perunggu",
+        "peak_rank": 2,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
         "id": "5CqfTDAytUttoCHfln3Wl9",
         "movement": "new",
         "name": "Utha Likumahuwa",
-        "peak_rank": 2,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 2,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "6UgERnTHmjk3qXM9x5vzyO",
-        "movement": "new",
-        "name": "Nadhif Basalamah",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -182,9 +182,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+        "id": "6UgERnTHmjk3qXM9x5vzyO",
         "movement": "new",
-        "name": "Ten2Five",
+        "name": "Nadhif Basalamah",
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
@@ -192,9 +192,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "324cP6fYaUtaQiGyc2UViq",
+        "id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
         "movement": "new",
-        "name": "Danar",
+        "name": "Ten2Five",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7mW0FqPhqBN7ixFImDMEYA",
+        "id": "324cP6fYaUtaQiGyc2UViq",
         "movement": "new",
-        "name": "D'Cinnamons",
+        "name": "Danar",
         "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
@@ -212,19 +212,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0RzC1yc3iBGr5Vqr8WHz41",
+        "id": "7mW0FqPhqBN7ixFImDMEYA",
         "movement": "new",
-        "name": "Riri Mestica",
+        "name": "D'Cinnamons",
         "peak_rank": 7,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 7,
         "weeks_on_chart": 1
       },
       {
-        "id": "1M2r6drZKKx40iwgn7EEdJ",
+        "id": "0RzC1yc3iBGr5Vqr8WHz41",
         "movement": "new",
-        "name": "Eldhy Victor",
+        "name": "Riri Mestica",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3uml27dlkZH4fmfJnMOty7",
+        "id": "1M2r6drZKKx40iwgn7EEdJ",
         "movement": "new",
-        "name": "Karimata",
+        "name": "Eldhy Victor",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5dPAU1hj01l7evl47KdU9L",
+        "id": "3uml27dlkZH4fmfJnMOty7",
         "movement": "new",
-        "name": "Dua Empat",
+        "name": "Karimata",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -266,15 +266,39 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Perunggu",
+        "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+        "id": "6v5RJuJ9yhvaXkMXMeMZBw",
+        "movement": "new",
+        "name": "Ini Abadi",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Riri Mestica",
         "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
         "id": "4HEfDVLEUYkU1XVpHZICvs",
         "movement": "new",
         "name": "Rusty Guitar 2018",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Perunggu",
+        "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+        "id": "2pOLzpYmuDlcbTJUXYkPSr",
+        "movement": "new",
+        "name": "33x",
+        "peak_rank": 4,
+        "plays": 1,
+        "previous_rank": null,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +307,10 @@
         "id": "0svWBYeyQLaSswqMDl9mkM",
         "movement": "new",
         "name": "You Are My Everything",
-        "peak_rank": 3,
+        "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +319,10 @@
         "id": "0q95NH1xL4xUeyB0oNwUzg",
         "movement": "new",
         "name": "Rainy Days And You",
-        "peak_rank": 4,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +331,10 @@
         "id": "7xQBqTQbsrKmF8l2SE2c6m",
         "movement": "new",
         "name": "For a Moment",
-        "peak_rank": 5,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +343,10 @@
         "id": "6nVbQC4CpoynzALFmjWah0",
         "movement": "new",
         "name": "Selalu Denganmu",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +355,10 @@
         "id": "0RMd2sfxpmlZ9cP8XqP4LM",
         "movement": "new",
         "name": "Negoro Angin",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -343,30 +367,6 @@
         "id": "7dMI4ZnDnmFU7MvBBYm4tn",
         "movement": "new",
         "name": "Tersiksa Lagi",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Oppie Andaresta",
-        "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
-        "id": "691vNcEaQ42kP6GdBUqTiP",
-        "movement": "new",
-        "name": "Hanya Kau Yang Bisa",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Andre Hehanussa",
-        "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-        "id": "32FowAZyZNaOuC64N6h9Q8",
-        "movement": "new",
-        "name": "Kuta Bali",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -382,71 +382,71 @@
     "30d": {
       "abroad": {
         "plays": 174,
-        "share": 0.45
+        "share": 0.44
       },
       "local": {
-        "plays": 162,
+        "plays": 164,
         "share": 0.42
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.12
+        "plays": 55,
+        "share": 0.14
       }
     },
     "365d": {
       "abroad": {
         "plays": 174,
-        "share": 0.45
+        "share": 0.44
       },
       "local": {
-        "plays": 162,
+        "plays": 164,
         "share": 0.42
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.12
+        "plays": 55,
+        "share": 0.14
       }
     },
     "7d": {
       "abroad": {
         "plays": 174,
-        "share": 0.49
+        "share": 0.48
       },
       "local": {
-        "plays": 132,
+        "plays": 134,
         "share": 0.37
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.14
+        "plays": 55,
+        "share": 0.15
       }
     },
     "90d": {
       "abroad": {
         "plays": 174,
-        "share": 0.45
+        "share": 0.44
       },
       "local": {
-        "plays": 162,
+        "plays": 164,
         "share": 0.42
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.12
+        "plays": 55,
+        "share": 0.14
       }
     },
     "all": {
       "abroad": {
         "plays": 174,
-        "share": 0.45
+        "share": 0.44
       },
       "local": {
-        "plays": 162,
+        "plays": 164,
         "share": 0.42
       },
       "unknown": {
-        "plays": 48,
-        "share": 0.12
+        "plays": 55,
+        "share": 0.14
       }
     }
   },
@@ -500,13 +500,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 14.26,
+          "name": "iqro'",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "7GaAXgbFSpcJOiLlFGYyOL",
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -529,7 +552,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -546,13 +569,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "5kMUjEYuu9ms8xLlk2b0V4",
+          "minutes": 14.98,
+          "name": "Memorandum",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -575,7 +621,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -598,7 +644,7 @@
           "minutes": 12.67,
           "name": "Base Jam 2",
           "plays": 3,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -620,52 +666,6 @@
           "id": "7HR1fm1dJEryGWTo2pTDTA",
           "minutes": 12.57,
           "name": "Last Chapter",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "John Mayer",
-          "artist_id": "0hEurMDQu99nJRq8pTxO14",
-          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-          "minutes": 11.47,
-          "name": "Continuum",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1178,13 +1178,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 14.26,
+          "name": "iqro'",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "7GaAXgbFSpcJOiLlFGYyOL",
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1207,7 +1230,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1224,13 +1247,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "5kMUjEYuu9ms8xLlk2b0V4",
+          "minutes": 14.98,
+          "name": "Memorandum",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1253,7 +1299,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1276,7 +1322,7 @@
           "minutes": 12.67,
           "name": "Base Jam 2",
           "plays": 3,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1298,52 +1344,6 @@
           "id": "7HR1fm1dJEryGWTo2pTDTA",
           "minutes": 12.57,
           "name": "Last Chapter",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "John Mayer",
-          "artist_id": "0hEurMDQu99nJRq8pTxO14",
-          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-          "minutes": 11.47,
-          "name": "Continuum",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1856,13 +1856,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 14.26,
+          "name": "iqro'",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "7GaAXgbFSpcJOiLlFGYyOL",
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1885,7 +1908,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1902,13 +1925,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "5kMUjEYuu9ms8xLlk2b0V4",
+          "minutes": 14.98,
+          "name": "Memorandum",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1931,7 +1977,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1954,7 +2000,7 @@
           "minutes": 12.67,
           "name": "Base Jam 2",
           "plays": 3,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1977,52 +2023,6 @@
           "minutes": 11.47,
           "name": "Continuum",
           "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 10.51,
-          "name": "iqro'",
-          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -2035,8 +2035,8 @@
             0,
             0,
             0,
-            0,
-            3
+            3,
+            0
           ]
         }
       ],
@@ -2415,13 +2415,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "6v5RJuJ9yhvaXkMXMeMZBw",
+          "minutes": 7.73,
+          "name": "Ini Abadi",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Semora",
           "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
           "id": "6AwLOdadRBnVUre8IeBinh",
           "minutes": 7.63,
           "name": "Sinting",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "6RW5iCYkTOmfuDn53yqOiZ",
           "minutes": 7.23,
           "name": "I Love The Way You Love Me",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "POTRET",
-          "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
-          "id": "70JTKMRMXueCMdBmvfCnPY",
-          "minutes": 6.77,
-          "name": "Salah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2534,13 +2534,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 14.26,
+          "name": "iqro'",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "7GaAXgbFSpcJOiLlFGYyOL",
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2563,7 +2586,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2580,13 +2603,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "5kMUjEYuu9ms8xLlk2b0V4",
+          "minutes": 14.98,
+          "name": "Memorandum",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2609,7 +2655,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2632,7 +2678,7 @@
           "minutes": 12.67,
           "name": "Base Jam 2",
           "plays": 3,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2654,52 +2700,6 @@
           "id": "7HR1fm1dJEryGWTo2pTDTA",
           "minutes": 12.57,
           "name": "Last Chapter",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "John Mayer",
-          "artist_id": "0hEurMDQu99nJRq8pTxO14",
-          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-          "minutes": 11.47,
-          "name": "Continuum",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3212,13 +3212,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 14.26,
+          "name": "iqro'",
+          "plays": 4,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Norah Jones",
           "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
           "id": "7GaAXgbFSpcJOiLlFGYyOL",
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3241,7 +3264,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3258,13 +3281,36 @@
           ]
         },
         {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "5kMUjEYuu9ms8xLlk2b0V4",
+          "minutes": 14.98,
+          "name": "Memorandum",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "0nDCPJisoeMqIPBZu8L2Z1",
           "minutes": 14.49,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3287,7 +3333,7 @@
           "minutes": 13.44,
           "name": "Season 2",
           "plays": 3,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3310,7 +3356,7 @@
           "minutes": 12.67,
           "name": "Base Jam 2",
           "plays": 3,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3332,52 +3378,6 @@
           "id": "7HR1fm1dJEryGWTo2pTDTA",
           "minutes": 12.57,
           "name": "Last Chapter",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "John Mayer",
-          "artist_id": "0hEurMDQu99nJRq8pTxO14",
-          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-          "minutes": 11.47,
-          "name": "Continuum",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3844,6 +3844,87 @@
   },
   "recent": [
     {
+      "album": "MARKERS AND SUCH PENS FLASHDISKS",
+      "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
+      "artist": "Sal Priadi",
+      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
+      "played_at": "2026-12-24T01:14:12.182000Z",
+      "track": "Ada titik-titik di ujung doa",
+      "track_id": "1E7zLPDdqo0OvzVmGj5aoV"
+    },
+    {
+      "album": "Memori Baik",
+      "album_id": "4pgRr87CxG6A3eVFv9I5fT",
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "played_at": "2026-12-24T01:09:06.310000Z",
+      "track": "Memori Baik",
+      "track_id": "78tfcz1aUQlCzd3lkr614r"
+    },
+    {
+      "album": "iqro'",
+      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "played_at": "2026-12-24T01:04:42.089000Z",
+      "track": "Lesung Pipi",
+      "track_id": "4GSwtvjwdbUmb4blyUyCnD"
+    },
+    {
+      "album": "Sesi Potret",
+      "album_id": "25hlG9lEbc2ARvZXY4ZDhv",
+      "artist": "eńau",
+      "artist_id": "0agUNq8PH1QSgm88EuhM1u",
+      "played_at": "2026-12-24T01:00:56.409000Z",
+      "track": "Sesi Potret",
+      "track_id": "4xoY4lZNoTjEuHsSmhgF1G"
+    },
+    {
+      "album": "Berapa Kali Kita Akan Saling Memaafkan",
+      "album_id": "2fBBeFic82PIPRE9t0zQBX",
+      "artist": "Pamungkas",
+      "artist_id": "7d86ERlvO5UG44j7Va0Y0C",
+      "played_at": "2026-12-24T00:56:52.911000Z",
+      "track": "Berapa Kali Kita Akan Saling Memaafkan",
+      "track_id": "7c03QS94XIfcetKSNDhUdd"
+    },
+    {
+      "album": "Teh Hijau",
+      "album_id": "7A38wbAswxuZGB5aFvK9Qn",
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "played_at": "2026-12-24T00:52:12.410000Z",
+      "track": "Teh Hijau",
+      "track_id": "4R9G7azXaZe93KTX65P9fU"
+    },
+    {
+      "album": "Memorandum",
+      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "played_at": "2026-12-24T00:48:39.011000Z",
+      "track": "33x",
+      "track_id": "2pOLzpYmuDlcbTJUXYkPSr"
+    },
+    {
+      "album": "Memorandum",
+      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "played_at": "2026-12-24T00:41:23.787000Z",
+      "track": "Ini Abadi",
+      "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
+    },
+    {
+      "album": "Memorandum",
+      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "played_at": "2026-12-23T14:27:03.417000Z",
+      "track": "Ini Abadi",
+      "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
+    },
+    {
       "album": "Sekian, Terima Kasih",
       "album_id": "6xqtDhaQjqdAT9W3hYfXbI",
       "artist": "Lealona",
@@ -3851,87 +3932,6 @@
       "played_at": "2026-12-23T14:13:19.903000Z",
       "track": "Sekian, Terima Kasih",
       "track_id": "41jLKrK1nJisuz8JJ2t09Y"
-    },
-    {
-      "album": "Negoro Angin",
-      "album_id": "473skY7alrmJfasO5CIeDm",
-      "artist": "Denny Caknan",
-      "artist_id": "3Gr3opnAGpJiTowsTyJFWG",
-      "played_at": "2026-12-23T14:08:21.678000Z",
-      "track": "Negoro Angin",
-      "track_id": "3kfVlzPUsy7x1MiPHRuFr0"
-    },
-    {
-      "album": "Seperti Seharusnya",
-      "album_id": "4EneY8crCrt61L7siIXtkS",
-      "artist": "Noah",
-      "artist_id": "31aMmlq8isIAgojvmIwiS4",
-      "played_at": "2026-12-23T14:03:08.655000Z",
-      "track": "Separuh Aku",
-      "track_id": "4sJmv194lQKWjytpaxH1Vj"
-    },
-    {
-      "album": "Negoro Angin",
-      "album_id": "1bogPbnsyAUjFKuaUgIhPM",
-      "artist": "Muslih Fvnky",
-      "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
-      "played_at": "2026-12-23T13:58:41.848000Z",
-      "track": "Negoro Angin",
-      "track_id": "0RMd2sfxpmlZ9cP8XqP4LM"
-    },
-    {
-      "album": "iqro'",
-      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
-      "artist": "Raim Laode",
-      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-      "played_at": "2026-12-23T13:52:48.775000Z",
-      "track": "Dunia Yang Nanti",
-      "track_id": "1sVQuuvFDKu6vklPVeiUXT"
-    },
-    {
-      "album": "Selalu Ada",
-      "album_id": "1WuTbzN9znyO2Bs0HpeaDq",
-      "artist": "Ari Lasso",
-      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "played_at": "2026-12-23T13:49:26.175000Z",
-      "track": "Cinta Terakhir",
-      "track_id": "7gB98EWp4p9VKxOToaqrhM"
-    },
-    {
-      "album": "Indah",
-      "album_id": "6fh3HhlvwjU2JHaIoFzQ6q",
-      "artist": "Utopia",
-      "artist_id": "4oAZA3aniPjL9XINSvj7VP",
-      "played_at": "2026-12-23T13:45:28.053000Z",
-      "track": "Hujan",
-      "track_id": "30nitOpjzC3rV54QbLHTV8"
-    },
-    {
-      "album": "Nadhif",
-      "album_id": "19zDJ0Nd8Xfv7ctcQrlT5k",
-      "artist": "Nadhif Basalamah",
-      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
-      "played_at": "2026-12-23T13:41:31.693000Z",
-      "track": "penjaga hati",
-      "track_id": "6i9Ci0IN1q1GcnhdbKU7kZ"
-    },
-    {
-      "album": "King of Soundtrack",
-      "album_id": "2nFXZYwcFX49uehczLGoFM",
-      "artist": "Nidji",
-      "artist_id": "4sEWznAKWWNcicTuLxzb6d",
-      "played_at": "2026-12-23T13:37:10.795000Z",
-      "track": "Rahasia Hati",
-      "track_id": "6zrnrcry6OHVFo3EDt6PYa"
-    },
-    {
-      "album": "Doves, '25 on Blank Canvas",
-      "album_id": "6HiRRMXgflIyrpjCiPW8rU",
-      "artist": "Hindia",
-      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
-      "played_at": "2026-12-23T13:32:59.593000Z",
-      "track": "everything u are",
-      "track_id": "5WOSNVChcadlsCRiqXE45K"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 7,
-      "end": "2026-12-23",
-      "plays": 354,
+      "days": 8,
+      "end": "2026-12-24",
+      "plays": 363,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 7,
-      "end": "2026-12-23",
-      "plays": 354,
+      "days": 8,
+      "end": "2026-12-24",
+      "plays": 363,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 333,
-    "artists": 262,
-    "days_played": 8,
+    "albums": 339,
+    "artists": 267,
+    "days_played": 9,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-23",
-    "minutes": 1577.11,
-    "plays": 384,
-    "tracks": 366
+    "last_day": "2026-12-24",
+    "minutes": 1617.59,
+    "plays": 393,
+    "tracks": 374
   }
 }
