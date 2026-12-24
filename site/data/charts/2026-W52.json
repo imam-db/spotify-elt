@@ -217,11 +217,11 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Erwin Gutawa",
-      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
-      "id": "0bRwMWtVhnrTQnghNbOrur",
+      "artist": "Adegan",
+      "artist_id": "2WesZQbmMVktIMsl2Y1szZ",
+      "id": "4WvVdy6Y3biTU0psvpEbgC",
       "movement": "new",
-      "name": "Live from EG Music Center",
+      "name": "Selangkah Di Depan",
       "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
@@ -229,11 +229,11 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Nora",
-      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
-      "id": "4T5I1okNyZ5BKLUa51UEYa",
+      "artist": "Erwin Gutawa",
+      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
+      "id": "0bRwMWtVhnrTQnghNbOrur",
       "movement": "new",
-      "name": "Memori Hit",
+      "name": "Live from EG Music Center",
       "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
@@ -273,19 +273,19 @@
       "weeks_on_chart": 1
     },
     {
+      "id": "2NteKKMj3takKR3ABTd279",
+      "movement": "up",
+      "name": "Chrisye",
+      "peak_rank": 4,
+      "plays": 3,
+      "previous_rank": 11,
+      "rank": 4,
+      "weeks_on_chart": 2
+    },
+    {
       "id": "51kyrUsAVqUBcoDEMFkX12",
       "movement": "new",
       "name": "Hindia",
-      "peak_rank": 4,
-      "plays": 3,
-      "previous_rank": null,
-      "rank": 4,
-      "weeks_on_chart": 1
-    },
-    {
-      "id": "6UgERnTHmjk3qXM9x5vzyO",
-      "movement": "new",
-      "name": "Nadhif Basalamah",
       "peak_rank": 5,
       "plays": 3,
       "previous_rank": null,
@@ -293,24 +293,24 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "6UgERnTHmjk3qXM9x5vzyO",
       "movement": "new",
-      "name": "Tompi",
+      "name": "Nadhif Basalamah",
       "peak_rank": 6,
-      "plays": 2,
+      "plays": 3,
       "previous_rank": null,
       "rank": 6,
       "weeks_on_chart": 1
     },
     {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "movement": "up",
-      "name": "Chrisye",
+      "id": "3FxQst3IlItxaNPGzjl17G",
+      "movement": "new",
+      "name": "Tompi",
       "peak_rank": 7,
       "plays": 2,
-      "previous_rank": 11,
+      "previous_rank": null,
       "rank": 7,
-      "weeks_on_chart": 2
+      "weeks_on_chart": 1
     },
     {
       "id": "5CqfTDAytUttoCHfln3Wl9",
@@ -640,15 +640,27 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Adegan",
+      "artist_id": "2WesZQbmMVktIMsl2Y1szZ",
+      "id": "10z0mTVZpeLizMI5ElPpCX",
+      "movement": "new",
+      "name": "Satu Kata",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Erwin Gutawa",
       "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
       "id": "4gcvbJosfuTkuBDoiK3zL7",
       "movement": "new",
       "name": "Melayang - Live",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 1,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -657,10 +669,10 @@
       "id": "0enUXoZNWeWfeHWA6KLmqh",
       "movement": "new",
       "name": "Di Persimpangan Dilema",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -669,23 +681,11 @@
       "id": "3kfVlzPUsy7x1MiPHRuFr0",
       "movement": "new",
       "name": "Negoro Angin",
-      "peak_rank": 19,
+      "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Padi",
-      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-      "id": "0GI6KBji23F1191IABn0FL",
-      "movement": "down",
-      "name": "Begitu Indah",
-      "peak_rank": 3,
-      "plays": 1,
-      "previous_rank": 3,
       "rank": 20,
-      "weeks_on_chart": 2
+      "weeks_on_chart": 1
     }
   ],
   "week": "2026-W52",

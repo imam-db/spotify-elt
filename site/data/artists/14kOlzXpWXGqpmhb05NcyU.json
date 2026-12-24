@@ -1,0 +1,74 @@
+{
+  "albums": 4,
+  "best_chart_rank": 6,
+  "days_played": 3,
+  "first_played_at": "2026-12-17T13:42:34.126000Z",
+  "id": "14kOlzXpWXGqpmhb05NcyU",
+  "last_played_at": "2026-12-24T06:16:16.948000Z",
+  "minutes": 25.97,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Kla Project",
+  "peak_week": {
+    "plays": 4,
+    "week": "2026-W51"
+  },
+  "plays": 5,
+  "rank": 8,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "4IG85ecdfWPeECMX8N35xR",
+      "name": "Best Cuts",
+      "plays": 2
+    },
+    {
+      "id": "3leTNmfsNuX3nqnu9s1m5A",
+      "name": "Pasir Putih",
+      "plays": 1
+    },
+    {
+      "id": "0FxKCfhRvRWOmGWhZ1NDQV",
+      "name": "KLakustik #1",
+      "plays": 1
+    },
+    {
+      "id": "1akZMXCg8uU7Kl8hcTSp4A",
+      "name": "DEKADE 1988 - 1998",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "5fJz517lST3WI1vYcex7cX",
+      "name": "Tentang Kita",
+      "plays": 1
+    },
+    {
+      "id": "6XljlXVa4RwDlmSRalfhF8",
+      "name": "Belahan Jiwa",
+      "plays": 1
+    },
+    {
+      "id": "6lAHOdZU7xlQmbjXDpNWxs",
+      "name": "Gerimis (Klakustik)",
+      "plays": 1
+    },
+    {
+      "id": "2kajLENh5WrHs5rllnE6fF",
+      "name": "Yogyakarta (Klakustik)",
+      "plays": 1
+    },
+    {
+      "id": "4Guc4Epn4ZzeJlfEobL7wi",
+      "name": "Yogyakarta",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 1
+}

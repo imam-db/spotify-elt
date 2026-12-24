@@ -1,6 +1,69 @@
 {
   "plays": [
     {
+      "album": "Best Cuts",
+      "album_id": "4IG85ecdfWPeECMX8N35xR",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-24T06:16:16.948000Z",
+      "track": "Tentang Kita",
+      "track_id": "5fJz517lST3WI1vYcex7cX"
+    },
+    {
+      "album": "Katon Bagaskara",
+      "album_id": "4nHbXUT1dj3GB9dBw8SGcy",
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "played_at": "2026-12-24T06:11:32.048000Z",
+      "track": "Negeri Di Awan",
+      "track_id": "1gavGS3p6Emi1XQZVk42yF"
+    },
+    {
+      "album": "The Best Of Gigi",
+      "album_id": "7k1RXUC0IFDBwrIyM81HZD",
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "played_at": "2026-12-24T06:07:15.796000Z",
+      "track": "Damainya... Cinta",
+      "track_id": "3pHmR15vqoOPOgugrLhnhD"
+    },
+    {
+      "album": "Java Jive I",
+      "album_id": "2jtTDeuTiFo4jOy4ELDOnx",
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "played_at": "2026-12-24T06:02:42.540000Z",
+      "track": "Menikah",
+      "track_id": "5j7RCls7gcCTZB5JQRP7eI"
+    },
+    {
+      "album": "Kidung Abadi",
+      "album_id": "24RL7kjM5BHKgvhfEYeQUT",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2026-12-24T05:58:22.547000Z",
+      "track": "Lirih",
+      "track_id": "0mNd940C1LCbb5oibYY5Xc"
+    },
+    {
+      "album": "Selangkah Di Depan",
+      "album_id": "4WvVdy6Y3biTU0psvpEbgC",
+      "artist": "Adegan",
+      "artist_id": "2WesZQbmMVktIMsl2Y1szZ",
+      "played_at": "2026-12-24T05:54:33.769000Z",
+      "track": "Satu Kata",
+      "track_id": "10z0mTVZpeLizMI5ElPpCX"
+    },
+    {
+      "album": "Terbaik Dari Aku",
+      "album_id": "3rQ54YUdnvljq72NSPlv7v",
+      "artist": "Atiek CB",
+      "artist_id": "70aLfobQfRHIKpTDimluea",
+      "played_at": "2026-12-24T05:49:11.251000Z",
+      "track": "Kau Dimana",
+      "track_id": "5nNDmDsHoMHTjxlxXKDnvm"
+    },
+    {
       "album": "Lain Dunia",
       "album_id": "0nDCPJisoeMqIPBZu8L2Z1",
       "artist": "Padi",
@@ -836,69 +899,6 @@
       "played_at": "2026-12-22T05:33:04.185000Z",
       "track": "Mitsubishi",
       "track_id": "5XYQSJNuTtZYcndBeWWBcy"
-    },
-    {
-      "album": "Long Way Home",
-      "album_id": "0pe1IhCBa259ryvQITblYO",
-      "artist": "GUZO",
-      "artist_id": "5kYNsgbRhmiRs9FZxwaFwV",
-      "played_at": "2026-12-22T05:11:03.959000Z",
-      "track": "I Hate Endings",
-      "track_id": "3lDXbWPcHuIC0nqIpiyQk7"
-    },
-    {
-      "album": "JUST ENOUGH OF YOU (TO GET ME BY)",
-      "album_id": "2fyQNd6aclJSZ0UScCunRO",
-      "artist": "Julia Campbell",
-      "artist_id": "0WiKqOGwY43CFTWlz23Yud",
-      "played_at": "2026-12-22T04:59:07.359000Z",
-      "track": "JUST ENOUGH OF YOU (TO GET ME BY)",
-      "track_id": "7ovXa6X91yNWK1Zpse2WYs"
-    },
-    {
-      "album": "King Street",
-      "album_id": "2eibZ6DViTSTSnyYPwDfiu",
-      "artist": "Ronia",
-      "artist_id": "4L4QpdKFBYczH54017Zh3Z",
-      "played_at": "2026-12-22T04:55:47.956000Z",
-      "track": "King Street",
-      "track_id": "2Oxy6BOQ67zYz2LXqnAjfx"
-    },
-    {
-      "album": "LA I Love and Hate You",
-      "album_id": "3ka1qOJIp1vsyHUlpgRehf",
-      "artist": "Seb Torgus",
-      "artist_id": "39fzQ0Vv8BJ3J8bkf1VFUz",
-      "played_at": "2026-12-22T04:52:00.460000Z",
-      "track": "One Night Stand",
-      "track_id": "2VFl3biwGCDj2q3i5vPmnn"
-    },
-    {
-      "album": "Steps (Soundtrack from the Netflix Film)",
-      "album_id": "5QR57qRfOJVqqieBL1I0sW",
-      "artist": "Emei",
-      "artist_id": "7E2aQQjErJocovYFjYLzWU",
-      "played_at": "2026-12-22T04:48:43.599000Z",
-      "track": "The Understudy",
-      "track_id": "0IKeyxXtkLIYBNMOM4cO0n"
-    },
-    {
-      "album": "First Time",
-      "album_id": "4c5efNzQHTSeyP2ri8RgTR",
-      "artist": "violet",
-      "artist_id": "68OwxpDzPPFefjTPcViAf8",
-      "played_at": "2026-12-22T04:45:36.972000Z",
-      "track": "First Time",
-      "track_id": "1sFquUokpPc1Ac74XrLwju"
-    },
-    {
-      "album": "What A Life",
-      "album_id": "2YuEdS8MwVRjnRiHvG4JNg",
-      "artist": "Aaron Rowe",
-      "artist_id": "1wskVZXoUsbxB5mBhR9Oke",
-      "played_at": "2026-12-22T04:42:37.060000Z",
-      "track": "What A Life",
-      "track_id": "5I7ZR8Nk04WGoDXEmeq68k"
     }
   ],
   "schema_version": 2

@@ -1,15 +1,15 @@
 {
-  "albums": 5,
-  "best_chart_rank": 7,
+  "albums": 6,
+  "best_chart_rank": 4,
   "days_played": 3,
   "first_played_at": "2026-12-17T08:02:53.811000Z",
   "id": "2NteKKMj3takKR3ABTd279",
-  "last_played_at": "2026-12-24T02:25:17.306000Z",
-  "minutes": 25.62,
+  "last_played_at": "2026-12-24T05:58:22.547000Z",
+  "minutes": 29.42,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 6
     }
   ],
   "name": "Chrisye",
@@ -17,10 +17,15 @@
     "plays": 3,
     "week": "2026-W51"
   },
-  "plays": 5,
-  "rank": 7,
+  "plays": 6,
+  "rank": 6,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "24RL7kjM5BHKgvhfEYeQUT",
+      "name": "Kidung Abadi",
+      "plays": 1
+    },
     {
       "id": "3LF0fckBvxIKjhBj7XYCAr",
       "name": "Kisah Cintaku",
@@ -49,6 +54,11 @@
   ],
   "top_tracks": [
     {
+      "id": "0mNd940C1LCbb5oibYY5Xc",
+      "name": "Lirih",
+      "plays": 1
+    },
+    {
       "id": "3X6FkQdkjjanaqc6SdvIDw",
       "name": "Kisah Cintaku",
       "plays": 1
@@ -74,6 +84,6 @@
       "plays": 1
     }
   ],
-  "tracks": 5,
+  "tracks": 6,
   "weeks_on_chart": 2
 }
