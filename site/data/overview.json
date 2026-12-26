@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 439,
+      "dated_plays": 446,
       "median_age_years": 16.0,
       "new_music_share": 0.16
     },
     "365d": {
-      "dated_plays": 439,
+      "dated_plays": 446,
       "median_age_years": 16.0,
       "new_music_share": 0.16
     },
     "7d": {
-      "dated_plays": 323,
-      "median_age_years": 15.0,
-      "new_music_share": 0.19
+      "dated_plays": 234,
+      "median_age_years": 12.5,
+      "new_music_share": 0.25
     },
     "90d": {
-      "dated_plays": 439,
+      "dated_plays": 446,
       "median_age_years": 16.0,
       "new_music_share": 0.16
     },
     "all": {
-      "dated_plays": 439,
+      "dated_plays": 446,
       "median_age_years": 16.0,
       "new_music_share": 0.16
     }
   },
-  "as_of": "2026-12-25T11:06:15.547000Z",
+  "as_of": "2026-12-26T14:05:45.631000Z",
   "chart": {
     "albums": [
       {
@@ -78,15 +78,39 @@
         "weeks_on_chart": 2
       },
       {
+        "artist": "Gigi",
+        "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+        "id": "7k1RXUC0IFDBwrIyM81HZD",
+        "movement": "new",
+        "name": "The Best Of Gigi",
+        "peak_rank": 5,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Chrisye",
+        "artist_id": "2NteKKMj3takKR3ABTd279",
+        "id": "7Ldp3d33SzfLCHLbfUCAcH",
+        "movement": "new",
+        "name": "Dekade",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Danar",
         "artist_id": "324cP6fYaUtaQiGyc2UViq",
         "id": "4kM1iRXUWBgL3jYCRR5aZB",
         "movement": "new",
         "name": "Nuansa Romansa",
-        "peak_rank": 5,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +119,10 @@
         "id": "6QNFAeSYHkbEuTUtQMhlnC",
         "movement": "new",
         "name": "Nadhif (laman berikutnya)",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +131,10 @@
         "id": "0MreJ054WU7zfLsQPR8vfz",
         "movement": "new",
         "name": "Rusty Guitar",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -119,30 +143,6 @@
         "id": "4KnRjfTYfFnDPQGdzyTZ7N",
         "movement": "new",
         "name": "Glenn Fredly The Movie (Original Soundtrack)",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Bon Iver",
-        "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
-        "id": "7EJ0OT5ZqybXxcYRa6mccM",
-        "movement": "new",
-        "name": "For Emma, Forever Ago",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Karimata",
-        "artist_id": "3uml27dlkZH4fmfJnMOty7",
-        "id": "0izpKKnHqYsafWCdlTbrFi",
-        "movement": "new",
-        "name": "Jezz",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -172,34 +172,34 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5LcNPa8f8bRmZqELgoRFkN",
-        "movement": "new",
-        "name": "Raim Laode",
-        "peak_rank": 3,
-        "plays": 4,
-        "previous_rank": null,
-        "rank": 3,
-        "weeks_on_chart": 1
-      },
-      {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "movement": "up",
         "name": "Kla Project",
-        "peak_rank": 4,
-        "plays": 3,
+        "peak_rank": 3,
+        "plays": 4,
         "previous_rank": 6,
-        "rank": 4,
+        "rank": 3,
         "weeks_on_chart": 2
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "movement": "up",
         "name": "Chrisye",
-        "peak_rank": 5,
-        "plays": 3,
+        "peak_rank": 4,
+        "plays": 4,
         "previous_rank": 11,
-        "rank": 5,
+        "rank": 4,
         "weeks_on_chart": 2
+      },
+      {
+        "id": "5LcNPa8f8bRmZqELgoRFkN",
+        "movement": "new",
+        "name": "Raim Laode",
+        "peak_rank": 5,
+        "plays": 4,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
       },
       {
         "id": "51kyrUsAVqUBcoDEMFkX12",
@@ -382,70 +382,70 @@
     "30d": {
       "abroad": {
         "plays": 175,
-        "share": 0.4
+        "share": 0.39
       },
       "local": {
-        "plays": 197,
+        "plays": 202,
         "share": 0.45
       },
       "unknown": {
-        "plays": 67,
+        "plays": 69,
         "share": 0.15
       }
     },
     "365d": {
       "abroad": {
         "plays": 175,
-        "share": 0.4
+        "share": 0.39
       },
       "local": {
-        "plays": 197,
+        "plays": 202,
         "share": 0.45
       },
       "unknown": {
-        "plays": 67,
+        "plays": 69,
         "share": 0.15
       }
     },
     "7d": {
       "abroad": {
-        "plays": 154,
-        "share": 0.48
+        "plays": 59,
+        "share": 0.25
       },
       "local": {
-        "plays": 102,
-        "share": 0.32
+        "plays": 106,
+        "share": 0.45
       },
       "unknown": {
-        "plays": 67,
-        "share": 0.21
+        "plays": 69,
+        "share": 0.29
       }
     },
     "90d": {
       "abroad": {
         "plays": 175,
-        "share": 0.4
+        "share": 0.39
       },
       "local": {
-        "plays": 197,
+        "plays": 202,
         "share": 0.45
       },
       "unknown": {
-        "plays": 67,
+        "plays": 69,
         "share": 0.15
       }
     },
     "all": {
       "abroad": {
         "plays": 175,
-        "share": 0.4
+        "share": 0.39
       },
       "local": {
-        "plays": 197,
+        "plays": 202,
         "share": 0.45
       },
       "unknown": {
-        "plays": 67,
+        "plays": 69,
         "share": 0.15
       }
     }
@@ -771,9 +771,9 @@
         },
         {
           "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 35.21,
+          "minutes": 40.68,
           "name": "Kla Project",
-          "plays": 7,
+          "plays": 8,
           "rank": 5,
           "spark": [
             0,
@@ -787,13 +787,13 @@
             0,
             0,
             4,
-            3
+            4
           ]
         },
         {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 33.45,
+          "name": "Chrisye",
           "plays": 7,
           "rank": 6,
           "spark": [
@@ -807,15 +807,15 @@
             0,
             0,
             0,
-            7,
-            0
+            3,
+            4
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 29.42,
-          "name": "Chrisye",
-          "plays": 6,
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 24.18,
+          "name": "Avril Lavigne",
+          "plays": 7,
           "rank": 7,
           "spark": [
             0,
@@ -828,8 +828,8 @@
             0,
             0,
             0,
-            3,
-            3
+            7,
+            0
           ]
         },
         {
@@ -854,10 +854,10 @@
           ]
         },
         {
-          "id": "0NbKRRBuiIUwS9irPvi7wD",
-          "minutes": 19.99,
-          "name": "Perunggu",
-          "plays": 4,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 20.09,
+          "name": "Ari Lasso",
+          "plays": 5,
           "rank": 9,
           "spark": [
             0,
@@ -870,14 +870,14 @@
             0,
             0,
             0,
-            0,
-            4
+            3,
+            2
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
+          "id": "0NbKRRBuiIUwS9irPvi7wD",
+          "minutes": 19.99,
+          "name": "Perunggu",
           "plays": 4,
           "rank": 10,
           "spark": [
@@ -891,8 +891,8 @@
             0,
             0,
             0,
-            4,
-            0
+            0,
+            4
           ]
         }
       ],
@@ -1449,9 +1449,9 @@
         },
         {
           "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 35.21,
+          "minutes": 40.68,
           "name": "Kla Project",
-          "plays": 7,
+          "plays": 8,
           "rank": 5,
           "spark": [
             0,
@@ -1465,13 +1465,13 @@
             0,
             0,
             4,
-            3
+            4
           ]
         },
         {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 33.45,
+          "name": "Chrisye",
           "plays": 7,
           "rank": 6,
           "spark": [
@@ -1485,15 +1485,15 @@
             0,
             0,
             0,
-            7,
-            0
+            3,
+            4
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 29.42,
-          "name": "Chrisye",
-          "plays": 6,
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 24.18,
+          "name": "Avril Lavigne",
+          "plays": 7,
           "rank": 7,
           "spark": [
             0,
@@ -1506,8 +1506,8 @@
             0,
             0,
             0,
-            3,
-            3
+            7,
+            0
           ]
         },
         {
@@ -1532,10 +1532,10 @@
           ]
         },
         {
-          "id": "0NbKRRBuiIUwS9irPvi7wD",
-          "minutes": 19.99,
-          "name": "Perunggu",
-          "plays": 4,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 20.09,
+          "name": "Ari Lasso",
+          "plays": 5,
           "rank": 9,
           "spark": [
             0,
@@ -1548,14 +1548,14 @@
             0,
             0,
             0,
-            0,
-            4
+            3,
+            2
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
+          "id": "0NbKRRBuiIUwS9irPvi7wD",
+          "minutes": 19.99,
+          "name": "Perunggu",
           "plays": 4,
           "rank": 10,
           "spark": [
@@ -1569,8 +1569,8 @@
             0,
             0,
             0,
-            4,
-            0
+            0,
+            4
           ]
         }
       ],
@@ -1810,59 +1810,13 @@
     "7d": {
       "albums": [
         {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3ArSFkv4OQOosOvYTrZNIl",
-          "minutes": 31.32,
-          "name": "Come Away With Me (Super Deluxe Edition)",
-          "plays": 10,
-          "rank": 1,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            9,
-            1
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3EFTmIZhmh99NqPm85vn8b",
-          "minutes": 19.16,
-          "name": "All is Love and Pain in the Mouse Parade",
-          "plays": 5,
-          "rank": 2,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            5,
-            0
-          ]
-        },
-        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 3,
+          "rank": 1,
           "spark": [
             0,
             0,
@@ -1879,36 +1833,13 @@
           ]
         },
         {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "7GaAXgbFSpcJOiLlFGYyOL",
-          "minutes": 13.7,
-          "name": "Feels Like Home",
-          "plays": 4,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            0
-          ]
-        },
-        {
           "artist": "Perunggu",
           "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
           "id": "5kMUjEYuu9ms8xLlk2b0V4",
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 5,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -1931,7 +1862,7 @@
           "minutes": 13.54,
           "name": "Lain Dunia",
           "plays": 3,
-          "rank": 6,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1948,82 +1879,13 @@
           ]
         },
         {
-          "artist": "John Mayer",
-          "artist_id": "0hEurMDQu99nJRq8pTxO14",
-          "id": "2gR5VChCr7aKQ2Ybk6vpf3",
-          "minutes": 11.47,
-          "name": "Continuum",
-          "plays": 3,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Of Monsters and Men",
-          "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "id": "3jk6oyfKCny48ZYb1CPjLa",
-          "minutes": 10.98,
-          "name": "FEVER DREAM",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Avenged Sevenfold",
-          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "id": "55tK4Ab7XHTOKkw0xDz3AA",
-          "minutes": 17.55,
-          "name": "City of Evil",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "6mkU1z9nlxjLcmFHz7TsX1",
           "minutes": 10.54,
           "name": "Sesuatu Yang Tertunda",
           "plays": 2,
-          "rank": 10,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2038,15 +1900,15 @@
             1,
             2
           ]
-        }
-      ],
-      "artists": [
+        },
         {
-          "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 64.46,
-          "name": "Norah Jones",
-          "plays": 19,
-          "rank": 1,
+          "artist": "Anggun",
+          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+          "id": "1ZaJ0s1WB4e0OlwmQu332v",
+          "minutes": 10.39,
+          "name": "Best Of",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2058,16 +1920,41 @@
             0,
             0,
             0,
-            18,
+            3,
+            0
+          ]
+        },
+        {
+          "artist": "Iwa K",
+          "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+          "id": "6csTMn4GNFA9KwMTnlFW3C",
+          "minutes": 10.01,
+          "name": "Kuingin Kembali",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
             1
           ]
         },
         {
-          "id": "4dwdTW1Lfiq0cM8nBAqIIz",
-          "minutes": 55.38,
-          "name": "Of Monsters and Men",
-          "plays": 15,
-          "rank": 2,
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "0FxKCfhRvRWOmGWhZ1NDQV",
+          "minutes": 9.84,
+          "name": "KLakustik #1",
+          "plays": 2,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2079,16 +1966,87 @@
             0,
             0,
             0,
-            15,
-            0
+            1,
+            1
           ]
         },
+        {
+          "artist": "Gigi",
+          "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+          "id": "7k1RXUC0IFDBwrIyM81HZD",
+          "minutes": 9.28,
+          "name": "The Best Of Gigi",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Katon Bagaskara",
+          "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+          "id": "4nHbXUT1dj3GB9dBw8SGcy",
+          "minutes": 9.04,
+          "name": "Katon Bagaskara",
+          "plays": 2,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "artist": "Chrisye",
+          "artist_id": "2NteKKMj3takKR3ABTd279",
+          "id": "7Ldp3d33SzfLCHLbfUCAcH",
+          "minutes": 8.84,
+          "name": "Dekade",
+          "plays": 2,
+          "rank": 10,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "artists": [
         {
           "id": "0p4nmQO2msCgU4IF37Wi3j",
           "minutes": 24.18,
           "name": "Avril Lavigne",
           "plays": 7,
-          "rank": 3,
+          "rank": 1,
           "spark": [
             0,
             0,
@@ -2105,11 +2063,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 29.9,
+          "name": "Kla Project",
+          "plays": 6,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 28.67,
           "name": "Padi",
           "plays": 6,
-          "rank": 4,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2126,11 +2105,11 @@
           ]
         },
         {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 24.43,
-          "name": "Kla Project",
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 23.02,
+          "name": "Chrisye",
           "plays": 5,
-          "rank": 5,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2142,8 +2121,8 @@
             0,
             0,
             0,
-            4,
-            3
+            3,
+            4
           ]
         },
         {
@@ -2151,7 +2130,7 @@
           "minutes": 19.99,
           "name": "Perunggu",
           "plays": 4,
-          "rank": 6,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2168,32 +2147,11 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 18.99,
-          "name": "Chrisye",
-          "plays": 4,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            3
-          ]
-        },
-        {
           "id": "1cmNv6nRmcxsTGv3o8PHoB",
           "minutes": 15.83,
           "name": "Base Jam",
           "plays": 4,
-          "rank": 8,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2210,32 +2168,11 @@
           ]
         },
         {
-          "id": "6fNmOWQzfOVyHLQ2UqUQew",
-          "minutes": 15.58,
-          "name": "Eva Cassidy",
-          "plays": 4,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            0
-          ]
-        },
-        {
           "id": "5LcNPa8f8bRmZqELgoRFkN",
           "minutes": 14.26,
           "name": "Raim Laode",
           "plays": 4,
-          "rank": 10,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2250,17 +2187,13 @@
             0,
             4
           ]
-        }
-      ],
-      "tracks": [
+        },
         {
-          "artist": "Avenged Sevenfold",
-          "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
-          "id": "3PrvYgv97s5U752pIpDMNf",
-          "minutes": 17.55,
-          "name": "M.I.A.",
-          "plays": 2,
-          "rank": 1,
+          "id": "4rUYk0fV0Z4pOtwVbEAyK9",
+          "minutes": 13.18,
+          "name": "Glenn Fredly",
+          "plays": 3,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2273,9 +2206,53 @@
             0,
             0,
             2,
-            0
+            2
           ]
         },
+        {
+          "id": "51kyrUsAVqUBcoDEMFkX12",
+          "minutes": 13.09,
+          "name": "Hindia",
+          "plays": 3,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "6UgERnTHmjk3qXM9x5vzyO",
+          "minutes": 12.31,
+          "name": "Nadhif Basalamah",
+          "plays": 3,
+          "rank": 10,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        }
+      ],
+      "tracks": [
         {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
@@ -2283,7 +2260,7 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 2,
+          "rank": 1,
           "spark": [
             0,
             0,
@@ -2306,7 +2283,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 3,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -2329,7 +2306,7 @@
           "minutes": 8.39,
           "name": "Mahadewi",
           "plays": 2,
-          "rank": 4,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2352,7 +2329,7 @@
           "minutes": 8.0,
           "name": "Nuansa Romansa",
           "plays": 2,
-          "rank": 5,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2375,7 +2352,7 @@
           "minutes": 7.73,
           "name": "Ini Abadi",
           "plays": 2,
-          "rank": 6,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2392,12 +2369,35 @@
           ]
         },
         {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "3HuLpW8NmFFO5GKY8andY2",
-          "minutes": 6.26,
-          "name": "The Nearness Of You",
-          "plays": 2,
+          "artist": "Riri Mestica",
+          "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+          "id": "4HEfDVLEUYkU1XVpHZICvs",
+          "minutes": 7.65,
+          "name": "Rusty Guitar 2018",
+          "plays": 1,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "2pOLzpYmuDlcbTJUXYkPSr",
+          "minutes": 7.25,
+          "name": "33x",
+          "plays": 1,
           "rank": 7,
           "spark": [
             0,
@@ -2410,17 +2410,17 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            1
           ]
         },
         {
-          "artist": "Norah Jones",
-          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-          "id": "1zNXF2svmdlNxfS5XeNUgr",
-          "minutes": 6.21,
-          "name": "Don't Know Why",
-          "plays": 2,
+          "artist": "Eldhy Victor",
+          "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+          "id": "0svWBYeyQLaSswqMDl9mkM",
+          "minutes": 6.71,
+          "name": "You Are My Everything",
+          "plays": 1,
           "rank": 8,
           "spark": [
             0,
@@ -2433,17 +2433,17 @@
             0,
             0,
             0,
-            1,
+            0,
             1
           ]
         },
         {
-          "artist": "Olivia Dean",
-          "artist_id": "00x1fYSGhdqScXBRpSj3DW",
-          "id": "031T6v4JIcPlkbzOrpzOnv",
-          "minutes": 6.11,
-          "name": "Float",
-          "plays": 2,
+          "artist": "Bon Iver",
+          "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
+          "id": "20AC70RUlVz6A6dCcQ5tRS",
+          "minutes": 6.69,
+          "name": "Re: Stacks",
+          "plays": 1,
           "rank": 9,
           "spark": [
             0,
@@ -2456,16 +2456,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            1
           ]
         },
         {
-          "artist": "Riri Mestica",
-          "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
-          "id": "4HEfDVLEUYkU1XVpHZICvs",
-          "minutes": 7.65,
-          "name": "Rusty Guitar 2018",
+          "artist": "Karimata",
+          "artist_id": "3uml27dlkZH4fmfJnMOty7",
+          "id": "0q95NH1xL4xUeyB0oNwUzg",
+          "minutes": 6.6,
+          "name": "Rainy Days And You",
           "plays": 1,
           "rank": 10,
           "spark": [
@@ -2805,9 +2805,9 @@
         },
         {
           "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 35.21,
+          "minutes": 40.68,
           "name": "Kla Project",
-          "plays": 7,
+          "plays": 8,
           "rank": 5,
           "spark": [
             0,
@@ -2821,13 +2821,13 @@
             0,
             0,
             4,
-            3
+            4
           ]
         },
         {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 33.45,
+          "name": "Chrisye",
           "plays": 7,
           "rank": 6,
           "spark": [
@@ -2841,15 +2841,15 @@
             0,
             0,
             0,
-            7,
-            0
+            3,
+            4
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 29.42,
-          "name": "Chrisye",
-          "plays": 6,
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 24.18,
+          "name": "Avril Lavigne",
+          "plays": 7,
           "rank": 7,
           "spark": [
             0,
@@ -2862,8 +2862,8 @@
             0,
             0,
             0,
-            3,
-            3
+            7,
+            0
           ]
         },
         {
@@ -2888,10 +2888,10 @@
           ]
         },
         {
-          "id": "0NbKRRBuiIUwS9irPvi7wD",
-          "minutes": 19.99,
-          "name": "Perunggu",
-          "plays": 4,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 20.09,
+          "name": "Ari Lasso",
+          "plays": 5,
           "rank": 9,
           "spark": [
             0,
@@ -2904,14 +2904,14 @@
             0,
             0,
             0,
-            0,
-            4
+            3,
+            2
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
+          "id": "0NbKRRBuiIUwS9irPvi7wD",
+          "minutes": 19.99,
+          "name": "Perunggu",
           "plays": 4,
           "rank": 10,
           "spark": [
@@ -2925,8 +2925,8 @@
             0,
             0,
             0,
-            4,
-            0
+            0,
+            4
           ]
         }
       ],
@@ -3483,9 +3483,9 @@
         },
         {
           "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 35.21,
+          "minutes": 40.68,
           "name": "Kla Project",
-          "plays": 7,
+          "plays": 8,
           "rank": 5,
           "spark": [
             0,
@@ -3499,13 +3499,13 @@
             0,
             0,
             4,
-            3
+            4
           ]
         },
         {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 33.45,
+          "name": "Chrisye",
           "plays": 7,
           "rank": 6,
           "spark": [
@@ -3519,15 +3519,15 @@
             0,
             0,
             0,
-            7,
-            0
+            3,
+            4
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 29.42,
-          "name": "Chrisye",
-          "plays": 6,
+          "id": "0p4nmQO2msCgU4IF37Wi3j",
+          "minutes": 24.18,
+          "name": "Avril Lavigne",
+          "plays": 7,
           "rank": 7,
           "spark": [
             0,
@@ -3540,8 +3540,8 @@
             0,
             0,
             0,
-            3,
-            3
+            7,
+            0
           ]
         },
         {
@@ -3566,10 +3566,10 @@
           ]
         },
         {
-          "id": "0NbKRRBuiIUwS9irPvi7wD",
-          "minutes": 19.99,
-          "name": "Perunggu",
-          "plays": 4,
+          "id": "1sqYIwXAmhrcSTsYmsTFAr",
+          "minutes": 20.09,
+          "name": "Ari Lasso",
+          "plays": 5,
           "rank": 9,
           "spark": [
             0,
@@ -3582,14 +3582,14 @@
             0,
             0,
             0,
-            0,
-            4
+            3,
+            2
           ]
         },
         {
-          "id": "48bKH1ugFBhERC1rdojP9d",
-          "minutes": 18.55,
-          "name": "Dewa 19",
+          "id": "0NbKRRBuiIUwS9irPvi7wD",
+          "minutes": 19.99,
+          "name": "Perunggu",
           "plays": 4,
           "rank": 10,
           "spark": [
@@ -3603,8 +3603,8 @@
             0,
             0,
             0,
-            4,
-            0
+            0,
+            4
           ]
         }
       ],
@@ -3844,6 +3844,69 @@
   },
   "recent": [
     {
+      "album": "Dekade",
+      "album_id": "7Ldp3d33SzfLCHLbfUCAcH",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2026-12-26T14:05:45.631000Z",
+      "track": "Anggrek Bulan",
+      "track_id": "5KN8uJQdnzLqSaMWbzBtuw"
+    },
+    {
+      "album": "Remake Mystyle",
+      "album_id": "6lhiu8HnLowlCSUib1eY3T",
+      "artist": "Daniel Sahuleka",
+      "artist_id": "2a9vDCEondy3O4h3Pz0V9p",
+      "played_at": "2026-12-26T14:01:43.362000Z",
+      "track": "Don't Sleep Away the Night",
+      "track_id": "1lHgujedbS7vd2IEOa05p6"
+    },
+    {
+      "album": "The Best Of Gigi",
+      "album_id": "7k1RXUC0IFDBwrIyM81HZD",
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "played_at": "2026-12-26T13:57:31.131000Z",
+      "track": "Janji",
+      "track_id": "0uN5GDIGF9YY9DbXKHGwTd"
+    },
+    {
+      "album": "Ungu",
+      "album_id": "3wfYK6Gea7RdjNxtxI5ZjV",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-26T13:52:14.731000Z",
+      "track": "Terpuruk Ku Disini",
+      "track_id": "1sjWFctD14b2KrmiQxkk1I"
+    },
+    {
+      "album": "Sendiri Dulu",
+      "album_id": "6zJwQ56aNx800nOmY6E54I",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-26T13:46:46.220000Z",
+      "track": "Perbedaan",
+      "track_id": "5TZ5s7tJ4cgqyoCfWSzXCh"
+    },
+    {
+      "album": "Java Jive II",
+      "album_id": "2X8BggPk53AohGkgeOdLJO",
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "played_at": "2026-12-26T13:41:37.831000Z",
+      "track": "Permataku",
+      "track_id": "6QSltrozphtnN4YZAro6kz"
+    },
+    {
+      "album": "Prologue",
+      "album_id": "1FlNkbhrTnMma2VkDY6t9Q",
+      "artist": "The Milk Carton Kids",
+      "artist_id": "7fxtWEwKKrFaykKItspdYg",
+      "played_at": "2026-12-25T11:25:38.268000Z",
+      "track": "Michigan",
+      "track_id": "6RGGOBfNQLOvQhyl1oG2oD"
+    },
+    {
       "album": "Beast Epic",
       "album_id": "33zayrSBdboyCyGTjtQrsw",
       "artist": "Iron & Wine",
@@ -3869,69 +3932,6 @@
       "played_at": "2026-12-25T10:57:49.398000Z",
       "track": "Re: Stacks",
       "track_id": "20AC70RUlVz6A6dCcQ5tRS"
-    },
-    {
-      "album": "At My Best",
-      "album_id": "7yDkhM5joo3A3aDa3OJgI5",
-      "artist": "Old Sea Brigade",
-      "artist_id": "6vUNwmljZAcn7tNtUoxG45",
-      "played_at": "2026-12-25T10:50:27.234000Z",
-      "track": "Love Brought Weight",
-      "track_id": "6zZJ3GsrwkRYNbJfJ3CXYi"
-    },
-    {
-      "album": "Spotify Sessions",
-      "album_id": "3E3RbNL43xqu0o5KggHJBU",
-      "artist": "Angus & Julia Stone",
-      "artist_id": "4tvKz56Tr39bkhcQUTO0Xr",
-      "played_at": "2026-12-25T10:47:21.031000Z",
-      "track": "Stay With Me - Live From Spotify Berlin",
-      "track_id": "2GiYPEgOA7hb7sqsEWX8df"
-    },
-    {
-      "album": "I'm Wide Awake, It's Morning",
-      "album_id": "6MwSuZphL6GmuSVIYUGUF7",
-      "artist": "Bright Eyes",
-      "artist_id": "5o206eFLx38glA2bb4zqIU",
-      "played_at": "2026-12-25T10:44:26.134000Z",
-      "track": "First Day of My Life",
-      "track_id": "0eBryM7ePQH3Klt3jz8xZd"
-    },
-    {
-      "album": "Bon Iver, Bon Iver",
-      "album_id": "2LpfNj3vB5rOXfaawLcOBg",
-      "artist": "Bon Iver",
-      "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
-      "played_at": "2026-12-25T10:41:16.736000Z",
-      "track": "Holocene",
-      "track_id": "35KiiILklye1JRRctaLUb4"
-    },
-    {
-      "album": "Bayou",
-      "album_id": "4QlVO6ik2L2emkqT5QX5GY",
-      "artist": "Bayou",
-      "artist_id": "5R5am9lFAmLUD26zWmWSrt",
-      "played_at": "2026-12-24T07:41:27.275000Z",
-      "track": "Hanya Dirimu",
-      "track_id": "187mtR9seFfTEYPozJ7YJe"
-    },
-    {
-      "album": "Tataplah",
-      "album_id": "2uhe7LfeV69Pg1WkamSvzT",
-      "artist": "Cool Colours",
-      "artist_id": "6HqBEvtEOsKOIiocTgt19x",
-      "played_at": "2026-12-24T07:07:51.329000Z",
-      "track": "Tataplah",
-      "track_id": "7DQTDIWOZixofSxeEF3171"
-    },
-    {
-      "album": "Ilusi",
-      "album_id": "4cm0pKqGjZxBNy5yFOzzLL",
-      "artist": "Memes",
-      "artist_id": "23FAusP01zQUBEdq02lFeC",
-      "played_at": "2026-12-24T07:02:28.548000Z",
-      "track": "Pesawatku",
-      "track_id": "1zUL1arxsMZNhEdIwXH0kU"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 9,
-      "end": "2026-12-25",
-      "plays": 409,
+      "days": 10,
+      "end": "2026-12-26",
+      "plays": 416,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 9,
-      "end": "2026-12-25",
-      "plays": 409,
+      "days": 10,
+      "end": "2026-12-26",
+      "plays": 416,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 373,
-    "artists": 286,
-    "days_played": 10,
+    "albums": 378,
+    "artists": 288,
+    "days_played": 11,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-25",
-    "minutes": 1830.83,
-    "plays": 439,
-    "tracks": 414
+    "last_day": "2026-12-26",
+    "minutes": 1865.46,
+    "plays": 446,
+    "tracks": 421
   }
 }

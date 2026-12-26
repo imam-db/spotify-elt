@@ -1,26 +1,31 @@
 {
   "albums": 6,
-  "best_chart_rank": 5,
-  "days_played": 3,
+  "best_chart_rank": 4,
+  "days_played": 4,
   "first_played_at": "2026-12-17T08:02:53.811000Z",
   "id": "2NteKKMj3takKR3ABTd279",
-  "last_played_at": "2026-12-24T05:58:22.547000Z",
-  "minutes": 29.42,
+  "last_played_at": "2026-12-26T14:05:45.631000Z",
+  "minutes": 33.45,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 6
+      "plays": 7
     }
   ],
   "name": "Chrisye",
   "peak_week": {
-    "plays": 3,
-    "week": "2026-W51"
+    "plays": 4,
+    "week": "2026-W52"
   },
-  "plays": 6,
-  "rank": 7,
+  "plays": 7,
+  "rank": 6,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "7Ldp3d33SzfLCHLbfUCAcH",
+      "name": "Dekade",
+      "plays": 2
+    },
     {
       "id": "24RL7kjM5BHKgvhfEYeQUT",
       "name": "Kidung Abadi",
@@ -29,11 +34,6 @@
     {
       "id": "3LF0fckBvxIKjhBj7XYCAr",
       "name": "Kisah Cintaku",
-      "plays": 1
-    },
-    {
-      "id": "7Ldp3d33SzfLCHLbfUCAcH",
-      "name": "Dekade",
       "plays": 1
     },
     {
@@ -53,6 +53,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "5KN8uJQdnzLqSaMWbzBtuw",
+      "name": "Anggrek Bulan",
+      "plays": 1
+    },
     {
       "id": "0mNd940C1LCbb5oibYY5Xc",
       "name": "Lirih",
@@ -84,6 +89,6 @@
       "plays": 1
     }
   ],
-  "tracks": 6,
+  "tracks": 7,
   "weeks_on_chart": 2
 }

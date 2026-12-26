@@ -1,0 +1,74 @@
+{
+  "albums": 4,
+  "best_chart_rank": 14,
+  "days_played": 3,
+  "first_played_at": "2026-12-17T13:24:19.219000Z",
+  "id": "1sqYIwXAmhrcSTsYmsTFAr",
+  "last_played_at": "2026-12-26T13:46:46.220000Z",
+  "minutes": 20.09,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Ari Lasso",
+  "peak_week": {
+    "plays": 3,
+    "week": "2026-W51"
+  },
+  "plays": 5,
+  "rank": 9,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "4pzLKNjb0KZBh9KMuwccDU",
+      "name": "Kulihat, Kudengar, Kurasa",
+      "plays": 2
+    },
+    {
+      "id": "6zJwQ56aNx800nOmY6E54I",
+      "name": "Sendiri Dulu",
+      "plays": 1
+    },
+    {
+      "id": "1WuTbzN9znyO2Bs0HpeaDq",
+      "name": "Selalu Ada",
+      "plays": 1
+    },
+    {
+      "id": "2NHhFC00ygRbtB3BeO8bKo",
+      "name": "Keseimbangan",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "5TZ5s7tJ4cgqyoCfWSzXCh",
+      "name": "Perbedaan",
+      "plays": 1
+    },
+    {
+      "id": "7gB98EWp4p9VKxOToaqrhM",
+      "name": "Cinta Terakhir",
+      "plays": 1
+    },
+    {
+      "id": "2x7FNOlOS0ZYn0Bsv8S3FG",
+      "name": "Rahasia Perempuan",
+      "plays": 1
+    },
+    {
+      "id": "6TDxFogJOtrsVVK5eNWjIP",
+      "name": "Arti Cinta",
+      "plays": 1
+    },
+    {
+      "id": "5cGvCQYsh98oklfvH6Dl0n",
+      "name": "Mengejar Matahari",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 2
+}

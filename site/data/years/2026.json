@@ -1,11 +1,11 @@
 {
-  "albums": 373,
-  "artists": 286,
+  "albums": 378,
+  "artists": 288,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
   },
-  "days_played": 10,
+  "days_played": 11,
   "first_played_at": "2026-12-15T04:26:27.562000Z",
   "hourly_plays": [
     0,
@@ -26,15 +26,15 @@
     21,
     16,
     20,
-    20,
+    21,
     30,
-    67,
-    44,
+    71,
+    46,
     23,
     0
   ],
-  "last_played_at": "2026-12-25T11:06:15.547000Z",
-  "minutes": 1830.83,
+  "last_played_at": "2026-12-26T14:05:45.631000Z",
+  "minutes": 1865.46,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,22 +93,22 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 286,
-      "plays": 439
+      "new_artists": 288,
+      "plays": 446
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 175,
-        "share": 0.4
+        "share": 0.39
       },
       "local": {
-        "plays": 197,
+        "plays": 202,
         "share": 0.45
       },
       "unknown": {
-        "plays": 67,
+        "plays": 69,
         "share": 0.15
       }
     },
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 175,
-        "local": 197,
+        "local": 202,
         "month": "2026-12",
-        "unknown": 67
+        "unknown": 69
       }
     ],
     "top_local_artists": [
@@ -196,13 +196,13 @@
       {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
-        "plays": 7,
+        "plays": 8,
         "rank": 2
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
-        "plays": 6,
+        "plays": 7,
         "rank": 3
       },
       {
@@ -212,47 +212,47 @@
         "rank": 4
       },
       {
+        "id": "1sqYIwXAmhrcSTsYmsTFAr",
+        "name": "Ari Lasso",
+        "plays": 5,
+        "rank": 5
+      },
+      {
         "id": "48bKH1ugFBhERC1rdojP9d",
         "name": "Dewa 19",
         "plays": 4,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "4rUYk0fV0Z4pOtwVbEAyK9",
         "name": "Glenn Fredly",
         "plays": 4,
-        "rank": 6
+        "rank": 7
+      },
+      {
+        "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+        "name": "Gigi",
+        "plays": 4,
+        "rank": 8
       },
       {
         "id": "51kyrUsAVqUBcoDEMFkX12",
         "name": "Hindia",
         "plays": 4,
-        "rank": 7
-      },
-      {
-        "id": "1sqYIwXAmhrcSTsYmsTFAr",
-        "name": "Ari Lasso",
-        "plays": 4,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "3ahVFszO9ucf8JQLCNQeYA",
         "name": "Anggun",
         "plays": 3,
-        "rank": 9
-      },
-      {
-        "id": "3ErcfJwO96HGsKIyGOjvfI",
-        "name": "Rafika Duri",
-        "plays": 3,
         "rank": 10
       }
     ]
   },
-  "plays": 439,
+  "plays": 446,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 439,
+    "dated_plays": 446,
     "decades": [
       {
         "decade": 1960,
@@ -271,17 +271,17 @@
       },
       {
         "decade": 1990,
-        "plays": 81,
-        "share": 0.18
+        "plays": 83,
+        "share": 0.19
       },
       {
         "decade": 2000,
-        "plays": 122,
+        "plays": 126,
         "share": 0.28
       },
       {
         "decade": 2010,
-        "plays": 72,
+        "plays": 73,
         "share": 0.16
       },
       {
@@ -290,7 +290,7 @@
         "share": 0.34
       }
     ],
-    "mean_age_years": 15.3,
+    "mean_age_years": 15.4,
     "median_age_years": 16.0,
     "monthly": [
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 439,
+        "dated_plays": 446,
         "low_sample": false,
         "median_age_years": 16.0,
         "month": "2026-12"
@@ -488,19 +488,19 @@
     {
       "id": "14kOlzXpWXGqpmhb05NcyU",
       "name": "Kla Project",
-      "plays": 7,
+      "plays": 8,
       "rank": 5
+    },
+    {
+      "id": "2NteKKMj3takKR3ABTd279",
+      "name": "Chrisye",
+      "plays": 7,
+      "rank": 6
     },
     {
       "id": "0p4nmQO2msCgU4IF37Wi3j",
       "name": "Avril Lavigne",
       "plays": 7,
-      "rank": 6
-    },
-    {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
-      "plays": 6,
       "rank": 7
     },
     {
@@ -510,14 +510,14 @@
       "rank": 8
     },
     {
-      "id": "0NbKRRBuiIUwS9irPvi7wD",
-      "name": "Perunggu",
-      "plays": 4,
+      "id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "name": "Ari Lasso",
+      "plays": 5,
       "rank": 9
     },
     {
-      "id": "48bKH1ugFBhERC1rdojP9d",
-      "name": "Dewa 19",
+      "id": "0NbKRRBuiIUwS9irPvi7wD",
+      "name": "Perunggu",
       "plays": 4,
       "rank": 10
     }
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 414,
+  "tracks": 421,
   "year": 2026
 }

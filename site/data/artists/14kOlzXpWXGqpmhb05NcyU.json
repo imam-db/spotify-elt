@@ -1,15 +1,15 @@
 {
-  "albums": 5,
-  "best_chart_rank": 4,
-  "days_played": 3,
+  "albums": 6,
+  "best_chart_rank": 3,
+  "days_played": 4,
   "first_played_at": "2026-12-17T13:42:34.126000Z",
   "id": "14kOlzXpWXGqpmhb05NcyU",
-  "last_played_at": "2026-12-24T06:56:08.917000Z",
-  "minutes": 35.21,
+  "last_played_at": "2026-12-26T13:52:14.731000Z",
+  "minutes": 40.68,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 7
+      "plays": 8
     }
   ],
   "name": "Kla Project",
@@ -17,7 +17,7 @@
     "plays": 4,
     "week": "2026-W51"
   },
-  "plays": 7,
+  "plays": 8,
   "rank": 5,
   "schema_version": 2,
   "top_albums": [
@@ -30,6 +30,11 @@
       "id": "4IG85ecdfWPeECMX8N35xR",
       "name": "Best Cuts",
       "plays": 2
+    },
+    {
+      "id": "3wfYK6Gea7RdjNxtxI5ZjV",
+      "name": "Ungu",
+      "plays": 1
     },
     {
       "id": "6EasipTahsUgpOjwTqcf2K",
@@ -52,6 +57,11 @@
       "id": "6lAHOdZU7xlQmbjXDpNWxs",
       "name": "Gerimis (Klakustik)",
       "plays": 2
+    },
+    {
+      "id": "1sjWFctD14b2KrmiQxkk1I",
+      "name": "Terpuruk Ku Disini",
+      "plays": 1
     },
     {
       "id": "4Dn5UlASnXcq1Bc95DqbWT",
@@ -79,6 +89,6 @@
       "plays": 1
     }
   ],
-  "tracks": 6,
+  "tracks": 7,
   "weeks_on_chart": 2
 }

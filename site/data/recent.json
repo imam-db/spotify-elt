@@ -1,6 +1,69 @@
 {
   "plays": [
     {
+      "album": "Dekade",
+      "album_id": "7Ldp3d33SzfLCHLbfUCAcH",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2026-12-26T14:05:45.631000Z",
+      "track": "Anggrek Bulan",
+      "track_id": "5KN8uJQdnzLqSaMWbzBtuw"
+    },
+    {
+      "album": "Remake Mystyle",
+      "album_id": "6lhiu8HnLowlCSUib1eY3T",
+      "artist": "Daniel Sahuleka",
+      "artist_id": "2a9vDCEondy3O4h3Pz0V9p",
+      "played_at": "2026-12-26T14:01:43.362000Z",
+      "track": "Don't Sleep Away the Night",
+      "track_id": "1lHgujedbS7vd2IEOa05p6"
+    },
+    {
+      "album": "The Best Of Gigi",
+      "album_id": "7k1RXUC0IFDBwrIyM81HZD",
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "played_at": "2026-12-26T13:57:31.131000Z",
+      "track": "Janji",
+      "track_id": "0uN5GDIGF9YY9DbXKHGwTd"
+    },
+    {
+      "album": "Ungu",
+      "album_id": "3wfYK6Gea7RdjNxtxI5ZjV",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-26T13:52:14.731000Z",
+      "track": "Terpuruk Ku Disini",
+      "track_id": "1sjWFctD14b2KrmiQxkk1I"
+    },
+    {
+      "album": "Sendiri Dulu",
+      "album_id": "6zJwQ56aNx800nOmY6E54I",
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "played_at": "2026-12-26T13:46:46.220000Z",
+      "track": "Perbedaan",
+      "track_id": "5TZ5s7tJ4cgqyoCfWSzXCh"
+    },
+    {
+      "album": "Java Jive II",
+      "album_id": "2X8BggPk53AohGkgeOdLJO",
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "played_at": "2026-12-26T13:41:37.831000Z",
+      "track": "Permataku",
+      "track_id": "6QSltrozphtnN4YZAro6kz"
+    },
+    {
+      "album": "Prologue",
+      "album_id": "1FlNkbhrTnMma2VkDY6t9Q",
+      "artist": "The Milk Carton Kids",
+      "artist_id": "7fxtWEwKKrFaykKItspdYg",
+      "played_at": "2026-12-25T11:25:38.268000Z",
+      "track": "Michigan",
+      "track_id": "6RGGOBfNQLOvQhyl1oG2oD"
+    },
+    {
       "album": "Beast Epic",
       "album_id": "33zayrSBdboyCyGTjtQrsw",
       "artist": "Iron & Wine",
@@ -836,69 +899,6 @@
       "played_at": "2026-12-22T15:30:37.193000Z",
       "track": "Hilang",
       "track_id": "6x6W3pWIZllA2C8vWfEfgd"
-    },
-    {
-      "album": "Sinting",
-      "album_id": "1BSAoIN24X3k6KpY6WXasg",
-      "artist": "Semora",
-      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
-      "played_at": "2026-12-22T15:26:11.252000Z",
-      "track": "Sinting",
-      "track_id": "6AwLOdadRBnVUre8IeBinh"
-    },
-    {
-      "album": "Morning Acid Rain",
-      "album_id": "2QcPs93S8H9cvmWAGK2qfr",
-      "artist": "HOME",
-      "artist_id": "05TvJ2uTExkaxykVebDcJB",
-      "played_at": "2026-12-22T15:22:21.741000Z",
-      "track": "Morning Acid Rain",
-      "track_id": "2XZ9DAIxYZJjLBesJMxugt"
-    },
-    {
-      "album": "Savanna",
-      "album_id": "7EJonBdF0Hmx4NsydKfGpA",
-      "artist": "Bialystocks",
-      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
-      "played_at": "2026-12-22T15:19:36.074000Z",
-      "track": "Flashback",
-      "track_id": "4T6NQ91roe1SKvAOn2rY2F"
-    },
-    {
-      "album": "Cigarette Daydreams",
-      "album_id": "2SzuXWVRNbWxMWIOOiVMNi",
-      "artist": "colby!",
-      "artist_id": "7hIwzGVyJCBJqYust8VyDl",
-      "played_at": "2026-12-22T15:15:21.070000Z",
-      "track": "Cigarette Daydreams",
-      "track_id": "6vG2jwdsDUIg3S0jxSYrG5"
-    },
-    {
-      "album": "Mystery of Sound",
-      "album_id": "5DxHC3AydY16KG7raLTd0X",
-      "artist": "Holy City Rollers",
-      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
-      "played_at": "2026-12-22T15:11:51.077000Z",
-      "track": "It's Only A Dream",
-      "track_id": "7s87ztOAmHZXue3EpXKvkz"
-    },
-    {
-      "album": "Relung Hangat Lara",
-      "album_id": "75d12LrXYbRZaIoBl0obra",
-      "artist": "Rafli Pradanto",
-      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
-      "played_at": "2026-12-22T15:07:16.578000Z",
-      "track": "Relung Hangat Lara",
-      "track_id": "1Q4xq8s8841rPPnTooplFK"
-    },
-    {
-      "album": "Crater in My Heart",
-      "album_id": "0pmaTqkgiNRECd1ywF6lck",
-      "artist": "WAYF BOYS",
-      "artist_id": "1jTKZZY2LPLQxovKq7vIFC",
-      "played_at": "2026-12-22T15:02:37.176000Z",
-      "track": "Crater in My Heart",
-      "track_id": "4P4fxUZA1OPWSbzl6TGUH0"
     }
   ],
   "schema_version": 2
