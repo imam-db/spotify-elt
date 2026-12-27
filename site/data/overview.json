@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 456,
+      "dated_plays": 460,
       "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.15
     },
     "365d": {
-      "dated_plays": 456,
+      "dated_plays": 460,
       "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.15
     },
     "7d": {
-      "dated_plays": 221,
-      "median_age_years": 11.0,
+      "dated_plays": 225,
+      "median_age_years": 12.0,
       "new_music_share": 0.26
     },
     "90d": {
-      "dated_plays": 456,
+      "dated_plays": 460,
       "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.15
     },
     "all": {
-      "dated_plays": 456,
+      "dated_plays": 460,
       "median_age_years": 17.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.15
     }
   },
-  "as_of": "2026-12-27T00:13:32.104000Z",
+  "as_of": "2026-12-27T00:30:49.051000Z",
   "chart": {
     "albums": [
       {
@@ -138,11 +138,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Danar",
-        "artist_id": "324cP6fYaUtaQiGyc2UViq",
-        "id": "4kM1iRXUWBgL3jYCRR5aZB",
+        "artist": "Tompi",
+        "artist_id": "3FxQst3IlItxaNPGzjl17G",
+        "id": "26dXMvMY7SSrfGfvMYFmxe",
         "movement": "new",
-        "name": "Nuansa Romansa",
+        "name": "My Happy Life",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "51kyrUsAVqUBcoDEMFkX12",
+        "id": "3FxQst3IlItxaNPGzjl17G",
         "movement": "new",
-        "name": "Hindia",
+        "name": "Tompi",
         "peak_rank": 7,
         "plays": 3,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "6UgERnTHmjk3qXM9x5vzyO",
+        "id": "51kyrUsAVqUBcoDEMFkX12",
         "movement": "new",
-        "name": "Nadhif Basalamah",
+        "name": "Hindia",
         "peak_rank": 8,
         "plays": 3,
         "previous_rank": null,
@@ -232,21 +232,21 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4LEiUm1SRbFMgfqnQTwUbQ",
+        "id": "6UgERnTHmjk3qXM9x5vzyO",
         "movement": "new",
-        "name": "Bon Iver",
+        "name": "Nadhif Basalamah",
         "peak_rank": 9,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "id": "23FAusP01zQUBEdq02lFeC",
+        "id": "18PmEN8ZiHBQlDpxrgR2xs",
         "movement": "new",
-        "name": "Memes",
+        "name": "MALIQ & D'Essentials",
         "peak_rank": 10,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -385,12 +385,12 @@
         "share": 0.38
       },
       "local": {
-        "plays": 210,
-        "share": 0.46
+        "plays": 214,
+        "share": 0.47
       },
       "unknown": {
         "plays": 71,
-        "share": 0.16
+        "share": 0.15
       }
     },
     "365d": {
@@ -399,12 +399,12 @@
         "share": 0.38
       },
       "local": {
-        "plays": 210,
-        "share": 0.46
+        "plays": 214,
+        "share": 0.47
       },
       "unknown": {
         "plays": 71,
-        "share": 0.16
+        "share": 0.15
       }
     },
     "7d": {
@@ -413,12 +413,12 @@
         "share": 0.2
       },
       "local": {
-        "plays": 106,
-        "share": 0.48
+        "plays": 110,
+        "share": 0.49
       },
       "unknown": {
         "plays": 70,
-        "share": 0.32
+        "share": 0.31
       }
     },
     "90d": {
@@ -427,12 +427,12 @@
         "share": 0.38
       },
       "local": {
-        "plays": 210,
-        "share": 0.46
+        "plays": 214,
+        "share": 0.47
       },
       "unknown": {
         "plays": 71,
-        "share": 0.16
+        "share": 0.15
       }
     },
     "all": {
@@ -441,12 +441,12 @@
         "share": 0.38
       },
       "local": {
-        "plays": 210,
-        "share": 0.46
+        "plays": 214,
+        "share": 0.47
       },
       "unknown": {
         "plays": 71,
-        "share": 0.16
+        "share": 0.15
       }
     }
   },
@@ -638,11 +638,11 @@
           ]
         },
         {
-          "artist": "Andra & The Backbone",
-          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-          "id": "4wbSuyTH7N2J9bEcQICdw3",
-          "minutes": 13.44,
-          "name": "Season 2",
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 14.14,
+          "name": "Ideologi, Sikap, Otak",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -656,16 +656,16 @@
             0,
             0,
             0,
-            3,
-            0
+            2,
+            1
           ]
         },
         {
-          "artist": "Base Jam",
-          "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "id": "47oVfzFx2G0GvcWqlArdt8",
-          "minutes": 12.67,
-          "name": "Base Jam 2",
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -679,8 +679,8 @@
             0,
             0,
             0,
-            2,
-            1
+            3,
+            0
           ]
         }
       ],
@@ -1316,11 +1316,11 @@
           ]
         },
         {
-          "artist": "Andra & The Backbone",
-          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-          "id": "4wbSuyTH7N2J9bEcQICdw3",
-          "minutes": 13.44,
-          "name": "Season 2",
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 14.14,
+          "name": "Ideologi, Sikap, Otak",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -1334,16 +1334,16 @@
             0,
             0,
             0,
-            3,
-            0
+            2,
+            1
           ]
         },
         {
-          "artist": "Base Jam",
-          "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "id": "47oVfzFx2G0GvcWqlArdt8",
-          "minutes": 12.67,
-          "name": "Base Jam 2",
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1357,8 +1357,8 @@
             0,
             0,
             0,
-            2,
-            1
+            3,
+            0
           ]
         }
       ],
@@ -2189,11 +2189,32 @@
           ]
         },
         {
+          "id": "3FxQst3IlItxaNPGzjl17G",
+          "minutes": 14.22,
+          "name": "Tompi",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ]
+        },
+        {
           "id": "4rUYk0fV0Z4pOtwVbEAyK9",
           "minutes": 13.18,
           "name": "Glenn Fredly",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2214,7 +2235,7 @@
           "minutes": 13.09,
           "name": "Hindia",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2228,27 +2249,6 @@
             0,
             1,
             3
-          ]
-        },
-        {
-          "id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "minutes": 12.73,
-          "name": "Base Jam",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            5,
-            1
           ]
         }
       ],
@@ -2672,11 +2672,11 @@
           ]
         },
         {
-          "artist": "Andra & The Backbone",
-          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-          "id": "4wbSuyTH7N2J9bEcQICdw3",
-          "minutes": 13.44,
-          "name": "Season 2",
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 14.14,
+          "name": "Ideologi, Sikap, Otak",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -2690,16 +2690,16 @@
             0,
             0,
             0,
-            3,
-            0
+            2,
+            1
           ]
         },
         {
-          "artist": "Base Jam",
-          "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "id": "47oVfzFx2G0GvcWqlArdt8",
-          "minutes": 12.67,
-          "name": "Base Jam 2",
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2713,8 +2713,8 @@
             0,
             0,
             0,
-            2,
-            1
+            3,
+            0
           ]
         }
       ],
@@ -3350,11 +3350,11 @@
           ]
         },
         {
-          "artist": "Andra & The Backbone",
-          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
-          "id": "4wbSuyTH7N2J9bEcQICdw3",
-          "minutes": 13.44,
-          "name": "Season 2",
+          "artist": "Ahmad Band",
+          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+          "id": "1Nb75qknxd4L0P5xnlZDoi",
+          "minutes": 14.14,
+          "name": "Ideologi, Sikap, Otak",
           "plays": 3,
           "rank": 9,
           "spark": [
@@ -3368,16 +3368,16 @@
             0,
             0,
             0,
-            3,
-            0
+            2,
+            1
           ]
         },
         {
-          "artist": "Base Jam",
-          "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-          "id": "47oVfzFx2G0GvcWqlArdt8",
-          "minutes": 12.67,
-          "name": "Base Jam 2",
+          "artist": "Andra & The Backbone",
+          "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+          "id": "4wbSuyTH7N2J9bEcQICdw3",
+          "minutes": 13.44,
+          "name": "Season 2",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3391,8 +3391,8 @@
             0,
             0,
             0,
-            2,
-            1
+            3,
+            0
           ]
         }
       ],
@@ -3844,6 +3844,42 @@
   },
   "recent": [
     {
+      "album": "Aku Disini Untukmu",
+      "album_id": "1ulyttRqzm7i53b0RASe0R",
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "played_at": "2026-12-27T00:30:49.051000Z",
+      "track": "Aku Disini Untukmu",
+      "track_id": "0J7eKnQIrajXmR5VePSvTx"
+    },
+    {
+      "album": "My Happy Life",
+      "album_id": "26dXMvMY7SSrfGfvMYFmxe",
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "played_at": "2026-12-27T00:26:32.051000Z",
+      "track": "Menghujam Jantungku",
+      "track_id": "6VmfI8TnfhrFHqImmvubvZ"
+    },
+    {
+      "album": "Ideologi, Sikap, Otak",
+      "album_id": "1Nb75qknxd4L0P5xnlZDoi",
+      "artist": "Ahmad Band",
+      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "played_at": "2026-12-27T00:22:58.346000Z",
+      "track": "Sudah",
+      "track_id": "4qJkRSU8wzM6dN0xXtQZWy"
+    },
+    {
+      "album": "Metamorphosis",
+      "album_id": "7K9JrYxkLfguSXabptwCUz",
+      "artist": "Ada Band",
+      "artist_id": "2owBL6a90fnWufVtP70K8f",
+      "played_at": "2026-12-27T00:18:26.820000Z",
+      "track": "Masih Sahabatku Kekasihku",
+      "track_id": "2EHQj8X7KUJrEY0svesMP5"
+    },
+    {
       "album": "Format Masa Depan",
       "album_id": "4eEU7HKuOnfbovQM9mISBy",
       "artist": "Dewa 19",
@@ -3896,42 +3932,6 @@
       "played_at": "2026-12-26T23:50:15.551000Z",
       "track": "Aduh",
       "track_id": "6zqzQuWvPU4fvgOWq9mloU"
-    },
-    {
-      "album": "MARKERS AND SUCH PENS FLASHDISKS",
-      "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
-      "artist": "Sal Priadi",
-      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
-      "played_at": "2026-12-26T23:46:58.146000Z",
-      "track": "Foto kita blur",
-      "track_id": "5POrnkQAprvkordH0kB25O"
-    },
-    {
-      "album": "Format Masa Depan",
-      "album_id": "4eEU7HKuOnfbovQM9mISBy",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-26T23:42:26.464000Z",
-      "track": "Mahameru",
-      "track_id": "7drYGCH0QN4ODrpkUW1hzd"
-    },
-    {
-      "album": "Seven Inches of Satanic Panic",
-      "album_id": "0dfSsZm64lSVeIcbcS2cYi",
-      "artist": "Ghost",
-      "artist_id": "1Qp56T7n950O3EGMsSl81D",
-      "played_at": "2026-12-26T23:33:11.651000Z",
-      "track": "Mary On A Cross",
-      "track_id": "2wBnZdVWa5jVpvYRfGU7rP"
-    },
-    {
-      "album": "The Best Of Andre Hehanussa",
-      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
-      "artist": "Andre Hehanussa",
-      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-      "played_at": "2026-12-26T14:18:03.573000Z",
-      "track": "KKEB",
-      "track_id": "71NQP11KgFDEJzzrks7wcn"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 11,
       "end": "2026-12-27",
-      "plays": 426,
+      "plays": 430,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 11,
       "end": "2026-12-27",
-      "plays": 426,
+      "plays": 430,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 384,
-    "artists": 289,
+    "albums": 385,
+    "artists": 290,
     "days_played": 12,
     "first_day": "2026-12-15",
     "last_day": "2026-12-27",
-    "minutes": 1909.62,
-    "plays": 456,
-    "tracks": 431
+    "minutes": 1926.87,
+    "plays": 460,
+    "tracks": 434
   }
 }
