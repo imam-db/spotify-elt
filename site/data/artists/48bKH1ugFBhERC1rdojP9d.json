@@ -1,0 +1,104 @@
+{
+  "albums": 7,
+  "best_chart_rank": 3,
+  "days_played": 2,
+  "first_played_at": "2026-12-17T13:46:33.784000Z",
+  "id": "48bKH1ugFBhERC1rdojP9d",
+  "last_played_at": "2026-12-27T00:13:32.104000Z",
+  "minutes": 38.11,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 8
+    }
+  ],
+  "name": "Dewa 19",
+  "peak_week": {
+    "plays": 4,
+    "week": "2026-W51"
+  },
+  "plays": 8,
+  "rank": 6,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "4eEU7HKuOnfbovQM9mISBy",
+      "name": "Format Masa Depan",
+      "plays": 2
+    },
+    {
+      "id": "0QtVlnrFMVFDTFg1NYtDOT",
+      "name": "Terbaik Terbaik",
+      "plays": 1
+    },
+    {
+      "id": "2hwNRtZyqmEcCzV47OUAlN",
+      "name": "The 2000's Greatest",
+      "plays": 1
+    },
+    {
+      "id": "1tuhzRxF6AC6vf4KAVZyo2",
+      "name": "Satu",
+      "plays": 1
+    },
+    {
+      "id": "28xoY5tybWGhCujex9PLUl",
+      "name": "Tak Kan Ada Cinta Yang Lain",
+      "plays": 1
+    },
+    {
+      "id": "0UIo7zVKOgT4CY33hpOqBU",
+      "name": "Kau Yang Kusayang",
+      "plays": 1
+    },
+    {
+      "id": "1aYiNBH11asv0vNU653O44",
+      "name": "Pandawa Lima",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "5JESuE80fvausWHjcT9QVh",
+      "name": "Aku Milikmu",
+      "plays": 1
+    },
+    {
+      "id": "3ggprg4FIiLi87bmNWyIuA",
+      "name": "Restoe Boemi",
+      "plays": 1
+    },
+    {
+      "id": "6JusI70TeT9M2O1MXyXRRv",
+      "name": "Separuh Nafas",
+      "plays": 1
+    },
+    {
+      "id": "7drYGCH0QN4ODrpkUW1hzd",
+      "name": "Mahameru",
+      "plays": 1
+    },
+    {
+      "id": "1b2jYMszVkouMDrlw8f1SA",
+      "name": "Satu",
+      "plays": 1
+    },
+    {
+      "id": "7yBLhTjRstDTodjeNiij6i",
+      "name": "Tak Kan Ada Cinta Yang Lain",
+      "plays": 1
+    },
+    {
+      "id": "5fdq6hoCr2w5KOd59yEr3J",
+      "name": "Kau Yang Kusayang",
+      "plays": 1
+    },
+    {
+      "id": "51UJt6m37i6zpHEsASEdi7",
+      "name": "Kamulah Satu - Satunya",
+      "plays": 1
+    }
+  ],
+  "tracks": 8,
+  "weeks_on_chart": 2
+}

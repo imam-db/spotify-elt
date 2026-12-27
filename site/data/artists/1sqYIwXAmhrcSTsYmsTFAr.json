@@ -1,6 +1,6 @@
 {
   "albums": 4,
-  "best_chart_rank": 14,
+  "best_chart_rank": 17,
   "days_played": 3,
   "first_played_at": "2026-12-17T13:24:19.219000Z",
   "id": "1sqYIwXAmhrcSTsYmsTFAr",
@@ -18,7 +18,7 @@
     "week": "2026-W51"
   },
   "plays": 5,
-  "rank": 9,
+  "rank": 10,
   "schema_version": 2,
   "top_albums": [
     {

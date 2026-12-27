@@ -1,6 +1,96 @@
 {
   "plays": [
     {
+      "album": "Format Masa Depan",
+      "album_id": "4eEU7HKuOnfbovQM9mISBy",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-27T00:13:32.104000Z",
+      "track": "Aku Milikmu",
+      "track_id": "5JESuE80fvausWHjcT9QVh"
+    },
+    {
+      "album": "Pejantan Tangguh",
+      "album_id": "5XDIG1UnNJ4jLVwsCFbc7l",
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "played_at": "2026-12-27T00:07:58.851000Z",
+      "track": "Itu Aku",
+      "track_id": "4idi4ZCAle2ZTsY1DDwZUM"
+    },
+    {
+      "album": "Terbaik Terbaik",
+      "album_id": "0QtVlnrFMVFDTFg1NYtDOT",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-27T00:03:19.352000Z",
+      "track": "Restoe Boemi",
+      "track_id": "3ggprg4FIiLi87bmNWyIuA"
+    },
+    {
+      "album": "Bintang Lima",
+      "album_id": "3LRdN6TlxSk6DJqpSWwdFQ",
+      "artist": "Dewa",
+      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "played_at": "2026-12-26T23:58:01.251000Z",
+      "track": "Roman Picisan",
+      "track_id": "2a9UQRKzLgWQGf4sL5XXXm"
+    },
+    {
+      "album": "The 2000's Greatest",
+      "album_id": "2hwNRtZyqmEcCzV47OUAlN",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-26T23:53:58.050000Z",
+      "track": "Separuh Nafas",
+      "track_id": "6JusI70TeT9M2O1MXyXRRv"
+    },
+    {
+      "album": "CAN MACHINES FALL IN LOVE?",
+      "album_id": "163yHPYgK5ScZO4YF1fYeB",
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "played_at": "2026-12-26T23:50:15.551000Z",
+      "track": "Aduh",
+      "track_id": "6zqzQuWvPU4fvgOWq9mloU"
+    },
+    {
+      "album": "MARKERS AND SUCH PENS FLASHDISKS",
+      "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
+      "artist": "Sal Priadi",
+      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
+      "played_at": "2026-12-26T23:46:58.146000Z",
+      "track": "Foto kita blur",
+      "track_id": "5POrnkQAprvkordH0kB25O"
+    },
+    {
+      "album": "Format Masa Depan",
+      "album_id": "4eEU7HKuOnfbovQM9mISBy",
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "played_at": "2026-12-26T23:42:26.464000Z",
+      "track": "Mahameru",
+      "track_id": "7drYGCH0QN4ODrpkUW1hzd"
+    },
+    {
+      "album": "Seven Inches of Satanic Panic",
+      "album_id": "0dfSsZm64lSVeIcbcS2cYi",
+      "artist": "Ghost",
+      "artist_id": "1Qp56T7n950O3EGMsSl81D",
+      "played_at": "2026-12-26T23:33:11.651000Z",
+      "track": "Mary On A Cross",
+      "track_id": "2wBnZdVWa5jVpvYRfGU7rP"
+    },
+    {
+      "album": "The Best Of Andre Hehanussa",
+      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
+      "artist": "Andre Hehanussa",
+      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
+      "played_at": "2026-12-26T14:18:03.573000Z",
+      "track": "KKEB",
+      "track_id": "71NQP11KgFDEJzzrks7wcn"
+    },
+    {
       "album": "Dekade",
       "album_id": "7Ldp3d33SzfLCHLbfUCAcH",
       "artist": "Chrisye",
@@ -809,96 +899,6 @@
       "played_at": "2026-12-23T05:52:19.105000Z",
       "track": "You Are My Everything",
       "track_id": "0svWBYeyQLaSswqMDl9mkM"
-    },
-    {
-      "album": "Prof Jo",
-      "album_id": "7z095HYTK1SgEbsg5RyqSE",
-      "artist": "Jo Soegono",
-      "artist_id": "4g10GFwD6GAtYbugb9Ur7p",
-      "played_at": "2026-12-23T05:45:16.803000Z",
-      "track": "Sio Nona",
-      "track_id": "3NeXQoh5xzwjUQMrvd2GCC"
-    },
-    {
-      "album": "Bossanova Indonesia",
-      "album_id": "233jUL0zXvoTrTws5GCFaH",
-      "artist": "Rafika Duri",
-      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-      "played_at": "2026-12-23T05:41:46.775000Z",
-      "track": "Tersiksa Lagi",
-      "track_id": "7dMI4ZnDnmFU7MvBBYm4tn"
-    },
-    {
-      "album": "Live from EG Music Center",
-      "album_id": "0bRwMWtVhnrTQnghNbOrur",
-      "artist": "Erwin Gutawa",
-      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
-      "played_at": "2026-12-23T05:35:55.704000Z",
-      "track": "Melayang - Live",
-      "track_id": "4gcvbJosfuTkuBDoiK3zL7"
-    },
-    {
-      "album": "Little Things from the Heart",
-      "album_id": "4M5WsPSGSbZZHf9QHuT3SZ",
-      "artist": "Indra Lesmana",
-      "artist_id": "4DnkJItO6woQAeq1eEv6c7",
-      "played_at": "2026-12-23T05:30:36.004000Z",
-      "track": "Sedalam Cintamu",
-      "track_id": "24qduxpF51czPXza8q6ymP"
-    },
-    {
-      "album": "Kau",
-      "album_id": "6gaX7RdxIPi8ZYVwa30Cs0",
-      "artist": "Ten2Five",
-      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
-      "played_at": "2026-12-23T05:26:19.555000Z",
-      "track": "Kau",
-      "track_id": "7HYdjS3uRAoW2nUVvv0QMU"
-    },
-    {
-      "album": "1st (Special Edition)",
-      "album_id": "0qG0Ij0WCn6JgWREX8eAaK",
-      "artist": "MALIQ & D'Essentials",
-      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
-      "played_at": "2026-12-23T05:21:27.443000Z",
-      "track": "Liil Thing",
-      "track_id": "4B7HlckUObfIFzhWHtfS6c"
-    },
-    {
-      "album": "Come Away With Me (Super Deluxe Edition)",
-      "album_id": "3ArSFkv4OQOosOvYTrZNIl",
-      "artist": "Norah Jones",
-      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
-      "played_at": "2026-12-23T05:17:41.353000Z",
-      "track": "Don't Know Why",
-      "track_id": "1zNXF2svmdlNxfS5XeNUgr"
-    },
-    {
-      "album": "Pull Me Closer",
-      "album_id": "0HthdrOwkpvezpuTWJn6ie",
-      "artist": "Maharani",
-      "artist_id": "4JNHXMx2g1NYT92mzEiNXz",
-      "played_at": "2026-12-22T21:56:31.646000Z",
-      "track": "Pull Me Closer",
-      "track_id": "3n3T9ZDaSUMyYC6DOIwWuJ"
-    },
-    {
-      "album": "Winter Special Single 'Snowball'",
-      "album_id": "7FUDqcLBA1GHLSGBFGnVHU",
-      "artist": "N.Flying",
-      "artist_id": "2ZmXexIJAD7PgABrj0qQRb",
-      "played_at": "2026-12-22T15:33:56.689000Z",
-      "track": "Snowball",
-      "track_id": "5V6mifJFHI5xr9Ywi9rg0f"
-    },
-    {
-      "album": "Hilang",
-      "album_id": "7isn47UifjojY9FyFClVV3",
-      "artist": "Putri Jasmin",
-      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
-      "played_at": "2026-12-22T15:30:37.193000Z",
-      "track": "Hilang",
-      "track_id": "6x6W3pWIZllA2C8vWfEfgd"
     }
   ],
   "schema_version": 2
