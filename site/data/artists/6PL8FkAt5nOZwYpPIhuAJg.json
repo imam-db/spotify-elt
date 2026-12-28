@@ -1,24 +1,24 @@
 {
   "albums": 3,
   "best_chart_rank": 1,
-  "days_played": 3,
+  "days_played": 4,
   "first_played_at": "2026-12-17T07:22:20.011000Z",
   "id": "6PL8FkAt5nOZwYpPIhuAJg",
-  "last_played_at": "2026-12-24T03:07:35.637000Z",
-  "minutes": 44.62,
+  "last_played_at": "2026-12-27T00:33:19.550000Z",
+  "minutes": 49.51,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 9
+      "plays": 10
     }
   ],
   "name": "Padi",
   "peak_week": {
-    "plays": 5,
+    "plays": 6,
     "week": "2026-W52"
   },
-  "plays": 9,
-  "rank": 4,
+  "plays": 10,
+  "rank": 3,
   "schema_version": 2,
   "top_albums": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "6mkU1z9nlxjLcmFHz7TsX1",
       "name": "Sesuatu Yang Tertunda",
-      "plays": 3
+      "plays": 4
     },
     {
       "id": "6S2yoawbVJJtaxzupYNgDw",
@@ -44,6 +44,11 @@
       "plays": 3
     },
     {
+      "id": "1oAWbr6TXkRajJKgSm1vF5",
+      "name": "Kasih Tak Sampai",
+      "plays": 2
+    },
+    {
       "id": "2YiMdiqqE2fWIYuwH8Djk3",
       "name": "Mahadewi",
       "plays": 2
@@ -56,11 +61,6 @@
     {
       "id": "0ZiMNsLNdvq4KWSPBi71DK",
       "name": "Menanti Sebuah Jawaban",
-      "plays": 1
-    },
-    {
-      "id": "1oAWbr6TXkRajJKgSm1vF5",
-      "name": "Kasih Tak Sampai",
       "plays": 1
     }
   ],

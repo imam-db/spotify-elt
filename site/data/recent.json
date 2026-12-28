@@ -1,6 +1,105 @@
 {
   "plays": [
     {
+      "album": "Bossanova Jawa I",
+      "album_id": "5597Rd3BEjEQEZi61hx9JI",
+      "artist": "Liesta",
+      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+      "played_at": "2026-12-28T00:15:18.191000Z",
+      "track": "Terminal Tirtonadi",
+      "track_id": "4zRVHzy5KpKn2eyu02jnGp"
+    },
+    {
+      "album": "Sesuatu Di Jogja 2024",
+      "album_id": "6junTshAZVlrff8I78ynop",
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "played_at": "2026-12-28T00:09:59.646000Z",
+      "track": "Sesuatu Di Jogja 2024",
+      "track_id": "3467wY1wEt54M81LkKKnnp"
+    },
+    {
+      "album": "Skool Boyz",
+      "album_id": "5gWs2mZD8eLfZ55LYTTjOL",
+      "artist": "Skool Boyz",
+      "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
+      "played_at": "2026-12-28T00:03:56.591000Z",
+      "track": "You Are the Best Thing in My Life",
+      "track_id": "3Ha2gD6TD417m2MDFUqHqz"
+    },
+    {
+      "album": "Senja Sudut Kota",
+      "album_id": "3sVoZe0ptCikuH0JKPpx0X",
+      "artist": "Samuel Cipta",
+      "artist_id": "7zJZ3KU0oAP3yxu0HzYnOc",
+      "played_at": "2026-12-27T23:59:48.365000Z",
+      "track": "Senja Sudut Kota",
+      "track_id": "27JBYWc4xN7OY4NJQ68pni"
+    },
+    {
+      "album": "Lembaran Baru",
+      "album_id": "5RQkHl9jS7irv9bWOKCLpt",
+      "artist": "FUNKOP",
+      "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+      "played_at": "2026-12-27T23:56:04.792000Z",
+      "track": "Funchopat 2",
+      "track_id": "0rRFSlThrIKpZS6M2Uj9pd"
+    },
+    {
+      "album": "Technicolor Meeting",
+      "album_id": "2yMlnktCljuLgODSNrm8Wi",
+      "artist": "Rimba",
+      "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
+      "played_at": "2026-12-27T23:52:05.293000Z",
+      "track": "Rimba Raya",
+      "track_id": "6sPYbCzVjZkfkru0llKLh2"
+    },
+    {
+      "album": "Terbang",
+      "album_id": "2NwMTh7pDQ0Tz6rXMkLG0F",
+      "artist": "The Fly",
+      "artist_id": "033CdeW2csj8cY3XYDunkH",
+      "played_at": "2026-12-27T23:48:12.292000Z",
+      "track": "Terbang 2019 Version",
+      "track_id": "2lXkLvDQeFyz7XA1tvfdcc"
+    },
+    {
+      "album": "Pemuda (Remastered 2024)",
+      "album_id": "1aewFqL1dnNUnMbcIfR5BL",
+      "artist": "Chaseiro",
+      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
+      "played_at": "2026-12-27T23:43:20.791000Z",
+      "track": "Dara - Remastered 2024",
+      "track_id": "7iSzjQxfMQ4ebgeSSPlkS1"
+    },
+    {
+      "album": "Delusi",
+      "album_id": "1vCONcpujgjSAcBBLutAHu",
+      "artist": "L.Y.O.N",
+      "artist_id": "011lDaj7WzDKxGzz3pFGHA",
+      "played_at": "2026-12-27T23:39:53.184000Z",
+      "track": "Delusi",
+      "track_id": "778gcpK6ogycvq88hEK7Zf"
+    },
+    {
+      "album": "Banyak Canda, Tapi Serius",
+      "album_id": "2pBxYlubqhBs9IXMqJQEde",
+      "artist": "Suara Kayu",
+      "artist_id": "327ipGIr9bD3MkLb2eucqC",
+      "played_at": "2026-12-27T23:34:30.492000Z",
+      "track": "Satu Frekuensi",
+      "track_id": "1C9eQfX4lEkbkVoFLcXSet"
+    },
+    {
+      "album": "Sesuatu Yang Tertunda",
+      "album_id": "6mkU1z9nlxjLcmFHz7TsX1",
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "played_at": "2026-12-27T00:33:19.550000Z",
+      "track": "Kasih Tak Sampai",
+      "track_id": "1oAWbr6TXkRajJKgSm1vF5"
+    },
+    {
       "album": "Aku Disini Untukmu",
       "album_id": "1ulyttRqzm7i53b0RASe0R",
       "artist": "MALIQ & D'Essentials",
@@ -800,105 +899,6 @@
       "played_at": "2026-12-23T13:21:08.848000Z",
       "track": "Bersenja Gurau",
       "track_id": "4DrJqdZgPBHoMNVG5iOLlG"
-    },
-    {
-      "album": "you seem pretty sad for a girl so in love",
-      "album_id": "3WZZF72ihlKPZBS4zSsNHl",
-      "artist": "Olivia Rodrigo",
-      "artist_id": "1McMsnEElThX1knmY4oliG",
-      "played_at": "2026-12-23T13:17:53.994000Z",
-      "track": "the cure",
-      "track_id": "55pBIZO1cqoldeqpp5WR7H"
-    },
-    {
-      "album": "Resonance",
-      "album_id": "6jWnV7LM5NukPD79MiXBj4",
-      "artist": "Ifan Seventeen",
-      "artist_id": "2vbWy0ntJGJ2H1erLJFMZZ",
-      "played_at": "2026-12-23T13:12:56.394000Z",
-      "track": "Jangan Paksa Rindu",
-      "track_id": "79tbBuciPV221EozY3RKQv"
-    },
-    {
-      "album": "What If I Call",
-      "album_id": "4yazxGFraz7lO9omZNEues",
-      "artist": "Alex Crichton",
-      "artist_id": "25JtC3l1STnE2GptoHKXdD",
-      "played_at": "2026-12-23T13:08:50.691000Z",
-      "track": "What If I Call",
-      "track_id": "3zBdVzYsuqVPyMk1YFiPcg"
-    },
-    {
-      "album": "Nadhif (laman berikutnya)",
-      "album_id": "6QNFAeSYHkbEuTUtQMhlnC",
-      "artist": "Nadhif Basalamah",
-      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
-      "played_at": "2026-12-23T13:06:10.193000Z",
-      "track": "kota ini tak sama tanpamu",
-      "track_id": "13CwOTXUgBugeBByE9oIWb"
-    },
-    {
-      "album": "iqro'",
-      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
-      "artist": "Raim Laode",
-      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-      "played_at": "2026-12-23T13:01:30.084000Z",
-      "track": "iqro'",
-      "track_id": "2ImWVGyYTRMi64861WCCcq"
-    },
-    {
-      "album": "I Will Fly",
-      "album_id": "6l9VG3HVqQFkBSESH8F2br",
-      "artist": "Mirriam Eka",
-      "artist_id": "245kyQmT6Bi2pNLiOSewiW",
-      "played_at": "2026-12-23T06:49:10.425000Z",
-      "track": "I Will Fly",
-      "track_id": "23g0Wr4Zb4xUN4VqYI8UiB"
-    },
-    {
-      "album": "Friends",
-      "album_id": "4UktwuqbTJJFnsuDhkf7kb",
-      "artist": "Mocca",
-      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
-      "played_at": "2026-12-23T06:35:40.199000Z",
-      "track": "Swing It Bob!",
-      "track_id": "0njlZ3O5tHVc3COQJ6B4Jw"
-    },
-    {
-      "album": "Bersatu Dalam Damai",
-      "album_id": "4yHOe38qGB5wF87CPlxdgp",
-      "artist": "Utha Likumahuwa",
-      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
-      "played_at": "2026-12-23T06:32:16.063000Z",
-      "track": "Esok Kan Masih Ada",
-      "track_id": "45O0iH1FpCfbPHKSlc5v71"
-    },
-    {
-      "album": "Good Spell",
-      "album_id": "3T7ErEDeVAjXbfleeSaTYo",
-      "artist": "Barry Likumahuwa",
-      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
-      "played_at": "2026-12-23T06:28:06.173000Z",
-      "track": "Aku & Hadirmu",
-      "track_id": "1C418Ja0Nq4ukC43WSmffS"
-    },
-    {
-      "album": "Two of a Kind",
-      "album_id": "2ClkxUky5wBksrYUcehueD",
-      "artist": "Dua Empat",
-      "artist_id": "5dPAU1hj01l7evl47KdU9L",
-      "played_at": "2026-12-23T06:21:41.964000Z",
-      "track": "For a Moment",
-      "track_id": "7xQBqTQbsrKmF8l2SE2c6m"
-    },
-    {
-      "album": "Garden Of Mimosa",
-      "album_id": "4Zh0ppuWnGFf8aSM4vZqMb",
-      "artist": "Muthia Nadhira",
-      "artist_id": "7wBJWyjzlqa8tcLeq4N3lh",
-      "played_at": "2026-12-23T06:15:35.631000Z",
-      "track": "Simpan Saja",
-      "track_id": "1SQsMiTpXb6X8fP6tiXfLs"
     }
   ],
   "schema_version": 2
