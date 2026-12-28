@@ -1,39 +1,49 @@
 {
-  "albums": 4,
+  "albums": 6,
   "best_chart_rank": 1,
   "days_played": 1,
   "first_played_at": "2026-12-28T02:54:41.442000Z",
   "id": "6sf1OnuDZM48bgFQvPkbYm",
-  "last_played_at": "2026-12-28T03:10:34.894000Z",
-  "minutes": 18.41,
+  "last_played_at": "2026-12-28T03:50:59.047000Z",
+  "minutes": 40.26,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 11
     }
   ],
   "name": "Dongker",
   "peak_week": {
-    "plays": 5,
+    "plays": 11,
     "week": "2026-W53"
   },
-  "plays": 5,
-  "rank": 11,
+  "plays": 11,
+  "rank": 3,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "4alQcP4rbpg9jQRfp5DCtZ",
+      "name": "I Don't Know and I Dongker",
+      "plays": 3
+    },
+    {
+      "id": "7dlxVHTaBEFpG8FVikgRfx",
+      "name": "Melankolia Radikal",
+      "plays": 2
+    },
+    {
+      "id": "4WPxYvft0tJ4vx1tFxUZg2",
+      "name": "Ceriwis Necis",
+      "plays": 2
+    },
     {
       "id": "62I2WcvJ92kjMQXnKfQQ99",
       "name": "Upaya Memaki",
       "plays": 2
     },
     {
-      "id": "4WPxYvft0tJ4vx1tFxUZg2",
-      "name": "Ceriwis Necis",
-      "plays": 1
-    },
-    {
-      "id": "4alQcP4rbpg9jQRfp5DCtZ",
-      "name": "I Don't Know and I Dongker",
+      "id": "0m427lJ1D0DQWE1InrS3pw",
+      "name": "Sedih Memandang Mimpi",
       "plays": 1
     },
     {
@@ -43,6 +53,36 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "4xYEJThtK88ZnqvyDjJmGa",
+      "name": "tang ting tung",
+      "plays": 1
+    },
+    {
+      "id": "4e15EYSGmknMOnXQrrRQ4Q",
+      "name": "Sedih Memandang Mimpi",
+      "plays": 1
+    },
+    {
+      "id": "0vJ3fh4hdFMVqmGXUHTKmP",
+      "name": "Lautan Bunga Warna Terang",
+      "plays": 1
+    },
+    {
+      "id": "1x56JU9KaafLH7HvxjUJAN",
+      "name": "kabur dari rumah",
+      "plays": 1
+    },
+    {
+      "id": "4sO6fCMER2FByNbcUnKkOS",
+      "name": "Metafora Berpelukan",
+      "plays": 1
+    },
+    {
+      "id": "707PaImucqTzUyMD50yce5",
+      "name": "Tuhan di Reruntuh Kota",
+      "plays": 1
+    },
     {
       "id": "7zmJB0FuFohHJki2EONggj",
       "name": "Sepenggal Sadar",
@@ -62,13 +102,8 @@
       "id": "2quaRosC1NzpHKLNKfEfWO",
       "name": "Batas Pedut",
       "plays": 1
-    },
-    {
-      "id": "5VyWqCgmRSa1o364B4UGI8",
-      "name": "Disarankan di Bandung",
-      "plays": 1
     }
   ],
-  "tracks": 5,
+  "tracks": 11,
   "weeks_on_chart": 1
 }
