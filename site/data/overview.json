@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 485,
-      "median_age_years": 17.0,
+      "dated_plays": 488,
+      "median_age_years": 16.5,
       "new_music_share": 0.15
     },
     "365d": {
-      "dated_plays": 485,
-      "median_age_years": 17.0,
+      "dated_plays": 488,
+      "median_age_years": 16.5,
       "new_music_share": 0.15
     },
     "7d": {
-      "dated_plays": 209,
+      "dated_plays": 212,
       "median_age_years": 6.0,
       "new_music_share": 0.28
     },
     "90d": {
-      "dated_plays": 485,
-      "median_age_years": 17.0,
+      "dated_plays": 488,
+      "median_age_years": 16.5,
       "new_music_share": 0.15
     },
     "all": {
-      "dated_plays": 485,
-      "median_age_years": 17.0,
+      "dated_plays": 488,
+      "median_age_years": 16.5,
       "new_music_share": 0.15
     }
   },
-  "as_of": "2026-12-28T01:14:41.392000Z",
+  "as_of": "2026-12-28T01:27:02.992000Z",
   "chart": {
     "albums": [
       {
@@ -138,11 +138,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Gery Gany",
-        "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
-        "id": "4cLrMz5zfE7JgxDLylxbvt",
+        "artist": "Robby Valentine",
+        "artist_id": "4MpKh03230fbjqA2cwsvZh",
+        "id": "00smO3DWBKWV5yjIEbdHRN",
         "movement": "new",
-        "name": "Rusuk",
+        "name": "Robby Valentine (Expanded Edition)",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4zw9fpiPphR8PBEiMLVT2e",
+        "id": "4MpKh03230fbjqA2cwsvZh",
         "movement": "new",
-        "name": "Gery Gany",
+        "name": "Robby Valentine",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -362,11 +362,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Gery Gany",
-        "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
-        "id": "6fEOGx8QEljOO88YuzgemL",
+        "artist": "Robby Valentine",
+        "artist_id": "4MpKh03230fbjqA2cwsvZh",
+        "id": "4iYDggcUrhO8h99n0gYCto",
         "movement": "new",
-        "name": "Rusuk",
+        "name": "Over And Over Again",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -385,11 +385,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 224,
+        "plays": 225,
         "share": 0.46
       },
       "unknown": {
-        "plays": 86,
+        "plays": 88,
         "share": 0.18
       }
     },
@@ -399,11 +399,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 224,
+        "plays": 225,
         "share": 0.46
       },
       "unknown": {
-        "plays": 86,
+        "plays": 88,
         "share": 0.18
       }
     },
@@ -413,11 +413,11 @@
         "share": 0.11
       },
       "local": {
-        "plays": 101,
+        "plays": 102,
         "share": 0.48
       },
       "unknown": {
-        "plays": 85,
+        "plays": 87,
         "share": 0.41
       }
     },
@@ -427,11 +427,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 224,
+        "plays": 225,
         "share": 0.46
       },
       "unknown": {
-        "plays": 86,
+        "plays": 88,
         "share": 0.18
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 224,
+        "plays": 225,
         "share": 0.46
       },
       "unknown": {
-        "plays": 86,
+        "plays": 88,
         "share": 0.18
       }
     }
@@ -3844,6 +3844,33 @@
   },
   "recent": [
     {
+      "album": "7 Sumpah",
+      "album_id": "4niN8TD0JuHFXntam03cQg",
+      "artist": "New Eta",
+      "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+      "played_at": "2026-12-28T01:27:02.992000Z",
+      "track": "7 Sumpah",
+      "track_id": "7gr8qf34LfuTCyNm74srAf"
+    },
+    {
+      "album": "Rebuttahtakembali,Vol.1",
+      "album_id": "0948C0Vllja2VD6HtRRXor",
+      "artist": "Tahta band",
+      "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+      "played_at": "2026-12-28T01:22:58.693000Z",
+      "track": "Tempat Yang Paling Indah",
+      "track_id": "3qvoAJRlQEJQL616jxpZkr"
+    },
+    {
+      "album": "Robby Valentine (Expanded Edition)",
+      "album_id": "00smO3DWBKWV5yjIEbdHRN",
+      "artist": "Robby Valentine",
+      "artist_id": "4MpKh03230fbjqA2cwsvZh",
+      "played_at": "2026-12-28T01:19:00.887000Z",
+      "track": "Over And Over Again",
+      "track_id": "4iYDggcUrhO8h99n0gYCto"
+    },
+    {
       "album": "Java Jive III",
       "album_id": "14t3aXTg38lexW5gsiWouP",
       "artist": "Java Jive",
@@ -3905,33 +3932,6 @@
       "played_at": "2026-12-28T00:48:25.863000Z",
       "track": "Rock Bergema",
       "track_id": "1qleDQcfiiYuu7D40NX5nf"
-    },
-    {
-      "album": "Gadis Manis",
-      "album_id": "2V1oAfdS3ZspmCN5C1y064",
-      "artist": "Senjien",
-      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
-      "played_at": "2026-12-28T00:43:49.892000Z",
-      "track": "Gadis Manis",
-      "track_id": "0RrHzc8wBjMf1YqocOErl8"
-    },
-    {
-      "album": "Hasratku Saja",
-      "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
-      "artist": "Harra.",
-      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
-      "played_at": "2026-12-28T00:38:18.993000Z",
-      "track": "Hasratku Saja",
-      "track_id": "2ZHlHrwrOYQUXw8tROgVTF"
-    },
-    {
-      "album": "Kenanglah",
-      "album_id": "6LBNqfGDIZRUB2gDtHYlA3",
-      "artist": "Zigaz",
-      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-      "played_at": "2026-12-28T00:34:10.292000Z",
-      "track": "Kenanglah",
-      "track_id": "2z9by5o4GZDe1OQEwXSvq4"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 12,
       "end": "2026-12-28",
-      "plays": 455,
+      "plays": 458,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 12,
       "end": "2026-12-28",
-      "plays": 455,
+      "plays": 458,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 409,
-    "artists": 312,
+    "albums": 412,
+    "artists": 315,
     "days_played": 13,
     "first_day": "2026-12-15",
     "last_day": "2026-12-28",
-    "minutes": 2032.81,
-    "plays": 485,
-    "tracks": 458
+    "minutes": 2045.15,
+    "plays": 488,
+    "tracks": 461
   }
 }

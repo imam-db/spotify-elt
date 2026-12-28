@@ -1,6 +1,33 @@
 {
   "plays": [
     {
+      "album": "7 Sumpah",
+      "album_id": "4niN8TD0JuHFXntam03cQg",
+      "artist": "New Eta",
+      "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+      "played_at": "2026-12-28T01:27:02.992000Z",
+      "track": "7 Sumpah",
+      "track_id": "7gr8qf34LfuTCyNm74srAf"
+    },
+    {
+      "album": "Rebuttahtakembali,Vol.1",
+      "album_id": "0948C0Vllja2VD6HtRRXor",
+      "artist": "Tahta band",
+      "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+      "played_at": "2026-12-28T01:22:58.693000Z",
+      "track": "Tempat Yang Paling Indah",
+      "track_id": "3qvoAJRlQEJQL616jxpZkr"
+    },
+    {
+      "album": "Robby Valentine (Expanded Edition)",
+      "album_id": "00smO3DWBKWV5yjIEbdHRN",
+      "artist": "Robby Valentine",
+      "artist_id": "4MpKh03230fbjqA2cwsvZh",
+      "played_at": "2026-12-28T01:19:00.887000Z",
+      "track": "Over And Over Again",
+      "track_id": "4iYDggcUrhO8h99n0gYCto"
+    },
+    {
       "album": "Java Jive III",
       "album_id": "14t3aXTg38lexW5gsiWouP",
       "artist": "Java Jive",
@@ -872,33 +899,6 @@
       "played_at": "2026-12-24T00:56:52.911000Z",
       "track": "Berapa Kali Kita Akan Saling Memaafkan",
       "track_id": "7c03QS94XIfcetKSNDhUdd"
-    },
-    {
-      "album": "Teh Hijau",
-      "album_id": "7A38wbAswxuZGB5aFvK9Qn",
-      "artist": "Tulus",
-      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
-      "played_at": "2026-12-24T00:52:12.410000Z",
-      "track": "Teh Hijau",
-      "track_id": "4R9G7azXaZe93KTX65P9fU"
-    },
-    {
-      "album": "Memorandum",
-      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
-      "artist": "Perunggu",
-      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-      "played_at": "2026-12-24T00:48:39.011000Z",
-      "track": "33x",
-      "track_id": "2pOLzpYmuDlcbTJUXYkPSr"
-    },
-    {
-      "album": "Memorandum",
-      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
-      "artist": "Perunggu",
-      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-      "played_at": "2026-12-24T00:41:23.787000Z",
-      "track": "Ini Abadi",
-      "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
     }
   ],
   "schema_version": 2
