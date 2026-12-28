@@ -1,0 +1,74 @@
+{
+  "albums": 4,
+  "best_chart_rank": 1,
+  "days_played": 1,
+  "first_played_at": "2026-12-28T02:54:41.442000Z",
+  "id": "6sf1OnuDZM48bgFQvPkbYm",
+  "last_played_at": "2026-12-28T03:10:34.894000Z",
+  "minutes": 18.41,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Dongker",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W53"
+  },
+  "plays": 5,
+  "rank": 11,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "62I2WcvJ92kjMQXnKfQQ99",
+      "name": "Upaya Memaki",
+      "plays": 2
+    },
+    {
+      "id": "4WPxYvft0tJ4vx1tFxUZg2",
+      "name": "Ceriwis Necis",
+      "plays": 1
+    },
+    {
+      "id": "4alQcP4rbpg9jQRfp5DCtZ",
+      "name": "I Don't Know and I Dongker",
+      "plays": 1
+    },
+    {
+      "id": "2sWnxMD4J3KUECb0YsB9jL",
+      "name": "Disarankan di Bandung (Explicit)",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "7zmJB0FuFohHJki2EONggj",
+      "name": "Sepenggal Sadar",
+      "plays": 1
+    },
+    {
+      "id": "68kSc9eXPKnr5yPCqdARWg",
+      "name": "konservasi konflik dan hal-hal yang lain (reprise)",
+      "plays": 1
+    },
+    {
+      "id": "7waJSIrn75LoYhYNw1JQ6s",
+      "name": "Merajam Dendam",
+      "plays": 1
+    },
+    {
+      "id": "2quaRosC1NzpHKLNKfEfWO",
+      "name": "Batas Pedut",
+      "plays": 1
+    },
+    {
+      "id": "5VyWqCgmRSa1o364B4UGI8",
+      "name": "Disarankan di Bandung",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 1
+}
