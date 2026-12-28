@@ -1,6 +1,6 @@
 {
-  "albums": 395,
-  "artists": 300,
+  "albums": 409,
+  "artists": 312,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -15,8 +15,8 @@
     1,
     11,
     29,
-    19,
-    19,
+    29,
+    23,
     10,
     8,
     33,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-28T00:15:18.191000Z",
-  "minutes": 1973.54,
+  "last_played_at": "2026-12-28T01:14:41.392000Z",
+  "minutes": 2032.81,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 300,
-      "plays": 471
+      "new_artists": 312,
+      "plays": 485
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 175,
-        "share": 0.37
+        "share": 0.36
       },
       "local": {
-        "plays": 218,
+        "plays": 224,
         "share": 0.46
       },
       "unknown": {
-        "plays": 78,
-        "share": 0.17
+        "plays": 86,
+        "share": 0.18
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 175,
-        "local": 218,
+        "local": 224,
         "month": "2026-12",
-        "unknown": 78
+        "unknown": 86
       }
     ],
     "top_local_artists": [
@@ -196,7 +196,7 @@
       {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
-        "plays": 8,
+        "plays": 9,
         "rank": 2
       },
       {
@@ -242,17 +242,17 @@
         "rank": 9
       },
       {
-        "id": "51kyrUsAVqUBcoDEMFkX12",
-        "name": "Hindia",
+        "id": "74gLVxOL0zRcLIpZfYS0nf",
+        "name": "Java Jive",
         "plays": 4,
         "rank": 10
       }
     ]
   },
-  "plays": 471,
+  "plays": 485,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 471,
+    "dated_plays": 485,
     "decades": [
       {
         "decade": 1960,
@@ -266,31 +266,31 @@
       },
       {
         "decade": 1980,
-        "plays": 8,
+        "plays": 9,
         "share": 0.02
       },
       {
         "decade": 1990,
-        "plays": 87,
-        "share": 0.18
+        "plays": 90,
+        "share": 0.19
       },
       {
         "decade": 2000,
-        "plays": 135,
-        "share": 0.29
+        "plays": 137,
+        "share": 0.28
       },
       {
         "decade": 2010,
-        "plays": 75,
+        "plays": 77,
         "share": 0.16
       },
       {
         "decade": 2020,
-        "plays": 159,
+        "plays": 165,
         "share": 0.34
       }
     ],
-    "mean_age_years": 15.6,
+    "mean_age_years": 15.5,
     "median_age_years": 17.0,
     "monthly": [
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 471,
+        "dated_plays": 485,
         "low_sample": false,
         "median_age_years": 17.0,
         "month": "2026-12"
@@ -488,7 +488,7 @@
     {
       "id": "14kOlzXpWXGqpmhb05NcyU",
       "name": "Kla Project",
-      "plays": 8,
+      "plays": 9,
       "rank": 5
     },
     {
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 444,
+  "tracks": 458,
   "year": 2026
 }

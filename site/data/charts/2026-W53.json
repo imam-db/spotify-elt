@@ -13,15 +13,51 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "id": "2V1oAfdS3ZspmCN5C1y064",
+      "movement": "new",
+      "name": "Gadis Manis",
+      "peak_rank": 2,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 2,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "0XCiq3SMhjLMgPYOULAhRI",
+      "movement": "new",
+      "name": "V",
+      "peak_rank": 3,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 3,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "The Fly",
       "artist_id": "033CdeW2csj8cY3XYDunkH",
       "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
       "movement": "new",
       "name": "Terbang",
-      "peak_rank": 2,
+      "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 4,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "The Cottons",
+      "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
+      "id": "2Y60nyeWqn232OvImtDWlR",
+      "movement": "new",
+      "name": "Gundah",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
       "weeks_on_chart": 1
     },
     {
@@ -30,10 +66,34 @@
       "id": "5597Rd3BEjEQEZi61hx9JI",
       "movement": "new",
       "name": "Bossanova Jawa I",
-      "peak_rank": 3,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Roxx",
+      "artist_id": "4dxp8G2IM5xkHfwLKKyRuP",
+      "id": "1Ct0Tbkx7r9KF49FVIq525",
+      "movement": "new",
+      "name": "Festival Rock Ke-V",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Ribas",
+      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+      "id": "7I3T8Nr5mXxaaNeVUlUeeH",
+      "movement": "new",
+      "name": "Ribas",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -42,10 +102,34 @@
       "id": "1vCONcpujgjSAcBBLutAHu",
       "movement": "new",
       "name": "Delusi",
-      "peak_rank": 4,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 4,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "id": "4cLrMz5zfE7JgxDLylxbvt",
+      "movement": "new",
+      "name": "Rusuk",
+      "peak_rank": 10,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Harra.",
+      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "id": "5N2QXpgn7mIWr5Pq7JTEyk",
+      "movement": "new",
+      "name": "Hasratku Saja",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -54,10 +138,22 @@
       "id": "5gWs2mZD8eLfZ55LYTTjOL",
       "movement": "new",
       "name": "Skool Boyz",
-      "peak_rank": 5,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "14t3aXTg38lexW5gsiWouP",
+      "movement": "new",
+      "name": "Java Jive III",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -66,10 +162,34 @@
       "id": "5RQkHl9jS7irv9bWOKCLpt",
       "movement": "new",
       "name": "Lembaran Baru",
-      "peak_rank": 6,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Phantom",
+      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
+      "id": "5lDbFKhkTmhtmZfqrwGbr9",
+      "movement": "new",
+      "name": "Kasmaran (Remastered 2024)",
+      "peak_rank": 15,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Hivi!",
+      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+      "id": "57J3gIZUVCLSnj3f9fWE8R",
+      "movement": "new",
+      "name": "Bermain Rintik Di Musim Hujan",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -78,10 +198,22 @@
       "id": "2yMlnktCljuLgODSNrm8Wi",
       "movement": "new",
       "name": "Technicolor Meeting",
-      "peak_rank": 7,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Zigaz",
+      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "id": "6LBNqfGDIZRUB2gDtHYlA3",
+      "movement": "new",
+      "name": "Kenanglah",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -90,34 +222,22 @@
       "id": "3sVoZe0ptCikuH0JKPpx0X",
       "movement": "new",
       "name": "Senja Sudut Kota",
-      "peak_rank": 8,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
-      "artist": "Chaseiro",
-      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
-      "id": "1aewFqL1dnNUnMbcIfR5BL",
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "id": "6cMdysrlMlbUtc4oObk5Ci",
       "movement": "new",
-      "name": "Pemuda (Remastered 2024)",
-      "peak_rank": 9,
+      "name": "Constellation",
+      "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Suara Kayu",
-      "artist_id": "327ipGIr9bD3MkLb2eucqC",
-      "id": "2pBxYlubqhBs9IXMqJQEde",
-      "movement": "new",
-      "name": "Banyak Canda, Tapi Serius",
-      "peak_rank": 10,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 10,
+      "rank": 20,
       "weeks_on_chart": 1
     }
   ],
@@ -133,9 +253,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "033CdeW2csj8cY3XYDunkH",
+      "id": "3dEgx5Jp6QjQOAkjvqsYJN",
       "movement": "new",
-      "name": "The Fly",
+      "name": "Senjien",
       "peak_rank": 2,
       "plays": 1,
       "previous_rank": null,
@@ -143,19 +263,19 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1rsoXD6LIoAS14STRaxWYt",
-      "movement": "new",
-      "name": "Liesta",
+      "id": "14kOlzXpWXGqpmhb05NcyU",
+      "movement": "up",
+      "name": "Kla Project",
       "peak_rank": 3,
       "plays": 1,
-      "previous_rank": null,
+      "previous_rank": 4,
       "rank": 3,
-      "weeks_on_chart": 1
+      "weeks_on_chart": 3
     },
     {
-      "id": "011lDaj7WzDKxGzz3pFGHA",
+      "id": "033CdeW2csj8cY3XYDunkH",
       "movement": "new",
-      "name": "L.Y.O.N",
+      "name": "The Fly",
       "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
@@ -163,9 +283,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "1HUoouYbs4mUsHyRJ6dvOu",
+      "id": "4q6wWCZAcdPF5cjP3AhOBy",
       "movement": "new",
-      "name": "Skool Boyz",
+      "name": "The Cottons",
       "peak_rank": 5,
       "plays": 1,
       "previous_rank": null,
@@ -173,9 +293,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+      "id": "1rsoXD6LIoAS14STRaxWYt",
       "movement": "new",
-      "name": "FUNKOP",
+      "name": "Liesta",
       "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
@@ -183,9 +303,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "0ejPHB5hhzjG2JtglWKjlZ",
+      "id": "4dxp8G2IM5xkHfwLKKyRuP",
       "movement": "new",
-      "name": "Rimba",
+      "name": "Roxx",
       "peak_rank": 7,
       "plays": 1,
       "previous_rank": null,
@@ -193,9 +313,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "7zJZ3KU0oAP3yxu0HzYnOc",
+      "id": "5NLjSvyYNsyX1fyVFpgaGv",
       "movement": "new",
-      "name": "Samuel Cipta",
+      "name": "Ribas",
       "peak_rank": 8,
       "plays": 1,
       "previous_rank": null,
@@ -203,9 +323,9 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "3cWhTURNoVUEdmNFzmfgms",
+      "id": "011lDaj7WzDKxGzz3pFGHA",
       "movement": "new",
-      "name": "Chaseiro",
+      "name": "L.Y.O.N",
       "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
@@ -213,13 +333,113 @@
       "weeks_on_chart": 1
     },
     {
-      "id": "327ipGIr9bD3MkLb2eucqC",
+      "id": "4zw9fpiPphR8PBEiMLVT2e",
       "movement": "new",
-      "name": "Suara Kayu",
+      "name": "Gery Gany",
       "peak_rank": 10,
       "plays": 1,
       "previous_rank": null,
       "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "movement": "new",
+      "name": "Harra.",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "1HUoouYbs4mUsHyRJ6dvOu",
+      "movement": "new",
+      "name": "Skool Boyz",
+      "peak_rank": 12,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "74gLVxOL0zRcLIpZfYS0nf",
+      "movement": "same",
+      "name": "Java Jive",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": 13,
+      "rank": 13,
+      "weeks_on_chart": 2
+    },
+    {
+      "id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+      "movement": "new",
+      "name": "FUNKOP",
+      "peak_rank": 14,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "7zIk4ub8J4RgBgtSrMxTvO",
+      "movement": "new",
+      "name": "Phantom",
+      "peak_rank": 15,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "4ubEZ6sMsrrbQChueyouCC",
+      "movement": "new",
+      "name": "Hivi!",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "0ejPHB5hhzjG2JtglWKjlZ",
+      "movement": "new",
+      "name": "Rimba",
+      "peak_rank": 17,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "movement": "new",
+      "name": "Zigaz",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "7zJZ3KU0oAP3yxu0HzYnOc",
+      "movement": "new",
+      "name": "Samuel Cipta",
+      "peak_rank": 19,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 19,
+      "weeks_on_chart": 1
+    },
+    {
+      "id": "6q7u2CQJKa5j7CpMNT66LD",
+      "movement": "new",
+      "name": "Stars and Rabbit",
+      "peak_rank": 20,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 20,
       "weeks_on_chart": 1
     }
   ],
@@ -240,15 +460,51 @@
       "weeks_on_chart": 1
     },
     {
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "id": "0RrHzc8wBjMf1YqocOErl8",
+      "movement": "new",
+      "name": "Gadis Manis",
+      "peak_rank": 2,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 2,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "5VsesTULQByUen72s7ZvpG",
+      "movement": "new",
+      "name": "Bahagia Tanpamu",
+      "peak_rank": 3,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 3,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "The Fly",
       "artist_id": "033CdeW2csj8cY3XYDunkH",
       "id": "2lXkLvDQeFyz7XA1tvfdcc",
       "movement": "new",
       "name": "Terbang 2019 Version",
-      "peak_rank": 2,
+      "peak_rank": 4,
       "plays": 1,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 4,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "The Cottons",
+      "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
+      "id": "0SElxObcnx9UAB6Mc2Xrxz",
+      "movement": "new",
+      "name": "Gundah",
+      "peak_rank": 5,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 5,
       "weeks_on_chart": 1
     },
     {
@@ -257,10 +513,34 @@
       "id": "4zRVHzy5KpKn2eyu02jnGp",
       "movement": "new",
       "name": "Terminal Tirtonadi",
-      "peak_rank": 3,
+      "peak_rank": 6,
       "plays": 1,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 6,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Roxx",
+      "artist_id": "4dxp8G2IM5xkHfwLKKyRuP",
+      "id": "1qleDQcfiiYuu7D40NX5nf",
+      "movement": "new",
+      "name": "Rock Bergema",
+      "peak_rank": 7,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 7,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Ribas",
+      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+      "id": "2XtHuYlIpR6AyyHNyFdp3J",
+      "movement": "new",
+      "name": "Sebelah Hati",
+      "peak_rank": 8,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -269,10 +549,34 @@
       "id": "778gcpK6ogycvq88hEK7Zf",
       "movement": "new",
       "name": "Delusi",
-      "peak_rank": 4,
+      "peak_rank": 9,
       "plays": 1,
       "previous_rank": null,
-      "rank": 4,
+      "rank": 9,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "id": "6fEOGx8QEljOO88YuzgemL",
+      "movement": "new",
+      "name": "Rusuk",
+      "peak_rank": 10,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 10,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Harra.",
+      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "id": "2ZHlHrwrOYQUXw8tROgVTF",
+      "movement": "new",
+      "name": "Hasratku Saja",
+      "peak_rank": 11,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -281,10 +585,22 @@
       "id": "3Ha2gD6TD417m2MDFUqHqz",
       "movement": "new",
       "name": "You Are the Best Thing in My Life",
-      "peak_rank": 5,
+      "peak_rank": 12,
       "plays": 1,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 12,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "0lIsf5gME6G3z7i1dGflDt",
+      "movement": "new",
+      "name": "Buah Hati",
+      "peak_rank": 13,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -293,10 +609,34 @@
       "id": "0rRFSlThrIKpZS6M2Uj9pd",
       "movement": "new",
       "name": "Funchopat 2",
-      "peak_rank": 6,
+      "peak_rank": 14,
       "plays": 1,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 14,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Phantom",
+      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
+      "id": "0KqwWszoNUpDUxOiMaVoa4",
+      "movement": "new",
+      "name": "Kasmaran - Remastered 2024",
+      "peak_rank": 15,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 15,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Hivi!",
+      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+      "id": "7oJ3KNewJQBc73WbRVJKiN",
+      "movement": "new",
+      "name": "Mengapa Baru Sekarang?",
+      "peak_rank": 16,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -305,10 +645,22 @@
       "id": "6sPYbCzVjZkfkru0llKLh2",
       "movement": "new",
       "name": "Rimba Raya",
-      "peak_rank": 7,
+      "peak_rank": 17,
       "plays": 1,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 17,
+      "weeks_on_chart": 1
+    },
+    {
+      "artist": "Zigaz",
+      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "id": "2z9by5o4GZDe1OQEwXSvq4",
+      "movement": "new",
+      "name": "Kenanglah",
+      "peak_rank": 18,
+      "plays": 1,
+      "previous_rank": null,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -317,34 +669,22 @@
       "id": "27JBYWc4xN7OY4NJQ68pni",
       "movement": "new",
       "name": "Senja Sudut Kota",
-      "peak_rank": 8,
+      "peak_rank": 19,
       "plays": 1,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
-      "artist": "Chaseiro",
-      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
-      "id": "7iSzjQxfMQ4ebgeSSPlkS1",
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "id": "3oL2Ss8MkEGOTWraNqKQ0U",
       "movement": "new",
-      "name": "Dara - Remastered 2024",
-      "peak_rank": 9,
+      "name": "Worth It",
+      "peak_rank": 20,
       "plays": 1,
       "previous_rank": null,
-      "rank": 9,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Suara Kayu",
-      "artist_id": "327ipGIr9bD3MkLb2eucqC",
-      "id": "1C9eQfX4lEkbkVoFLcXSet",
-      "movement": "new",
-      "name": "Satu Frekuensi",
-      "peak_rank": 10,
-      "plays": 1,
-      "previous_rank": null,
-      "rank": 10,
+      "rank": 20,
       "weeks_on_chart": 1
     }
   ],

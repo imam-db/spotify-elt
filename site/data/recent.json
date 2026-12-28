@@ -1,6 +1,132 @@
 {
   "plays": [
     {
+      "album": "Java Jive III",
+      "album_id": "14t3aXTg38lexW5gsiWouP",
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "played_at": "2026-12-28T01:14:41.392000Z",
+      "track": "Buah Hati",
+      "track_id": "0lIsf5gME6G3z7i1dGflDt"
+    },
+    {
+      "album": "Kasmaran (Remastered 2024)",
+      "album_id": "5lDbFKhkTmhtmZfqrwGbr9",
+      "artist": "Phantom",
+      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
+      "played_at": "2026-12-28T01:10:42.187000Z",
+      "track": "Kasmaran - Remastered 2024",
+      "track_id": "0KqwWszoNUpDUxOiMaVoa4"
+    },
+    {
+      "album": "V",
+      "album_id": "0XCiq3SMhjLMgPYOULAhRI",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-28T01:06:43.892000Z",
+      "track": "Bahagia Tanpamu",
+      "track_id": "5VsesTULQByUen72s7ZvpG"
+    },
+    {
+      "album": "Rusuk",
+      "album_id": "4cLrMz5zfE7JgxDLylxbvt",
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "played_at": "2026-12-28T01:01:24.791000Z",
+      "track": "Rusuk",
+      "track_id": "6fEOGx8QEljOO88YuzgemL"
+    },
+    {
+      "album": "Gundah",
+      "album_id": "2Y60nyeWqn232OvImtDWlR",
+      "artist": "The Cottons",
+      "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
+      "played_at": "2026-12-28T00:57:08.363000Z",
+      "track": "Gundah",
+      "track_id": "0SElxObcnx9UAB6Mc2Xrxz"
+    },
+    {
+      "album": "Bermain Rintik Di Musim Hujan",
+      "album_id": "57J3gIZUVCLSnj3f9fWE8R",
+      "artist": "Hivi!",
+      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+      "played_at": "2026-12-28T00:52:21.818000Z",
+      "track": "Mengapa Baru Sekarang?",
+      "track_id": "7oJ3KNewJQBc73WbRVJKiN"
+    },
+    {
+      "album": "Festival Rock Ke-V",
+      "album_id": "1Ct0Tbkx7r9KF49FVIq525",
+      "artist": "Roxx",
+      "artist_id": "4dxp8G2IM5xkHfwLKKyRuP",
+      "played_at": "2026-12-28T00:48:25.863000Z",
+      "track": "Rock Bergema",
+      "track_id": "1qleDQcfiiYuu7D40NX5nf"
+    },
+    {
+      "album": "Gadis Manis",
+      "album_id": "2V1oAfdS3ZspmCN5C1y064",
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "played_at": "2026-12-28T00:43:49.892000Z",
+      "track": "Gadis Manis",
+      "track_id": "0RrHzc8wBjMf1YqocOErl8"
+    },
+    {
+      "album": "Hasratku Saja",
+      "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
+      "artist": "Harra.",
+      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "played_at": "2026-12-28T00:38:18.993000Z",
+      "track": "Hasratku Saja",
+      "track_id": "2ZHlHrwrOYQUXw8tROgVTF"
+    },
+    {
+      "album": "Kenanglah",
+      "album_id": "6LBNqfGDIZRUB2gDtHYlA3",
+      "artist": "Zigaz",
+      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "played_at": "2026-12-28T00:34:10.292000Z",
+      "track": "Kenanglah",
+      "track_id": "2z9by5o4GZDe1OQEwXSvq4"
+    },
+    {
+      "album": "Tak Pernah Kubayangkan",
+      "album_id": "3lAhEalHEINaJ8xWQinbHO",
+      "artist": "Nindy",
+      "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+      "played_at": "2026-12-28T00:30:22.081000Z",
+      "track": "Buktikan",
+      "track_id": "2YHvzOEz9rSIZHbRIeRWzb"
+    },
+    {
+      "album": "Ribas",
+      "album_id": "7I3T8Nr5mXxaaNeVUlUeeH",
+      "artist": "Ribas",
+      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+      "played_at": "2026-12-28T00:26:55.692000Z",
+      "track": "Sebelah Hati",
+      "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
+    },
+    {
+      "album": "Constellation",
+      "album_id": "6cMdysrlMlbUtc4oObk5Ci",
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "played_at": "2026-12-28T00:22:21.791000Z",
+      "track": "Worth It",
+      "track_id": "3oL2Ss8MkEGOTWraNqKQ0U"
+    },
+    {
+      "album": "Lagu Pop Seleksi",
+      "album_id": "4K8TYLEj594a84lW6PV5Cd",
+      "artist": "Achmad Albar",
+      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
+      "played_at": "2026-12-28T00:18:46.392000Z",
+      "track": "Lenggang Puspita",
+      "track_id": "6tcW5CmPr6UBIgGDJF9srB"
+    },
+    {
       "album": "Bossanova Jawa I",
       "album_id": "5597Rd3BEjEQEZi61hx9JI",
       "artist": "Liesta",
@@ -773,132 +899,6 @@
       "played_at": "2026-12-24T00:41:23.787000Z",
       "track": "Ini Abadi",
       "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
-    },
-    {
-      "album": "Memorandum",
-      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
-      "artist": "Perunggu",
-      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-      "played_at": "2026-12-23T14:27:03.417000Z",
-      "track": "Ini Abadi",
-      "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
-    },
-    {
-      "album": "Sekian, Terima Kasih",
-      "album_id": "6xqtDhaQjqdAT9W3hYfXbI",
-      "artist": "Lealona",
-      "artist_id": "2x1DNuXSksxjEjQK8UE3WD",
-      "played_at": "2026-12-23T14:13:19.903000Z",
-      "track": "Sekian, Terima Kasih",
-      "track_id": "41jLKrK1nJisuz8JJ2t09Y"
-    },
-    {
-      "album": "Negoro Angin",
-      "album_id": "473skY7alrmJfasO5CIeDm",
-      "artist": "Denny Caknan",
-      "artist_id": "3Gr3opnAGpJiTowsTyJFWG",
-      "played_at": "2026-12-23T14:08:21.678000Z",
-      "track": "Negoro Angin",
-      "track_id": "3kfVlzPUsy7x1MiPHRuFr0"
-    },
-    {
-      "album": "Seperti Seharusnya",
-      "album_id": "4EneY8crCrt61L7siIXtkS",
-      "artist": "Noah",
-      "artist_id": "31aMmlq8isIAgojvmIwiS4",
-      "played_at": "2026-12-23T14:03:08.655000Z",
-      "track": "Separuh Aku",
-      "track_id": "4sJmv194lQKWjytpaxH1Vj"
-    },
-    {
-      "album": "Negoro Angin",
-      "album_id": "1bogPbnsyAUjFKuaUgIhPM",
-      "artist": "Muslih Fvnky",
-      "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
-      "played_at": "2026-12-23T13:58:41.848000Z",
-      "track": "Negoro Angin",
-      "track_id": "0RMd2sfxpmlZ9cP8XqP4LM"
-    },
-    {
-      "album": "iqro'",
-      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
-      "artist": "Raim Laode",
-      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-      "played_at": "2026-12-23T13:52:48.775000Z",
-      "track": "Dunia Yang Nanti",
-      "track_id": "1sVQuuvFDKu6vklPVeiUXT"
-    },
-    {
-      "album": "Selalu Ada",
-      "album_id": "1WuTbzN9znyO2Bs0HpeaDq",
-      "artist": "Ari Lasso",
-      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
-      "played_at": "2026-12-23T13:49:26.175000Z",
-      "track": "Cinta Terakhir",
-      "track_id": "7gB98EWp4p9VKxOToaqrhM"
-    },
-    {
-      "album": "Indah",
-      "album_id": "6fh3HhlvwjU2JHaIoFzQ6q",
-      "artist": "Utopia",
-      "artist_id": "4oAZA3aniPjL9XINSvj7VP",
-      "played_at": "2026-12-23T13:45:28.053000Z",
-      "track": "Hujan",
-      "track_id": "30nitOpjzC3rV54QbLHTV8"
-    },
-    {
-      "album": "Nadhif",
-      "album_id": "19zDJ0Nd8Xfv7ctcQrlT5k",
-      "artist": "Nadhif Basalamah",
-      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
-      "played_at": "2026-12-23T13:41:31.693000Z",
-      "track": "penjaga hati",
-      "track_id": "6i9Ci0IN1q1GcnhdbKU7kZ"
-    },
-    {
-      "album": "King of Soundtrack",
-      "album_id": "2nFXZYwcFX49uehczLGoFM",
-      "artist": "Nidji",
-      "artist_id": "4sEWznAKWWNcicTuLxzb6d",
-      "played_at": "2026-12-23T13:37:10.795000Z",
-      "track": "Rahasia Hati",
-      "track_id": "6zrnrcry6OHVFo3EDt6PYa"
-    },
-    {
-      "album": "Doves, '25 on Blank Canvas",
-      "album_id": "6HiRRMXgflIyrpjCiPW8rU",
-      "artist": "Hindia",
-      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
-      "played_at": "2026-12-23T13:32:59.593000Z",
-      "track": "everything u are",
-      "track_id": "5WOSNVChcadlsCRiqXE45K"
-    },
-    {
-      "album": "Teenage Dream",
-      "album_id": "06SY6Ke6mXzZHhURLVU57R",
-      "artist": "Katy Perry",
-      "artist_id": "6jJ0s89eD6GaHleKKya26X",
-      "played_at": "2026-12-23T13:29:02.641000Z",
-      "track": "The One That Got Away",
-      "track_id": "4uQY80TKE1u4ZQZQKHzVEi"
-    },
-    {
-      "album": "Titik Nadir",
-      "album_id": "0IpT1x2OIQoUuY320ayTyh",
-      "artist": "Kahitna",
-      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
-      "played_at": "2026-12-23T13:25:14.794000Z",
-      "track": "Titik Nadir (feat. Monita Tahalea)",
-      "track_id": "52m690jqpxP1tHHkRNdl5p"
-    },
-    {
-      "album": "iqro'",
-      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
-      "artist": "Raim Laode",
-      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-      "played_at": "2026-12-23T13:21:08.848000Z",
-      "track": "Bersenja Gurau",
-      "track_id": "4DrJqdZgPBHoMNVG5iOLlG"
     }
   ],
   "schema_version": 2

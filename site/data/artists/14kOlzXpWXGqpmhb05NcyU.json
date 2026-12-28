@@ -1,15 +1,15 @@
 {
-  "albums": 6,
-  "best_chart_rank": 4,
-  "days_played": 4,
+  "albums": 7,
+  "best_chart_rank": 3,
+  "days_played": 5,
   "first_played_at": "2026-12-17T13:42:34.126000Z",
   "id": "14kOlzXpWXGqpmhb05NcyU",
-  "last_played_at": "2026-12-26T13:52:14.731000Z",
-  "minutes": 40.68,
+  "last_played_at": "2026-12-28T01:06:43.892000Z",
+  "minutes": 45.99,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 8
+      "plays": 9
     }
   ],
   "name": "Kla Project",
@@ -17,7 +17,7 @@
     "plays": 4,
     "week": "2026-W51"
   },
-  "plays": 8,
+  "plays": 9,
   "rank": 5,
   "schema_version": 2,
   "top_albums": [
@@ -30,6 +30,11 @@
       "id": "4IG85ecdfWPeECMX8N35xR",
       "name": "Best Cuts",
       "plays": 2
+    },
+    {
+      "id": "0XCiq3SMhjLMgPYOULAhRI",
+      "name": "V",
+      "plays": 1
     },
     {
       "id": "3wfYK6Gea7RdjNxtxI5ZjV",
@@ -57,6 +62,11 @@
       "id": "6lAHOdZU7xlQmbjXDpNWxs",
       "name": "Gerimis (Klakustik)",
       "plays": 2
+    },
+    {
+      "id": "5VsesTULQByUen72s7ZvpG",
+      "name": "Bahagia Tanpamu",
+      "plays": 1
     },
     {
       "id": "1sjWFctD14b2KrmiQxkk1I",
@@ -89,6 +99,6 @@
       "plays": 1
     }
   ],
-  "tracks": 7,
-  "weeks_on_chart": 2
+  "tracks": 8,
+  "weeks_on_chart": 3
 }
