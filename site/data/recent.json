@@ -1,6 +1,60 @@
 {
   "plays": [
     {
+      "album": "V",
+      "album_id": "0XCiq3SMhjLMgPYOULAhRI",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-29T01:40:20.254000Z",
+      "track": "Bahagia Tanpamu",
+      "track_id": "5VsesTULQByUen72s7ZvpG"
+    },
+    {
+      "album": "Constellation",
+      "album_id": "6cMdysrlMlbUtc4oObk5Ci",
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "played_at": "2026-12-29T01:35:01.063000Z",
+      "track": "Worth It",
+      "track_id": "3oL2Ss8MkEGOTWraNqKQ0U"
+    },
+    {
+      "album": "Banyak Canda, Tapi Serius",
+      "album_id": "2pBxYlubqhBs9IXMqJQEde",
+      "artist": "Suara Kayu",
+      "artist_id": "327ipGIr9bD3MkLb2eucqC",
+      "played_at": "2026-12-29T01:31:25.599000Z",
+      "track": "Satu Frekuensi",
+      "track_id": "1C9eQfX4lEkbkVoFLcXSet"
+    },
+    {
+      "album": "Bossanova Jawa I",
+      "album_id": "5597Rd3BEjEQEZi61hx9JI",
+      "artist": "Liesta",
+      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+      "played_at": "2026-12-29T01:28:34.167000Z",
+      "track": "Terminal Tirtonadi",
+      "track_id": "4zRVHzy5KpKn2eyu02jnGp"
+    },
+    {
+      "album": "Rusuk",
+      "album_id": "4cLrMz5zfE7JgxDLylxbvt",
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "played_at": "2026-12-29T01:23:56.063000Z",
+      "track": "Rusuk",
+      "track_id": "6fEOGx8QEljOO88YuzgemL"
+    },
+    {
+      "album": "7 Sumpah",
+      "album_id": "4niN8TD0JuHFXntam03cQg",
+      "artist": "New Eta",
+      "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+      "played_at": "2026-12-29T01:19:39.655000Z",
+      "track": "7 Sumpah",
+      "track_id": "7gr8qf34LfuTCyNm74srAf"
+    },
+    {
       "album": "Hasratku Saja",
       "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
       "artist": "Harra.",
@@ -845,60 +899,6 @@
       "played_at": "2026-12-24T06:56:08.917000Z",
       "track": "Gerimis (Klakustik)",
       "track_id": "6lAHOdZU7xlQmbjXDpNWxs"
-    },
-    {
-      "album": "Dunia Baru",
-      "album_id": "04VYuY5ziVMv2sFeDeuwbT",
-      "artist": "dr.pm",
-      "artist_id": "6K8PNgfYdYhkfiOrBYaqWq",
-      "played_at": "2026-12-24T06:51:13.151000Z",
-      "track": "Pernah Mencoba",
-      "track_id": "0mer1k8L4Stpm6lev2ZqTH"
-    },
-    {
-      "album": "Menepis Bayang Kasih",
-      "album_id": "5E5yqSVl0a6p96Tx7mPBSe",
-      "artist": "Rita Effendy",
-      "artist_id": "64DCrjUnRi1h8dugMhHJQa",
-      "played_at": "2026-12-24T06:46:28.093000Z",
-      "track": "Menepis Bayang Kasih",
-      "track_id": "4efDQuKJ5Y8oOPOB8LkYxL"
-    },
-    {
-      "album": "The Best Of",
-      "album_id": "5g82ZSkKfCh7XYofaZzZmc",
-      "artist": "Rida Sita Dewi",
-      "artist_id": "38C4mwWGvG6lMeHNEDt0r7",
-      "played_at": "2026-12-24T06:40:24.543000Z",
-      "track": "Antara Kita",
-      "track_id": "15TAxS0GSCaeguieeTBkwm"
-    },
-    {
-      "album": "Selalu Untuk Selamanya",
-      "album_id": "7xNDEHpPF8hBNqK4zTzDua",
-      "artist": "Fatur",
-      "artist_id": "68v2wNmrKf1vIJp52qqiOm",
-      "played_at": "2026-12-24T06:35:24.949000Z",
-      "track": "Selalu Untuk Selamanya",
-      "track_id": "6gREixevxLKkmapABErTya"
-    },
-    {
-      "album": "Janji Hati",
-      "album_id": "4hiWH4vUeIbfuZo34aej4S",
-      "artist": "Memes",
-      "artist_id": "23FAusP01zQUBEdq02lFeC",
-      "played_at": "2026-12-24T06:31:09.504000Z",
-      "track": "Terlanjur Sayang",
-      "track_id": "37WM7OSKPSLcMvvMjWdGUp"
-    },
-    {
-      "album": "Kuingin Kembali",
-      "album_id": "6csTMn4GNFA9KwMTnlFW3C",
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "played_at": "2026-12-24T06:25:37.147000Z",
-      "track": "Kuingin Kembali",
-      "track_id": "5HA2YM7QOZDj0BCKb06skG"
     }
   ],
   "schema_version": 2

@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 522,
+      "dated_plays": 528,
       "median_age_years": 15.0,
       "new_music_share": 0.14
     },
     "365d": {
-      "dated_plays": 522,
+      "dated_plays": 528,
       "median_age_years": 15.0,
       "new_music_share": 0.14
     },
     "7d": {
-      "dated_plays": 218,
-      "median_age_years": 3.5,
+      "dated_plays": 224,
+      "median_age_years": 4.0,
       "new_music_share": 0.28
     },
     "90d": {
-      "dated_plays": 522,
+      "dated_plays": 528,
       "median_age_years": 15.0,
       "new_music_share": 0.14
     },
     "all": {
-      "dated_plays": 522,
+      "dated_plays": 528,
       "median_age_years": 15.0,
       "new_music_share": 0.14
     }
   },
-  "as_of": "2026-12-29T01:15:35.361000Z",
+  "as_of": "2026-12-29T01:40:20.254000Z",
   "chart": {
     "albums": [
       {
@@ -66,15 +66,39 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Kla Project",
+        "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "0XCiq3SMhjLMgPYOULAhRI",
+        "movement": "new",
+        "name": "V",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "The Fly",
         "artist_id": "033CdeW2csj8cY3XYDunkH",
         "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
         "movement": "new",
         "name": "Terbang",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Liesta",
+        "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+        "id": "5597Rd3BEjEQEZi61hx9JI",
+        "movement": "new",
+        "name": "Bossanova Jawa I",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +107,10 @@
         "id": "7I3T8Nr5mXxaaNeVUlUeeH",
         "movement": "new",
         "name": "Ribas",
-        "peak_rank": 5,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +119,22 @@
         "id": "1vCONcpujgjSAcBBLutAHu",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Gery Gany",
+        "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+        "id": "4cLrMz5zfE7JgxDLylxbvt",
+        "movement": "new",
+        "name": "Rusuk",
+        "peak_rank": 9,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -107,42 +143,6 @@
         "id": "5N2QXpgn7mIWr5Pq7JTEyk",
         "movement": "new",
         "name": "Hasratku Saja",
-        "peak_rank": 7,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Skool Boyz",
-        "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
-        "id": "5gWs2mZD8eLfZ55LYTTjOL",
-        "movement": "new",
-        "name": "Skool Boyz",
-        "peak_rank": 8,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "FUNKOP",
-        "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
-        "id": "5RQkHl9jS7irv9bWOKCLpt",
-        "movement": "new",
-        "name": "Lembaran Baru",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Tahta band",
-        "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
-        "id": "0948C0Vllja2VD6HtRRXor",
-        "movement": "new",
-        "name": "Rebuttahtakembali,Vol.1",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -182,19 +182,19 @@
         "weeks_on_chart": 1
       },
       {
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "movement": "same",
+        "name": "Kla Project",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": 4,
+        "rank": 4,
+        "weeks_on_chart": 3
+      },
+      {
         "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
         "name": "The Fly",
-        "peak_rank": 4,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "5NLjSvyYNsyX1fyVFpgaGv",
-        "movement": "new",
-        "name": "Ribas",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
@@ -202,9 +202,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "011lDaj7WzDKxGzz3pFGHA",
+        "id": "1rsoXD6LIoAS14STRaxWYt",
         "movement": "new",
-        "name": "L.Y.O.N",
+        "name": "Liesta",
         "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
@@ -212,9 +212,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0bPHN5TpcAXxpuPjgNbh7O",
+        "id": "5NLjSvyYNsyX1fyVFpgaGv",
         "movement": "new",
-        "name": "Harra.",
+        "name": "Ribas",
         "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1HUoouYbs4mUsHyRJ6dvOu",
+        "id": "011lDaj7WzDKxGzz3pFGHA",
         "movement": "new",
-        "name": "Skool Boyz",
+        "name": "L.Y.O.N",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+        "id": "4zw9fpiPphR8PBEiMLVT2e",
         "movement": "new",
-        "name": "FUNKOP",
+        "name": "Gery Gany",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+        "id": "0bPHN5TpcAXxpuPjgNbh7O",
         "movement": "new",
-        "name": "Tahta band",
+        "name": "Harra.",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -266,15 +266,39 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Kla Project",
+        "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+        "id": "5VsesTULQByUen72s7ZvpG",
+        "movement": "new",
+        "name": "Bahagia Tanpamu",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "The Fly",
         "artist_id": "033CdeW2csj8cY3XYDunkH",
         "id": "2lXkLvDQeFyz7XA1tvfdcc",
         "movement": "new",
         "name": "Terbang 2019 Version",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Liesta",
+        "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+        "id": "4zRVHzy5KpKn2eyu02jnGp",
+        "movement": "new",
+        "name": "Terminal Tirtonadi",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +307,10 @@
         "id": "2XtHuYlIpR6AyyHNyFdp3J",
         "movement": "new",
         "name": "Sebelah Hati",
-        "peak_rank": 3,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +319,22 @@
         "id": "778gcpK6ogycvq88hEK7Zf",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 4,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Gery Gany",
+        "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+        "id": "6fEOGx8QEljOO88YuzgemL",
+        "movement": "new",
+        "name": "Rusuk",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +343,22 @@
         "id": "2ZHlHrwrOYQUXw8tROgVTF",
         "movement": "new",
         "name": "Hasratku Saja",
-        "peak_rank": 5,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "New Eta",
+        "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+        "id": "7gr8qf34LfuTCyNm74srAf",
+        "movement": "new",
+        "name": "7 Sumpah",
+        "peak_rank": 9,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -319,54 +367,6 @@
         "id": "3Ha2gD6TD417m2MDFUqHqz",
         "movement": "new",
         "name": "You Are the Best Thing in My Life",
-        "peak_rank": 6,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "FUNKOP",
-        "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
-        "id": "0rRFSlThrIKpZS6M2Uj9pd",
-        "movement": "new",
-        "name": "Funchopat 2",
-        "peak_rank": 7,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Tahta band",
-        "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
-        "id": "3qvoAJRlQEJQL616jxpZkr",
-        "movement": "new",
-        "name": "Tempat Yang Paling Indah",
-        "peak_rank": 8,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Hivi!",
-        "artist_id": "4ubEZ6sMsrrbQChueyouCC",
-        "id": "7oJ3KNewJQBc73WbRVJKiN",
-        "movement": "new",
-        "name": "Mengapa Baru Sekarang?",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Rimba",
-        "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
-        "id": "6sPYbCzVjZkfkru0llKLh2",
-        "movement": "new",
-        "name": "Rimba Raya",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -382,28 +382,28 @@
     "30d": {
       "abroad": {
         "plays": 175,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 232,
-        "share": 0.44
+        "plays": 236,
+        "share": 0.45
       },
       "unknown": {
-        "plays": 115,
+        "plays": 117,
         "share": 0.22
       }
     },
     "365d": {
       "abroad": {
         "plays": 175,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 232,
-        "share": 0.44
+        "plays": 236,
+        "share": 0.45
       },
       "unknown": {
-        "plays": 115,
+        "plays": 117,
         "share": 0.22
       }
     },
@@ -413,39 +413,39 @@
         "share": 0.06
       },
       "local": {
-        "plays": 91,
+        "plays": 95,
         "share": 0.42
       },
       "unknown": {
-        "plays": 114,
+        "plays": 116,
         "share": 0.52
       }
     },
     "90d": {
       "abroad": {
         "plays": 175,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 232,
-        "share": 0.44
+        "plays": 236,
+        "share": 0.45
       },
       "unknown": {
-        "plays": 115,
+        "plays": 117,
         "share": 0.22
       }
     },
     "all": {
       "abroad": {
         "plays": 175,
-        "share": 0.34
+        "share": 0.33
       },
       "local": {
-        "plays": 232,
-        "share": 0.44
+        "plays": 236,
+        "share": 0.45
       },
       "unknown": {
-        "plays": 115,
+        "plays": 117,
         "share": 0.22
       }
     }
@@ -749,11 +749,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 51.3,
+          "name": "Kla Project",
+          "plays": 10,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            2
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -774,7 +795,7 @@
           "minutes": 41.4,
           "name": "Coldplay",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -788,27 +809,6 @@
             10,
             0,
             0
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 45.99,
-          "name": "Kla Project",
-          "plays": 9,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            4,
-            1
           ]
         },
         {
@@ -1013,13 +1013,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "5VsesTULQByUen72s7ZvpG",
+          "minutes": 10.62,
+          "name": "Bahagia Tanpamu",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,7 +1065,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1088,7 +1111,7 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1102,29 +1125,6 @@
             0,
             0,
             2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0,
-            0
           ]
         }
       ]
@@ -1427,11 +1427,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 51.3,
+          "name": "Kla Project",
+          "plays": 10,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            2
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1452,7 +1473,7 @@
           "minutes": 41.4,
           "name": "Coldplay",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1466,27 +1487,6 @@
             10,
             0,
             0
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 45.99,
-          "name": "Kla Project",
-          "plays": 9,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            4,
-            1
           ]
         },
         {
@@ -1691,13 +1691,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "5VsesTULQByUen72s7ZvpG",
+          "minutes": 10.62,
+          "name": "Bahagia Tanpamu",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,7 +1743,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1766,7 +1789,7 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1780,29 +1803,6 @@
             0,
             0,
             2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0,
-            0
           ]
         }
       ]
@@ -1948,13 +1948,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "0XCiq3SMhjLMgPYOULAhRI",
+          "minutes": 10.62,
+          "name": "V",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Dewa 19",
           "artist_id": "48bKH1ugFBhERC1rdojP9d",
           "id": "4eEU7HKuOnfbovQM9mISBy",
           "minutes": 10.56,
           "name": "Format Masa Depan",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 9.7,
           "name": "Terbang",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2000,29 +2023,6 @@
           "minutes": 9.61,
           "name": "MARKERS AND SUCH PENS FLASHDISKS",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "0nDCPJisoeMqIPBZu8L2Z1",
-          "minutes": 9.34,
-          "name": "Lain Dunia",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2034,7 +2034,7 @@
             0,
             0,
             0,
-            3,
+            0,
             2,
             0
           ]
@@ -2063,9 +2063,9 @@
           ]
         },
         {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 29.36,
-          "name": "Padi",
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 30.06,
+          "name": "Kla Project",
           "plays": 6,
           "rank": 2,
           "spark": [
@@ -2079,15 +2079,15 @@
             0,
             0,
             4,
-            6,
-            0
+            4,
+            2
           ]
         },
         {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 24.75,
-          "name": "Kla Project",
-          "plays": 5,
+          "id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "minutes": 29.36,
+          "name": "Padi",
+          "plays": 6,
           "rank": 3,
           "spark": [
             0,
@@ -2100,8 +2100,8 @@
             0,
             0,
             4,
-            4,
-            1
+            6,
+            0
           ]
         },
         {
@@ -2277,13 +2277,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "5VsesTULQByUen72s7ZvpG",
+          "minutes": 10.62,
+          "name": "Bahagia Tanpamu",
+          "plays": 2,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "1oAWbr6TXkRajJKgSm1vF5",
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2306,7 +2329,30 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Liesta",
+          "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+          "id": "4zRVHzy5KpKn2eyu02jnGp",
+          "minutes": 9.25,
+          "name": "Terminal Tirtonadi",
+          "plays": 2,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2329,7 +2375,7 @@
           "minutes": 9.11,
           "name": "Sebelah Hati",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2352,7 +2398,30 @@
           "minutes": 8.67,
           "name": "Delusi",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Gery Gany",
+          "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+          "id": "6fEOGx8QEljOO88YuzgemL",
+          "minutes": 8.53,
+          "name": "Rusuk",
+          "plays": 2,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2375,75 +2444,6 @@
           "minutes": 8.28,
           "name": "Hasratku Saja",
           "plays": 2,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Skool Boyz",
-          "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
-          "id": "3Ha2gD6TD417m2MDFUqHqz",
-          "minutes": 8.1,
-          "name": "You Are the Best Thing in My Life",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "FUNKOP",
-          "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
-          "id": "0rRFSlThrIKpZS6M2Uj9pd",
-          "minutes": 7.97,
-          "name": "Funchopat 2",
-          "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Tahta band",
-          "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
-          "id": "3qvoAJRlQEJQL616jxpZkr",
-          "minutes": 7.91,
-          "name": "Tempat Yang Paling Indah",
-          "plays": 2,
           "rank": 9,
           "spark": [
             0,
@@ -2461,11 +2461,11 @@
           ]
         },
         {
-          "artist": "Hivi!",
-          "artist_id": "4ubEZ6sMsrrbQChueyouCC",
-          "id": "7oJ3KNewJQBc73WbRVJKiN",
-          "minutes": 7.85,
-          "name": "Mengapa Baru Sekarang?",
+          "artist": "New Eta",
+          "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+          "id": "7gr8qf34LfuTCyNm74srAf",
+          "minutes": 8.13,
+          "name": "7 Sumpah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2783,11 +2783,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 51.3,
+          "name": "Kla Project",
+          "plays": 10,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            2
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2808,7 +2829,7 @@
           "minutes": 41.4,
           "name": "Coldplay",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2822,27 +2843,6 @@
             10,
             0,
             0
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 45.99,
-          "name": "Kla Project",
-          "plays": 9,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            4,
-            1
           ]
         },
         {
@@ -3047,13 +3047,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "5VsesTULQByUen72s7ZvpG",
+          "minutes": 10.62,
+          "name": "Bahagia Tanpamu",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,7 +3099,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3122,7 +3145,7 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3136,29 +3159,6 @@
             0,
             0,
             2
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0,
-            0
           ]
         }
       ]
@@ -3461,11 +3461,32 @@
           ]
         },
         {
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 51.3,
+          "name": "Kla Project",
+          "plays": 10,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            2
+          ]
+        },
+        {
           "id": "6PL8FkAt5nOZwYpPIhuAJg",
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3486,7 +3507,7 @@
           "minutes": 41.4,
           "name": "Coldplay",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3500,27 +3521,6 @@
             10,
             0,
             0
-          ]
-        },
-        {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 45.99,
-          "name": "Kla Project",
-          "plays": 9,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            4,
-            1
           ]
         },
         {
@@ -3725,13 +3725,36 @@
           ]
         },
         {
+          "artist": "Kla Project",
+          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+          "id": "5VsesTULQByUen72s7ZvpG",
+          "minutes": 10.62,
+          "name": "Bahagia Tanpamu",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,7 +3777,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,7 +3823,7 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3815,34 +3838,65 @@
             0,
             2
           ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0,
-            0
-          ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "V",
+      "album_id": "0XCiq3SMhjLMgPYOULAhRI",
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "played_at": "2026-12-29T01:40:20.254000Z",
+      "track": "Bahagia Tanpamu",
+      "track_id": "5VsesTULQByUen72s7ZvpG"
+    },
+    {
+      "album": "Constellation",
+      "album_id": "6cMdysrlMlbUtc4oObk5Ci",
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "played_at": "2026-12-29T01:35:01.063000Z",
+      "track": "Worth It",
+      "track_id": "3oL2Ss8MkEGOTWraNqKQ0U"
+    },
+    {
+      "album": "Banyak Canda, Tapi Serius",
+      "album_id": "2pBxYlubqhBs9IXMqJQEde",
+      "artist": "Suara Kayu",
+      "artist_id": "327ipGIr9bD3MkLb2eucqC",
+      "played_at": "2026-12-29T01:31:25.599000Z",
+      "track": "Satu Frekuensi",
+      "track_id": "1C9eQfX4lEkbkVoFLcXSet"
+    },
+    {
+      "album": "Bossanova Jawa I",
+      "album_id": "5597Rd3BEjEQEZi61hx9JI",
+      "artist": "Liesta",
+      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+      "played_at": "2026-12-29T01:28:34.167000Z",
+      "track": "Terminal Tirtonadi",
+      "track_id": "4zRVHzy5KpKn2eyu02jnGp"
+    },
+    {
+      "album": "Rusuk",
+      "album_id": "4cLrMz5zfE7JgxDLylxbvt",
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "played_at": "2026-12-29T01:23:56.063000Z",
+      "track": "Rusuk",
+      "track_id": "6fEOGx8QEljOO88YuzgemL"
+    },
+    {
+      "album": "7 Sumpah",
+      "album_id": "4niN8TD0JuHFXntam03cQg",
+      "artist": "New Eta",
+      "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+      "played_at": "2026-12-29T01:19:39.655000Z",
+      "track": "7 Sumpah",
+      "track_id": "7gr8qf34LfuTCyNm74srAf"
+    },
     {
       "album": "Hasratku Saja",
       "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-29T01:01:57.793000Z",
       "track": "Embun",
       "track_id": "7yMfhDnkgQwmXtKqitkFAr"
-    },
-    {
-      "album": "Ribas",
-      "album_id": "7I3T8Nr5mXxaaNeVUlUeeH",
-      "artist": "Ribas",
-      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
-      "played_at": "2026-12-29T00:57:19.461000Z",
-      "track": "Sebelah Hati",
-      "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
-    },
-    {
-      "album": "Pemuda (Remastered 2024)",
-      "album_id": "1aewFqL1dnNUnMbcIfR5BL",
-      "artist": "Chaseiro",
-      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
-      "played_at": "2026-12-29T00:52:45.465000Z",
-      "track": "Dara - Remastered 2024",
-      "track_id": "7iSzjQxfMQ4ebgeSSPlkS1"
-    },
-    {
-      "album": "Lagu Pop Seleksi",
-      "album_id": "4K8TYLEj594a84lW6PV5Cd",
-      "artist": "Achmad Albar",
-      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
-      "played_at": "2026-12-29T00:49:17.864000Z",
-      "track": "Lenggang Puspita",
-      "track_id": "6tcW5CmPr6UBIgGDJF9srB"
-    },
-    {
-      "album": "Senja Sudut Kota",
-      "album_id": "3sVoZe0ptCikuH0JKPpx0X",
-      "artist": "Samuel Cipta",
-      "artist_id": "7zJZ3KU0oAP3yxu0HzYnOc",
-      "played_at": "2026-12-29T00:45:49.664000Z",
-      "track": "Senja Sudut Kota",
-      "track_id": "27JBYWc4xN7OY4NJQ68pni"
-    },
-    {
-      "album": "Technicolor Meeting",
-      "album_id": "2yMlnktCljuLgODSNrm8Wi",
-      "artist": "Rimba",
-      "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
-      "played_at": "2026-12-29T00:42:06.165000Z",
-      "track": "Rimba Raya",
-      "track_id": "6sPYbCzVjZkfkru0llKLh2"
-    },
-    {
-      "album": "Bermain Rintik Di Musim Hujan",
-      "album_id": "57J3gIZUVCLSnj3f9fWE8R",
-      "artist": "Hivi!",
-      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
-      "played_at": "2026-12-29T00:38:13.137000Z",
-      "track": "Mengapa Baru Sekarang?",
-      "track_id": "7oJ3KNewJQBc73WbRVJKiN"
     }
   ],
   "schema_version": 2,
@@ -3953,13 +3953,13 @@
     "current": {
       "days": 13,
       "end": "2026-12-29",
-      "plays": 492,
+      "plays": 498,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 13,
       "end": "2026-12-29",
-      "plays": 492,
+      "plays": 498,
       "start": "2026-12-17"
     }
   },
@@ -3970,8 +3970,8 @@
     "days_played": 14,
     "first_day": "2026-12-15",
     "last_day": "2026-12-29",
-    "minutes": 2181.15,
-    "plays": 522,
+    "minutes": 2205.85,
+    "plays": 528,
     "tracks": 480
   }
 }
