@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 507,
+      "dated_plays": 522,
       "median_age_years": 15.0,
-      "new_music_share": 0.15
+      "new_music_share": 0.14
     },
     "365d": {
-      "dated_plays": 507,
+      "dated_plays": 522,
       "median_age_years": 15.0,
-      "new_music_share": 0.15
+      "new_music_share": 0.14
     },
     "7d": {
-      "dated_plays": 203,
-      "median_age_years": 3.0,
-      "new_music_share": 0.3
+      "dated_plays": 218,
+      "median_age_years": 3.5,
+      "new_music_share": 0.28
     },
     "90d": {
-      "dated_plays": 507,
+      "dated_plays": 522,
       "median_age_years": 15.0,
-      "new_music_share": 0.15
+      "new_music_share": 0.14
     },
     "all": {
-      "dated_plays": 507,
+      "dated_plays": 522,
       "median_age_years": 15.0,
-      "new_music_share": 0.15
+      "new_music_share": 0.14
     }
   },
-  "as_of": "2026-12-29T00:13:19.263000Z",
+  "as_of": "2026-12-29T01:15:35.361000Z",
   "chart": {
     "albums": [
       {
@@ -54,11 +54,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Zigaz",
-        "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-        "id": "6LBNqfGDIZRUB2gDtHYlA3",
+        "artist": "Senjien",
+        "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+        "id": "2V1oAfdS3ZspmCN5C1y064",
         "movement": "new",
-        "name": "Kenanglah",
+        "name": "Gadis Manis",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -66,11 +66,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "7dlxVHTaBEFpG8FVikgRfx",
+        "artist": "The Fly",
+        "artist_id": "033CdeW2csj8cY3XYDunkH",
+        "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
         "movement": "new",
-        "name": "Melankolia Radikal",
+        "name": "Terbang",
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
@@ -78,11 +78,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "4WPxYvft0tJ4vx1tFxUZg2",
+        "artist": "Ribas",
+        "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+        "id": "7I3T8Nr5mXxaaNeVUlUeeH",
         "movement": "new",
-        "name": "Ceriwis Necis",
+        "name": "Ribas",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
@@ -90,11 +90,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Nindy",
-        "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
-        "id": "3lAhEalHEINaJ8xWQinbHO",
+        "artist": "L.Y.O.N",
+        "artist_id": "011lDaj7WzDKxGzz3pFGHA",
+        "id": "1vCONcpujgjSAcBBLutAHu",
         "movement": "new",
-        "name": "Tak Pernah Kubayangkan",
+        "name": "Delusi",
         "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
@@ -102,11 +102,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "62I2WcvJ92kjMQXnKfQQ99",
+        "artist": "Harra.",
+        "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+        "id": "5N2QXpgn7mIWr5Pq7JTEyk",
         "movement": "new",
-        "name": "Upaya Memaki",
+        "name": "Hasratku Saja",
         "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
@@ -114,37 +114,37 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Adhitia Sofyan",
-        "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-        "id": "6junTshAZVlrff8I78ynop",
+        "artist": "Skool Boyz",
+        "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
+        "id": "5gWs2mZD8eLfZ55LYTTjOL",
         "movement": "new",
-        "name": "Sesuatu Di Jogja 2024",
+        "name": "Skool Boyz",
         "peak_rank": 8,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 8,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Senjien",
-        "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
-        "id": "2V1oAfdS3ZspmCN5C1y064",
+        "artist": "FUNKOP",
+        "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+        "id": "5RQkHl9jS7irv9bWOKCLpt",
         "movement": "new",
-        "name": "Gadis Manis",
+        "name": "Lembaran Baru",
         "peak_rank": 9,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Kla Project",
-        "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-        "id": "0XCiq3SMhjLMgPYOULAhRI",
+        "artist": "Tahta band",
+        "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+        "id": "0948C0Vllja2VD6HtRRXor",
         "movement": "new",
-        "name": "V",
+        "name": "Rebuttahtakembali,Vol.1",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -172,9 +172,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5PQrhZxL9I7l0kvMBUc5fp",
+        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "movement": "new",
-        "name": "Zigaz",
+        "name": "Senjien",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -182,9 +182,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+        "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
-        "name": "Nindy",
+        "name": "The Fly",
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
@@ -192,61 +192,61 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3UlOKNAlGyi7POSE9kyhfR",
+        "id": "5NLjSvyYNsyX1fyVFpgaGv",
         "movement": "new",
-        "name": "Adhitia Sofyan",
+        "name": "Ribas",
         "peak_rank": 5,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
       },
       {
-        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
+        "id": "011lDaj7WzDKxGzz3pFGHA",
         "movement": "new",
-        "name": "Senjien",
+        "name": "L.Y.O.N",
         "peak_rank": 6,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 6,
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
-        "movement": "down",
-        "name": "Kla Project",
-        "peak_rank": 4,
-        "plays": 1,
-        "previous_rank": 4,
+        "id": "0bPHN5TpcAXxpuPjgNbh7O",
+        "movement": "new",
+        "name": "Harra.",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
         "rank": 7,
-        "weeks_on_chart": 3
+        "weeks_on_chart": 1
       },
       {
-        "id": "033CdeW2csj8cY3XYDunkH",
+        "id": "1HUoouYbs4mUsHyRJ6dvOu",
         "movement": "new",
-        "name": "The Fly",
+        "name": "Skool Boyz",
         "peak_rank": 8,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 8,
         "weeks_on_chart": 1
       },
       {
-        "id": "7clHI88xPUtvr6Q3DRDgYy",
+        "id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
         "movement": "new",
-        "name": "Mote Soundsystem",
+        "name": "FUNKOP",
         "peak_rank": 9,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "id": "4q6wWCZAcdPF5cjP3AhOBy",
+        "id": "7BFLQOtMxZ3IwmRhIjL3Yg",
         "movement": "new",
-        "name": "The Cottons",
+        "name": "Tahta band",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -254,99 +254,15 @@
     ],
     "tracks": [
       {
-        "artist": "Zigaz",
-        "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-        "id": "2z9by5o4GZDe1OQEwXSvq4",
-        "movement": "new",
-        "name": "Kenanglah",
-        "peak_rank": 1,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 1,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Nindy",
-        "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
-        "id": "2YHvzOEz9rSIZHbRIeRWzb",
-        "movement": "new",
-        "name": "Buktikan",
-        "peak_rank": 2,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 2,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "68kSc9eXPKnr5yPCqdARWg",
-        "movement": "new",
-        "name": "konservasi konflik dan hal-hal yang lain (reprise)",
-        "peak_rank": 3,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 3,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Adhitia Sofyan",
-        "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-        "id": "3467wY1wEt54M81LkKKnnp",
-        "movement": "new",
-        "name": "Sesuatu Di Jogja 2024",
-        "peak_rank": 4,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 4,
-        "weeks_on_chart": 1
-      },
-      {
         "artist": "Senjien",
         "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "id": "0RrHzc8wBjMf1YqocOErl8",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 5,
-        "plays": 1,
+        "peak_rank": 1,
+        "plays": 2,
         "previous_rank": null,
-        "rank": 5,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Kla Project",
-        "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-        "id": "5VsesTULQByUen72s7ZvpG",
-        "movement": "new",
-        "name": "Bahagia Tanpamu",
-        "peak_rank": 6,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "4e15EYSGmknMOnXQrrRQ4Q",
-        "movement": "new",
-        "name": "Sedih Memandang Mimpi",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Sounds From The Corner",
-        "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-        "id": "7lysbGTFsuLDumupXHkJ34",
-        "movement": "new",
-        "name": "Dengarkan Tanah - Live di Gema Loka",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
+        "rank": 1,
         "weeks_on_chart": 1
       },
       {
@@ -355,20 +271,104 @@
         "id": "2lXkLvDQeFyz7XA1tvfdcc",
         "movement": "new",
         "name": "Terbang 2019 Version",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Ribas",
+        "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+        "id": "2XtHuYlIpR6AyyHNyFdp3J",
+        "movement": "new",
+        "name": "Sebelah Hati",
+        "peak_rank": 3,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "L.Y.O.N",
+        "artist_id": "011lDaj7WzDKxGzz3pFGHA",
+        "id": "778gcpK6ogycvq88hEK7Zf",
+        "movement": "new",
+        "name": "Delusi",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Harra.",
+        "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+        "id": "2ZHlHrwrOYQUXw8tROgVTF",
+        "movement": "new",
+        "name": "Hasratku Saja",
+        "peak_rank": 5,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Skool Boyz",
+        "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
+        "id": "3Ha2gD6TD417m2MDFUqHqz",
+        "movement": "new",
+        "name": "You Are the Best Thing in My Life",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "FUNKOP",
+        "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+        "id": "0rRFSlThrIKpZS6M2Uj9pd",
+        "movement": "new",
+        "name": "Funchopat 2",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 7,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Tahta band",
+        "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+        "id": "3qvoAJRlQEJQL616jxpZkr",
+        "movement": "new",
+        "name": "Tempat Yang Paling Indah",
+        "peak_rank": 8,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 8,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Hivi!",
+        "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+        "id": "7oJ3KNewJQBc73WbRVJKiN",
+        "movement": "new",
+        "name": "Mengapa Baru Sekarang?",
         "peak_rank": 9,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 9,
         "weeks_on_chart": 1
       },
       {
-        "artist": "Mote Soundsystem",
-        "artist_id": "7clHI88xPUtvr6Q3DRDgYy",
-        "id": "4KmOuamfQQaP4cnxhU8QcE",
+        "artist": "Rimba",
+        "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
+        "id": "6sPYbCzVjZkfkru0llKLh2",
         "movement": "new",
-        "name": "Sepenggal Sadar",
+        "name": "Rimba Raya",
         "peak_rank": 10,
-        "plays": 1,
+        "plays": 2,
         "previous_rank": null,
         "rank": 10,
         "weeks_on_chart": 1
@@ -382,29 +382,29 @@
     "30d": {
       "abroad": {
         "plays": 175,
-        "share": 0.35
+        "share": 0.34
       },
       "local": {
-        "plays": 226,
-        "share": 0.45
+        "plays": 232,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 106,
-        "share": 0.21
+        "plays": 115,
+        "share": 0.22
       }
     },
     "365d": {
       "abroad": {
         "plays": 175,
-        "share": 0.35
+        "share": 0.34
       },
       "local": {
-        "plays": 226,
-        "share": 0.45
+        "plays": 232,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 106,
-        "share": 0.21
+        "plays": 115,
+        "share": 0.22
       }
     },
     "7d": {
@@ -413,40 +413,40 @@
         "share": 0.06
       },
       "local": {
-        "plays": 85,
+        "plays": 91,
         "share": 0.42
       },
       "unknown": {
-        "plays": 105,
+        "plays": 114,
         "share": 0.52
       }
     },
     "90d": {
       "abroad": {
         "plays": 175,
-        "share": 0.35
+        "share": 0.34
       },
       "local": {
-        "plays": 226,
-        "share": 0.45
+        "plays": 232,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 106,
-        "share": 0.21
+        "plays": 115,
+        "share": 0.22
       }
     },
     "all": {
       "abroad": {
         "plays": 175,
-        "share": 0.35
+        "share": 0.34
       },
       "local": {
-        "plays": 226,
-        "share": 0.45
+        "plays": 232,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 106,
-        "share": 0.21
+        "plays": 115,
+        "share": 0.22
       }
     }
   },
@@ -990,13 +990,36 @@
           ]
         },
         {
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "0RrHzc8wBjMf1YqocOErl8",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1019,7 +1042,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,29 +1065,6 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
           "rank": 8,
           "spark": [
             0,
@@ -1076,17 +1076,17 @@
             0,
             0,
             0,
-            2,
             0,
+            2,
             0
           ]
         },
         {
-          "artist": "Boomerang",
-          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-          "id": "2y9L7Aibzu9wvVUhWYERvg",
-          "minutes": 9.63,
-          "name": "Kisah",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -1099,17 +1099,17 @@
             0,
             0,
             0,
-            2,
             0,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "0YXvBsyi6PWxVva36Ducsa",
-          "minutes": 9.62,
-          "name": "Aku Cinta Kau dan Dia",
+          "artist": "Rafika Duri",
+          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+          "id": "0BunGQl83pcs99Gx6YgGNX",
+          "minutes": 9.66,
+          "name": "Semesra Pesona",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1668,13 +1668,36 @@
           ]
         },
         {
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "0RrHzc8wBjMf1YqocOErl8",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1697,7 +1720,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,29 +1743,6 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
           "rank": 8,
           "spark": [
             0,
@@ -1754,17 +1754,17 @@
             0,
             0,
             0,
-            2,
             0,
+            2,
             0
           ]
         },
         {
-          "artist": "Boomerang",
-          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-          "id": "2y9L7Aibzu9wvVUhWYERvg",
-          "minutes": 9.63,
-          "name": "Kisah",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -1777,17 +1777,17 @@
             0,
             0,
             0,
-            2,
             0,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "0YXvBsyi6PWxVva36Ducsa",
-          "minutes": 9.62,
-          "name": "Aku Cinta Kau dan Dia",
+          "artist": "Rafika Duri",
+          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+          "id": "0BunGQl83pcs99Gx6YgGNX",
+          "minutes": 9.66,
+          "name": "Semesra Pesona",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1925,13 +1925,36 @@
           ]
         },
         {
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "2V1oAfdS3ZspmCN5C1y064",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
+          "plays": 2,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Dewa 19",
           "artist_id": "48bKH1ugFBhERC1rdojP9d",
           "id": "4eEU7HKuOnfbovQM9mISBy",
           "minutes": 10.56,
           "name": "Format Masa Depan",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1948,13 +1971,36 @@
           ]
         },
         {
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
+          "minutes": 9.7,
+          "name": "Terbang",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Sal Priadi",
           "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
           "id": "5uAcLj2EJLtQtKMyDYCI0Q",
           "minutes": 9.61,
           "name": "MARKERS AND SUCH PENS FLASHDISKS",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1977,52 +2023,6 @@
           "minutes": 9.34,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Gigi",
-          "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
-          "id": "7k1RXUC0IFDBwrIyM81HZD",
-          "minutes": 9.28,
-          "name": "The Best Of Gigi",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Chrisye",
-          "artist_id": "2NteKKMj3takKR3ABTd279",
-          "id": "7Ldp3d33SzfLCHLbfUCAcH",
-          "minutes": 8.84,
-          "name": "Dekade",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2034,7 +2034,7 @@
             0,
             0,
             0,
-            0,
+            3,
             2,
             0
           ]
@@ -2254,11 +2254,11 @@
       ],
       "tracks": [
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "0RrHzc8wBjMf1YqocOErl8",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
           "plays": 2,
           "rank": 1,
           "spark": [
@@ -2272,16 +2272,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "6v5RJuJ9yhvaXkMXMeMZBw",
-          "minutes": 7.73,
-          "name": "Ini Abadi",
+          "artist": "Padi",
+          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+          "id": "1oAWbr6TXkRajJKgSm1vF5",
+          "minutes": 9.78,
+          "name": "Kasih Tak Sampai",
           "plays": 2,
           "rank": 2,
           "spark": [
@@ -2300,11 +2300,11 @@
           ]
         },
         {
-          "artist": "Zigaz",
-          "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-          "id": "2z9by5o4GZDe1OQEwXSvq4",
-          "minutes": 7.59,
-          "name": "Kenanglah",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 3,
           "spark": [
@@ -2323,11 +2323,11 @@
           ]
         },
         {
-          "artist": "Nindy",
-          "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
-          "id": "2YHvzOEz9rSIZHbRIeRWzb",
-          "minutes": 6.86,
-          "name": "Buktikan",
+          "artist": "Ribas",
+          "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+          "id": "2XtHuYlIpR6AyyHNyFdp3J",
+          "minutes": 9.11,
+          "name": "Sebelah Hati",
           "plays": 2,
           "rank": 4,
           "spark": [
@@ -2346,12 +2346,12 @@
           ]
         },
         {
-          "artist": "Dongker",
-          "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-          "id": "68kSc9eXPKnr5yPCqdARWg",
-          "minutes": 10.31,
-          "name": "konservasi konflik dan hal-hal yang lain (reprise)",
-          "plays": 1,
+          "artist": "L.Y.O.N",
+          "artist_id": "011lDaj7WzDKxGzz3pFGHA",
+          "id": "778gcpK6ogycvq88hEK7Zf",
+          "minutes": 8.67,
+          "name": "Delusi",
+          "plays": 2,
           "rank": 5,
           "spark": [
             0,
@@ -2365,16 +2365,16 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "2pOLzpYmuDlcbTJUXYkPSr",
-          "minutes": 7.25,
-          "name": "33x",
-          "plays": 1,
+          "artist": "Harra.",
+          "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+          "id": "2ZHlHrwrOYQUXw8tROgVTF",
+          "minutes": 8.28,
+          "name": "Hasratku Saja",
+          "plays": 2,
           "rank": 6,
           "spark": [
             0,
@@ -2387,17 +2387,17 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Eldhy Victor",
-          "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
-          "id": "0svWBYeyQLaSswqMDl9mkM",
-          "minutes": 6.71,
-          "name": "You Are My Everything",
-          "plays": 1,
+          "artist": "Skool Boyz",
+          "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
+          "id": "3Ha2gD6TD417m2MDFUqHqz",
+          "minutes": 8.1,
+          "name": "You Are the Best Thing in My Life",
+          "plays": 2,
           "rank": 7,
           "spark": [
             0,
@@ -2410,17 +2410,17 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Bon Iver",
-          "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
-          "id": "20AC70RUlVz6A6dCcQ5tRS",
-          "minutes": 6.69,
-          "name": "Re: Stacks",
-          "plays": 1,
+          "artist": "FUNKOP",
+          "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+          "id": "0rRFSlThrIKpZS6M2Uj9pd",
+          "minutes": 7.97,
+          "name": "Funchopat 2",
+          "plays": 2,
           "rank": 8,
           "spark": [
             0,
@@ -2433,17 +2433,17 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Karimata",
-          "artist_id": "3uml27dlkZH4fmfJnMOty7",
-          "id": "0q95NH1xL4xUeyB0oNwUzg",
-          "minutes": 6.6,
-          "name": "Rainy Days And You",
-          "plays": 1,
+          "artist": "Tahta band",
+          "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+          "id": "3qvoAJRlQEJQL616jxpZkr",
+          "minutes": 7.91,
+          "name": "Tempat Yang Paling Indah",
+          "plays": 2,
           "rank": 9,
           "spark": [
             0,
@@ -2456,17 +2456,17 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Memes",
-          "artist_id": "23FAusP01zQUBEdq02lFeC",
-          "id": "1zUL1arxsMZNhEdIwXH0kU",
-          "minutes": 6.32,
-          "name": "Pesawatku",
-          "plays": 1,
+          "artist": "Hivi!",
+          "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+          "id": "7oJ3KNewJQBc73WbRVJKiN",
+          "minutes": 7.85,
+          "name": "Mengapa Baru Sekarang?",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2479,8 +2479,8 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            2
           ]
         }
       ]
@@ -3024,13 +3024,36 @@
           ]
         },
         {
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "0RrHzc8wBjMf1YqocOErl8",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3053,7 +3076,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,29 +3099,6 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
           "rank": 8,
           "spark": [
             0,
@@ -3110,17 +3110,17 @@
             0,
             0,
             0,
-            2,
             0,
+            2,
             0
           ]
         },
         {
-          "artist": "Boomerang",
-          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-          "id": "2y9L7Aibzu9wvVUhWYERvg",
-          "minutes": 9.63,
-          "name": "Kisah",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -3133,17 +3133,17 @@
             0,
             0,
             0,
-            2,
             0,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "0YXvBsyi6PWxVva36Ducsa",
-          "minutes": 9.62,
-          "name": "Aku Cinta Kau dan Dia",
+          "artist": "Rafika Duri",
+          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+          "id": "0BunGQl83pcs99Gx6YgGNX",
+          "minutes": 9.66,
+          "name": "Semesra Pesona",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3702,13 +3702,36 @@
           ]
         },
         {
+          "artist": "Senjien",
+          "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "id": "0RrHzc8wBjMf1YqocOErl8",
+          "minutes": 11.01,
+          "name": "Gadis Manis",
+          "plays": 2,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Iwa K",
           "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
           "id": "5HA2YM7QOZDj0BCKb06skG",
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3731,7 +3754,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,29 +3777,6 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
-          "artist": "Rafika Duri",
-          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
-          "id": "0BunGQl83pcs99Gx6YgGNX",
-          "minutes": 9.66,
-          "name": "Semesra Pesona",
-          "plays": 2,
           "rank": 8,
           "spark": [
             0,
@@ -3788,17 +3788,17 @@
             0,
             0,
             0,
-            2,
             0,
+            2,
             0
           ]
         },
         {
-          "artist": "Boomerang",
-          "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-          "id": "2y9L7Aibzu9wvVUhWYERvg",
-          "minutes": 9.63,
-          "name": "Kisah",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 9,
           "spark": [
@@ -3811,17 +3811,17 @@
             0,
             0,
             0,
-            2,
             0,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "0YXvBsyi6PWxVva36Ducsa",
-          "minutes": 9.62,
-          "name": "Aku Cinta Kau dan Dia",
+          "artist": "Rafika Duri",
+          "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+          "id": "0BunGQl83pcs99Gx6YgGNX",
+          "minutes": 9.66,
+          "name": "Semesra Pesona",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Tak Pernah Kubayangkan",
-      "album_id": "3lAhEalHEINaJ8xWQinbHO",
-      "artist": "Nindy",
-      "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
-      "played_at": "2026-12-29T00:13:19.263000Z",
-      "track": "Buktikan",
-      "track_id": "2YHvzOEz9rSIZHbRIeRWzb"
+      "album": "Hasratku Saja",
+      "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
+      "artist": "Harra.",
+      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "played_at": "2026-12-29T01:15:35.361000Z",
+      "track": "Hasratku Saja",
+      "track_id": "2ZHlHrwrOYQUXw8tROgVTF"
     },
     {
-      "album": "Kenanglah",
-      "album_id": "6LBNqfGDIZRUB2gDtHYlA3",
-      "artist": "Zigaz",
-      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-      "played_at": "2026-12-29T00:09:52.963000Z",
-      "track": "Kenanglah",
-      "track_id": "2z9by5o4GZDe1OQEwXSvq4"
+      "album": "Gadis Manis",
+      "album_id": "2V1oAfdS3ZspmCN5C1y064",
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "played_at": "2026-12-29T01:11:26.563000Z",
+      "track": "Gadis Manis",
+      "track_id": "0RrHzc8wBjMf1YqocOErl8"
     },
     {
-      "album": "Dongker di Gema Loka (Live di Gema Loka)",
-      "album_id": "09ieE3d8evT7u4BP8CaLBl",
-      "artist": "Sounds From The Corner",
-      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-      "played_at": "2026-12-28T03:51:28.737000Z",
-      "track": "Di Neraka - Live di Gema Loka",
-      "track_id": "5Shj3gtnJsfbpK4DrYITFA"
+      "album": "Rebuttahtakembali,Vol.1",
+      "album_id": "0948C0Vllja2VD6HtRRXor",
+      "artist": "Tahta band",
+      "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+      "played_at": "2026-12-29T01:05:55.651000Z",
+      "track": "Tempat Yang Paling Indah",
+      "track_id": "3qvoAJRlQEJQL616jxpZkr"
     },
     {
-      "album": "I Don't Know and I Dongker",
-      "album_id": "4alQcP4rbpg9jQRfp5DCtZ",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:50:59.047000Z",
-      "track": "tang ting tung",
-      "track_id": "4xYEJThtK88ZnqvyDjJmGa"
+      "album": "New Beginning '09",
+      "album_id": "5KCoanYDWF8LFCwXND4ykz",
+      "artist": "The Moon",
+      "artist_id": "3V0QXa0lUPw2C8uOv8nInC",
+      "played_at": "2026-12-29T01:01:57.793000Z",
+      "track": "Embun",
+      "track_id": "7yMfhDnkgQwmXtKqitkFAr"
     },
     {
-      "album": "Sedih Memandang Mimpi",
-      "album_id": "0m427lJ1D0DQWE1InrS3pw",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:48:12.803000Z",
-      "track": "Sedih Memandang Mimpi",
-      "track_id": "4e15EYSGmknMOnXQrrRQ4Q"
+      "album": "Ribas",
+      "album_id": "7I3T8Nr5mXxaaNeVUlUeeH",
+      "artist": "Ribas",
+      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+      "played_at": "2026-12-29T00:57:19.461000Z",
+      "track": "Sebelah Hati",
+      "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
     },
     {
-      "album": "Melankolia Radikal",
-      "album_id": "7dlxVHTaBEFpG8FVikgRfx",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:42:57.672000Z",
-      "track": "Lautan Bunga Warna Terang",
-      "track_id": "0vJ3fh4hdFMVqmGXUHTKmP"
+      "album": "Pemuda (Remastered 2024)",
+      "album_id": "1aewFqL1dnNUnMbcIfR5BL",
+      "artist": "Chaseiro",
+      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
+      "played_at": "2026-12-29T00:52:45.465000Z",
+      "track": "Dara - Remastered 2024",
+      "track_id": "7iSzjQxfMQ4ebgeSSPlkS1"
     },
     {
-      "album": "Dongker di Gema Loka (Live di Gema Loka)",
-      "album_id": "09ieE3d8evT7u4BP8CaLBl",
-      "artist": "Sounds From The Corner",
-      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-      "played_at": "2026-12-28T03:38:27.263000Z",
-      "track": "Bertaruh Pada Api - Live di Gema Loka",
-      "track_id": "4mVGxpPMWWOvDvVP6mcToy"
+      "album": "Lagu Pop Seleksi",
+      "album_id": "4K8TYLEj594a84lW6PV5Cd",
+      "artist": "Achmad Albar",
+      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
+      "played_at": "2026-12-29T00:49:17.864000Z",
+      "track": "Lenggang Puspita",
+      "track_id": "6tcW5CmPr6UBIgGDJF9srB"
     },
     {
-      "album": "Dongker di Gema Loka (Live di Gema Loka)",
-      "album_id": "09ieE3d8evT7u4BP8CaLBl",
-      "artist": "Sounds From The Corner",
-      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-      "played_at": "2026-12-28T03:33:46.371000Z",
-      "track": "Dengarkan Tanah - Live di Gema Loka",
-      "track_id": "7lysbGTFsuLDumupXHkJ34"
+      "album": "Senja Sudut Kota",
+      "album_id": "3sVoZe0ptCikuH0JKPpx0X",
+      "artist": "Samuel Cipta",
+      "artist_id": "7zJZ3KU0oAP3yxu0HzYnOc",
+      "played_at": "2026-12-29T00:45:49.664000Z",
+      "track": "Senja Sudut Kota",
+      "track_id": "27JBYWc4xN7OY4NJQ68pni"
     },
     {
-      "album": "I Don't Know and I Dongker",
-      "album_id": "4alQcP4rbpg9jQRfp5DCtZ",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:28:47.072000Z",
-      "track": "kabur dari rumah",
-      "track_id": "1x56JU9KaafLH7HvxjUJAN"
+      "album": "Technicolor Meeting",
+      "album_id": "2yMlnktCljuLgODSNrm8Wi",
+      "artist": "Rimba",
+      "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
+      "played_at": "2026-12-29T00:42:06.165000Z",
+      "track": "Rimba Raya",
+      "track_id": "6sPYbCzVjZkfkru0llKLh2"
     },
     {
-      "album": "Sepenggal Sadar",
-      "album_id": "1aPRcIYE1vNckaYEqJIF1T",
-      "artist": "Mote Soundsystem",
-      "artist_id": "7clHI88xPUtvr6Q3DRDgYy",
-      "played_at": "2026-12-28T03:25:21.852000Z",
-      "track": "Sepenggal Sadar",
-      "track_id": "4KmOuamfQQaP4cnxhU8QcE"
+      "album": "Bermain Rintik Di Musim Hujan",
+      "album_id": "57J3gIZUVCLSnj3f9fWE8R",
+      "artist": "Hivi!",
+      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+      "played_at": "2026-12-29T00:38:13.137000Z",
+      "track": "Mengapa Baru Sekarang?",
+      "track_id": "7oJ3KNewJQBc73WbRVJKiN"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 13,
       "end": "2026-12-29",
-      "plays": 477,
+      "plays": 492,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 13,
       "end": "2026-12-29",
-      "plays": 477,
+      "plays": 492,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 421,
-    "artists": 319,
+    "albums": 423,
+    "artists": 321,
     "days_played": 14,
     "first_day": "2026-12-15",
     "last_day": "2026-12-29",
-    "minutes": 2119.01,
-    "plays": 507,
-    "tracks": 478
+    "minutes": 2181.15,
+    "plays": 522,
+    "tracks": 480
   }
 }

@@ -1,6 +1,6 @@
 {
-  "albums": 421,
-  "artists": 319,
+  "albums": 423,
+  "artists": 321,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -15,8 +15,8 @@
     1,
     11,
     29,
+    42,
     31,
-    27,
     13,
     21,
     33,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-29T00:13:19.263000Z",
-  "minutes": 2119.01,
+  "last_played_at": "2026-12-29T01:15:35.361000Z",
+  "minutes": 2181.15,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,23 +93,23 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 319,
-      "plays": 507
+      "new_artists": 321,
+      "plays": 522
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
         "plays": 175,
-        "share": 0.35
+        "share": 0.34
       },
       "local": {
-        "plays": 226,
-        "share": 0.45
+        "plays": 232,
+        "share": 0.44
       },
       "unknown": {
-        "plays": 106,
-        "share": 0.21
+        "plays": 115,
+        "share": 0.22
       }
     },
     "monthly": [
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 175,
-        "local": 226,
+        "local": 232,
         "month": "2026-12",
-        "unknown": 106
+        "unknown": 115
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 507,
+  "plays": 522,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 507,
+    "dated_plays": 522,
     "decades": [
       {
         "decade": 1960,
@@ -261,33 +261,33 @@
       },
       {
         "decade": 1970,
-        "plays": 6,
+        "plays": 7,
         "share": 0.01
       },
       {
         "decade": 1980,
-        "plays": 9,
+        "plays": 10,
         "share": 0.02
       },
       {
         "decade": 1990,
-        "plays": 91,
+        "plays": 92,
         "share": 0.18
       },
       {
         "decade": 2000,
-        "plays": 138,
+        "plays": 142,
         "share": 0.27
       },
       {
         "decade": 2010,
-        "plays": 82,
+        "plays": 83,
         "share": 0.16
       },
       {
         "decade": 2020,
-        "plays": 180,
-        "share": 0.35
+        "plays": 187,
+        "share": 0.36
       }
     ],
     "mean_age_years": 15.1,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 507,
+        "dated_plays": 522,
         "low_sample": false,
         "median_age_years": 15.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.15,
+    "new_music_share": 0.14,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -556,12 +556,20 @@
       "rank": 4
     },
     {
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "id": "0RrHzc8wBjMf1YqocOErl8",
+      "name": "Gadis Manis",
+      "plays": 2,
+      "rank": 5
+    },
+    {
       "artist": "Iwa K",
       "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
       "id": "5HA2YM7QOZDj0BCKb06skG",
       "name": "Kuingin Kembali",
       "plays": 2,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Kla Project",
@@ -569,7 +577,7 @@
       "id": "6lAHOdZU7xlQmbjXDpNWxs",
       "name": "Gerimis (Klakustik)",
       "plays": 2,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Padi",
@@ -577,7 +585,15 @@
       "id": "1oAWbr6TXkRajJKgSm1vF5",
       "name": "Kasih Tak Sampai",
       "plays": 2,
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "artist": "The Fly",
+      "artist_id": "033CdeW2csj8cY3XYDunkH",
+      "id": "2lXkLvDQeFyz7XA1tvfdcc",
+      "name": "Terbang 2019 Version",
+      "plays": 2,
+      "rank": 9
     },
     {
       "artist": "Rafika Duri",
@@ -585,25 +601,9 @@
       "id": "0BunGQl83pcs99Gx6YgGNX",
       "name": "Semesra Pesona",
       "plays": 2,
-      "rank": 8
-    },
-    {
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "id": "2y9L7Aibzu9wvVUhWYERvg",
-      "name": "Kisah",
-      "plays": 2,
-      "rank": 9
-    },
-    {
-      "artist": "Ahmad Band",
-      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-      "id": "0YXvBsyi6PWxVva36Ducsa",
-      "name": "Aku Cinta Kau dan Dia",
-      "plays": 2,
       "rank": 10
     }
   ],
-  "tracks": 478,
+  "tracks": 480,
   "year": 2026
 }
