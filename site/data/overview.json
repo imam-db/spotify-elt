@@ -1,52 +1,52 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 504,
+      "dated_plays": 507,
       "median_age_years": 15.0,
       "new_music_share": 0.15
     },
     "365d": {
-      "dated_plays": 504,
+      "dated_plays": 507,
       "median_age_years": 15.0,
       "new_music_share": 0.15
     },
     "7d": {
-      "dated_plays": 228,
-      "median_age_years": 4.5,
-      "new_music_share": 0.27
+      "dated_plays": 203,
+      "median_age_years": 3.0,
+      "new_music_share": 0.3
     },
     "90d": {
-      "dated_plays": 504,
+      "dated_plays": 507,
       "median_age_years": 15.0,
       "new_music_share": 0.15
     },
     "all": {
-      "dated_plays": 504,
+      "dated_plays": 507,
       "median_age_years": 15.0,
       "new_music_share": 0.15
     }
   },
-  "as_of": "2026-12-28T03:50:59.047000Z",
+  "as_of": "2026-12-29T00:13:19.263000Z",
   "chart": {
     "albums": [
-      {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "4alQcP4rbpg9jQRfp5DCtZ",
-        "movement": "new",
-        "name": "I Don't Know and I Dongker",
-        "peak_rank": 1,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 1,
-        "weeks_on_chart": 1
-      },
       {
         "artist": "Sounds From The Corner",
         "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
         "id": "09ieE3d8evT7u4BP8CaLBl",
         "movement": "new",
         "name": "Dongker di Gema Loka (Live di Gema Loka)",
+        "peak_rank": 1,
+        "plays": 4,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Dongker",
+        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+        "id": "4alQcP4rbpg9jQRfp5DCtZ",
+        "movement": "new",
+        "name": "I Don't Know and I Dongker",
         "peak_rank": 2,
         "plays": 3,
         "previous_rank": null,
@@ -54,11 +54,11 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "7dlxVHTaBEFpG8FVikgRfx",
+        "artist": "Zigaz",
+        "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+        "id": "6LBNqfGDIZRUB2gDtHYlA3",
         "movement": "new",
-        "name": "Melankolia Radikal",
+        "name": "Kenanglah",
         "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
@@ -68,9 +68,9 @@
       {
         "artist": "Dongker",
         "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "4WPxYvft0tJ4vx1tFxUZg2",
+        "id": "7dlxVHTaBEFpG8FVikgRfx",
         "movement": "new",
-        "name": "Ceriwis Necis",
+        "name": "Melankolia Radikal",
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
@@ -80,13 +80,37 @@
       {
         "artist": "Dongker",
         "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "62I2WcvJ92kjMQXnKfQQ99",
+        "id": "4WPxYvft0tJ4vx1tFxUZg2",
         "movement": "new",
-        "name": "Upaya Memaki",
+        "name": "Ceriwis Necis",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
         "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Nindy",
+        "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+        "id": "3lAhEalHEINaJ8xWQinbHO",
+        "movement": "new",
+        "name": "Tak Pernah Kubayangkan",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Dongker",
+        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+        "id": "62I2WcvJ92kjMQXnKfQQ99",
+        "movement": "new",
+        "name": "Upaya Memaki",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +119,10 @@
         "id": "6junTshAZVlrff8I78ynop",
         "movement": "new",
         "name": "Sesuatu Di Jogja 2024",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +131,10 @@
         "id": "2V1oAfdS3ZspmCN5C1y064",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -119,30 +143,6 @@
         "id": "0XCiq3SMhjLMgPYOULAhRI",
         "movement": "new",
         "name": "V",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Dongker",
-        "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-        "id": "0m427lJ1D0DQWE1InrS3pw",
-        "movement": "new",
-        "name": "Sedih Memandang Mimpi",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "The Fly",
-        "artist_id": "033CdeW2csj8cY3XYDunkH",
-        "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
-        "movement": "new",
-        "name": "Terbang",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -166,29 +166,49 @@
         "movement": "new",
         "name": "Sounds From The Corner",
         "peak_rank": 2,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "5PQrhZxL9I7l0kvMBUc5fp",
+        "movement": "new",
+        "name": "Zigaz",
+        "peak_rank": 3,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+        "movement": "new",
+        "name": "Nindy",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
         "id": "3UlOKNAlGyi7POSE9kyhfR",
         "movement": "new",
         "name": "Adhitia Sofyan",
-        "peak_rank": 3,
+        "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
         "id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "movement": "new",
         "name": "Senjien",
-        "peak_rank": 4,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -198,33 +218,13 @@
         "peak_rank": 4,
         "plays": 1,
         "previous_rank": 4,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 3
       },
       {
         "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
         "name": "The Fly",
-        "peak_rank": 6,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 6,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "7clHI88xPUtvr6Q3DRDgYy",
-        "movement": "new",
-        "name": "Mote Soundsystem",
-        "peak_rank": 7,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "4q6wWCZAcdPF5cjP3AhOBy",
-        "movement": "new",
-        "name": "The Cottons",
         "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1rsoXD6LIoAS14STRaxWYt",
+        "id": "7clHI88xPUtvr6Q3DRDgYy",
         "movement": "new",
-        "name": "Liesta",
+        "name": "Mote Soundsystem",
         "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4dxp8G2IM5xkHfwLKKyRuP",
+        "id": "4q6wWCZAcdPF5cjP3AhOBy",
         "movement": "new",
-        "name": "Roxx",
+        "name": "The Cottons",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -254,15 +254,39 @@
     ],
     "tracks": [
       {
+        "artist": "Zigaz",
+        "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+        "id": "2z9by5o4GZDe1OQEwXSvq4",
+        "movement": "new",
+        "name": "Kenanglah",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
+        "artist": "Nindy",
+        "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+        "id": "2YHvzOEz9rSIZHbRIeRWzb",
+        "movement": "new",
+        "name": "Buktikan",
+        "peak_rank": 2,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Dongker",
         "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
         "id": "68kSc9eXPKnr5yPCqdARWg",
         "movement": "new",
         "name": "konservasi konflik dan hal-hal yang lain (reprise)",
-        "peak_rank": 1,
+        "peak_rank": 3,
         "plays": 1,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -271,10 +295,10 @@
         "id": "3467wY1wEt54M81LkKKnnp",
         "movement": "new",
         "name": "Sesuatu Di Jogja 2024",
-        "peak_rank": 2,
+        "peak_rank": 4,
         "plays": 1,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +307,10 @@
         "id": "0RrHzc8wBjMf1YqocOErl8",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 3,
+        "peak_rank": 5,
         "plays": 1,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +319,10 @@
         "id": "5VsesTULQByUen72s7ZvpG",
         "movement": "new",
         "name": "Bahagia Tanpamu",
-        "peak_rank": 4,
+        "peak_rank": 6,
         "plays": 1,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +331,10 @@
         "id": "4e15EYSGmknMOnXQrrRQ4Q",
         "movement": "new",
         "name": "Sedih Memandang Mimpi",
-        "peak_rank": 5,
+        "peak_rank": 7,
         "plays": 1,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +343,10 @@
         "id": "7lysbGTFsuLDumupXHkJ34",
         "movement": "new",
         "name": "Dengarkan Tanah - Live di Gema Loka",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 1,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +355,10 @@
         "id": "2lXkLvDQeFyz7XA1tvfdcc",
         "movement": "new",
         "name": "Terbang 2019 Version",
-        "peak_rank": 7,
+        "peak_rank": 9,
         "plays": 1,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -343,30 +367,6 @@
         "id": "4KmOuamfQQaP4cnxhU8QcE",
         "movement": "new",
         "name": "Sepenggal Sadar",
-        "peak_rank": 8,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "The Cottons",
-        "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
-        "id": "0SElxObcnx9UAB6Mc2Xrxz",
-        "movement": "new",
-        "name": "Gundah",
-        "peak_rank": 9,
-        "plays": 1,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Sounds From The Corner",
-        "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-        "id": "4mVGxpPMWWOvDvVP6mcToy",
-        "movement": "new",
-        "name": "Bertaruh Pada Api - Live di Gema Loka",
         "peak_rank": 10,
         "plays": 1,
         "previous_rank": null,
@@ -385,11 +385,11 @@
         "share": 0.35
       },
       "local": {
-        "plays": 225,
+        "plays": 226,
         "share": 0.45
       },
       "unknown": {
-        "plays": 104,
+        "plays": 106,
         "share": 0.21
       }
     },
@@ -399,26 +399,26 @@
         "share": 0.35
       },
       "local": {
-        "plays": 225,
+        "plays": 226,
         "share": 0.45
       },
       "unknown": {
-        "plays": 104,
+        "plays": 106,
         "share": 0.21
       }
     },
     "7d": {
       "abroad": {
-        "plays": 23,
-        "share": 0.1
+        "plays": 13,
+        "share": 0.06
       },
       "local": {
-        "plays": 102,
-        "share": 0.45
+        "plays": 85,
+        "share": 0.42
       },
       "unknown": {
-        "plays": 103,
-        "share": 0.45
+        "plays": 105,
+        "share": 0.52
       }
     },
     "90d": {
@@ -427,11 +427,11 @@
         "share": 0.35
       },
       "local": {
-        "plays": 225,
+        "plays": 226,
         "share": 0.45
       },
       "unknown": {
-        "plays": 104,
+        "plays": 106,
         "share": 0.21
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.35
       },
       "local": {
-        "plays": 225,
+        "plays": 226,
         "share": 0.45
       },
       "unknown": {
-        "plays": 104,
+        "plays": 106,
         "share": 0.21
       }
     }
@@ -546,13 +546,36 @@
           ]
         },
         {
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -575,7 +598,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -644,7 +667,7 @@
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -657,29 +680,6 @@
             0,
             0,
             3,
-            0
-          ]
-        },
-        {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "1Nb75qknxd4L0P5xnlZDoi",
-          "minutes": 14.14,
-          "name": "Ideologi, Sikap, Otak",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            1,
             0
           ]
         }
@@ -1224,13 +1224,36 @@
           ]
         },
         {
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1253,7 +1276,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1322,7 +1345,7 @@
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1335,29 +1358,6 @@
             0,
             0,
             3,
-            0
-          ]
-        },
-        {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "1Nb75qknxd4L0P5xnlZDoi",
-          "minutes": 14.14,
-          "name": "Ideologi, Sikap, Otak",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            1,
             0
           ]
         }
@@ -1810,13 +1810,36 @@
     "7d": {
       "albums": [
         {
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -1839,7 +1862,7 @@
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1862,7 +1885,7 @@
           "minutes": 15.43,
           "name": "Sesuatu Yang Tertunda",
           "plays": 3,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1885,7 +1908,7 @@
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1899,29 +1922,6 @@
             0,
             3,
             0
-          ]
-        },
-        {
-          "artist": "Sounds From The Corner",
-          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-          "id": "09ieE3d8evT7u4BP8CaLBl",
-          "minutes": 13.45,
-          "name": "Dongker di Gema Loka (Live di Gema Loka)",
-          "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
           ]
         },
         {
@@ -1948,36 +1948,13 @@
           ]
         },
         {
-          "artist": "Andre Hehanussa",
-          "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-          "id": "3Y2EhVB5y5EhZ8arApRoas",
-          "minutes": 9.73,
-          "name": "The Best Of Andre Hehanussa",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
-          ]
-        },
-        {
           "artist": "Sal Priadi",
           "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
           "id": "5uAcLj2EJLtQtKMyDYCI0Q",
           "minutes": 9.61,
           "name": "MARKERS AND SUCH PENS FLASHDISKS",
           "plays": 2,
-          "rank": 8,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2000,7 +1977,7 @@
           "minutes": 9.34,
           "name": "Lain Dunia",
           "plays": 2,
-          "rank": 9,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2022,6 +1999,29 @@
           "id": "7k1RXUC0IFDBwrIyM81HZD",
           "minutes": 9.28,
           "name": "The Best Of Gigi",
+          "plays": 2,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "artist": "Chrisye",
+          "artist_id": "2NteKKMj3takKR3ABTd279",
+          "id": "7Ldp3d33SzfLCHLbfUCAcH",
+          "minutes": 8.84,
+          "name": "Dekade",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2168,11 +2168,32 @@
           ]
         },
         {
+          "id": "4as27KzKPWkXzKvXHvL0Rg",
+          "minutes": 17.22,
+          "name": "Sounds From The Corner",
+          "plays": 4,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "id": "5LcNPa8f8bRmZqELgoRFkN",
           "minutes": 14.26,
           "name": "Raim Laode",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2193,7 +2214,7 @@
           "minutes": 14.22,
           "name": "Tompi",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2214,7 +2235,7 @@
           "minutes": 13.86,
           "name": "Java Jive",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2228,27 +2249,6 @@
             1,
             2,
             1
-          ]
-        },
-        {
-          "id": "4as27KzKPWkXzKvXHvL0Rg",
-          "minutes": 13.45,
-          "name": "Sounds From The Corner",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
           ]
         }
       ],
@@ -2277,11 +2277,11 @@
           ]
         },
         {
-          "artist": "Danar",
-          "artist_id": "324cP6fYaUtaQiGyc2UViq",
-          "id": "3LwX0Ikils12jvt5sWsAmo",
-          "minutes": 8.0,
-          "name": "Nuansa Romansa",
+          "artist": "Perunggu",
+          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+          "id": "6v5RJuJ9yhvaXkMXMeMZBw",
+          "minutes": 7.73,
+          "name": "Ini Abadi",
           "plays": 2,
           "rank": 2,
           "spark": [
@@ -2300,11 +2300,11 @@
           ]
         },
         {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "6v5RJuJ9yhvaXkMXMeMZBw",
-          "minutes": 7.73,
-          "name": "Ini Abadi",
+          "artist": "Zigaz",
+          "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+          "id": "2z9by5o4GZDe1OQEwXSvq4",
+          "minutes": 7.59,
+          "name": "Kenanglah",
           "plays": 2,
           "rank": 3,
           "spark": [
@@ -2318,17 +2318,17 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "Dongker",
-          "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-          "id": "68kSc9eXPKnr5yPCqdARWg",
-          "minutes": 10.31,
-          "name": "konservasi konflik dan hal-hal yang lain (reprise)",
-          "plays": 1,
+          "artist": "Nindy",
+          "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+          "id": "2YHvzOEz9rSIZHbRIeRWzb",
+          "minutes": 6.86,
+          "name": "Buktikan",
+          "plays": 2,
           "rank": 4,
           "spark": [
             0,
@@ -2342,15 +2342,15 @@
             0,
             0,
             0,
-            1
+            2
           ]
         },
         {
-          "artist": "Riri Mestica",
-          "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
-          "id": "4HEfDVLEUYkU1XVpHZICvs",
-          "minutes": 7.65,
-          "name": "Rusty Guitar 2018",
+          "artist": "Dongker",
+          "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+          "id": "68kSc9eXPKnr5yPCqdARWg",
+          "minutes": 10.31,
+          "name": "konservasi konflik dan hal-hal yang lain (reprise)",
           "plays": 1,
           "rank": 5,
           "spark": [
@@ -2364,8 +2364,8 @@
             0,
             0,
             0,
-            1,
-            0
+            0,
+            1
           ]
         },
         {
@@ -2580,13 +2580,36 @@
           ]
         },
         {
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2609,7 +2632,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2678,7 +2701,7 @@
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2691,29 +2714,6 @@
             0,
             0,
             3,
-            0
-          ]
-        },
-        {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "1Nb75qknxd4L0P5xnlZDoi",
-          "minutes": 14.14,
-          "name": "Ideologi, Sikap, Otak",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            1,
             0
           ]
         }
@@ -3258,13 +3258,36 @@
           ]
         },
         {
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
+          "rank": 5,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3287,7 +3310,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3356,7 +3379,7 @@
           "minutes": 14.98,
           "name": "Memorandum",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3369,29 +3392,6 @@
             0,
             0,
             3,
-            0
-          ]
-        },
-        {
-          "artist": "Ahmad Band",
-          "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
-          "id": "1Nb75qknxd4L0P5xnlZDoi",
-          "minutes": 14.14,
-          "name": "Ideologi, Sikap, Otak",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            1,
             0
           ]
         }
@@ -3844,6 +3844,33 @@
   },
   "recent": [
     {
+      "album": "Tak Pernah Kubayangkan",
+      "album_id": "3lAhEalHEINaJ8xWQinbHO",
+      "artist": "Nindy",
+      "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+      "played_at": "2026-12-29T00:13:19.263000Z",
+      "track": "Buktikan",
+      "track_id": "2YHvzOEz9rSIZHbRIeRWzb"
+    },
+    {
+      "album": "Kenanglah",
+      "album_id": "6LBNqfGDIZRUB2gDtHYlA3",
+      "artist": "Zigaz",
+      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "played_at": "2026-12-29T00:09:52.963000Z",
+      "track": "Kenanglah",
+      "track_id": "2z9by5o4GZDe1OQEwXSvq4"
+    },
+    {
+      "album": "Dongker di Gema Loka (Live di Gema Loka)",
+      "album_id": "09ieE3d8evT7u4BP8CaLBl",
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "played_at": "2026-12-28T03:51:28.737000Z",
+      "track": "Di Neraka - Live di Gema Loka",
+      "track_id": "5Shj3gtnJsfbpK4DrYITFA"
+    },
+    {
       "album": "I Don't Know and I Dongker",
       "album_id": "4alQcP4rbpg9jQRfp5DCtZ",
       "artist": "Dongker",
@@ -3905,33 +3932,6 @@
       "played_at": "2026-12-28T03:25:21.852000Z",
       "track": "Sepenggal Sadar",
       "track_id": "4KmOuamfQQaP4cnxhU8QcE"
-    },
-    {
-      "album": "Melankolia Radikal",
-      "album_id": "7dlxVHTaBEFpG8FVikgRfx",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:20:20.350000Z",
-      "track": "Metafora Berpelukan",
-      "track_id": "4sO6fCMER2FByNbcUnKkOS"
-    },
-    {
-      "album": "Ceriwis Necis",
-      "album_id": "4WPxYvft0tJ4vx1tFxUZg2",
-      "artist": "Dongker",
-      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
-      "played_at": "2026-12-28T03:17:39.858000Z",
-      "track": "Tuhan di Reruntuh Kota",
-      "track_id": "707PaImucqTzUyMD50yce5"
-    },
-    {
-      "album": "Dongker di Gema Loka (Live di Gema Loka)",
-      "album_id": "09ieE3d8evT7u4BP8CaLBl",
-      "artist": "Sounds From The Corner",
-      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-      "played_at": "2026-12-28T03:14:23.071000Z",
-      "track": "Sedih Memandang Mimpi - Live di Gema Loka",
-      "track_id": "49zSfoWDNccrnLY03FlcFK"
     }
   ],
   "schema_version": 2,
@@ -3951,15 +3951,15 @@
   ],
   "streaks": {
     "current": {
-      "days": 12,
-      "end": "2026-12-28",
-      "plays": 474,
+      "days": 13,
+      "end": "2026-12-29",
+      "plays": 477,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 12,
-      "end": "2026-12-28",
-      "plays": 474,
+      "days": 13,
+      "end": "2026-12-29",
+      "plays": 477,
       "start": "2026-12-17"
     }
   },
@@ -3967,11 +3967,11 @@
   "totals": {
     "albums": 421,
     "artists": 319,
-    "days_played": 13,
+    "days_played": 14,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-28",
-    "minutes": 2108.01,
-    "plays": 504,
-    "tracks": 477
+    "last_day": "2026-12-29",
+    "minutes": 2119.01,
+    "plays": 507,
+    "tracks": 478
   }
 }
