@@ -1,0 +1,79 @@
+{
+  "albums": 5,
+  "best_chart_rank": 2,
+  "days_played": 1,
+  "first_played_at": "2026-12-30T01:52:02.309000Z",
+  "id": "1dfeR4HaWDbWqFHLkxsg1d",
+  "last_played_at": "2026-12-30T02:53:08.581000Z",
+  "minutes": 18.42,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Queen",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W53"
+  },
+  "plays": 5,
+  "rank": 12,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "6uj0z3xtvQ8Y0UWevdQlIx",
+      "name": "Sheer Heart Attack",
+      "plays": 1
+    },
+    {
+      "id": "69RZR37WFgxDDdfxAPz9pk",
+      "name": "Bohemian Rhapsody (The Original Soundtrack)",
+      "plays": 1
+    },
+    {
+      "id": "1TkbyIkf6GSrO5e7gWS4AM",
+      "name": "A Night At The Opera",
+      "plays": 1
+    },
+    {
+      "id": "7hq6mnrJ7CWbemk6B3H8PJ",
+      "name": "News Of The World",
+      "plays": 1
+    },
+    {
+      "id": "6l8tOdUItDC01Qmb91Lo8W",
+      "name": "The Game",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "46L5lm1Xzwr0TExEMpObtq",
+      "name": "Killer Queen",
+      "plays": 1
+    },
+    {
+      "id": "5lmMeytpSOBTzFYRS32fwA",
+      "name": "I Want To Break Free",
+      "plays": 1
+    },
+    {
+      "id": "2JiDi0qAXsPwhPqA2qaKGt",
+      "name": "Bohemian Rhapsody",
+      "plays": 1
+    },
+    {
+      "id": "0saBeiGcu2dECTvAknHPzL",
+      "name": "We Are the Champions",
+      "plays": 1
+    },
+    {
+      "id": "7uON6DWIjXgmLQIfGsWXpV",
+      "name": "Crazy Little Thing Called Love",
+      "plays": 1
+    }
+  ],
+  "tracks": 5,
+  "weeks_on_chart": 1
+}

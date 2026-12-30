@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 544,
+      "dated_plays": 557,
       "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "365d": {
-      "dated_plays": 544,
+      "dated_plays": 557,
       "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "7d": {
-      "dated_plays": 195,
-      "median_age_years": 11.0,
+      "dated_plays": 208,
+      "median_age_years": 11.5,
       "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 544,
+      "dated_plays": 557,
       "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "all": {
-      "dated_plays": 544,
+      "dated_plays": 557,
       "median_age_years": 16.0,
       "new_music_share": 0.14
     }
   },
-  "as_of": "2026-12-30T02:16:47.179000Z",
+  "as_of": "2026-12-30T03:15:56.778000Z",
   "chart": {
     "albums": [
       {
@@ -162,29 +162,29 @@
         "weeks_on_chart": 1
       },
       {
+        "id": "1dfeR4HaWDbWqFHLkxsg1d",
+        "movement": "new",
+        "name": "Queen",
+        "peak_rank": 2,
+        "plays": 5,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "id": "4as27KzKPWkXzKvXHvL0Rg",
         "movement": "new",
         "name": "Sounds From The Corner",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 4,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
         "id": "0L8ExT028jH3ddEcZwqJJ5",
         "movement": "new",
         "name": "Red Hot Chili Peppers",
-        "peak_rank": 3,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 3,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "1dfeR4HaWDbWqFHLkxsg1d",
-        "movement": "new",
-        "name": "Queen",
         "peak_rank": 4,
         "plays": 3,
         "previous_rank": null,
@@ -192,13 +192,23 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
+        "id": "3qm84nBOXUEQ2vnTfUTTFC",
         "movement": "new",
-        "name": "Senjien",
+        "name": "Guns N' Roses",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
         "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
+        "movement": "new",
+        "name": "Senjien",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -208,23 +218,13 @@
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": 4,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 3
       },
       {
         "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
         "name": "The Fly",
-        "peak_rank": 7,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 7,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "1rsoXD6LIoAS14STRaxWYt",
-        "movement": "new",
-        "name": "Liesta",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "5NLjSvyYNsyX1fyVFpgaGv",
+        "id": "1rsoXD6LIoAS14STRaxWYt",
         "movement": "new",
-        "name": "Ribas",
+        "name": "Liesta",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "011lDaj7WzDKxGzz3pFGHA",
+        "id": "5NLjSvyYNsyX1fyVFpgaGv",
         "movement": "new",
-        "name": "L.Y.O.N",
+        "name": "Ribas",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 181,
+        "plays": 183,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 127,
-        "share": 0.23
+        "plays": 138,
+        "share": 0.25
       }
     },
     "365d": {
       "abroad": {
-        "plays": 181,
+        "plays": 183,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 127,
-        "share": 0.23
+        "plays": 138,
+        "share": 0.25
       }
     },
     "7d": {
       "abroad": {
-        "plays": 8,
-        "share": 0.04
+        "plays": 10,
+        "share": 0.05
       },
       "local": {
         "plays": 90,
-        "share": 0.46
+        "share": 0.43
       },
       "unknown": {
-        "plays": 97,
-        "share": 0.5
+        "plays": 108,
+        "share": 0.52
       }
     },
     "90d": {
       "abroad": {
-        "plays": 181,
+        "plays": 183,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 127,
-        "share": 0.23
+        "plays": 138,
+        "share": 0.25
       }
     },
     "all": {
       "abroad": {
-        "plays": 181,
+        "plays": 183,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.43
+        "share": 0.42
       },
       "unknown": {
-        "plays": 127,
-        "share": 0.23
+        "plays": 138,
+        "share": 0.25
       }
     }
   },
@@ -2105,11 +2105,32 @@
           ]
         },
         {
+          "id": "1dfeR4HaWDbWqFHLkxsg1d",
+          "minutes": 18.42,
+          "name": "Queen",
+          "plays": 5,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        },
+        {
           "id": "0NbKRRBuiIUwS9irPvi7wD",
           "minutes": 19.99,
           "name": "Perunggu",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2130,7 +2151,7 @@
           "minutes": 19.56,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2151,7 +2172,7 @@
           "minutes": 17.67,
           "name": "Chrisye",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2172,7 +2193,7 @@
           "minutes": 17.22,
           "name": "Sounds From The Corner",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2193,7 +2214,7 @@
           "minutes": 14.26,
           "name": "Raim Laode",
           "plays": 4,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2214,7 +2235,7 @@
           "minutes": 14.22,
           "name": "Tompi",
           "plays": 3,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2228,27 +2249,6 @@
             1,
             3,
             0
-          ]
-        },
-        {
-          "id": "74gLVxOL0zRcLIpZfYS0nf",
-          "minutes": 13.86,
-          "name": "Java Jive",
-          "plays": 3,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            1
           ]
         }
       ],
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "A Night At The Opera",
-      "album_id": "1TkbyIkf6GSrO5e7gWS4AM",
+      "album": "Dish of the Day",
+      "album_id": "3epesmrZX0KYpeImQtcVUa",
+      "artist": "Fools Garden",
+      "artist_id": "0jRqFvRKCDryHOgrgFqsKG",
+      "played_at": "2026-12-30T03:15:56.778000Z",
+      "track": "Lemon Tree",
+      "track_id": "2epbL7s3RFV81K5UhTgZje"
+    },
+    {
+      "album": "Extreme II - Pornograffitti",
+      "album_id": "7DKHQxJTI32UyCdDdGwvRC",
+      "artist": "Extreme",
+      "artist_id": "6w7j5wQ5AI5OQYlcM15s2L",
+      "played_at": "2026-12-30T03:12:45.299000Z",
+      "track": "More Than Words",
+      "track_id": "1gVgkQFOKa8Wc1HYsJtPdH"
+    },
+    {
+      "album": "...But Seriously (Deluxe Edition)",
+      "album_id": "2sS9l8uc3d3UsK9unJyrD8",
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "played_at": "2026-12-30T03:07:10.693000Z",
+      "track": "Another Day in Paradise - 2016 Remaster",
+      "track_id": "1NCuYqMc8hKMb4cpNTcJbD"
+    },
+    {
+      "album": "(What's The Story) Morning Glory? [Remastered]",
+      "album_id": "1VW1MFNstaJuygaoTPkdCk",
+      "artist": "Oasis",
+      "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
+      "played_at": "2026-12-30T03:01:48.031000Z",
+      "track": "Wonderwall - Remastered",
+      "track_id": "5qqabIl2vWzo9ApSC317sa"
+    },
+    {
+      "album": "It Must Have Been Love",
+      "album_id": "3dWX1xFUaalRlaaVpe4EPF",
+      "artist": "Roxette",
+      "artist_id": "2SHhfs4BiDxGQ3oxqf0UHY",
+      "played_at": "2026-12-30T02:57:28.713000Z",
+      "track": "It Must Have Been Love - From the Film \"Pretty Woman\"",
+      "track_id": "6kvoHl80mfCVTv7XnZkjQn"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_id": "6uj0z3xtvQ8Y0UWevdQlIx",
       "artist": "Queen",
       "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "played_at": "2026-12-30T02:16:47.179000Z",
-      "track": "Bohemian Rhapsody",
-      "track_id": "2JiDi0qAXsPwhPqA2qaKGt"
+      "played_at": "2026-12-30T02:53:08.581000Z",
+      "track": "Killer Queen",
+      "track_id": "46L5lm1Xzwr0TExEMpObtq"
     },
     {
-      "album": "No Need To Argue (2025 Remastered)",
-      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
-      "artist": "The Cranberries",
-      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
-      "played_at": "2026-12-30T02:10:52.389000Z",
-      "track": "Zombie - 2025 Remastered",
-      "track_id": "3gjHnylel3PTRpjS44ocqr"
+      "album": "Bee Gees Blanket the World",
+      "album_id": "0rgTenVmpKywToHph2HDMm",
+      "artist": "Bee Gees",
+      "artist_id": "1LZEQNv7sE11VDY3SdxQeN",
+      "played_at": "2026-12-30T02:49:17.267000Z",
+      "track": "How Deep Is Your Love",
+      "track_id": "2tAaAsvb9tqyMKBC2sbQid"
     },
     {
-      "album": "News Of The World",
-      "album_id": "7hq6mnrJ7CWbemk6B3H8PJ",
-      "artist": "Queen",
-      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "played_at": "2026-12-30T02:05:46.246000Z",
-      "track": "We Are the Champions",
-      "track_id": "0saBeiGcu2dECTvAknHPzL"
+      "album": "The Singles (Expanded)",
+      "album_id": "7yZHLfxqiGPbSQLrVJljah",
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "played_at": "2026-12-30T02:45:11.627000Z",
+      "track": "Against All Odds (Take a Look at Me Now) - 2016 Remaster",
+      "track_id": "63CHa6rmamv9OsehkRD8oz"
     },
     {
-      "album": "Chicago X",
-      "album_id": "4asBn7hzIq2Ka7rDzJN24P",
-      "artist": "Chicago",
-      "artist_id": "3iDD7bnsjL9J4fO298r0L0",
-      "played_at": "2026-12-30T02:02:46.529000Z",
-      "track": "If You Leave Me Now",
-      "track_id": "0KMGxYKeUzK9wc5DZCt3HT"
+      "album": "Hotel California (2013 Remaster)",
+      "album_id": "2widuo17g5CEC66IbzveRu",
+      "artist": "Eagles",
+      "artist_id": "0ECwFtbIWEVNwjlrfc6xoL",
+      "played_at": "2026-12-30T02:41:44.701000Z",
+      "track": "Hotel California - 2013 Remaster",
+      "track_id": "40riOy7x9W7GXjyGp4pjAv"
     },
     {
-      "album": "By the Way (Deluxe Edition)",
-      "album_id": "6deiaArbeoqp1xPEGdEKp1",
-      "artist": "Red Hot Chili Peppers",
-      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
-      "played_at": "2026-12-30T01:58:20.412000Z",
-      "track": "By the Way",
-      "track_id": "1f2V8U1BiWaC9aJWmpOARe"
-    },
-    {
-      "album": "Pendulum (Expanded Edition)",
-      "album_id": "372cMadhAGlNuDnc8TssqF",
-      "artist": "Creedence Clearwater Revival",
-      "artist_id": "3IYUhFvPQItj6xySrBmZkd",
-      "played_at": "2026-12-30T01:54:42.927000Z",
-      "track": "Have You Ever Seen The Rain",
-      "track_id": "2LawezPeJhN4AWuSB0GtAU"
-    },
-    {
-      "album": "The Game",
-      "album_id": "6l8tOdUItDC01Qmb91Lo8W",
-      "artist": "Queen",
-      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "played_at": "2026-12-30T01:52:02.309000Z",
-      "track": "Crazy Little Thing Called Love",
-      "track_id": "7uON6DWIjXgmLQIfGsWXpV"
-    },
-    {
-      "album": "Dookie (30th Anniversary Deluxe Edition)",
-      "album_id": "47l8TkJCLzHaekHImz1e9g",
-      "artist": "Green Day",
-      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
-      "played_at": "2026-12-30T01:47:37.396000Z",
-      "track": "Basket Case",
-      "track_id": "3IVRacQwKGORqcxNEPMXlA"
-    },
-    {
-      "album": "Synchronicity (Remastered 2003)",
-      "album_id": "5W9OT0a5iZlBr83a9WMKFY",
-      "artist": "The Police",
-      "artist_id": "5NGO30tJxFlKixkPSgXcFE",
-      "played_at": "2026-12-30T01:43:52.095000Z",
-      "track": "Every Breath You Take",
-      "track_id": "1JSTJqkT5qHq8MDJnJbRE1"
-    },
-    {
-      "album": "By the Way (Deluxe Edition)",
-      "album_id": "6deiaArbeoqp1xPEGdEKp1",
-      "artist": "Red Hot Chili Peppers",
-      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
-      "played_at": "2026-12-30T01:39:37.695000Z",
-      "track": "Can't Stop",
-      "track_id": "3ZOEytgrvLwQaqXreDs2Jx"
+      "album": "Mama Said",
+      "album_id": "7A3LlV59lh4KljWa7I6Tks",
+      "artist": "Lenny Kravitz",
+      "artist_id": "5gznATMVO85ZcLTkE9ULU7",
+      "played_at": "2026-12-30T02:35:12.821000Z",
+      "track": "It Ain't Over 'Til It's Over",
+      "track_id": "6VnpKLtfNH4Dk09YSGPSyR"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 514,
+      "plays": 527,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 514,
+      "plays": 527,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 435,
-    "artists": 328,
+    "albums": 447,
+    "artists": 335,
     "days_played": 15,
     "first_day": "2026-12-15",
     "last_day": "2026-12-30",
-    "minutes": 2272.77,
-    "plays": 544,
-    "tracks": 494
+    "minutes": 2330.99,
+    "plays": 557,
+    "tracks": 506
   }
 }

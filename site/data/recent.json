@@ -1,6 +1,123 @@
 {
   "plays": [
     {
+      "album": "Dish of the Day",
+      "album_id": "3epesmrZX0KYpeImQtcVUa",
+      "artist": "Fools Garden",
+      "artist_id": "0jRqFvRKCDryHOgrgFqsKG",
+      "played_at": "2026-12-30T03:15:56.778000Z",
+      "track": "Lemon Tree",
+      "track_id": "2epbL7s3RFV81K5UhTgZje"
+    },
+    {
+      "album": "Extreme II - Pornograffitti",
+      "album_id": "7DKHQxJTI32UyCdDdGwvRC",
+      "artist": "Extreme",
+      "artist_id": "6w7j5wQ5AI5OQYlcM15s2L",
+      "played_at": "2026-12-30T03:12:45.299000Z",
+      "track": "More Than Words",
+      "track_id": "1gVgkQFOKa8Wc1HYsJtPdH"
+    },
+    {
+      "album": "...But Seriously (Deluxe Edition)",
+      "album_id": "2sS9l8uc3d3UsK9unJyrD8",
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "played_at": "2026-12-30T03:07:10.693000Z",
+      "track": "Another Day in Paradise - 2016 Remaster",
+      "track_id": "1NCuYqMc8hKMb4cpNTcJbD"
+    },
+    {
+      "album": "(What's The Story) Morning Glory? [Remastered]",
+      "album_id": "1VW1MFNstaJuygaoTPkdCk",
+      "artist": "Oasis",
+      "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
+      "played_at": "2026-12-30T03:01:48.031000Z",
+      "track": "Wonderwall - Remastered",
+      "track_id": "5qqabIl2vWzo9ApSC317sa"
+    },
+    {
+      "album": "It Must Have Been Love",
+      "album_id": "3dWX1xFUaalRlaaVpe4EPF",
+      "artist": "Roxette",
+      "artist_id": "2SHhfs4BiDxGQ3oxqf0UHY",
+      "played_at": "2026-12-30T02:57:28.713000Z",
+      "track": "It Must Have Been Love - From the Film \"Pretty Woman\"",
+      "track_id": "6kvoHl80mfCVTv7XnZkjQn"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_id": "6uj0z3xtvQ8Y0UWevdQlIx",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-30T02:53:08.581000Z",
+      "track": "Killer Queen",
+      "track_id": "46L5lm1Xzwr0TExEMpObtq"
+    },
+    {
+      "album": "Bee Gees Blanket the World",
+      "album_id": "0rgTenVmpKywToHph2HDMm",
+      "artist": "Bee Gees",
+      "artist_id": "1LZEQNv7sE11VDY3SdxQeN",
+      "played_at": "2026-12-30T02:49:17.267000Z",
+      "track": "How Deep Is Your Love",
+      "track_id": "2tAaAsvb9tqyMKBC2sbQid"
+    },
+    {
+      "album": "The Singles (Expanded)",
+      "album_id": "7yZHLfxqiGPbSQLrVJljah",
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "played_at": "2026-12-30T02:45:11.627000Z",
+      "track": "Against All Odds (Take a Look at Me Now) - 2016 Remaster",
+      "track_id": "63CHa6rmamv9OsehkRD8oz"
+    },
+    {
+      "album": "Hotel California (2013 Remaster)",
+      "album_id": "2widuo17g5CEC66IbzveRu",
+      "artist": "Eagles",
+      "artist_id": "0ECwFtbIWEVNwjlrfc6xoL",
+      "played_at": "2026-12-30T02:41:44.701000Z",
+      "track": "Hotel California - 2013 Remaster",
+      "track_id": "40riOy7x9W7GXjyGp4pjAv"
+    },
+    {
+      "album": "Mama Said",
+      "album_id": "7A3LlV59lh4KljWa7I6Tks",
+      "artist": "Lenny Kravitz",
+      "artist_id": "5gznATMVO85ZcLTkE9ULU7",
+      "played_at": "2026-12-30T02:35:12.821000Z",
+      "track": "It Ain't Over 'Til It's Over",
+      "track_id": "6VnpKLtfNH4Dk09YSGPSyR"
+    },
+    {
+      "album": "Bohemian Rhapsody (The Original Soundtrack)",
+      "album_id": "69RZR37WFgxDDdfxAPz9pk",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-30T02:31:09.634000Z",
+      "track": "I Want To Break Free",
+      "track_id": "5lmMeytpSOBTzFYRS32fwA"
+    },
+    {
+      "album": "Use Your Illusion II",
+      "album_id": "00eiw4KOJZ7eC3NBEpmH4C",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2026-12-30T02:27:26.127000Z",
+      "track": "Knockin' On Heaven's Door",
+      "track_id": "4JiEyzf0Md7KEFFGWDDdCr"
+    },
+    {
+      "album": "Nevermind (Remastered)",
+      "album_id": "2UJcKiJxNryhL050F5Z1Fk",
+      "artist": "Nirvana",
+      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
+      "played_at": "2026-12-30T02:21:49.628000Z",
+      "track": "Smells Like Teen Spirit",
+      "track_id": "4CeeEOM32jQcH3eN9Q2dGj"
+    },
+    {
       "album": "A Night At The Opera",
       "album_id": "1TkbyIkf6GSrO5e7gWS4AM",
       "artist": "Queen",
@@ -782,123 +899,6 @@
       "played_at": "2026-12-27T00:22:58.346000Z",
       "track": "Sudah",
       "track_id": "4qJkRSU8wzM6dN0xXtQZWy"
-    },
-    {
-      "album": "Metamorphosis",
-      "album_id": "7K9JrYxkLfguSXabptwCUz",
-      "artist": "Ada Band",
-      "artist_id": "2owBL6a90fnWufVtP70K8f",
-      "played_at": "2026-12-27T00:18:26.820000Z",
-      "track": "Masih Sahabatku Kekasihku",
-      "track_id": "2EHQj8X7KUJrEY0svesMP5"
-    },
-    {
-      "album": "Format Masa Depan",
-      "album_id": "4eEU7HKuOnfbovQM9mISBy",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-27T00:13:32.104000Z",
-      "track": "Aku Milikmu",
-      "track_id": "5JESuE80fvausWHjcT9QVh"
-    },
-    {
-      "album": "Pejantan Tangguh",
-      "album_id": "5XDIG1UnNJ4jLVwsCFbc7l",
-      "artist": "Sheila On 7",
-      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
-      "played_at": "2026-12-27T00:07:58.851000Z",
-      "track": "Itu Aku",
-      "track_id": "4idi4ZCAle2ZTsY1DDwZUM"
-    },
-    {
-      "album": "Terbaik Terbaik",
-      "album_id": "0QtVlnrFMVFDTFg1NYtDOT",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-27T00:03:19.352000Z",
-      "track": "Restoe Boemi",
-      "track_id": "3ggprg4FIiLi87bmNWyIuA"
-    },
-    {
-      "album": "Bintang Lima",
-      "album_id": "3LRdN6TlxSk6DJqpSWwdFQ",
-      "artist": "Dewa",
-      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
-      "played_at": "2026-12-26T23:58:01.251000Z",
-      "track": "Roman Picisan",
-      "track_id": "2a9UQRKzLgWQGf4sL5XXXm"
-    },
-    {
-      "album": "The 2000's Greatest",
-      "album_id": "2hwNRtZyqmEcCzV47OUAlN",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-26T23:53:58.050000Z",
-      "track": "Separuh Nafas",
-      "track_id": "6JusI70TeT9M2O1MXyXRRv"
-    },
-    {
-      "album": "CAN MACHINES FALL IN LOVE?",
-      "album_id": "163yHPYgK5ScZO4YF1fYeB",
-      "artist": "MALIQ & D'Essentials",
-      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
-      "played_at": "2026-12-26T23:50:15.551000Z",
-      "track": "Aduh",
-      "track_id": "6zqzQuWvPU4fvgOWq9mloU"
-    },
-    {
-      "album": "MARKERS AND SUCH PENS FLASHDISKS",
-      "album_id": "5uAcLj2EJLtQtKMyDYCI0Q",
-      "artist": "Sal Priadi",
-      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
-      "played_at": "2026-12-26T23:46:58.146000Z",
-      "track": "Foto kita blur",
-      "track_id": "5POrnkQAprvkordH0kB25O"
-    },
-    {
-      "album": "Format Masa Depan",
-      "album_id": "4eEU7HKuOnfbovQM9mISBy",
-      "artist": "Dewa 19",
-      "artist_id": "48bKH1ugFBhERC1rdojP9d",
-      "played_at": "2026-12-26T23:42:26.464000Z",
-      "track": "Mahameru",
-      "track_id": "7drYGCH0QN4ODrpkUW1hzd"
-    },
-    {
-      "album": "Seven Inches of Satanic Panic",
-      "album_id": "0dfSsZm64lSVeIcbcS2cYi",
-      "artist": "Ghost",
-      "artist_id": "1Qp56T7n950O3EGMsSl81D",
-      "played_at": "2026-12-26T23:33:11.651000Z",
-      "track": "Mary On A Cross",
-      "track_id": "2wBnZdVWa5jVpvYRfGU7rP"
-    },
-    {
-      "album": "The Best Of Andre Hehanussa",
-      "album_id": "3Y2EhVB5y5EhZ8arApRoas",
-      "artist": "Andre Hehanussa",
-      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
-      "played_at": "2026-12-26T14:18:03.573000Z",
-      "track": "KKEB",
-      "track_id": "71NQP11KgFDEJzzrks7wcn"
-    },
-    {
-      "album": "Dekade",
-      "album_id": "7Ldp3d33SzfLCHLbfUCAcH",
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "played_at": "2026-12-26T14:05:45.631000Z",
-      "track": "Anggrek Bulan",
-      "track_id": "5KN8uJQdnzLqSaMWbzBtuw"
-    },
-    {
-      "album": "Remake Mystyle",
-      "album_id": "6lhiu8HnLowlCSUib1eY3T",
-      "artist": "Daniel Sahuleka",
-      "artist_id": "2a9vDCEondy3O4h3Pz0V9p",
-      "played_at": "2026-12-26T14:01:43.362000Z",
-      "track": "Don't Sleep Away the Night",
-      "track_id": "1lHgujedbS7vd2IEOa05p6"
     }
   ],
   "schema_version": 2
