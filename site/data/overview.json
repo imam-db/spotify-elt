@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 533,
-      "median_age_years": 15.0,
+      "dated_plays": 544,
+      "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "365d": {
-      "dated_plays": 533,
-      "median_age_years": 15.0,
+      "dated_plays": 544,
+      "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "7d": {
-      "dated_plays": 184,
-      "median_age_years": 9.0,
+      "dated_plays": 195,
+      "median_age_years": 11.0,
       "new_music_share": 0.09
     },
     "90d": {
-      "dated_plays": 533,
-      "median_age_years": 15.0,
+      "dated_plays": 544,
+      "median_age_years": 16.0,
       "new_music_share": 0.14
     },
     "all": {
-      "dated_plays": 533,
-      "median_age_years": 15.0,
+      "dated_plays": 544,
+      "median_age_years": 16.0,
       "new_music_share": 0.14
     }
   },
-  "as_of": "2026-12-30T01:02:17.497000Z",
+  "as_of": "2026-12-30T02:16:47.179000Z",
   "chart": {
     "albums": [
       {
@@ -54,15 +54,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Red Hot Chili Peppers",
+        "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+        "id": "6deiaArbeoqp1xPEGdEKp1",
+        "movement": "new",
+        "name": "By the Way (Deluxe Edition)",
+        "peak_rank": 3,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 3,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Senjien",
         "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "id": "2V1oAfdS3ZspmCN5C1y064",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -71,10 +83,10 @@
         "id": "0XCiq3SMhjLMgPYOULAhRI",
         "movement": "new",
         "name": "V",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
         "movement": "new",
         "name": "Terbang",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "5597Rd3BEjEQEZi61hx9JI",
         "movement": "new",
         "name": "Bossanova Jawa I",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "7I3T8Nr5mXxaaNeVUlUeeH",
         "movement": "new",
         "name": "Ribas",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "1vCONcpujgjSAcBBLutAHu",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "4cLrMz5zfE7JgxDLylxbvt",
         "movement": "new",
         "name": "Rusuk",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Harra.",
-        "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
-        "id": "5N2QXpgn7mIWr5Pq7JTEyk",
-        "movement": "new",
-        "name": "Hasratku Saja",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -172,29 +172,29 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
+        "id": "0L8ExT028jH3ddEcZwqJJ5",
         "movement": "new",
-        "name": "Senjien",
+        "name": "Red Hot Chili Peppers",
         "peak_rank": 3,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
       },
       {
-        "id": "14kOlzXpWXGqpmhb05NcyU",
-        "movement": "same",
-        "name": "Kla Project",
+        "id": "1dfeR4HaWDbWqFHLkxsg1d",
+        "movement": "new",
+        "name": "Queen",
         "peak_rank": 4,
-        "plays": 2,
-        "previous_rank": 4,
+        "plays": 3,
+        "previous_rank": null,
         "rank": 4,
-        "weeks_on_chart": 3
+        "weeks_on_chart": 1
       },
       {
-        "id": "033CdeW2csj8cY3XYDunkH",
+        "id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "movement": "new",
-        "name": "The Fly",
+        "name": "Senjien",
         "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
@@ -202,19 +202,19 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "1rsoXD6LIoAS14STRaxWYt",
-        "movement": "new",
-        "name": "Liesta",
-        "peak_rank": 6,
+        "id": "14kOlzXpWXGqpmhb05NcyU",
+        "movement": "down",
+        "name": "Kla Project",
+        "peak_rank": 4,
         "plays": 2,
-        "previous_rank": null,
+        "previous_rank": 4,
         "rank": 6,
-        "weeks_on_chart": 1
+        "weeks_on_chart": 3
       },
       {
-        "id": "5NLjSvyYNsyX1fyVFpgaGv",
+        "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
-        "name": "Ribas",
+        "name": "The Fly",
         "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
@@ -222,9 +222,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "011lDaj7WzDKxGzz3pFGHA",
+        "id": "1rsoXD6LIoAS14STRaxWYt",
         "movement": "new",
-        "name": "L.Y.O.N",
+        "name": "Liesta",
         "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
@@ -232,9 +232,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4zw9fpiPphR8PBEiMLVT2e",
+        "id": "5NLjSvyYNsyX1fyVFpgaGv",
         "movement": "new",
-        "name": "Gery Gany",
+        "name": "Ribas",
         "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
@@ -242,9 +242,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "0bPHN5TpcAXxpuPjgNbh7O",
+        "id": "011lDaj7WzDKxGzz3pFGHA",
         "movement": "new",
-        "name": "Harra.",
+        "name": "L.Y.O.N",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -314,15 +314,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Red Hot Chili Peppers",
+        "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+        "id": "3ZOEytgrvLwQaqXreDs2Jx",
+        "movement": "new",
+        "name": "Can't Stop",
+        "peak_rank": 6,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "L.Y.O.N",
         "artist_id": "011lDaj7WzDKxGzz3pFGHA",
         "id": "778gcpK6ogycvq88hEK7Zf",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "6fEOGx8QEljOO88YuzgemL",
         "movement": "new",
         "name": "Rusuk",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "2ZHlHrwrOYQUXw8tROgVTF",
         "movement": "new",
         "name": "Hasratku Saja",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "7gr8qf34LfuTCyNm74srAf",
         "movement": "new",
         "name": "7 Sumpah",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Skool Boyz",
-        "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
-        "id": "3Ha2gD6TD417m2MDFUqHqz",
-        "movement": "new",
-        "name": "You Are the Best Thing in My Life",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -381,71 +381,71 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 176,
+        "plays": 181,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 121,
+        "plays": 127,
         "share": 0.23
       }
     },
     "365d": {
       "abroad": {
-        "plays": 176,
+        "plays": 181,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 121,
+        "plays": 127,
         "share": 0.23
       }
     },
     "7d": {
       "abroad": {
-        "plays": 3,
-        "share": 0.02
+        "plays": 8,
+        "share": 0.04
       },
       "local": {
         "plays": 90,
-        "share": 0.49
+        "share": 0.46
       },
       "unknown": {
-        "plays": 91,
-        "share": 0.49
+        "plays": 97,
+        "share": 0.5
       }
     },
     "90d": {
       "abroad": {
-        "plays": 176,
+        "plays": 181,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 121,
+        "plays": 127,
         "share": 0.23
       }
     },
     "all": {
       "abroad": {
-        "plays": 176,
+        "plays": 181,
         "share": 0.33
       },
       "local": {
         "plays": 236,
-        "share": 0.44
+        "share": 0.43
       },
       "unknown": {
-        "plays": 121,
+        "plays": 127,
         "share": 0.23
       }
     }
@@ -1925,13 +1925,36 @@
           ]
         },
         {
+          "artist": "Red Hot Chili Peppers",
+          "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+          "id": "6deiaArbeoqp1xPEGdEKp1",
+          "minutes": 12.58,
+          "name": "By the Way (Deluxe Edition)",
+          "plays": 3,
+          "rank": 6,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Senjien",
           "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
           "id": "2V1oAfdS3ZspmCN5C1y064",
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1954,7 +1977,7 @@
           "minutes": 10.62,
           "name": "V",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 10.56,
           "name": "Format Masa Depan",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2000,7 +2023,7 @@
           "minutes": 9.7,
           "name": "Terbang",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2014,29 +2037,6 @@
             0,
             0,
             2
-          ]
-        },
-        {
-          "artist": "Sal Priadi",
-          "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
-          "id": "5uAcLj2EJLtQtKMyDYCI0Q",
-          "minutes": 9.61,
-          "name": "MARKERS AND SUCH PENS FLASHDISKS",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2,
-            0
           ]
         }
       ],
@@ -2392,13 +2392,36 @@
           ]
         },
         {
+          "artist": "Red Hot Chili Peppers",
+          "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+          "id": "3ZOEytgrvLwQaqXreDs2Jx",
+          "minutes": 8.97,
+          "name": "Can't Stop",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "L.Y.O.N",
           "artist_id": "011lDaj7WzDKxGzz3pFGHA",
           "id": "778gcpK6ogycvq88hEK7Zf",
           "minutes": 8.67,
           "name": "Delusi",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 8.53,
           "name": "Rusuk",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "2ZHlHrwrOYQUXw8tROgVTF",
           "minutes": 8.28,
           "name": "Hasratku Saja",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "New Eta",
-          "artist_id": "54MtarS1T9nLsy1AFUxKuH",
-          "id": "7gr8qf34LfuTCyNm74srAf",
-          "minutes": 8.13,
-          "name": "7 Sumpah",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Use Your Illusion I",
-      "album_id": "0CxPbTRARqKUYighiEY9Sz",
-      "artist": "Guns N' Roses",
-      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-      "played_at": "2026-12-30T01:02:17.497000Z",
-      "track": "November Rain",
-      "track_id": "3YRCqOhFifThpSRFJ1VWFM"
+      "album": "A Night At The Opera",
+      "album_id": "1TkbyIkf6GSrO5e7gWS4AM",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-30T02:16:47.179000Z",
+      "track": "Bohemian Rhapsody",
+      "track_id": "2JiDi0qAXsPwhPqA2qaKGt"
     },
     {
-      "album": "At The Close Of A Century",
-      "album_id": "04giHQ9zptJUHUvtIyxL9Z",
-      "artist": "Stevie Wonder",
-      "artist_id": "7guDJrEfX3qb6FEbdPA5qi",
-      "played_at": "2026-12-30T00:53:20.922000Z",
-      "track": "I Just Called To Say I Love You",
-      "track_id": "6RNDeRnWsRMjPdNVgupZCs"
+      "album": "No Need To Argue (2025 Remastered)",
+      "album_id": "6E2UIe7qUVYi6v2fVbGddX",
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "played_at": "2026-12-30T02:10:52.389000Z",
+      "track": "Zombie - 2025 Remastered",
+      "track_id": "3gjHnylel3PTRpjS44ocqr"
     },
     {
-      "album": "Nimrod (25th Anniversary Edition)",
-      "album_id": "4R802IhlcVX7z3m7xyp7zC",
+      "album": "News Of The World",
+      "album_id": "7hq6mnrJ7CWbemk6B3H8PJ",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-30T02:05:46.246000Z",
+      "track": "We Are the Champions",
+      "track_id": "0saBeiGcu2dECTvAknHPzL"
+    },
+    {
+      "album": "Chicago X",
+      "album_id": "4asBn7hzIq2Ka7rDzJN24P",
+      "artist": "Chicago",
+      "artist_id": "3iDD7bnsjL9J4fO298r0L0",
+      "played_at": "2026-12-30T02:02:46.529000Z",
+      "track": "If You Leave Me Now",
+      "track_id": "0KMGxYKeUzK9wc5DZCt3HT"
+    },
+    {
+      "album": "By the Way (Deluxe Edition)",
+      "album_id": "6deiaArbeoqp1xPEGdEKp1",
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "played_at": "2026-12-30T01:58:20.412000Z",
+      "track": "By the Way",
+      "track_id": "1f2V8U1BiWaC9aJWmpOARe"
+    },
+    {
+      "album": "Pendulum (Expanded Edition)",
+      "album_id": "372cMadhAGlNuDnc8TssqF",
+      "artist": "Creedence Clearwater Revival",
+      "artist_id": "3IYUhFvPQItj6xySrBmZkd",
+      "played_at": "2026-12-30T01:54:42.927000Z",
+      "track": "Have You Ever Seen The Rain",
+      "track_id": "2LawezPeJhN4AWuSB0GtAU"
+    },
+    {
+      "album": "The Game",
+      "album_id": "6l8tOdUItDC01Qmb91Lo8W",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-30T01:52:02.309000Z",
+      "track": "Crazy Little Thing Called Love",
+      "track_id": "7uON6DWIjXgmLQIfGsWXpV"
+    },
+    {
+      "album": "Dookie (30th Anniversary Deluxe Edition)",
+      "album_id": "47l8TkJCLzHaekHImz1e9g",
       "artist": "Green Day",
       "artist_id": "7oPftvlwr6VrsViSDV7fJY",
-      "played_at": "2026-12-30T00:48:58.197000Z",
-      "track": "Good Riddance (Time of Your Life)",
-      "track_id": "4VaY2XLQi9ztmiLxJGjs4E"
+      "played_at": "2026-12-30T01:47:37.396000Z",
+      "track": "Basket Case",
+      "track_id": "3IVRacQwKGORqcxNEPMXlA"
     },
     {
-      "album": "Arrival",
-      "album_id": "1V6a99EbTTIegOhWoPxYI9",
-      "artist": "ABBA",
-      "artist_id": "0LcJLqbBmaGUft1e9Mm8HV",
-      "played_at": "2026-12-30T00:46:23.698000Z",
-      "track": "Dancing Queen",
-      "track_id": "0GjEhVFGZW8afUYGChu3Rr"
+      "album": "Synchronicity (Remastered 2003)",
+      "album_id": "5W9OT0a5iZlBr83a9WMKFY",
+      "artist": "The Police",
+      "artist_id": "5NGO30tJxFlKixkPSgXcFE",
+      "played_at": "2026-12-30T01:43:52.095000Z",
+      "track": "Every Breath You Take",
+      "track_id": "1JSTJqkT5qHq8MDJnJbRE1"
     },
     {
-      "album": "Kasmaran (Remastered 2024)",
-      "album_id": "5lDbFKhkTmhtmZfqrwGbr9",
-      "artist": "Phantom",
-      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
-      "played_at": "2026-12-29T01:44:00.184000Z",
-      "track": "Kasmaran - Remastered 2024",
-      "track_id": "0KqwWszoNUpDUxOiMaVoa4"
-    },
-    {
-      "album": "V",
-      "album_id": "0XCiq3SMhjLMgPYOULAhRI",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-29T01:40:20.254000Z",
-      "track": "Bahagia Tanpamu",
-      "track_id": "5VsesTULQByUen72s7ZvpG"
-    },
-    {
-      "album": "Constellation",
-      "album_id": "6cMdysrlMlbUtc4oObk5Ci",
-      "artist": "Stars and Rabbit",
-      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
-      "played_at": "2026-12-29T01:35:01.063000Z",
-      "track": "Worth It",
-      "track_id": "3oL2Ss8MkEGOTWraNqKQ0U"
-    },
-    {
-      "album": "Banyak Canda, Tapi Serius",
-      "album_id": "2pBxYlubqhBs9IXMqJQEde",
-      "artist": "Suara Kayu",
-      "artist_id": "327ipGIr9bD3MkLb2eucqC",
-      "played_at": "2026-12-29T01:31:25.599000Z",
-      "track": "Satu Frekuensi",
-      "track_id": "1C9eQfX4lEkbkVoFLcXSet"
-    },
-    {
-      "album": "Bossanova Jawa I",
-      "album_id": "5597Rd3BEjEQEZi61hx9JI",
-      "artist": "Liesta",
-      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
-      "played_at": "2026-12-29T01:28:34.167000Z",
-      "track": "Terminal Tirtonadi",
-      "track_id": "4zRVHzy5KpKn2eyu02jnGp"
-    },
-    {
-      "album": "Rusuk",
-      "album_id": "4cLrMz5zfE7JgxDLylxbvt",
-      "artist": "Gery Gany",
-      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
-      "played_at": "2026-12-29T01:23:56.063000Z",
-      "track": "Rusuk",
-      "track_id": "6fEOGx8QEljOO88YuzgemL"
+      "album": "By the Way (Deluxe Edition)",
+      "album_id": "6deiaArbeoqp1xPEGdEKp1",
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "played_at": "2026-12-30T01:39:37.695000Z",
+      "track": "Can't Stop",
+      "track_id": "3ZOEytgrvLwQaqXreDs2Jx"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 503,
+      "plays": 514,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 503,
+      "plays": 514,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 427,
-    "artists": 324,
+    "albums": 435,
+    "artists": 328,
     "days_played": 15,
     "first_day": "2026-12-15",
     "last_day": "2026-12-30",
-    "minutes": 2229.53,
-    "plays": 533,
-    "tracks": 484
+    "minutes": 2272.77,
+    "plays": 544,
+    "tracks": 494
   }
 }
