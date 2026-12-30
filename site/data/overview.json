@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 568,
+      "dated_plays": 569,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "365d": {
-      "dated_plays": 568,
+      "dated_plays": 569,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "7d": {
-      "dated_plays": 219,
-      "median_age_years": 15.0,
+      "dated_plays": 220,
+      "median_age_years": 15.5,
       "new_music_share": 0.08
     },
     "90d": {
-      "dated_plays": 568,
+      "dated_plays": 569,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "all": {
-      "dated_plays": 568,
+      "dated_plays": 569,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     }
   },
-  "as_of": "2026-12-30T04:08:07.569000Z",
+  "as_of": "2026-12-30T05:07:45.399000Z",
   "chart": {
     "albums": [
       {
@@ -66,15 +66,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Guns N' Roses",
+        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "0CxPbTRARqKUYighiEY9Sz",
+        "movement": "new",
+        "name": "Use Your Illusion I",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Senjien",
         "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "id": "2V1oAfdS3ZspmCN5C1y064",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -83,10 +95,10 @@
         "id": "0XCiq3SMhjLMgPYOULAhRI",
         "movement": "new",
         "name": "V",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -95,10 +107,10 @@
         "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
         "movement": "new",
         "name": "Terbang",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -107,10 +119,10 @@
         "id": "5597Rd3BEjEQEZi61hx9JI",
         "movement": "new",
         "name": "Bossanova Jawa I",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -119,10 +131,10 @@
         "id": "1VW1MFNstaJuygaoTPkdCk",
         "movement": "new",
         "name": "(What's The Story) Morning Glory? [Remastered]",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -131,18 +143,6 @@
         "id": "7I3T8Nr5mXxaaNeVUlUeeH",
         "movement": "new",
         "name": "Ribas",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "L.Y.O.N",
-        "artist_id": "011lDaj7WzDKxGzz3pFGHA",
-        "id": "1vCONcpujgjSAcBBLutAHu",
-        "movement": "new",
-        "name": "Delusi",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -196,7 +196,7 @@
         "movement": "new",
         "name": "Guns N' Roses",
         "peak_rank": 5,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 5,
         "weeks_on_chart": 1
@@ -386,10 +386,10 @@
       },
       "local": {
         "plays": 236,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 146,
+        "plays": 147,
         "share": 0.26
       }
     },
@@ -400,10 +400,10 @@
       },
       "local": {
         "plays": 236,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 146,
+        "plays": 147,
         "share": 0.26
       }
     },
@@ -417,7 +417,7 @@
         "share": 0.41
       },
       "unknown": {
-        "plays": 116,
+        "plays": 117,
         "share": 0.53
       }
     },
@@ -428,10 +428,10 @@
       },
       "local": {
         "plays": 236,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 146,
+        "plays": 147,
         "share": 0.26
       }
     },
@@ -442,10 +442,10 @@
       },
       "local": {
         "plays": 236,
-        "share": 0.42
+        "share": 0.41
       },
       "unknown": {
-        "plays": 146,
+        "plays": 147,
         "share": 0.26
       }
     }
@@ -1948,13 +1948,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 13.66,
+          "name": "Use Your Illusion I",
+          "plays": 2,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Senjien",
           "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
           "id": "2V1oAfdS3ZspmCN5C1y064",
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1977,7 +2000,7 @@
           "minutes": 10.62,
           "name": "V",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2000,7 +2023,7 @@
           "minutes": 10.56,
           "name": "Format Masa Depan",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2014,29 +2037,6 @@
             0,
             2,
             0
-          ]
-        },
-        {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
-          "minutes": 9.7,
-          "name": "Terbang",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ],
@@ -3844,6 +3844,15 @@
   },
   "recent": [
     {
+      "album": "Use Your Illusion I",
+      "album_id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2026-12-30T05:07:45.399000Z",
+      "track": "Don't Cry (Original)",
+      "track_id": "2N2yrmodOnVF10mKvItC9P"
+    },
+    {
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "album_id": "4xIcI1EC3MoCNZWkhMjShN",
       "artist": "The Cranberries",
@@ -3923,15 +3932,6 @@
       "played_at": "2026-12-30T03:29:42.764000Z",
       "track": "Nothing's Gonna Stop Us Now",
       "track_id": "3X7uFMzJrEE0sxn62qd8Ch"
-    },
-    {
-      "album": "Californication (Deluxe Edition)",
-      "album_id": "2Y9IRtehByVkegoD7TcLfi",
-      "artist": "Red Hot Chili Peppers",
-      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
-      "played_at": "2026-12-30T03:24:56.919000Z",
-      "track": "Californication",
-      "track_id": "48UPSzbZjgc449aqz8bxox"
     }
   ],
   "schema_version": 2,
@@ -3953,13 +3953,13 @@
     "current": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 538,
+      "plays": 539,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 14,
       "end": "2026-12-30",
-      "plays": 538,
+      "plays": 539,
       "start": "2026-12-17"
     }
   },
@@ -3970,8 +3970,8 @@
     "days_played": 15,
     "first_day": "2026-12-15",
     "last_day": "2026-12-30",
-    "minutes": 2382.83,
-    "plays": 568,
-    "tracks": 517
+    "minutes": 2387.55,
+    "plays": 569,
+    "tracks": 518
   }
 }
