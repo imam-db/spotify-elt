@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-30 | [#44](https://github.com/imam-db/spotify-elt/pull/44) | Origin suggestions by Spotify artist ID, from Wikidata and MusicBrainz; `origin` filled for 36 more artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-28 | [#43](https://github.com/imam-db/spotify-elt/pull/43) | Seed: 107 artists without an origin from the weekly job, 56 with a MusicBrainz suggestion; `origin` filled for 28, 79 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-22 | [#42](https://github.com/imam-db/spotify-elt/pull/42) | The weekly origins job runs on Mondays, not Sundays | [Spec](docs/specs/weekly-origin-suggestions.md) |
 | 2026-12-22 | [#41](https://github.com/imam-db/spotify-elt/pull/41) | Seed: 113 artists without an origin from the weekly job, 74 with a MusicBrainz suggestion; `origin` filled for 104 after review, 9 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -47,6 +48,16 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-30: origins by Spotify artist ID ([#44](https://github.com/imam-db/spotify-elt/pull/44))
+
+### Added
+- `pipeline/wikidata.py`, and `by_spotify_ids` in `pipeline/musicbrainz.py`: look up an artist's country by Spotify artist ID, which cannot match another artist with the same name.
+
+### Changed
+- `suggest_origins --musicbrainz` asks by Spotify ID first and uses ISRC and name only for the rest. It suggests nothing when Wikidata and MusicBrainz disagree, and an exact match replaces a note that was matched by name only.
+- The weekly pull request names the source of each suggestion.
+- `dbt_spotify/seeds/artist_origin.csv`: `origin` filled for 36 artists found by Spotify ID (22 Indonesian, 14 from abroad), approved by the owner; the source is in `note`. 43 stay empty.
 
 ## 2026-12-28: weekly origin suggestions ([#43](https://github.com/imam-db/spotify-elt/pull/43))
 

@@ -30,7 +30,7 @@ def test_report_lists_artists_with_their_suggestions():
     matches = {"a1": mb.Match("IS", "m1", "Of Monsters and Men", "name")}
     text = origin_pr.report(todo, matches)
     assert text.startswith("2 artists have plays but no `origin`")
-    assert "| 5 | Of Monsters \\| Men | US:5 | unknown | IS via name (check) |" in text
+    assert "| 5 | Of Monsters \\| Men | US:5 | unknown | IS, musicbrainz via name (check) |" in text
     assert "| 1 | Semora | QM:1 | unknown | – |" in text
     assert text.index("Of Monsters") < text.index("Semora")
 
@@ -49,7 +49,7 @@ def test_changelog_row_and_section_go_on_top():
     )
     assert lines[header + 2].startswith("| 2026-12-18 | [#1]")
     assert out.index("## 2026-12-21: weekly origin suggestions") < out.index("## 2026-12-18: old")
-    assert "1 got a MusicBrainz suggestion" in out
+    assert "1 got a suggested country" in out
 
 
 def test_one_artist_is_singular():

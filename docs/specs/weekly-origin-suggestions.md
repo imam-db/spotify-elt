@@ -22,7 +22,20 @@ New artists show up as "Not yet known" on the site until the owner gives them an
 
 ### `--report PATH`
 
-A new option of `suggest_origins`: writes a Markdown table of the artists without an origin, most played first, with plays, ISRC prefixes, the default guess and the MusicBrainz suggestion, and the steps for the owner (fill `origin`, correct name-only matches, merge).
+A new option of `suggest_origins`: writes a Markdown table of the artists without an origin, most played first, with plays, ISRC prefixes, the default guess and the suggested country with its source, and the steps for the owner (fill `origin`, correct name-only matches, merge).
+
+### Lookup by Spotify artist ID (#44)
+
+A name-only match can be another artist, and in #43 it was the only suggestion for half of the matched artists. Both Wikidata (property P1902) and MusicBrainz (its links to Spotify artist pages) store the Spotify artist ID, so `--musicbrainz` now starts there:
+
+1. Wikidata, in one query: country of origin, else the country where the group was formed, else citizenship. Two countries on the level used means no answer.
+2. MusicBrainz, 20 Spotify links per request. A failed batch or a Wikidata outage does not stop the run.
+3. If both answer and disagree, there is no suggestion, and no fallback to a name search either.
+4. Artists neither source links go through the earlier lookup, by ISRC and then by exact name.
+
+The note reads `wikidata ID via spotify id: Q…` or `musicbrainz ID via spotify id: name (MBID)`. It replaces an older note only when that one was matched by name only. `origin` is still never written.
+
+Checked on 2026-12-30 against the origins already in the seed: Wikidata agreed on 120 of 120, MusicBrainz on 42 of 42 in a sample of 60. The MusicBrainz figure is weaker evidence, because some of those origins came from MusicBrainz in the first place.
 
 ### `pipeline/origin_pr.py`
 
@@ -39,6 +52,7 @@ A pull request opened with the workflow's `GITHUB_TOKEN` does not start other wo
 ## Tests
 
 - `tests/test_origin_pr.py`: the report lists artists in order with their suggestions; an empty list gives no report; the CHANGELOG entry lands under the table header and above the first section.
+- `tests/test_wikidata.py`, `tests/test_musicbrainz.py`, `tests/test_suggest_origins.py`: lookups by Spotify ID, sources that disagree, one source failing, and which notes may be replaced.
 - The workflow itself is checked by a `workflow_dispatch` run after merging.
 
 ## Done when

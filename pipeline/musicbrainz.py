@@ -2,8 +2,9 @@
 
 Spotify's API has no country for an artist, and an ISRC prefix names the registrant,
 not the artist. MusicBrainz, an open music database, keeps a country or area per
-artist. The lookup goes by ISRC first, because an ISRC pins the exact recording the
-plays came from, and falls back to an exact-name search that must be unambiguous.
+artist. The lookup goes by the artist's Spotify link first, which is exact, then by
+ISRC, because an ISRC pins the exact recording the plays came from, and falls back to
+an exact-name search that must be unambiguous.
 
 The answer is only a suggestion: MusicBrainz can be empty or wrong for smaller
 Indonesian artists, so the owner still decides what goes into `origin`.
@@ -22,21 +23,26 @@ import requests
 
 API = "https://musicbrainz.org/ws/2"
 USER_AGENT = "spotify-elt/0.1 ( https://github.com/imam-db/spotify-elt )"
+SPOTIFY_ARTIST = "https://open.spotify.com/artist/"
+URL_BATCH = 20
+NAME_CHECK = ", check: matched by name only"
 Fetch = Callable[[str, dict], dict | None]
 
 
 @dataclass(frozen=True)
 class Match:
     country: str  # ISO 3166-1 alpha-2, e.g. "ID"
-    mbid: str
+    ref: str  # the artist's id in the source: an MBID or a Wikidata item
     name: str
-    via: str  # "isrc" or "name"
+    via: str  # "spotify id", "isrc" or "name"
+    source: str = "musicbrainz"  # or "wikidata"
 
     @property
     def note(self) -> str:
         # A name match can be another artist with the same name: say so in the seed.
-        check = ", check: matched by name only" if self.via == "name" else ""
-        return f"musicbrainz {self.country} via {self.via}: {self.name} ({self.mbid}){check}"
+        check = NAME_CHECK if self.via == "name" else ""
+        who = f"{self.name} ({self.ref})" if self.name else self.ref
+        return f"{self.source} {self.country} via {self.via}: {who}{check}"
 
     @property
     def label(self) -> str:
@@ -89,6 +95,32 @@ def _country(artist: dict) -> str | None:
 
 def _same(a: str, b: str) -> bool:
     return a.casefold().strip() == b.casefold().strip()
+
+
+def by_spotify_ids(fetch: Fetch, artist_ids: list[str], log=print) -> dict[str, Match]:
+    """Artists MusicBrainz links to these Spotify artist pages, many per request."""
+    matches = {}
+    for start in range(0, len(artist_ids), URL_BATCH):
+        batch = artist_ids[start : start + URL_BATCH]
+        params = {"resource": [SPOTIFY_ARTIST + i for i in batch], "inc": "artist-rels"}
+        try:
+            found = fetch("url", params) or {}
+        except Exception as error:  # one failed batch should not stop the rest
+            log(f"  musicbrainz failed for {len(batch)} Spotify ids: {error}")
+            continue
+        # One link found is answered as the link itself, several as a list.
+        for url in found.get("urls", [found] if found.get("resource") else []):
+            artists = {
+                r["artist"]["id"]: r["artist"] for r in url.get("relations", []) if r.get("artist")
+            }
+            if len(artists) != 1:
+                continue
+            artist = next(iter(artists.values()))
+            country = _country(artist)
+            if country:
+                artist_id = url["resource"].rsplit("/", 1)[-1]
+                matches[artist_id] = Match(country, artist["id"], artist["name"], "spotify id")
+    return matches
 
 
 def by_isrc(fetch: Fetch, isrc: str, artist_name: str) -> Match | None:

@@ -121,3 +121,50 @@ def test_http_fetch_retries_dropped_connections_and_503(monkeypatch):
     fetch = mb.http_fetch(min_interval=0, sleep=waits.append)
     assert fetch("artist/x", {}) == {"ok": True}
     assert answers == [] and waits == [2, 4]
+
+
+def link(spotify_id, *artists):
+    return {
+        "resource": mb.SPOTIFY_ARTIST + spotify_id,
+        "relations": [{"artist": a} for a in artists],
+    }
+
+
+def test_spotify_ids_are_asked_in_batches():
+    asked = []
+
+    def fetch(path, params):
+        asked.append((path, len(params["resource"])))
+        if len(asked) == 1:
+            return {
+                "urls": [
+                    link("s0", {"id": "m0", "name": "Padi", "country": "ID"}),
+                    link("s1", {"id": "m1", "name": "No country", "country": None}),
+                    link(
+                        "s2",
+                        {"id": "m2", "name": "One", "country": "ID"},
+                        {"id": "m3", "name": "Two", "country": "ID"},
+                    ),
+                ]
+            }
+        # A single link found comes back as the link itself, not as a list.
+        return link("s20", {"id": "m20", "name": "Muse", "country": "GB"})
+
+    found = mb.by_spotify_ids(fetch, [f"s{n}" for n in range(21)])
+    assert asked == [("url", 20), ("url", 1)]
+    assert found == {
+        "s0": mb.Match("ID", "m0", "Padi", "spotify id"),
+        "s20": mb.Match("GB", "m20", "Muse", "spotify id"),
+    }
+    assert found["s0"].note == "musicbrainz ID via spotify id: Padi (m0)"
+
+
+def test_a_failed_batch_does_not_stop_the_rest():
+    def fetch(path, params):
+        if len(params["resource"]) == 20:
+            raise RuntimeError("503")
+        return None  # nothing linked
+
+    logs = []
+    assert mb.by_spotify_ids(fetch, [f"s{n}" for n in range(21)], logs.append) == {}
+    assert len(logs) == 1

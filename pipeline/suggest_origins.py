@@ -5,12 +5,15 @@ Reads the raw plays (data/raw/recently_played/*.jsonl) and the seed
 with an empty origin, most played first, with the ISRC prefixes seen and the
 default the models would use (ID when an ISRC starts with ID, else unknown).
 
---musicbrainz also asks MusicBrainz for each artist's country (pipeline/musicbrainz.py),
-by ISRC first and then by exact name, at one request a second.
+--musicbrainz also looks up each artist's country. The Spotify artist ID comes first, on
+Wikidata (pipeline/wikidata.py) and MusicBrainz (pipeline/musicbrainz.py): that match is
+exact. For the rest it asks MusicBrainz by ISRC and then by exact name, at one request a
+second.
 
 --append adds the missing artists to the seed with an empty origin, for the
 owner to fill in; with --musicbrainz, a found country goes into `note`, also for
-rows already in the seed with an empty origin and an empty note. The script never
+rows already in the seed with an empty origin and an empty note, or a note that was
+matched by name only when the Spotify ID now gives an exact one. The script never
 writes `origin` itself: an ISRC prefix names the registrant, often a distributor
 abroad, not the artist, and MusicBrainz can be empty or wrong for smaller artists.
 """
@@ -25,7 +28,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from pipeline import musicbrainz, origin_pr
+from pipeline import musicbrainz, origin_pr, wikidata
 
 DEFAULT_RAW = Path("data/raw/recently_played")
 DEFAULT_SEED = Path("dbt_spotify/seeds/artist_origin.csv")
@@ -83,6 +86,23 @@ def suggestions(artists: dict[str, Artist], seed_rows: list[dict]) -> list[Artis
     return sorted(todo, key=lambda a: (-a.plays, a.artist_name.casefold(), a.artist_id))
 
 
+def find_by_id(
+    fetch: musicbrainz.Fetch, query: wikidata.Query, todo: list[Artist], log=print
+) -> tuple[dict[str, musicbrainz.Match], set[str]]:
+    """Exact matches by Spotify artist ID, and the ids where the two sources disagree."""
+    ids = [a.artist_id for a in todo]
+    try:
+        wd = wikidata.by_spotify_ids(query, ids)
+    except Exception as error:  # MusicBrainz can still answer
+        log(f"  wikidata failed: {error}")
+        wd = {}
+    mb = musicbrainz.by_spotify_ids(fetch, ids, log)
+    conflicts = {i for i in wd.keys() & mb.keys() if wd[i].country != mb[i].country}
+    found = {i: m for i, m in {**mb, **wd}.items() if i not in conflicts}
+    log(f"  by Spotify id: {len(found)} found, {len(conflicts)} where the sources disagree")
+    return found, conflicts
+
+
 def find_countries(
     fetch: musicbrainz.Fetch, todo: list[Artist], log=print
 ) -> dict[str, musicbrainz.Match]:
@@ -109,15 +129,18 @@ def append(
 ) -> int:
     """Add artists missing from the seed with an empty origin; keep existing rows.
 
-    A MusicBrainz match goes into `note` of new rows and of existing rows whose
-    origin and note are both empty. `origin` is never written."""
+    A match goes into `note` of new rows and of existing rows without an origin whose
+    note is empty, or was matched by name only and now has an exact match by Spotify ID.
+    `origin` is never written."""
     matches = matches or {}
     present = {r["artist_id"] for r in seed_rows}
     new = [a for a in todo if a.artist_id not in present]
     rows = []
     for r in seed_rows:
         m = matches.get(r["artist_id"])
-        if m and not (r.get("origin") or "").strip() and not (r.get("note") or "").strip():
+        note = (r.get("note") or "").strip()
+        better = m and m.via == "spotify id" and note.endswith(musicbrainz.NAME_CHECK)
+        if m and not (r.get("origin") or "").strip() and (not note or better):
             r = {**r, "note": m.note}
         rows.append(r)
     rows += [
@@ -145,7 +168,9 @@ def main() -> None:
     parser.add_argument("--seed", type=Path, default=DEFAULT_SEED)
     parser.add_argument("--append", action="store_true", help="add missing artists to the seed")
     parser.add_argument(
-        "--musicbrainz", action="store_true", help="look up each artist's country on MusicBrainz"
+        "--musicbrainz",
+        action="store_true",
+        help="look up each artist's country on Wikidata and MusicBrainz",
     )
     parser.add_argument(
         "--report", type=Path, help="write the list as Markdown, for the weekly pull request"
@@ -156,8 +181,11 @@ def main() -> None:
     todo = suggestions(read_plays(args.raw), seed_rows)
     matches = {}
     if args.musicbrainz and todo:
-        print(f"Asking MusicBrainz about {len(todo)} artists, one request a second…")
-        matches = find_countries(musicbrainz.http_fetch(), todo)
+        fetch = musicbrainz.http_fetch()
+        matches, conflicts = find_by_id(fetch, wikidata.http_query(), todo)
+        rest = [a for a in todo if a.artist_id not in matches and a.artist_id not in conflicts]
+        print(f"Asking MusicBrainz about {len(rest)} artists, one request a second…")
+        matches |= find_countries(fetch, rest)
     for a in todo:
         prefixes = " ".join(f"{p}:{n}" for p, n in a.prefixes.most_common())
         mb = matches[a.artist_id].label if a.artist_id in matches else "-"
@@ -166,7 +194,7 @@ def main() -> None:
         print("  ".join(cols))
     print(
         f"{len(todo)} artists without an origin"
-        + (f", {len(matches)} found on MusicBrainz" if args.musicbrainz else "")
+        + (f", {len(matches)} with a suggested country" if args.musicbrainz else "")
     )
     if args.append:
         print(f"{append(args.seed, todo, seed_rows, matches)} added to {args.seed}")
