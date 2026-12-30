@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-28 | [#43](https://github.com/imam-db/spotify-elt/pull/43) | Seed: 107 artists without an origin from the weekly job, 56 with a MusicBrainz suggestion; `origin` filled for 28, 79 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-22 | [#42](https://github.com/imam-db/spotify-elt/pull/42) | The weekly origins job runs on Mondays, not Sundays | [Spec](docs/specs/weekly-origin-suggestions.md) |
 | 2026-12-22 | [#41](https://github.com/imam-db/spotify-elt/pull/41) | Seed: 113 artists without an origin from the weekly job, 74 with a MusicBrainz suggestion; `origin` filled for 104 after review, 9 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-19 | [#40](https://github.com/imam-db/spotify-elt/pull/40) | The Worker starts the weekly origins job on Mondays; GitHub's schedule for it becomes a fallback three hours later | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0012](docs/adr/0012-cloudflare-cron-starts-the-hourly-ingest.md) |
@@ -46,6 +47,12 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-28: weekly origin suggestions ([#43](https://github.com/imam-db/spotify-elt/pull/43))
+
+### Changed
+- `dbt_spotify/seeds/artist_origin.csv`: `.github/workflows/origins.yml` found 107 artists with plays and no origin and added the new ones; 56 got a MusicBrainz suggestion in `note`. `origin` is filled by the owner before merging.
+- `origin` filled for 28 of them, 19 Indonesian and 9 from abroad, by a script the owner approved: only suggestions matched by ISRC (10), or by name with a country that agrees with the ISRC prefix (18). The other 79 stay empty: 28 name matches that disagree with the ISRC, and 51 without a suggestion.
 
 ## 2026-12-22: the origins job runs on Mondays ([#42](https://github.com/imam-db/spotify-elt/pull/42))
 
