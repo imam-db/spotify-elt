@@ -130,7 +130,7 @@ artist_id,artist_name,origin,note
 1HVwzNriKEjaeE06okqSpx,Carla Bruni,FR,musicbrainz FR via isrc: Carla Bruni (f90575d1-abcb-42b3-ae32-1849312c26e6)
 5rIhaCHkbFVvLJpKHWwOJD,Charles & Eddie,US,musicbrainz US via isrc: Charles & Eddie (07eaca09-98e9-421a-ac3e-cc007550b2f5)
 0si9BxvM2C33fAIkr1pgUc,Charlie Hunter,US,musicbrainz US via isrc: Charlie Hunter (a89487ab-c852-4459-ab65-95be7492b8be)
-2kUBwtoPkA9ZoJxcQUtL2P,CLAUDIA,,
+2kUBwtoPkA9ZoJxcQUtL2P,CLAUDIA,MY,musicbrainz MY via spotify id: CLAUDIA (041eb550-fa25-461f-b4b6-a16059c9b6ba)
 29WzbAQtDnBJF09es0uddn,Corinne Bailey Rae,GB,musicbrainz GB via isrc: Corinne Bailey Rae (bc85c6f6-6b06-44c1-8754-ef32c1e6b824)
 14r9dR01KeBLFfylVSKCZQ,Damien Rice,IE,musicbrainz IE via isrc: Damien Rice (2119beb8-6ac5-4f21-82a4-b831c90c0024)
 63nfkiGvTNEHhYfTIQnNfT,dearest,,
@@ -155,7 +155,7 @@ artist_id,artist_name,origin,note
 3LpLGlgRS1IKPPwElnpW35,James Morrison,GB,musicbrainz GB via isrc: James Morrison (88a8d8a9-7c9b-4f7b-8700-7f0f7a503688)
 0vn7UBvSQECKJm2817Yf1P,James Taylor,US,musicbrainz US via isrc: James Taylor (107d0c22-d051-4d98-8206-4e14de02132a)
 3Ayl7mCk0nScecqOzvNp6s,Jimmy Eat World,US,musicbrainz US via isrc: Jimmy Eat World (bbc5b66b-d037-4f26-aecf-0b129e7f876a)
-0WiKqOGwY43CFTWlz23Yud,Julia Campbell,,
+0WiKqOGwY43CFTWlz23Yud,Julia Campbell,US,musicbrainz US via spotify id: Julia Campbell (5e24fb97-6f1e-4527-afa0-13333dbe0676)
 4RSTuj15Y2BjrXR5fTDh2m,Katon Bagaskara,ID,
 4vKgqCyGDbbjLCerXo0AVN,Kikan Namara,ID,
 2qk9voo8llSGYcZ6xrBzKx,Kings of Leon,US,musicbrainz US via isrc: Kings of Leon (6ffb8ea9-2370-44d8-b678-e9237bbd347b)
@@ -213,53 +213,53 @@ artist_id,artist_name,origin,note
 1J5FRGnTQHfy4WLZgOP8OY,Widya,ID,owner: Indonesian; ISRC registered in FR
 1P5ZkOEU00s2RZrKiFRhAj,Yana Julio,ID,
 2nbcrlus9x9MaFzxi8nhNE,Zia Victoria,US,
-0NbKRRBuiIUwS9irPvi7wD,Perunggu,,"musicbrainz ID via name: Perunggu (54c4a836-5417-49cf-a0c3-4cd9f0ba617c), check: matched by name only"
-5LcNPa8f8bRmZqELgoRFkN,Raim Laode,,"musicbrainz ID via name: Raim Laode (12221a55-3afe-4c16-bac7-38f550e1f6be), check: matched by name only"
-6UgERnTHmjk3qXM9x5vzyO,Nadhif Basalamah,,"musicbrainz ID via name: Nadhif Basalamah (ccbc2142-b78c-4f52-b5a5-e4869910c123), check: matched by name only"
+0NbKRRBuiIUwS9irPvi7wD,Perunggu,ID,musicbrainz ID via spotify id: Perunggu (54c4a836-5417-49cf-a0c3-4cd9f0ba617c)
+5LcNPa8f8bRmZqELgoRFkN,Raim Laode,ID,wikidata ID via spotify id: Q28723788
+6UgERnTHmjk3qXM9x5vzyO,Nadhif Basalamah,ID,musicbrainz ID via spotify id: Nadhif Basalamah (ccbc2142-b78c-4f52-b5a5-e4869910c123)
 4LEiUm1SRbFMgfqnQTwUbQ,Bon Iver,US,musicbrainz US via isrc: Bon Iver (437a0e49-c6ae-42f6-a6c1-84f25ed366bc)
 23FAusP01zQUBEdq02lFeC,Memes,ID,"musicbrainz ID via name: Memes (aa6d9a46-02ad-4a28-ac5d-c81e9a9ac098), check: matched by name only"
-1NjxFrpEGZTV2Ny0OJxeWu,Sal Priadi,,"musicbrainz ID via name: Sal Priadi (b789cb1f-3805-4c1c-ac6c-c6cca2787f55), check: matched by name only"
+1NjxFrpEGZTV2Ny0OJxeWu,Sal Priadi,ID,musicbrainz ID via spotify id: Sal Priadi (b789cb1f-3805-4c1c-ac6c-c6cca2787f55)
 2iDVt6mFbtbDEZG5ax0dTi,Tulus,ID,musicbrainz ID via isrc: Tulus (704371d3-c46f-484c-bbcc-5bc9ddd22c8d)
 4ysofssF3Jayfpuo5FBUKV,Achmad Albar,ID,"musicbrainz ID via name: Achmad Albar (7c964c48-cbfc-4fed-ae26-3ad66df18a06), check: matched by name only"
 2owBL6a90fnWufVtP70K8f,Ada Band,ID,"musicbrainz ID via name: ADA Band (8b65058a-f354-4abf-b233-2e105e7ae704), check: matched by name only"
 2WesZQbmMVktIMsl2Y1szZ,Adegan,ID,"musicbrainz ID via name: Adegan (64bcef2d-8813-407d-be3c-2655906ffc19), check: matched by name only"
 3UlOKNAlGyi7POSE9kyhfR,Adhitia Sofyan,,
-2TSeIynP2u22bqZOgKkbZm,Ahmad Dhani,,"musicbrainz ID via name: Ahmad Dhani (88852fdb-abb4-41a8-a2cb-40f4e8940f9c), check: matched by name only"
-25JtC3l1STnE2GptoHKXdD,Alex Crichton,,
+2TSeIynP2u22bqZOgKkbZm,Ahmad Dhani,ID,musicbrainz ID via spotify id: Ahmad Dhani (88852fdb-abb4-41a8-a2cb-40f4e8940f9c)
+25JtC3l1STnE2GptoHKXdD,Alex Crichton,CA,musicbrainz CA via spotify id: Alex Crichton (40af1757-8c0d-4ceb-9268-016efdc936b9)
 4tvKz56Tr39bkhcQUTO0Xr,Angus & Julia Stone,AU,musicbrainz AU via isrc: Angus & Julia Stone (69837400-8e31-4949-aac2-00b46b4df126)
-3OFUmiZcD0AWtjOYFJVpwM,Arash Buana,,"musicbrainz ID via name: Arash Buana (6dc77270-ff40-45e9-9ee2-7908db27f515), check: matched by name only"
-6GxmlugWFw4hmhUQ5uP93l,Astrid,,
+3OFUmiZcD0AWtjOYFJVpwM,Arash Buana,ID,musicbrainz ID via spotify id: Arash Buana (6dc77270-ff40-45e9-9ee2-7908db27f515)
+6GxmlugWFw4hmhUQ5uP93l,Astrid,ID,wikidata ID via spotify id: Q4264899
 70aLfobQfRHIKpTDimluea,Atiek CB,ID,"musicbrainz ID via name: Atiek CB (8a06b453-b8ec-4070-9500-2495e09e8fa5), check: matched by name only"
-5RbI1PF4n02wWKmgjk7hAE,Barasuara,,"musicbrainz ID via name: Barasuara (21a3321e-1ddf-499f-90cb-f92eaae072ce), check: matched by name only"
+5RbI1PF4n02wWKmgjk7hAE,Barasuara,ID,musicbrainz ID via spotify id: Barasuara (21a3321e-1ddf-499f-90cb-f92eaae072ce)
 2AdFUyPR5XxpgOI6QYfVDz,Barry Likumahuwa,ID,"musicbrainz ID via name: Barry Likumahuwa (689f30d8-7098-4fe9-b48b-125bdfc5fce9), check: matched by name only"
 5R5am9lFAmLUD26zWmWSrt,Bayou,,
 47z98pKd71yIbgXwe9LPVC,Bernadya,ID,"musicbrainz ID via name: Bernadya (670819eb-9d1a-4f54-baf1-738bf3b33015), check: matched by name only"
 3y24PAHjsJ3rWvMWERM7Oe,Bialystocks,JP,"musicbrainz JP via name: Bialystocks (13340537-642b-49cf-99ff-3bcc5f4f800e), check: matched by name only"
 6qiGjRyN7TJ1GA2nXF68Hi,Blind Pilot,US,musicbrainz US via isrc: Blind Pilot (215f057c-fb64-4b27-abf2-1871e71912d9)
 5o206eFLx38glA2bb4zqIU,Bright Eyes,US,musicbrainz US via isrc: Bright Eyes (78f797e3-4913-4026-aad0-1cd858bd735b)
-1uP5mPkWII7Tcxp7xtqPmj,CHAMELEON LIME WHOOPIEPIE,,
+1uP5mPkWII7Tcxp7xtqPmj,CHAMELEON LIME WHOOPIEPIE,JP,wikidata JP via spotify id: Q109358023
 3cWhTURNoVUEdmNFzmfgms,Chaseiro,ID,"musicbrainz ID via name: Chaseiro (9fbea414-8c9b-46cc-8e9e-48cd059e059d), check: matched by name only"
-7hIwzGVyJCBJqYust8VyDl,colby!,,
+7hIwzGVyJCBJqYust8VyDl,colby!,US,musicbrainz US via spotify id: colby! (9db2c7ee-7853-4fd1-8d61-1d16f1a8b541)
 6HqBEvtEOsKOIiocTgt19x,Cool Colours,,
 2a9vDCEondy3O4h3Pz0V9p,Daniel Sahuleka,,"musicbrainz NL via name: Daniel Sahuleka (9ccf3153-b800-4f38-b342-c30f59c44fb2), check: matched by name only"
-3Gr3opnAGpJiTowsTyJFWG,Denny Caknan,,"musicbrainz ID via name: Denny Caknan (e6706b6b-5524-40ce-88b2-ac5e0fa58fad), check: matched by name only"
+3Gr3opnAGpJiTowsTyJFWG,Denny Caknan,ID,wikidata ID via spotify id: Q97257905
 5dPAU1hj01l7evl47KdU9L,Dua Empat,,
 1M2r6drZKKx40iwgn7EEdJ,Eldhy Victor,,
 0WlOmBhUcwcMtzJd0GLwWN,Erwin Gutawa,,
 0HZkAiKdcDbVNHvsWsHudM,EZMNY,,
-0agUNq8PH1QSgm88EuhM1u,eńau,,
+0agUNq8PH1QSgm88EuhM1u,eńau,ID,musicbrainz ID via spotify id: eńau (46f43744-573b-44aa-9a75-3414fc40ec11)
 68v2wNmrKf1vIJp52qqiOm,Fatur,,
 3df3XLKuqTQ6iOSmi0K3Wp,Faye Wong,,
-46cVq2dwPgzPE3X1VR9TMj,Fourtwnty,,"musicbrainz ID via name: Fourtwnty (4f069764-00ad-4e5c-a87b-4a76e29514b9), check: matched by name only"
+46cVq2dwPgzPE3X1VR9TMj,Fourtwnty,ID,wikidata ID via spotify id: Q85991141
 4aR0TQTGQ2qkUrx4RO4ZZQ,FUNKOP,,
 4zw9fpiPphR8PBEiMLVT2e,Gery Gany,ID,"musicbrainz ID via name: Gery Gany (57684775-9708-49cf-9545-66adb1f27af8), check: matched by name only"
 1Qp56T7n950O3EGMsSl81D,Ghost,SE,musicbrainz SE via isrc: Ghost (2bcf2e02-5bc3-4c76-bf76-41126cb11444)
 0bPHN5TpcAXxpuPjgNbh7O,Harra.,,
-4ubEZ6sMsrrbQChueyouCC,Hivi!,,"musicbrainz ID via name: HIVI! (e7a38829-94ea-47e8-9010-b27446b4cc6c), check: matched by name only"
+4ubEZ6sMsrrbQChueyouCC,Hivi!,ID,wikidata ID via spotify id: Q12485634
 1xX7RmaDFxsvVtR9l8qJ4v,Holy City Rollers,,
-05TvJ2uTExkaxykVebDcJB,HOME,,"musicbrainz US via name: HOME (d7604213-38a4-4372-b682-16f9b831d3a8), check: matched by name only"
-2LOwKJMjuv7VsprtYaFzl0,IDER,,"musicbrainz GB via name: IDER (4a6cce80-a98f-42f5-a251-f3243c822691), check: matched by name only"
-2vbWy0ntJGJ2H1erLJFMZZ,Ifan Seventeen,,"musicbrainz ID via name: Ifan Seventeen (009c06cd-e360-4fcf-b3d8-2ef370b58b93), check: matched by name only"
+05TvJ2uTExkaxykVebDcJB,HOME,JP,musicbrainz JP via spotify id: HOME (c776be00-aa56-486b-bbb9-67ba598a27b2)
+2LOwKJMjuv7VsprtYaFzl0,IDER,GB,musicbrainz GB via spotify id: IDER (4a6cce80-a98f-42f5-a251-f3243c822691)
+2vbWy0ntJGJ2H1erLJFMZZ,Ifan Seventeen,ID,musicbrainz ID via spotify id: Ifan Seventeen (009c06cd-e360-4fcf-b3d8-2ef370b58b93)
 4DnkJItO6woQAeq1eEv6c7,Indra Lesmana,,"musicbrainz ID via name: Indra Lesmana (cbb26958-bf07-4973-aa09-7c206a0e20f7), check: matched by name only"
 4g10GFwD6GAtYbugb9Ur7p,Jo Soegono,,"musicbrainz ID via name: Jo Soegono (d101c179-6abf-47d9-ad99-8ee6cb0b79b1), check: matched by name only"
 5fS7aONqrIhiw6YzgKVOsd,Judika,ID,"musicbrainz ID via name: Judika (b5630f2d-3b9e-429c-918f-ad76473cbe04), check: matched by name only"
@@ -274,40 +274,40 @@ artist_id,artist_name,origin,note
 7jm6MsWHPzZETR9JkAVaQQ,Mocca,,
 0IMAJ9BK0WcEm3CYyBSBW8,Muslih Fvnky,,
 7wBJWyjzlqa8tcLeq4N3lh,Muthia Nadhira,,
-2ZmXexIJAD7PgABrj0qQRb,N.Flying,,
-0dlOr0VIysztGWvU1dpjmP,Natalie Imbruglia,,
+2ZmXexIJAD7PgABrj0qQRb,N.Flying,KR,wikidata KR via spotify id: Q15727149
+0dlOr0VIysztGWvU1dpjmP,Natalie Imbruglia,AU,musicbrainz AU via spotify id: Natalie Imbruglia (60530915-9371-4b16-bc31-5c4456317ae0)
 4sEWznAKWWNcicTuLxzb6d,Nidji,ID,musicbrainz ID via isrc: Nidji (68796993-42b1-4f36-8570-6c0dbe2e7caa)
 2YrFBuZ3Ws9HvFhDfj3CAt,Nindy,,
-6l7R1jntPahGxwJt7Tky8h,Obongjayar,,
+6l7R1jntPahGxwJt7Tky8h,Obongjayar,GB,musicbrainz GB via spotify id: Obongjayar (9fef8897-8e04-455c-9ac4-cb4c0f855dc5)
 6vUNwmljZAcn7tNtUoxG45,Old Sea Brigade,,
 1McMsnEElThX1knmY4oliG,Olivia Rodrigo,US,musicbrainz US via isrc: Olivia Rodrigo (6925db17-f35e-42f3-a4eb-84ee6bf5d4b0)
-7d86ERlvO5UG44j7Va0Y0C,Pamungkas,,"musicbrainz ID via name: Pamungkas (5ff9766f-828e-4078-8e0f-f67c31e5b527), check: matched by name only"
+7d86ERlvO5UG44j7Va0Y0C,Pamungkas,ID,wikidata ID via spotify id: Q97307190
 7zIk4ub8J4RgBgtSrMxTvO,Phantom,,
 5zAYPlhV1TirCul0R4NKGM,Piche Kota,ID,"musicbrainz ID via name: Piche Kota (8b6b1a9d-e111-40a7-b4dc-0defea4d4e48), check: matched by name only"
-5ZLrUYtJDZYWQXicVVO8On,Putri Ariani,,"musicbrainz ID via name: Putri Ariani (e39fed20-5d76-4375-93dc-c70e8a5534d7), check: matched by name only"
+5ZLrUYtJDZYWQXicVVO8On,Putri Ariani,ID,musicbrainz ID via spotify id: Putri Ariani (e39fed20-5d76-4375-93dc-c70e8a5534d7)
 6Pl3FO3ZfzNMhQtHWnXe1O,Putri Jasmin,,
 0izdWpzfkXzgI7IZqpj1xX,Rafli Pradanto,,
 5rK3miz7KZTAujUlqXQJCM,Rain Premiera,,
 5NLjSvyYNsyX1fyVFpgaGv,Ribas,,
 3qa1tJNaxHvJ8GyRilzMR6,Ricky Rantung,,
 38C4mwWGvG6lMeHNEDt0r7,Rida Sita Dewi,ID,"musicbrainz ID via name: Rida Sita Dewi (bd57a26c-cc10-485a-9879-73718f9c07ea), check: matched by name only"
-0ejPHB5hhzjG2JtglWKjlZ,Rimba,,"musicbrainz ID via name: Rimba (fe325990-dddf-4915-943a-e5d5175cb285), check: matched by name only"
+0ejPHB5hhzjG2JtglWKjlZ,Rimba,ID,musicbrainz ID via spotify id: Rimba (fe325990-dddf-4915-943a-e5d5175cb285)
 64DCrjUnRi1h8dugMhHJQa,Rita Effendy,ID,"musicbrainz ID via name: Rita Effendy (343c54a3-fa5f-4bc8-a97b-ba35527ae10e), check: matched by name only"
 4dxp8G2IM5xkHfwLKKyRuP,Roxx,ID,musicbrainz ID via isrc: Roxx (014dc7a9-c2a4-4420-8c9f-e010325a1e70)
 7zJZ3KU0oAP3yxu0HzYnOc,Samuel Cipta,,
 6ijmsL08ScEX44davlIGV5,Satrio Rachmadi,,
 3dEgx5Jp6QjQOAkjvqsYJN,Senjien,,
 1HUoouYbs4mUsHyRJ6dvOu,Skool Boyz,US,"musicbrainz US via name: Skool Boyz (c1299e1d-8a09-4e9c-8804-2dd05fdab7c2), check: matched by name only"
-6q7u2CQJKa5j7CpMNT66LD,Stars and Rabbit,,"musicbrainz ID via name: Stars and Rabbit (86227716-0876-4df6-a176-35c6635a71b1), check: matched by name only"
+6q7u2CQJKa5j7CpMNT66LD,Stars and Rabbit,ID,musicbrainz ID via spotify id: Stars and Rabbit (86227716-0876-4df6-a176-35c6635a71b1)
 327ipGIr9bD3MkLb2eucqC,Suara Kayu,ID,"musicbrainz ID via name: Suara Kayu (cac3c857-39ac-4ff5-875f-11bb91b23a8e), check: matched by name only"
-6AyATGg7mDgBlZ4N5uNog0,SYML,,
+6AyATGg7mDgBlZ4N5uNog0,SYML,US,wikidata US via spotify id: Q55759586
 468r7StWj0OQhDHGuqxyVI,Taxman,,"musicbrainz GB via name: Taxman (acffb6a2-facf-44f0-a5e4-1d0b3e0c8de1), check: matched by name only"
-3yJ1arup3yyqX2GbCs3PUs,The Bakuucakar,,
-4q6wWCZAcdPF5cjP3AhOBy,The Cottons,,"musicbrainz ID via name: The Cottons (13c0012a-35d7-44e6-bb81-2a4ce81839ae), check: matched by name only"
+3yJ1arup3yyqX2GbCs3PUs,The Bakuucakar,ID,musicbrainz ID via spotify id: The Bakuucakar (1c870c14-ec89-4a0d-b4b4-704c933b41ed)
+4q6wWCZAcdPF5cjP3AhOBy,The Cottons,ID,musicbrainz ID via spotify id: The Cottons (13c0012a-35d7-44e6-bb81-2a4ce81839ae)
 033CdeW2csj8cY3XYDunkH,The Fly,,
-7fxtWEwKKrFaykKItspdYg,The Milk Carton Kids,,"musicbrainz US via name: The Milk Carton Kids (94c89f67-8c6e-4317-8186-8aad506bf2ae), check: matched by name only"
-4oAZA3aniPjL9XINSvj7VP,Utopia,,"musicbrainz US via name: Utopia (37283116-f2cc-47cb-8806-facd063b564f), check: matched by name only"
-5V9J1S3UkLy41GPRi0Kvx2,Wayang,,"musicbrainz ID via name: Wayang (d5f42f9d-e2b1-408f-a5c0-83c42898bed4), check: matched by name only"
-1jTKZZY2LPLQxovKq7vIFC,WAYF BOYS,,"musicbrainz KR via name: WAYF BOYS (53a6471d-d7cf-4a79-82c6-d5f43e387791), check: matched by name only"
-3XGQthj0oqc8xGx3wRe4hP,WONPIL,,
-5PQrhZxL9I7l0kvMBUc5fp,Zigaz,,"musicbrainz ID via name: Zigaz (fc89c312-01f0-4b3b-8e14-d29d0ad5b729), check: matched by name only"
+7fxtWEwKKrFaykKItspdYg,The Milk Carton Kids,US,wikidata US via spotify id: Q7751419
+4oAZA3aniPjL9XINSvj7VP,Utopia,ID,musicbrainz ID via spotify id: Utopia (93707e03-6e4d-4c42-80f1-6f4a8cbceff4)
+5V9J1S3UkLy41GPRi0Kvx2,Wayang,ID,musicbrainz ID via spotify id: Wayang (d5f42f9d-e2b1-408f-a5c0-83c42898bed4)
+1jTKZZY2LPLQxovKq7vIFC,WAYF BOYS,KR,wikidata KR via spotify id: Q141169771
+3XGQthj0oqc8xGx3wRe4hP,WONPIL,KR,musicbrainz KR via spotify id: 김원필 (5d91a884-e3f2-40f8-a81a-d015448ef4d0)
+5PQrhZxL9I7l0kvMBUc5fp,Zigaz,ID,musicbrainz ID via spotify id: Zigaz (fc89c312-01f0-4b3b-8e14-d29d0ad5b729)

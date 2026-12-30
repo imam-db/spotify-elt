@@ -121,3 +121,72 @@ def test_find_countries_skips_failures(tmp_path):
 
 def test_missing_seed_file(tmp_path):
     assert so.read_seed(tmp_path / "none.csv") == []
+
+
+def by_id(country, source="musicbrainz"):
+    return mb.Match(country, "ref", "", "spotify id", source)
+
+
+def test_find_by_id_drops_artists_the_sources_disagree_on(monkeypatch):
+    todo = [so.Artist(i, i) for i in ("a1", "a2", "a3")]
+    monkeypatch.setattr(
+        so.wikidata,
+        "by_spotify_ids",
+        lambda query, ids: {"a1": by_id("ID", "wikidata"), "a2": by_id("US", "wikidata")},
+    )
+    monkeypatch.setattr(
+        so.musicbrainz,
+        "by_spotify_ids",
+        lambda fetch, ids, log: {"a2": by_id("ID"), "a3": by_id("GB")},
+    )
+    found, conflicts = so.find_by_id(None, None, todo, log=lambda line: None)
+    assert conflicts == {"a2"}
+    assert {i: (m.country, m.source) for i, m in found.items()} == {
+        "a1": ("ID", "wikidata"),
+        "a3": ("GB", "musicbrainz"),
+    }
+
+
+def test_find_by_id_goes_on_without_wikidata(monkeypatch):
+    def down(query, ids):
+        raise RuntimeError("503")
+
+    monkeypatch.setattr(so.wikidata, "by_spotify_ids", down)
+    monkeypatch.setattr(
+        so.musicbrainz, "by_spotify_ids", lambda fetch, ids, log: {"a1": by_id("ID")}
+    )
+    found, _ = so.find_by_id(None, None, [so.Artist("a1", "a1")], log=lambda line: None)
+    assert found["a1"].country == "ID"
+
+
+def test_an_exact_match_replaces_a_name_only_note(tmp_path):
+    seed_path = tmp_path / "artist_origin.csv"
+    guess = mb.Match("KR", "m1", "Alexa", "name")
+    rows = [
+        {"artist_id": "a1", "artist_name": "Alexa", "origin": "", "note": guess.note},
+        {"artist_id": "a2", "artist_name": "Mine", "origin": "", "note": "asked a friend"},
+        {"artist_id": "a3", "artist_name": "Done", "origin": "GB", "note": guess.note},
+    ]
+    so.append(seed_path, [], rows, {i: by_id("ID", "wikidata") for i in ("a1", "a2", "a3")})
+    out = {r["artist_id"]: r for r in so.read_seed(seed_path)}
+    assert out["a1"]["note"] == "wikidata ID via spotify id: ref" and out["a1"]["origin"] == ""
+    assert out["a2"]["note"] == "asked a friend"
+    assert out["a3"] == rows[2]
+
+
+def test_main_asks_by_name_only_for_the_rest(tmp_path, monkeypatch):
+    _write_plays(tmp_path / "raw", PLAYS)
+    seed_path = tmp_path / "artist_origin.csv"
+    asked = []
+    monkeypatch.setattr(
+        so, "find_by_id", lambda fetch, query, todo: ({"a1": by_id("ID", "wikidata")}, {"a2"})
+    )
+    monkeypatch.setattr(
+        so, "find_countries", lambda fetch, rest: asked.extend(a.artist_id for a in rest) or {}
+    )
+    monkeypatch.delenv("GITHUB_OUTPUT", raising=False)
+    args = ["x", "--musicbrainz", "--append", "--raw", str(tmp_path / "raw")]
+    monkeypatch.setattr("sys.argv", [*args, "--seed", str(seed_path)])
+    so.main()
+    assert sorted(asked) == ["a3", "a4"]
+    assert {r["artist_id"]: r["note"] for r in so.read_seed(seed_path)}["a1"].startswith("wikidata")

@@ -26,7 +26,7 @@ def report(todo, matches: dict) -> str:
         "`dbt_spotify/seeds/artist_origin.csv`; until they get one, plays without an ID ISRC "
         'show as "Not yet known" on the site.',
         "",
-        "| Plays | Artist | ISRC prefixes | Default | MusicBrainz |",
+        "| Plays | Artist | ISRC prefixes | Default | Suggestion |",
         "| ---: | --- | --- | --- | --- |",
     ]
     for a in todo:
@@ -35,7 +35,7 @@ def report(todo, matches: dict) -> str:
         mb = (
             "–"
             if m is None
-            else f"{m.country} via {m.via}" + (" (check)" if m.via == "name" else "")
+            else f"{m.country}, {m.source} via {m.via}" + (" (check)" if m.via == "name" else "")
         )
         name = a.artist_name.replace("|", "\\|")
         lines.append(f"| {a.plays} | {name} | {prefixes} | {a.guess} | {mb} |")
@@ -43,8 +43,9 @@ def report(todo, matches: dict) -> str:
         "",
         "To finish (ADR 0011: the owner decides every origin):",
         "",
-        "1. Fill `origin` for each new row with a country code. A MusicBrainz suggestion is",
-        "   in `note`; one matched by name only can be another artist with the same name.",
+        "1. Fill `origin` for each new row with a country code. A suggestion is in `note`:",
+        "   by Spotify ID is exact; one matched by name only can be another artist with the",
+        "   same name.",
         "2. Push to this branch; CI runs then (it does not start on a pull request the bot opens).",
         '3. Merge. An empty `origin` is allowed and means "not decided yet".',
     ]
@@ -57,14 +58,14 @@ def add_changelog(text: str, pr: int, artists: int, found: int, today: dt.date) 
     noun = "artist" if artists == 1 else "artists"
     row = (
         f"| {today.isoformat()} | {link} | Seed: {artists} {noun} without an origin from the "
-        f"weekly job, {found} with a MusicBrainz suggestion | {ADR} |\n"
+        f"weekly job, {found} with a suggested country | {ADR} |\n"
     )
     section = (
         f"## {today.isoformat()}: weekly origin suggestions ({link})\n\n"
         "### Changed\n"
         f"- `dbt_spotify/seeds/artist_origin.csv`: `.github/workflows/origins.yml` found {artists} "
-        f"{noun} with plays and no origin and added the new ones; {found} got a MusicBrainz "
-        "suggestion in `note`. `origin` is filled by the owner before merging.\n\n"
+        f"{noun} with plays and no origin and added the new ones; {found} got a suggested "
+        "country in `note`. `origin` is filled by the owner before merging.\n\n"
     )
     if TABLE_HEADER not in text or "\n## " not in text:
         raise ValueError("CHANGELOG has no table header or no section")
