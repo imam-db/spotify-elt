@@ -100,16 +100,16 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 186,
-        "share": 0.33
+        "plays": 211,
+        "share": 0.37
       },
       "local": {
-        "plays": 236,
-        "share": 0.41
+        "plays": 271,
+        "share": 0.48
       },
       "unknown": {
-        "plays": 147,
-        "share": 0.26
+        "plays": 87,
+        "share": 0.15
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 186,
-        "local": 236,
+        "abroad": 211,
+        "local": 271,
         "month": "2026-12",
-        "unknown": 147
+        "unknown": 87
       }
     ],
     "top_local_artists": [
@@ -224,26 +224,26 @@
         "rank": 6
       },
       {
+        "id": "0NbKRRBuiIUwS9irPvi7wD",
+        "name": "Perunggu",
+        "plays": 4,
+        "rank": 7
+      },
+      {
         "id": "3FxQst3IlItxaNPGzjl17G",
         "name": "Tompi",
         "plays": 4,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "4rUYk0fV0Z4pOtwVbEAyK9",
         "name": "Glenn Fredly",
         "plays": 4,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
         "name": "Gigi",
-        "plays": 4,
-        "rank": 9
-      },
-      {
-        "id": "74gLVxOL0zRcLIpZfYS0nf",
-        "name": "Java Jive",
         "plays": 4,
         "rank": 10
       }
