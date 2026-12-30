@@ -1,0 +1,64 @@
+{
+  "albums": 3,
+  "best_chart_rank": 3,
+  "days_played": 2,
+  "first_played_at": "2026-12-19T22:51:11.216000Z",
+  "id": "0L8ExT028jH3ddEcZwqJJ5",
+  "last_played_at": "2026-12-30T03:24:56.919000Z",
+  "minutes": 23.66,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 5
+    }
+  ],
+  "name": "Red Hot Chili Peppers",
+  "peak_week": {
+    "plays": 4,
+    "week": "2026-W53"
+  },
+  "plays": 5,
+  "rank": 12,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "6deiaArbeoqp1xPEGdEKp1",
+      "name": "By the Way (Deluxe Edition)",
+      "plays": 3
+    },
+    {
+      "id": "2Y9IRtehByVkegoD7TcLfi",
+      "name": "Californication (Deluxe Edition)",
+      "plays": 1
+    },
+    {
+      "id": "7xl50xr9NDkd3i2kBbzsNZ",
+      "name": "Stadium Arcadium",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "3ZOEytgrvLwQaqXreDs2Jx",
+      "name": "Can't Stop",
+      "plays": 2
+    },
+    {
+      "id": "48UPSzbZjgc449aqz8bxox",
+      "name": "Californication",
+      "plays": 1
+    },
+    {
+      "id": "1f2V8U1BiWaC9aJWmpOARe",
+      "name": "By the Way",
+      "plays": 1
+    },
+    {
+      "id": "2aibwv5hGXSgw7Yru8IYTO",
+      "name": "Snow (Hey Oh)",
+      "plays": 1
+    }
+  ],
+  "tracks": 4,
+  "weeks_on_chart": 1
+}

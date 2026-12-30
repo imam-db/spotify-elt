@@ -1,26 +1,36 @@
 {
-  "albums": 5,
+  "albums": 7,
   "best_chart_rank": 2,
   "days_played": 1,
   "first_played_at": "2026-12-30T01:52:02.309000Z",
   "id": "1dfeR4HaWDbWqFHLkxsg1d",
-  "last_played_at": "2026-12-30T02:53:08.581000Z",
-  "minutes": 18.42,
+  "last_played_at": "2026-12-30T03:49:45.228000Z",
+  "minutes": 26.86,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 5
+      "plays": 7
     }
   ],
   "name": "Queen",
   "peak_week": {
-    "plays": 5,
+    "plays": 7,
     "week": "2026-W53"
   },
-  "plays": 5,
-  "rank": 12,
+  "plays": 7,
+  "rank": 9,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "32wu2qeQwVA6D8z1nWk68Q",
+      "name": "A Day At The Races (Deluxe Edition)",
+      "plays": 1
+    },
+    {
+      "id": "1yzF0wUwJFgtkkXmKNe5BE",
+      "name": "Jazz",
+      "plays": 1
+    },
     {
       "id": "6uj0z3xtvQ8Y0UWevdQlIx",
       "name": "Sheer Heart Attack",
@@ -49,6 +59,16 @@
   ],
   "top_tracks": [
     {
+      "id": "18OMrZoyyZuVy06FttIFhq",
+      "name": "Somebody To Love",
+      "plays": 1
+    },
+    {
+      "id": "1NHWG8zxSEypSRF3UufrnO",
+      "name": "Don't Stop Me Now",
+      "plays": 1
+    },
+    {
       "id": "46L5lm1Xzwr0TExEMpObtq",
       "name": "Killer Queen",
       "plays": 1
@@ -74,6 +94,6 @@
       "plays": 1
     }
   ],
-  "tracks": 5,
+  "tracks": 7,
   "weeks_on_chart": 1
 }

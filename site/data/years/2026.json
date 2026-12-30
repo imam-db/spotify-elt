@@ -1,6 +1,6 @@
 {
-  "albums": 447,
-  "artists": 335,
+  "albums": 457,
+  "artists": 339,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -18,8 +18,8 @@
     45,
     46,
     26,
-    25,
-    33,
+    34,
+    35,
     35,
     31,
     26,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-30T03:15:56.778000Z",
-  "minutes": 2330.99,
+  "last_played_at": "2026-12-30T04:08:07.569000Z",
+  "minutes": 2382.83,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,14 +93,14 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 335,
-      "plays": 557
+      "new_artists": 339,
+      "plays": 568
     }
   ],
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 183,
+        "plays": 186,
         "share": 0.33
       },
       "local": {
@@ -108,8 +108,8 @@
         "share": 0.42
       },
       "unknown": {
-        "plays": 138,
-        "share": 0.25
+        "plays": 146,
+        "share": 0.26
       }
     },
     "monthly": [
@@ -180,10 +180,10 @@
         "unknown": 0
       },
       {
-        "abroad": 183,
+        "abroad": 186,
         "local": 236,
         "month": "2026-12",
-        "unknown": 138
+        "unknown": 146
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 557,
+  "plays": 568,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 557,
+    "dated_plays": 568,
     "decades": [
       {
         "decade": 1960,
@@ -261,18 +261,18 @@
       },
       {
         "decade": 1970,
-        "plays": 14,
+        "plays": 16,
         "share": 0.03
       },
       {
         "decade": 1980,
-        "plays": 13,
-        "share": 0.02
+        "plays": 18,
+        "share": 0.03
       },
       {
         "decade": 1990,
-        "plays": 103,
-        "share": 0.18
+        "plays": 106,
+        "share": 0.19
       },
       {
         "decade": 2000,
@@ -282,16 +282,16 @@
       {
         "decade": 2010,
         "plays": 87,
-        "share": 0.16
+        "share": 0.15
       },
       {
         "decade": 2020,
-        "plays": 193,
-        "share": 0.35
+        "plays": 194,
+        "share": 0.34
       }
     ],
-    "mean_age_years": 16.0,
-    "median_age_years": 16.0,
+    "mean_age_years": 16.4,
+    "median_age_years": 17.0,
     "monthly": [
       {
         "dated_plays": 0,
@@ -360,13 +360,13 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 557,
+        "dated_plays": 568,
         "low_sample": false,
-        "median_age_years": 16.0,
+        "median_age_years": 17.0,
         "month": "2026-12"
       }
     ],
-    "new_music_share": 0.14,
+    "new_music_share": 0.13,
     "oldest_track": {
       "artist": "Dionne Warwick",
       "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
@@ -376,7 +376,7 @@
       "plays": 1,
       "release_year": 1967
     },
-    "reissue_share": 0.08
+    "reissue_share": 0.1
   },
   "top_albums": [
     {
@@ -510,15 +510,15 @@
       "rank": 8
     },
     {
-      "id": "0p4nmQO2msCgU4IF37Wi3j",
-      "name": "Avril Lavigne",
+      "id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "name": "Queen",
       "plays": 7,
       "rank": 9
     },
     {
-      "id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "name": "Base Jam",
-      "plays": 6,
+      "id": "0p4nmQO2msCgU4IF37Wi3j",
+      "name": "Avril Lavigne",
+      "plays": 7,
       "rank": 10
     }
   ],
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 506,
+  "tracks": 517,
   "year": 2026
 }
