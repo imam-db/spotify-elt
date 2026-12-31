@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2026-12-31 | — | Link preview picture on every page | — |
 | 2026-12-30 | [#44](https://github.com/imam-db/spotify-elt/pull/44) | Origin suggestions by Spotify artist ID, from Wikidata and MusicBrainz; `origin` filled for 36 more artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-28 | [#43](https://github.com/imam-db/spotify-elt/pull/43) | Seed: 107 artists without an origin from the weekly job, 56 with a MusicBrainz suggestion; `origin` filled for 28, 79 left undecided | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-22 | [#42](https://github.com/imam-db/spotify-elt/pull/42) | The weekly origins job runs on Mondays, not Sundays | [Spec](docs/specs/weekly-origin-suggestions.md) |
@@ -48,6 +49,15 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2026-12-31: link preview picture
+
+### Added
+- `site/preview.png` (1200 × 630): the site title and my plays by hour of day, from the 2026 data. It is a still picture and does not follow the hourly data.
+- `og:image` tags on the six pages, and `tests/site/preview.test.cjs` to check them.
+
+### Changed
+- `twitter:card` is `summary_large_image`, so shared links show the picture at full width.
 
 ## 2026-12-30: origins by Spotify artist ID ([#44](https://github.com/imam-db/spotify-elt/pull/44))
 
