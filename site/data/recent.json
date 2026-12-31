@@ -1,6 +1,42 @@
 {
   "plays": [
     {
+      "album": "Metallica (Remastered Deluxe Box Set)",
+      "album_id": "7h5xn0Olvx2p0eQcSt1Osy",
+      "artist": "Metallica",
+      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "played_at": "2026-12-31T08:47:48.770000Z",
+      "track": "Nothing Else Matters - Remastered 2021",
+      "track_id": "6QAsrXPnMSXIbV0yEJHlEX"
+    },
+    {
+      "album": "American Idiot (20th Anniversary Deluxe Edition)",
+      "album_id": "19ObsGobUuBr11M6ysFMug",
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "played_at": "2026-12-31T08:41:19.591000Z",
+      "track": "Boulevard of Broken Dreams",
+      "track_id": "0U87auHx1iZTEFcq9KVdmO"
+    },
+    {
+      "album": "Bohemian Rhapsody (The Original Soundtrack)",
+      "album_id": "69RZR37WFgxDDdfxAPz9pk",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-31T08:36:58.067000Z",
+      "track": "Don't Stop Me Now - ...Revisited",
+      "track_id": "2JmZGZMlDu90ngd74T05Ue"
+    },
+    {
+      "album": "Use Your Illusion I",
+      "album_id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2026-12-31T08:31:34.692000Z",
+      "track": "Don't Cry (Original)",
+      "track_id": "2N2yrmodOnVF10mKvItC9P"
+    },
+    {
       "album": "Use Your Illusion I",
       "album_id": "0CxPbTRARqKUYighiEY9Sz",
       "artist": "Guns N' Roses",
@@ -863,42 +899,6 @@
       "played_at": "2026-12-28T00:26:55.692000Z",
       "track": "Sebelah Hati",
       "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
-    },
-    {
-      "album": "Constellation",
-      "album_id": "6cMdysrlMlbUtc4oObk5Ci",
-      "artist": "Stars and Rabbit",
-      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
-      "played_at": "2026-12-28T00:22:21.791000Z",
-      "track": "Worth It",
-      "track_id": "3oL2Ss8MkEGOTWraNqKQ0U"
-    },
-    {
-      "album": "Lagu Pop Seleksi",
-      "album_id": "4K8TYLEj594a84lW6PV5Cd",
-      "artist": "Achmad Albar",
-      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
-      "played_at": "2026-12-28T00:18:46.392000Z",
-      "track": "Lenggang Puspita",
-      "track_id": "6tcW5CmPr6UBIgGDJF9srB"
-    },
-    {
-      "album": "Bossanova Jawa I",
-      "album_id": "5597Rd3BEjEQEZi61hx9JI",
-      "artist": "Liesta",
-      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
-      "played_at": "2026-12-28T00:15:18.191000Z",
-      "track": "Terminal Tirtonadi",
-      "track_id": "4zRVHzy5KpKn2eyu02jnGp"
-    },
-    {
-      "album": "Sesuatu Di Jogja 2024",
-      "album_id": "6junTshAZVlrff8I78ynop",
-      "artist": "Adhitia Sofyan",
-      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-      "played_at": "2026-12-28T00:09:59.646000Z",
-      "track": "Sesuatu Di Jogja 2024",
-      "track_id": "3467wY1wEt54M81LkKKnnp"
     }
   ],
   "schema_version": 2

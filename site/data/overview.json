@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 569,
+      "dated_plays": 573,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "365d": {
-      "dated_plays": 569,
+      "dated_plays": 573,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "7d": {
-      "dated_plays": 220,
-      "median_age_years": 15.5,
-      "new_music_share": 0.08
+      "dated_plays": 141,
+      "median_age_years": 18.0,
+      "new_music_share": 0.04
     },
     "90d": {
-      "dated_plays": 569,
+      "dated_plays": 573,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "all": {
-      "dated_plays": 569,
+      "dated_plays": 573,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     }
   },
-  "as_of": "2026-12-30T05:07:45.399000Z",
+  "as_of": "2026-12-31T08:47:48.770000Z",
   "chart": {
     "albums": [
       {
@@ -42,15 +42,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Guns N' Roses",
+        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "0CxPbTRARqKUYighiEY9Sz",
+        "movement": "new",
+        "name": "Use Your Illusion I",
+        "peak_rank": 2,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 2,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Dongker",
         "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
         "id": "4alQcP4rbpg9jQRfp5DCtZ",
         "movement": "new",
         "name": "I Don't Know and I Dongker",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 3,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -59,20 +71,8 @@
         "id": "6deiaArbeoqp1xPEGdEKp1",
         "movement": "new",
         "name": "By the Way (Deluxe Edition)",
-        "peak_rank": 3,
-        "plays": 3,
-        "previous_rank": null,
-        "rank": 3,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Guns N' Roses",
-        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-        "id": "0CxPbTRARqKUYighiEY9Sz",
-        "movement": "new",
-        "name": "Use Your Illusion I",
         "peak_rank": 4,
-        "plays": 2,
+        "plays": 3,
         "previous_rank": null,
         "rank": 4,
         "weeks_on_chart": 1
@@ -166,15 +166,15 @@
         "movement": "new",
         "name": "Queen",
         "peak_rank": 2,
-        "plays": 7,
+        "plays": 8,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
       },
       {
-        "id": "0L8ExT028jH3ddEcZwqJJ5",
+        "id": "3qm84nBOXUEQ2vnTfUTTFC",
         "movement": "new",
-        "name": "Red Hot Chili Peppers",
+        "name": "Guns N' Roses",
         "peak_rank": 3,
         "plays": 4,
         "previous_rank": null,
@@ -182,9 +182,9 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "4as27KzKPWkXzKvXHvL0Rg",
+        "id": "0L8ExT028jH3ddEcZwqJJ5",
         "movement": "new",
-        "name": "Sounds From The Corner",
+        "name": "Red Hot Chili Peppers",
         "peak_rank": 4,
         "plays": 4,
         "previous_rank": null,
@@ -192,23 +192,43 @@
         "weeks_on_chart": 1
       },
       {
-        "id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "4as27KzKPWkXzKvXHvL0Rg",
         "movement": "new",
-        "name": "Guns N' Roses",
+        "name": "Sounds From The Corner",
         "peak_rank": 5,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 5,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "7oPftvlwr6VrsViSDV7fJY",
+        "movement": "new",
+        "name": "Green Day",
+        "peak_rank": 6,
+        "plays": 3,
+        "previous_rank": null,
+        "rank": 6,
+        "weeks_on_chart": 1
+      },
+      {
+        "id": "2ye2Wgw4gimLv2eAKyk1NB",
+        "movement": "new",
+        "name": "Metallica",
+        "peak_rank": 7,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
         "id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "movement": "new",
         "name": "Senjien",
-        "peak_rank": 6,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -218,33 +238,13 @@
         "peak_rank": 4,
         "plays": 2,
         "previous_rank": 4,
-        "rank": 7,
+        "rank": 9,
         "weeks_on_chart": 3
       },
       {
         "id": "033CdeW2csj8cY3XYDunkH",
         "movement": "new",
         "name": "The Fly",
-        "peak_rank": 8,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 8,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "7t0rwkOPGlDPEhaOcVtOt9",
-        "movement": "new",
-        "name": "The Cranberries",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "id": "1rsoXD6LIoAS14STRaxWYt",
-        "movement": "new",
-        "name": "Liesta",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -290,15 +290,27 @@
         "weeks_on_chart": 1
       },
       {
+        "artist": "Guns N' Roses",
+        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "2N2yrmodOnVF10mKvItC9P",
+        "movement": "new",
+        "name": "Don't Cry (Original)",
+        "peak_rank": 4,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 4,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Liesta",
         "artist_id": "1rsoXD6LIoAS14STRaxWYt",
         "id": "4zRVHzy5KpKn2eyu02jnGp",
         "movement": "new",
         "name": "Terminal Tirtonadi",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +319,10 @@
         "id": "2XtHuYlIpR6AyyHNyFdp3J",
         "movement": "new",
         "name": "Sebelah Hati",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "3ZOEytgrvLwQaqXreDs2Jx",
         "movement": "new",
         "name": "Can't Stop",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "778gcpK6ogycvq88hEK7Zf",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "6fEOGx8QEljOO88YuzgemL",
         "movement": "new",
         "name": "Rusuk",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "2ZHlHrwrOYQUXw8tROgVTF",
         "movement": "new",
         "name": "Hasratku Saja",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "New Eta",
-        "artist_id": "54MtarS1T9nLsy1AFUxKuH",
-        "id": "7gr8qf34LfuTCyNm74srAf",
-        "movement": "new",
-        "name": "7 Sumpah",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 211,
+        "plays": 213,
         "share": 0.37
       },
       "local": {
         "plays": 271,
-        "share": 0.48
+        "share": 0.47
       },
       "unknown": {
-        "plays": 87,
-        "share": 0.15
+        "plays": 89,
+        "share": 0.16
       }
     },
     "365d": {
       "abroad": {
-        "plays": 211,
+        "plays": 213,
         "share": 0.37
       },
       "local": {
         "plays": 271,
-        "share": 0.48
+        "share": 0.47
       },
       "unknown": {
-        "plays": 87,
-        "share": 0.15
+        "plays": 89,
+        "share": 0.16
       }
     },
     "7d": {
       "abroad": {
-        "plays": 25,
-        "share": 0.11
+        "plays": 23,
+        "share": 0.16
       },
       "local": {
-        "plays": 121,
-        "share": 0.55
+        "plays": 50,
+        "share": 0.35
       },
       "unknown": {
-        "plays": 74,
-        "share": 0.34
+        "plays": 68,
+        "share": 0.48
       }
     },
     "90d": {
       "abroad": {
-        "plays": 211,
+        "plays": 213,
         "share": 0.37
       },
       "local": {
         "plays": 271,
-        "share": 0.48
+        "share": 0.47
       },
       "unknown": {
-        "plays": 87,
-        "share": 0.15
+        "plays": 89,
+        "share": 0.16
       }
     },
     "all": {
       "abroad": {
-        "plays": 211,
+        "plays": 213,
         "share": 0.37
       },
       "local": {
         "plays": 271,
-        "share": 0.48
+        "share": 0.47
       },
       "unknown": {
-        "plays": 87,
-        "share": 0.15
+        "plays": 89,
+        "share": 0.16
       }
     }
   },
@@ -615,13 +615,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 18.39,
+          "name": "Use Your Illusion I",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -644,29 +667,6 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0,
-            0
-          ]
-        },
-        {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "5kMUjEYuu9ms8xLlk2b0V4",
-          "minutes": 14.98,
-          "name": "Memorandum",
-          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -678,8 +678,8 @@
             0,
             0,
             0,
-            0,
             3,
+            0,
             0
           ]
         }
@@ -833,11 +833,32 @@
           ]
         },
         {
+          "id": "1dfeR4HaWDbWqFHLkxsg1d",
+          "minutes": 30.5,
+          "name": "Queen",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        {
           "id": "2NteKKMj3takKR3ABTd279",
           "minutes": 33.45,
           "name": "Chrisye",
           "plays": 7,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -851,27 +872,6 @@
             3,
             4,
             0
-          ]
-        },
-        {
-          "id": "1dfeR4HaWDbWqFHLkxsg1d",
-          "minutes": 26.86,
-          "name": "Queen",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            7
           ]
         },
         {
@@ -944,13 +944,36 @@
           ]
         },
         {
+          "artist": "Metallica",
+          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+          "id": "6QAsrXPnMSXIbV0yEJHlEX",
+          "minutes": 12.96,
+          "name": "Nothing Else Matters - Remastered 2021",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "4DSOQ3kfCw70iWDswduLGN",
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -973,7 +996,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -996,7 +1019,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1019,7 +1042,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1042,7 +1065,7 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1065,7 +1088,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1088,7 +1111,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1102,29 +1125,6 @@
             0,
             2,
             0
-          ]
-        },
-        {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2lXkLvDQeFyz7XA1tvfdcc",
-          "minutes": 9.7,
-          "name": "Terbang 2019 Version",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -1293,13 +1293,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 18.39,
+          "name": "Use Your Illusion I",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1322,29 +1345,6 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0,
-            0
-          ]
-        },
-        {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "5kMUjEYuu9ms8xLlk2b0V4",
-          "minutes": 14.98,
-          "name": "Memorandum",
-          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -1356,8 +1356,8 @@
             0,
             0,
             0,
-            0,
             3,
+            0,
             0
           ]
         }
@@ -1511,11 +1511,32 @@
           ]
         },
         {
+          "id": "1dfeR4HaWDbWqFHLkxsg1d",
+          "minutes": 30.5,
+          "name": "Queen",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        {
           "id": "2NteKKMj3takKR3ABTd279",
           "minutes": 33.45,
           "name": "Chrisye",
           "plays": 7,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1529,27 +1550,6 @@
             3,
             4,
             0
-          ]
-        },
-        {
-          "id": "1dfeR4HaWDbWqFHLkxsg1d",
-          "minutes": 26.86,
-          "name": "Queen",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            7
           ]
         },
         {
@@ -1622,13 +1622,36 @@
           ]
         },
         {
+          "artist": "Metallica",
+          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+          "id": "6QAsrXPnMSXIbV0yEJHlEX",
+          "minutes": 12.96,
+          "name": "Nothing Else Matters - Remastered 2021",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "4DSOQ3kfCw70iWDswduLGN",
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1651,7 +1674,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1674,7 +1697,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1697,7 +1720,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1720,7 +1743,7 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1743,7 +1766,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1766,7 +1789,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1780,29 +1803,6 @@
             0,
             2,
             0
-          ]
-        },
-        {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2lXkLvDQeFyz7XA1tvfdcc",
-          "minutes": 9.7,
-          "name": "Terbang 2019 Version",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -1833,12 +1833,12 @@
           ]
         },
         {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 14.26,
-          "name": "iqro'",
-          "plays": 4,
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 18.39,
+          "name": "Use Your Illusion I",
+          "plays": 3,
           "rank": 2,
           "spark": [
             0,
@@ -1851,8 +1851,8 @@
             0,
             0,
             0,
-            4,
-            0
+            0,
+            3
           ]
         },
         {
@@ -1879,59 +1879,13 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "6mkU1z9nlxjLcmFHz7TsX1",
-          "minutes": 15.43,
-          "name": "Sesuatu Yang Tertunda",
-          "plays": 3,
-          "rank": 4,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            3,
-            0
-          ]
-        },
-        {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "5kMUjEYuu9ms8xLlk2b0V4",
-          "minutes": 14.98,
-          "name": "Memorandum",
-          "plays": 3,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0
-          ]
-        },
-        {
           "artist": "Red Hot Chili Peppers",
           "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
           "id": "6deiaArbeoqp1xPEGdEKp1",
           "minutes": 12.58,
           "name": "By the Way (Deluxe Edition)",
           "plays": 3,
-          "rank": 6,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1948,36 +1902,13 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 13.66,
-          "name": "Use Your Illusion I",
-          "plays": 2,
-          "rank": 7,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
           "artist": "Senjien",
           "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
           "id": "2V1oAfdS3ZspmCN5C1y064",
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 8,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2000,7 +1931,7 @@
           "minutes": 10.62,
           "name": "V",
           "plays": 2,
-          "rank": 9,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2023,7 +1954,7 @@
           "minutes": 10.56,
           "name": "Format Masa Depan",
           "plays": 2,
-          "rank": 10,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2037,6 +1968,75 @@
             0,
             2,
             0
+          ]
+        },
+        {
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2NwMTh7pDQ0Tz6rXMkLG0F",
+          "minutes": 9.7,
+          "name": "Terbang",
+          "plays": 2,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Liesta",
+          "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+          "id": "5597Rd3BEjEQEZi61hx9JI",
+          "minutes": 9.25,
+          "name": "Bossanova Jawa I",
+          "plays": 2,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "artist": "Oasis",
+          "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
+          "id": "1VW1MFNstaJuygaoTPkdCk",
+          "minutes": 9.14,
+          "name": "(What's The Story) Morning Glory? [Remastered]",
+          "plays": 2,
+          "rank": 10,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
           ]
         }
       ],
@@ -2064,9 +2064,9 @@
         },
         {
           "id": "1dfeR4HaWDbWqFHLkxsg1d",
-          "minutes": 26.86,
+          "minutes": 30.5,
           "name": "Queen",
-          "plays": 7,
+          "plays": 8,
           "rank": 2,
           "spark": [
             0,
@@ -2080,14 +2080,14 @@
             0,
             0,
             0,
-            7
+            8
           ]
         },
         {
-          "id": "14kOlzXpWXGqpmhb05NcyU",
-          "minutes": 30.06,
-          "name": "Kla Project",
-          "plays": 6,
+          "id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "minutes": 23.99,
+          "name": "Guns N' Roses",
+          "plays": 4,
           "rank": 3,
           "spark": [
             0,
@@ -2099,51 +2099,9 @@
             0,
             0,
             0,
-            4,
-            4,
-            2
-          ]
-        },
-        {
-          "id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "minutes": 29.36,
-          "name": "Padi",
-          "plays": 6,
-          "rank": 4,
-          "spark": [
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            6,
-            0
-          ]
-        },
-        {
-          "id": "0NbKRRBuiIUwS9irPvi7wD",
-          "minutes": 19.99,
-          "name": "Perunggu",
-          "plays": 4,
-          "rank": 5,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            4,
-            0
+            4
           ]
         },
         {
@@ -2151,7 +2109,7 @@
           "minutes": 19.56,
           "name": "Dewa 19",
           "plays": 4,
-          "rank": 6,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2172,7 +2130,7 @@
           "minutes": 18.08,
           "name": "Red Hot Chili Peppers",
           "plays": 4,
-          "rank": 7,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2189,32 +2147,11 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 17.67,
-          "name": "Chrisye",
-          "plays": 4,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            4,
-            0
-          ]
-        },
-        {
           "id": "4as27KzKPWkXzKvXHvL0Rg",
           "minutes": 17.22,
           "name": "Sounds From The Corner",
           "plays": 4,
-          "rank": 9,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2231,10 +2168,73 @@
           ]
         },
         {
-          "id": "5LcNPa8f8bRmZqELgoRFkN",
-          "minutes": 14.26,
-          "name": "Raim Laode",
-          "plays": 4,
+          "id": "14kOlzXpWXGqpmhb05NcyU",
+          "minutes": 16.09,
+          "name": "Kla Project",
+          "plays": 3,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            2
+          ]
+        },
+        {
+          "id": "7oPftvlwr6VrsViSDV7fJY",
+          "minutes": 9.96,
+          "name": "Green Day",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ]
+        },
+        {
+          "id": "2ye2Wgw4gimLv2eAKyk1NB",
+          "minutes": 12.93,
+          "name": "Metallica",
+          "plays": 2,
+          "rank": 9,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "4LEiUm1SRbFMgfqnQTwUbQ",
+          "minutes": 12.3,
+          "name": "Bon Iver",
+          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2247,7 +2247,7 @@
             0,
             0,
             0,
-            4,
+            2,
             0
           ]
         }
@@ -2300,11 +2300,11 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "The Fly",
+          "artist_id": "033CdeW2csj8cY3XYDunkH",
+          "id": "2lXkLvDQeFyz7XA1tvfdcc",
+          "minutes": 9.7,
+          "name": "Terbang 2019 Version",
           "plays": 2,
           "rank": 3,
           "spark": [
@@ -2318,16 +2318,16 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         },
         {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2lXkLvDQeFyz7XA1tvfdcc",
-          "minutes": 9.7,
-          "name": "Terbang 2019 Version",
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "2N2yrmodOnVF10mKvItC9P",
+          "minutes": 9.46,
+          "name": "Don't Cry (Original)",
           "plays": 2,
           "rank": 4,
           "spark": [
@@ -2649,13 +2649,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 18.39,
+          "name": "Use Your Illusion I",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2678,29 +2701,6 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0,
-            0
-          ]
-        },
-        {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "5kMUjEYuu9ms8xLlk2b0V4",
-          "minutes": 14.98,
-          "name": "Memorandum",
-          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -2712,8 +2712,8 @@
             0,
             0,
             0,
-            0,
             3,
+            0,
             0
           ]
         }
@@ -2867,11 +2867,32 @@
           ]
         },
         {
+          "id": "1dfeR4HaWDbWqFHLkxsg1d",
+          "minutes": 30.5,
+          "name": "Queen",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        {
           "id": "2NteKKMj3takKR3ABTd279",
           "minutes": 33.45,
           "name": "Chrisye",
           "plays": 7,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2885,27 +2906,6 @@
             3,
             4,
             0
-          ]
-        },
-        {
-          "id": "1dfeR4HaWDbWqFHLkxsg1d",
-          "minutes": 26.86,
-          "name": "Queen",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            7
           ]
         },
         {
@@ -2978,13 +2978,36 @@
           ]
         },
         {
+          "artist": "Metallica",
+          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+          "id": "6QAsrXPnMSXIbV0yEJHlEX",
+          "minutes": 12.96,
+          "name": "Nothing Else Matters - Remastered 2021",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "4DSOQ3kfCw70iWDswduLGN",
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3007,7 +3030,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3030,7 +3053,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3053,7 +3076,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3076,7 +3099,7 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3099,7 +3122,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3122,7 +3145,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3136,29 +3159,6 @@
             0,
             2,
             0
-          ]
-        },
-        {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2lXkLvDQeFyz7XA1tvfdcc",
-          "minutes": 9.7,
-          "name": "Terbang 2019 Version",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
           ]
         }
       ]
@@ -3327,13 +3327,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 18.39,
+          "name": "Use Your Illusion I",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3356,29 +3379,6 @@
           "minutes": 16.03,
           "name": "Best Of",
           "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            0,
-            0
-          ]
-        },
-        {
-          "artist": "Perunggu",
-          "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-          "id": "5kMUjEYuu9ms8xLlk2b0V4",
-          "minutes": 14.98,
-          "name": "Memorandum",
-          "plays": 3,
           "rank": 10,
           "spark": [
             0,
@@ -3390,8 +3390,8 @@
             0,
             0,
             0,
-            0,
             3,
+            0,
             0
           ]
         }
@@ -3545,11 +3545,32 @@
           ]
         },
         {
+          "id": "1dfeR4HaWDbWqFHLkxsg1d",
+          "minutes": 30.5,
+          "name": "Queen",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ]
+        },
+        {
           "id": "2NteKKMj3takKR3ABTd279",
           "minutes": 33.45,
           "name": "Chrisye",
           "plays": 7,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3563,27 +3584,6 @@
             3,
             4,
             0
-          ]
-        },
-        {
-          "id": "1dfeR4HaWDbWqFHLkxsg1d",
-          "minutes": 26.86,
-          "name": "Queen",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            7
           ]
         },
         {
@@ -3656,13 +3656,36 @@
           ]
         },
         {
+          "artist": "Metallica",
+          "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+          "id": "6QAsrXPnMSXIbV0yEJHlEX",
+          "minutes": 12.96,
+          "name": "Nothing Else Matters - Remastered 2021",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "4DSOQ3kfCw70iWDswduLGN",
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3685,7 +3708,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3708,7 +3731,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3731,7 +3754,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3754,7 +3777,7 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3777,7 +3800,7 @@
           "minutes": 9.84,
           "name": "Gerimis (Klakustik)",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3800,7 +3823,7 @@
           "minutes": 9.78,
           "name": "Kasih Tak Sampai",
           "plays": 2,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3815,34 +3838,47 @@
             2,
             0
           ]
-        },
-        {
-          "artist": "The Fly",
-          "artist_id": "033CdeW2csj8cY3XYDunkH",
-          "id": "2lXkLvDQeFyz7XA1tvfdcc",
-          "minutes": 9.7,
-          "name": "Terbang 2019 Version",
-          "plays": 2,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "Metallica (Remastered Deluxe Box Set)",
+      "album_id": "7h5xn0Olvx2p0eQcSt1Osy",
+      "artist": "Metallica",
+      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "played_at": "2026-12-31T08:47:48.770000Z",
+      "track": "Nothing Else Matters - Remastered 2021",
+      "track_id": "6QAsrXPnMSXIbV0yEJHlEX"
+    },
+    {
+      "album": "American Idiot (20th Anniversary Deluxe Edition)",
+      "album_id": "19ObsGobUuBr11M6ysFMug",
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "played_at": "2026-12-31T08:41:19.591000Z",
+      "track": "Boulevard of Broken Dreams",
+      "track_id": "0U87auHx1iZTEFcq9KVdmO"
+    },
+    {
+      "album": "Bohemian Rhapsody (The Original Soundtrack)",
+      "album_id": "69RZR37WFgxDDdfxAPz9pk",
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "played_at": "2026-12-31T08:36:58.067000Z",
+      "track": "Don't Stop Me Now - ...Revisited",
+      "track_id": "2JmZGZMlDu90ngd74T05Ue"
+    },
+    {
+      "album": "Use Your Illusion I",
+      "album_id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2026-12-31T08:31:34.692000Z",
+      "track": "Don't Cry (Original)",
+      "track_id": "2N2yrmodOnVF10mKvItC9P"
+    },
     {
       "album": "Use Your Illusion I",
       "album_id": "0CxPbTRARqKUYighiEY9Sz",
@@ -3896,42 +3932,6 @@
       "played_at": "2026-12-30T03:49:45.228000Z",
       "track": "Somebody To Love",
       "track_id": "18OMrZoyyZuVy06FttIFhq"
-    },
-    {
-      "album": "Tango In the Night (Deluxe Edition)",
-      "album_id": "4AsXQ17Arq1cUVoa9dKJ3F",
-      "artist": "Fleetwood Mac",
-      "artist_id": "08GQAI4eElDnROBrJRGE0X",
-      "played_at": "2026-12-30T03:44:47.726000Z",
-      "track": "Everywhere - 2017 Remaster",
-      "track_id": "254bXAqt3zP6P50BdQvEsq"
-    },
-    {
-      "album": "(What's The Story) Morning Glory? [Remastered]",
-      "album_id": "1VW1MFNstaJuygaoTPkdCk",
-      "artist": "Oasis",
-      "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
-      "played_at": "2026-12-30T03:41:00.490000Z",
-      "track": "Don't Look Back in Anger - Remastered",
-      "track_id": "0UvCh63URrLFcPkKt99hHd"
-    },
-    {
-      "album": "Metallica (Remastered 2021)",
-      "album_id": "3dck2tBxGfxj9m3CguDgjb",
-      "artist": "Metallica",
-      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "played_at": "2026-12-30T03:36:10.524000Z",
-      "track": "The Unforgiven - Remastered 2021",
-      "track_id": "5lqyqPU3JkpCbUbLmTVQPW"
-    },
-    {
-      "album": "No Protection",
-      "album_id": "3nCQjsOzTmnWM6gnjIaT8J",
-      "artist": "Starship",
-      "artist_id": "0kObWap02DEg9EAJ3PBxzf",
-      "played_at": "2026-12-30T03:29:42.764000Z",
-      "track": "Nothing's Gonna Stop Us Now",
-      "track_id": "3X7uFMzJrEE0sxn62qd8Ch"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 14,
-      "end": "2026-12-30",
-      "plays": 539,
+      "days": 15,
+      "end": "2026-12-31",
+      "plays": 543,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 14,
-      "end": "2026-12-30",
-      "plays": 539,
+      "days": 15,
+      "end": "2026-12-31",
+      "plays": 543,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 457,
+    "albums": 458,
     "artists": 339,
-    "days_played": 15,
+    "days_played": 16,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-30",
-    "minutes": 2387.55,
-    "plays": 569,
-    "tracks": 518
+    "last_day": "2026-12-31",
+    "minutes": 2406.74,
+    "plays": 573,
+    "tracks": 520
   }
 }

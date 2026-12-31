@@ -1,26 +1,31 @@
 {
   "albums": 7,
   "best_chart_rank": 2,
-  "days_played": 1,
+  "days_played": 2,
   "first_played_at": "2026-12-30T01:52:02.309000Z",
   "id": "1dfeR4HaWDbWqFHLkxsg1d",
-  "last_played_at": "2026-12-30T03:49:45.228000Z",
-  "minutes": 26.86,
+  "last_played_at": "2026-12-31T08:36:58.067000Z",
+  "minutes": 30.5,
   "monthly": [
     {
       "month": "2026-12",
-      "plays": 7
+      "plays": 8
     }
   ],
   "name": "Queen",
   "peak_week": {
-    "plays": 7,
+    "plays": 8,
     "week": "2026-W53"
   },
-  "plays": 7,
-  "rank": 9,
+  "plays": 8,
+  "rank": 8,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "69RZR37WFgxDDdfxAPz9pk",
+      "name": "Bohemian Rhapsody (The Original Soundtrack)",
+      "plays": 2
+    },
     {
       "id": "32wu2qeQwVA6D8z1nWk68Q",
       "name": "A Day At The Races (Deluxe Edition)",
@@ -34,11 +39,6 @@
     {
       "id": "6uj0z3xtvQ8Y0UWevdQlIx",
       "name": "Sheer Heart Attack",
-      "plays": 1
-    },
-    {
-      "id": "69RZR37WFgxDDdfxAPz9pk",
-      "name": "Bohemian Rhapsody (The Original Soundtrack)",
       "plays": 1
     },
     {
@@ -58,6 +58,11 @@
     }
   ],
   "top_tracks": [
+    {
+      "id": "2JmZGZMlDu90ngd74T05Ue",
+      "name": "Don't Stop Me Now - ...Revisited",
+      "plays": 1
+    },
     {
       "id": "18OMrZoyyZuVy06FttIFhq",
       "name": "Somebody To Love",
@@ -94,6 +99,6 @@
       "plays": 1
     }
   ],
-  "tracks": 7,
+  "tracks": 8,
   "weeks_on_chart": 1
 }
