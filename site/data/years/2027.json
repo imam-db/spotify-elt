@@ -1,9 +1,9 @@
 {
-  "albums": 29,
-  "artists": 29,
+  "albums": 33,
+  "artists": 33,
   "busiest_day": {
     "date": "2027-01-01",
-    "plays": 29
+    "plays": 33
   },
   "days_played": 1,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
@@ -30,16 +30,16 @@
     0,
     2,
     16,
-    5,
+    9,
     0
   ],
-  "last_played_at": "2027-01-01T15:14:26.004000Z",
-  "minutes": 104.7,
+  "last_played_at": "2027-01-01T15:27:38.498000Z",
+  "minutes": 117.87,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 17,
-      "plays": 29
+      "new_artists": 20,
+      "plays": 33
     },
     {
       "month": "2027-02",
@@ -100,24 +100,24 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 4,
-        "share": 0.14
+        "plays": 5,
+        "share": 0.15
       },
       "local": {
         "plays": 11,
-        "share": 0.38
+        "share": 0.33
       },
       "unknown": {
-        "plays": 14,
-        "share": 0.48
+        "plays": 17,
+        "share": 0.52
       }
     },
     "monthly": [
       {
-        "abroad": 4,
+        "abroad": 5,
         "local": 11,
         "month": "2027-01",
-        "unknown": 14
+        "unknown": 17
       },
       {
         "abroad": 0,
@@ -249,27 +249,27 @@
       }
     ]
   },
-  "plays": 29,
+  "plays": 33,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 29,
+    "dated_plays": 33,
     "decades": [
       {
         "decade": 1990,
         "plays": 6,
-        "share": 0.21
+        "share": 0.18
       },
       {
         "decade": 2020,
-        "plays": 23,
-        "share": 0.79
+        "plays": 27,
+        "share": 0.82
       }
     ],
-    "mean_age_years": 7.1,
+    "mean_age_years": 6.4,
     "median_age_years": 1.0,
     "monthly": [
       {
-        "dated_plays": 29,
+        "dated_plays": 33,
         "low_sample": false,
         "median_age_years": 1.0,
         "month": "2027-01"
@@ -341,7 +341,7 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.79,
+    "new_music_share": 0.82,
     "oldest_track": {
       "artist": "Iwa K",
       "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
@@ -419,18 +419,18 @@
       "rank": 8
     },
     {
-      "artist": "Hitsujibungaku",
-      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
-      "id": "4hOpnm35ml3eazNlJwaItd",
-      "name": "Dispel",
+      "artist": "DEAN",
+      "artist_id": "3eCd0TZrBPm2n9cDG6yWfF",
+      "id": "2EwmSywCxM6yrxRXkdqrOX",
+      "name": "2:22",
       "plays": 1,
       "rank": 9
     },
     {
-      "artist": "YOOK SUNGJAE",
-      "artist_id": "7mFGOWJEkdlJBCXcJ5EWi9",
-      "id": "6SsvtHDtdcb3aUy6cM6Upi",
-      "name": "Our Separate Ways",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "id": "4hOpnm35ml3eazNlJwaItd",
+      "name": "Dispel",
       "plays": 1,
       "rank": 10
     }
@@ -485,14 +485,14 @@
       "rank": 8
     },
     {
-      "id": "6S8w5rLsEwjN21jQeRES0n",
-      "name": "Hitsujibungaku",
+      "id": "3eCd0TZrBPm2n9cDG6yWfF",
+      "name": "DEAN",
       "plays": 1,
       "rank": 9
     },
     {
-      "id": "7mFGOWJEkdlJBCXcJ5EWi9",
-      "name": "YOOK SUNGJAE",
+      "id": "6S8w5rLsEwjN21jQeRES0n",
+      "name": "Hitsujibungaku",
       "plays": 1,
       "rank": 10
     }
@@ -563,22 +563,22 @@
       "rank": 8
     },
     {
+      "artist": "DEAN",
+      "artist_id": "3eCd0TZrBPm2n9cDG6yWfF",
+      "id": "3wPCnAgIyrks8PgsSPCSnS",
+      "name": "XOXO",
+      "plays": 1,
+      "rank": 9
+    },
+    {
       "artist": "Hitsujibungaku",
       "artist_id": "6S8w5rLsEwjN21jQeRES0n",
       "id": "4Obzjubi0jNVMGQywDCR3l",
       "name": "Dispel",
       "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "YOOK SUNGJAE",
-      "artist_id": "7mFGOWJEkdlJBCXcJ5EWi9",
-      "id": "3tqmJUcvBqXHyhLWONbRa4",
-      "name": "Our Separate Ways",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 29,
+  "tracks": 33,
   "year": 2027
 }

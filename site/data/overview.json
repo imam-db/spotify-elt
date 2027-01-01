@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 603,
-      "median_age_years": 16.0,
-      "new_music_share": 0.16
-    },
-    "365d": {
-      "dated_plays": 603,
-      "median_age_years": 16.0,
-      "new_music_share": 0.16
-    },
-    "7d": {
-      "dated_plays": 163,
+      "dated_plays": 607,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
-    "90d": {
-      "dated_plays": 603,
+    "365d": {
+      "dated_plays": 607,
       "median_age_years": 16.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.17
+    },
+    "7d": {
+      "dated_plays": 167,
+      "median_age_years": 11.0,
+      "new_music_share": 0.19
+    },
+    "90d": {
+      "dated_plays": 607,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 603,
+      "dated_plays": 607,
       "median_age_years": 16.0,
-      "new_music_share": 0.16
+      "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-01T15:14:26.004000Z",
+  "as_of": "2027-01-01T15:27:38.498000Z",
   "chart": {
     "albums": [
       {
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 217,
+        "plays": 218,
         "share": 0.36
       },
       "local": {
         "plays": 282,
-        "share": 0.47
+        "share": 0.46
       },
       "unknown": {
-        "plays": 104,
-        "share": 0.17
+        "plays": 107,
+        "share": 0.18
       }
     },
     "365d": {
       "abroad": {
-        "plays": 217,
+        "plays": 218,
         "share": 0.36
       },
       "local": {
         "plays": 282,
-        "share": 0.47
+        "share": 0.46
       },
       "unknown": {
-        "plays": 104,
-        "share": 0.17
+        "plays": 107,
+        "share": 0.18
       }
     },
     "7d": {
       "abroad": {
-        "plays": 20,
-        "share": 0.12
+        "plays": 21,
+        "share": 0.13
       },
       "local": {
         "plays": 61,
         "share": 0.37
       },
       "unknown": {
-        "plays": 82,
-        "share": 0.5
+        "plays": 85,
+        "share": 0.51
       }
     },
     "90d": {
       "abroad": {
-        "plays": 217,
+        "plays": 218,
         "share": 0.36
       },
       "local": {
         "plays": 282,
-        "share": 0.47
+        "share": 0.46
       },
       "unknown": {
-        "plays": 104,
-        "share": 0.17
+        "plays": 107,
+        "share": 0.18
       }
     },
     "all": {
       "abroad": {
-        "plays": 217,
+        "plays": 218,
         "share": 0.36
       },
       "local": {
         "plays": 282,
-        "share": 0.47
+        "share": 0.46
       },
       "unknown": {
-        "plays": 104,
-        "share": 0.17
+        "plays": 107,
+        "share": 0.18
       }
     }
   },
@@ -3844,6 +3844,42 @@
   },
   "recent": [
     {
+      "album": "Orange juice",
+      "album_id": "725MFMy0W11qDP84UWPtge",
+      "artist": "Aimyon",
+      "artist_id": "5kVZa4lFUmAQlBogl1fkd6",
+      "played_at": "2027-01-01T15:27:38.498000Z",
+      "track": "Orange juice",
+      "track_id": "2NtAgWZ1GEgVNPoctnmORn"
+    },
+    {
+      "album": "My mess",
+      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
+      "artist": "Lucy Blue",
+      "artist_id": "2bhd3BPOa3430RfyyB6moo",
+      "played_at": "2027-01-01T15:24:09.099000Z",
+      "track": "My mess",
+      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
+    },
+    {
+      "album": "Ngutan",
+      "album_id": "3xWInoCA5GsmrNplFsRbuO",
+      "artist": "Mister Aloy",
+      "artist_id": "0BmvTORCenToiDZ6ud814M",
+      "played_at": "2027-01-01T15:21:12.378000Z",
+      "track": "Ngutan",
+      "track_id": "5tYEgS5Ksz1nfzbUt6LqwX"
+    },
+    {
+      "album": "2:22",
+      "album_id": "2EwmSywCxM6yrxRXkdqrOX",
+      "artist": "DEAN",
+      "artist_id": "3eCd0TZrBPm2n9cDG6yWfF",
+      "played_at": "2027-01-01T15:18:30.852000Z",
+      "track": "XOXO",
+      "track_id": "3wPCnAgIyrks8PgsSPCSnS"
+    },
+    {
       "album": "Lean (PUBG MOBILE 2026 THEME SONG)",
       "album_id": "28j3vMUvQzKa69fJppJtXS",
       "artist": "OneRepublic",
@@ -3896,42 +3932,6 @@
       "played_at": "2027-01-01T14:56:37.948000Z",
       "track": "I Like It",
       "track_id": "3gSaAwG1iBJLSD5VXD7zn3"
-    },
-    {
-      "album": "TOO LATE",
-      "album_id": "3rJ9ExLolwIQV00hzp4AGg",
-      "artist": "Putri Ariani",
-      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
-      "played_at": "2027-01-01T14:53:04.985000Z",
-      "track": "TOO LATE",
-      "track_id": "38qM3oUtXQrx8F8o8cwheQ"
-    },
-    {
-      "album": "Kembali Melangkah",
-      "album_id": "3yvA3OV4C2OfmBlRfLI2Ij",
-      "artist": "Lomba Sihir",
-      "artist_id": "6wD3vtAV0P3gWB9zLs7I4j",
-      "played_at": "2027-01-01T14:48:34.204000Z",
-      "track": "Kembali Melangkah",
-      "track_id": "5PhAKbGCmIVuLSIwSI1Gtx"
-    },
-    {
-      "album": "Dispel",
-      "album_id": "4hOpnm35ml3eazNlJwaItd",
-      "artist": "Hitsujibungaku",
-      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
-      "played_at": "2027-01-01T14:45:37.505000Z",
-      "track": "Dispel",
-      "track_id": "4Obzjubi0jNVMGQywDCR3l"
-    },
-    {
-      "album": "Dogfight",
-      "album_id": "7zykgQs5IjufeOb5U46bej",
-      "artist": "Carrie Okay",
-      "artist_id": "5Xcl05w3NMn0R7SEcfIWjT",
-      "played_at": "2027-01-01T14:41:35.003000Z",
-      "track": "Dogfight",
-      "track_id": "2Vs5hiO0uAIyjNA8r0H1vl"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 573,
+      "plays": 577,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 573,
+      "plays": 577,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 479,
-    "artists": 357,
+    "albums": 482,
+    "artists": 360,
     "days_played": 17,
     "first_day": "2026-12-15",
     "last_day": "2027-01-01",
-    "minutes": 2515.63,
-    "plays": 603,
-    "tracks": 542
+    "minutes": 2528.81,
+    "plays": 607,
+    "tracks": 545
   }
 }
