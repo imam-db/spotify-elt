@@ -1,6 +1,6 @@
 {
-  "albums": 458,
-  "artists": 339,
+  "albums": 459,
+  "artists": 340,
   "busiest_day": {
     "date": "2026-12-19",
     "plays": 89
@@ -23,7 +23,7 @@
     36,
     31,
     26,
-    25,
+    26,
     16,
     20,
     21,
@@ -33,8 +33,8 @@
     23,
     0
   ],
-  "last_played_at": "2026-12-31T08:47:48.770000Z",
-  "minutes": 2406.74,
+  "last_played_at": "2026-12-31T08:57:51.472000Z",
+  "minutes": 2410.93,
   "monthly": [
     {
       "month": "2026-01",
@@ -93,8 +93,8 @@
     },
     {
       "month": "2026-12",
-      "new_artists": 339,
-      "plays": 573
+      "new_artists": 340,
+      "plays": 574
     }
   ],
   "origin": {
@@ -108,7 +108,7 @@
         "share": 0.47
       },
       "unknown": {
-        "plays": 89,
+        "plays": 90,
         "share": 0.16
       }
     },
@@ -183,7 +183,7 @@
         "abroad": 213,
         "local": 271,
         "month": "2026-12",
-        "unknown": 89
+        "unknown": 90
       }
     ],
     "top_local_artists": [
@@ -249,10 +249,10 @@
       }
     ]
   },
-  "plays": 573,
+  "plays": 574,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 573,
+    "dated_plays": 574,
     "decades": [
       {
         "decade": 1960,
@@ -266,7 +266,7 @@
       },
       {
         "decade": 1980,
-        "plays": 18,
+        "plays": 19,
         "share": 0.03
       },
       {
@@ -360,7 +360,7 @@
         "month": "2026-11"
       },
       {
-        "dated_plays": 573,
+        "dated_plays": 574,
         "low_sample": false,
         "median_age_years": 17.0,
         "month": "2026-12"
@@ -604,6 +604,6 @@
       "rank": 10
     }
   ],
-  "tracks": 520,
+  "tracks": 521,
   "year": 2026
 }

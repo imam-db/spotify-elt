@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 573,
+      "dated_plays": 579,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "365d": {
-      "dated_plays": 573,
+      "dated_plays": 579,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "7d": {
-      "dated_plays": 141,
-      "median_age_years": 18.0,
-      "new_music_share": 0.04
+      "dated_plays": 147,
+      "median_age_years": 19.0,
+      "new_music_share": 0.03
     },
     "90d": {
-      "dated_plays": 573,
+      "dated_plays": 579,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     },
     "all": {
-      "dated_plays": 573,
+      "dated_plays": 579,
       "median_age_years": 17.0,
       "new_music_share": 0.13
     }
   },
-  "as_of": "2026-12-31T08:47:48.770000Z",
+  "as_of": "2027-01-01T08:09:26.949000Z",
   "chart": {
     "albums": [
       {
@@ -385,11 +385,11 @@
         "share": 0.37
       },
       "local": {
-        "plays": 271,
-        "share": 0.47
+        "plays": 276,
+        "share": 0.48
       },
       "unknown": {
-        "plays": 89,
+        "plays": 90,
         "share": 0.16
       }
     },
@@ -399,11 +399,11 @@
         "share": 0.37
       },
       "local": {
-        "plays": 271,
-        "share": 0.47
+        "plays": 276,
+        "share": 0.48
       },
       "unknown": {
-        "plays": 89,
+        "plays": 90,
         "share": 0.16
       }
     },
@@ -413,12 +413,12 @@
         "share": 0.16
       },
       "local": {
-        "plays": 50,
-        "share": 0.35
+        "plays": 55,
+        "share": 0.37
       },
       "unknown": {
-        "plays": 68,
-        "share": 0.48
+        "plays": 69,
+        "share": 0.47
       }
     },
     "90d": {
@@ -427,11 +427,11 @@
         "share": 0.37
       },
       "local": {
-        "plays": 271,
-        "share": 0.47
+        "plays": 276,
+        "share": 0.48
       },
       "unknown": {
-        "plays": 89,
+        "plays": 90,
         "share": 0.16
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.37
       },
       "local": {
-        "plays": 271,
-        "share": 0.47
+        "plays": 276,
+        "share": 0.48
       },
       "unknown": {
-        "plays": 89,
+        "plays": 90,
         "share": 0.16
       }
     }
@@ -833,11 +833,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 37.43,
+          "name": "Chrisye",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            4,
+            1
+          ]
+        },
+        {
           "id": "1dfeR4HaWDbWqFHLkxsg1d",
           "minutes": 30.5,
           "name": "Queen",
           "plays": 8,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -854,30 +875,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 33.45,
-          "name": "Chrisye",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            4,
-            0
-          ]
-        },
-        {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 28.21,
+          "name": "Base Jam",
           "plays": 7,
           "rank": 10,
           "spark": [
@@ -890,9 +890,9 @@
             0,
             0,
             0,
-            7,
-            0,
-            0
+            5,
+            1,
+            1
           ]
         }
       ],
@@ -1511,11 +1511,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 37.43,
+          "name": "Chrisye",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            4,
+            1
+          ]
+        },
+        {
           "id": "1dfeR4HaWDbWqFHLkxsg1d",
           "minutes": 30.5,
           "name": "Queen",
           "plays": 8,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1532,30 +1553,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 33.45,
-          "name": "Chrisye",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            4,
-            0
-          ]
-        },
-        {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 28.21,
+          "name": "Base Jam",
           "plays": 7,
           "rank": 10,
           "spark": [
@@ -1568,9 +1568,9 @@
             0,
             0,
             0,
-            7,
-            0,
-            0
+            5,
+            1,
+            1
           ]
         }
       ],
@@ -2867,11 +2867,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 37.43,
+          "name": "Chrisye",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            4,
+            1
+          ]
+        },
+        {
           "id": "1dfeR4HaWDbWqFHLkxsg1d",
           "minutes": 30.5,
           "name": "Queen",
           "plays": 8,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2888,30 +2909,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 33.45,
-          "name": "Chrisye",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            4,
-            0
-          ]
-        },
-        {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 28.21,
+          "name": "Base Jam",
           "plays": 7,
           "rank": 10,
           "spark": [
@@ -2924,9 +2924,9 @@
             0,
             0,
             0,
-            7,
-            0,
-            0
+            5,
+            1,
+            1
           ]
         }
       ],
@@ -3545,11 +3545,32 @@
           ]
         },
         {
+          "id": "2NteKKMj3takKR3ABTd279",
+          "minutes": 37.43,
+          "name": "Chrisye",
+          "plays": 8,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            4,
+            1
+          ]
+        },
+        {
           "id": "1dfeR4HaWDbWqFHLkxsg1d",
           "minutes": 30.5,
           "name": "Queen",
           "plays": 8,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3566,30 +3587,9 @@
           ]
         },
         {
-          "id": "2NteKKMj3takKR3ABTd279",
-          "minutes": 33.45,
-          "name": "Chrisye",
-          "plays": 7,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3,
-            4,
-            0
-          ]
-        },
-        {
-          "id": "0p4nmQO2msCgU4IF37Wi3j",
-          "minutes": 24.18,
-          "name": "Avril Lavigne",
+          "id": "1cmNv6nRmcxsTGv3o8PHoB",
+          "minutes": 28.21,
+          "name": "Base Jam",
           "plays": 7,
           "rank": 10,
           "spark": [
@@ -3602,9 +3602,9 @@
             0,
             0,
             0,
-            7,
-            0,
-            0
+            5,
+            1,
+            1
           ]
         }
       ],
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "Jangan - Jangan",
+      "album_id": "4FPi3mlqrGOaK3tJCabnmj",
+      "artist": "D.O.T",
+      "artist_id": "26ueIhokPkgre7idgcGBuW",
+      "played_at": "2027-01-01T08:09:26.949000Z",
+      "track": "Jangan - Jangan",
+      "track_id": "1aTu6lelEuwsjSHuWMcAh4"
+    },
+    {
+      "album": "AkustiChrisye",
+      "album_id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2027-01-01T08:05:51.851000Z",
+      "track": "Kesan Di Matamu",
+      "track_id": "4M8GWntMnJ6aCCfXJuo1Al"
+    },
+    {
+      "album": "Sahabat Lama",
+      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "played_at": "2027-01-01T08:01:52.743000Z",
+      "track": "Bersama",
+      "track_id": "764kjTp5BboOQdRY8cb4ql"
+    },
+    {
+      "album": "Gemini",
+      "album_id": "0e1ZgRDpjXSQr92pbikwiB",
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "played_at": "2027-01-01T07:57:39.948000Z",
+      "track": "Cinta Putih",
+      "track_id": "5ylNhNzmJJx7WlmSYKxDMv"
+    },
+    {
+      "album": "Ti3a",
+      "album_id": "16NcMWsWD1r00pJzcvGzgv",
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "played_at": "2027-01-01T07:52:46.151000Z",
+      "track": "Bukan Pujangga",
+      "track_id": "7CmRsh8wYGHVdDdRCYPz0u"
+    },
+    {
+      "album": "Songs From The Big Chair",
+      "album_id": "5STbVtgFy6y7uPshY1RRqb",
+      "artist": "Tears For Fears",
+      "artist_id": "4bthk9UfsYUYdcFyqxmSUU",
+      "played_at": "2026-12-31T08:57:51.472000Z",
+      "track": "Everybody Wants To Rule The World",
+      "track_id": "2YiCMmONQcoMPX2bV1LxE0"
+    },
+    {
       "album": "Metallica (Remastered Deluxe Box Set)",
       "album_id": "7h5xn0Olvx2p0eQcSt1Osy",
       "artist": "Metallica",
@@ -3878,60 +3932,6 @@
       "played_at": "2026-12-31T08:31:34.692000Z",
       "track": "Don't Cry (Original)",
       "track_id": "2N2yrmodOnVF10mKvItC9P"
-    },
-    {
-      "album": "Use Your Illusion I",
-      "album_id": "0CxPbTRARqKUYighiEY9Sz",
-      "artist": "Guns N' Roses",
-      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-      "played_at": "2026-12-30T05:07:45.399000Z",
-      "track": "Don't Cry (Original)",
-      "track_id": "2N2yrmodOnVF10mKvItC9P"
-    },
-    {
-      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-      "album_id": "4xIcI1EC3MoCNZWkhMjShN",
-      "artist": "The Cranberries",
-      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
-      "played_at": "2026-12-30T04:08:07.569000Z",
-      "track": "Linger - Remastered 2026",
-      "track_id": "1WYrTfvKjQYaYfVziGG1ET"
-    },
-    {
-      "album": "Forever Young (Super Deluxe Edition; 2019 Remaster)",
-      "album_id": "1BAmE3bdBnxej0umzyHQ5x",
-      "artist": "Alphaville",
-      "artist_id": "0xliTEbFfy5HQHvsTknTkX",
-      "played_at": "2026-12-30T04:03:32.327000Z",
-      "track": "Forever Young - 2019 Remaster",
-      "track_id": "6XHNIbru8xGohLzHNgxQvF"
-    },
-    {
-      "album": "Chicago 16 (Expanded & Remastered)",
-      "album_id": "4NmlDrnZOd3ejob9PoiOd9",
-      "artist": "Chicago",
-      "artist_id": "3iDD7bnsjL9J4fO298r0L0",
-      "played_at": "2026-12-30T03:59:45.828000Z",
-      "track": "Hard to Say I'm Sorry / Get Away - 2006 Remaster",
-      "track_id": "07TnWCHrFkvF61GzJuLVt0"
-    },
-    {
-      "album": "The Joshua Tree",
-      "album_id": "4mULDK6YXrFXTfSwvwm4M3",
-      "artist": "U2",
-      "artist_id": "51Blml2LZPmy7TTiAg47vQ",
-      "played_at": "2026-12-30T03:54:41.227000Z",
-      "track": "With Or Without You - Remastered 2007",
-      "track_id": "5JGEAz15LkPoOtFHttDtVs"
-    },
-    {
-      "album": "A Day At The Races (Deluxe Edition)",
-      "album_id": "32wu2qeQwVA6D8z1nWk68Q",
-      "artist": "Queen",
-      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "played_at": "2026-12-30T03:49:45.228000Z",
-      "track": "Somebody To Love",
-      "track_id": "18OMrZoyyZuVy06FttIFhq"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 15,
-      "end": "2026-12-31",
-      "plays": 543,
+      "days": 16,
+      "end": "2027-01-01",
+      "plays": 549,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 15,
-      "end": "2026-12-31",
-      "plays": 543,
+      "days": 16,
+      "end": "2027-01-01",
+      "plays": 549,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 458,
-    "artists": 339,
-    "days_played": 16,
+    "albums": 461,
+    "artists": 341,
+    "days_played": 17,
     "first_day": "2026-12-15",
-    "last_day": "2026-12-31",
-    "minutes": 2406.74,
-    "plays": 573,
-    "tracks": 520
+    "last_day": "2027-01-01",
+    "minutes": 2431.69,
+    "plays": 579,
+    "tracks": 524
   }
 }

@@ -1,15 +1,19 @@
 {
   "albums": 6,
   "best_chart_rank": 5,
-  "days_played": 4,
+  "days_played": 5,
   "first_played_at": "2026-12-17T08:02:53.811000Z",
   "id": "2NteKKMj3takKR3ABTd279",
-  "last_played_at": "2026-12-26T14:05:45.631000Z",
-  "minutes": 33.45,
+  "last_played_at": "2027-01-01T08:05:51.851000Z",
+  "minutes": 37.43,
   "monthly": [
     {
       "month": "2026-12",
       "plays": 7
+    },
+    {
+      "month": "2027-01",
+      "plays": 1
     }
   ],
   "name": "Chrisye",
@@ -17,10 +21,15 @@
     "plays": 4,
     "week": "2026-W52"
   },
-  "plays": 7,
-  "rank": 9,
+  "plays": 8,
+  "rank": 8,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "name": "AkustiChrisye",
+      "plays": 2
+    },
     {
       "id": "7Ldp3d33SzfLCHLbfUCAcH",
       "name": "Dekade",
@@ -45,14 +54,14 @@
       "id": "6MBWUfbldeuQzExqpclMZl",
       "name": "Pergilah Kasih",
       "plays": 1
-    },
-    {
-      "id": "6iIf3xZaCirFK8OD8YZ2T1",
-      "name": "AkustiChrisye",
-      "plays": 1
     }
   ],
   "top_tracks": [
+    {
+      "id": "4M8GWntMnJ6aCCfXJuo1Al",
+      "name": "Kesan Di Matamu",
+      "plays": 1
+    },
     {
       "id": "5KN8uJQdnzLqSaMWbzBtuw",
       "name": "Anggrek Bulan",
@@ -89,6 +98,6 @@
       "plays": 1
     }
   ],
-  "tracks": 7,
+  "tracks": 8,
   "weeks_on_chart": 2
 }

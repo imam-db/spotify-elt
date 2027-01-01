@@ -1,15 +1,19 @@
 {
   "albums": 4,
   "best_chart_rank": 5,
-  "days_played": 3,
+  "days_played": 4,
   "first_played_at": "2026-12-17T07:40:54.211000Z",
   "id": "1cmNv6nRmcxsTGv3o8PHoB",
-  "last_played_at": "2026-12-21T11:58:42.292000Z",
-  "minutes": 24.1,
+  "last_played_at": "2027-01-01T07:52:46.151000Z",
+  "minutes": 28.21,
   "monthly": [
     {
       "month": "2026-12",
       "plays": 6
+    },
+    {
+      "month": "2027-01",
+      "plays": 1
     }
   ],
   "name": "Base Jam",
@@ -17,14 +21,19 @@
     "plays": 5,
     "week": "2026-W51"
   },
-  "plays": 6,
-  "rank": 11,
+  "plays": 7,
+  "rank": 10,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "47oVfzFx2G0GvcWqlArdt8",
       "name": "Base Jam 2",
       "plays": 3
+    },
+    {
+      "id": "16NcMWsWD1r00pJzcvGzgv",
+      "name": "Ti3a",
+      "plays": 2
     },
     {
       "id": "4J4BJrPxNwjDfHy8wNxaeO",
@@ -35,14 +44,14 @@
       "id": "29V0UqbceqhyiL5xuXrbeg",
       "name": "Base Jam",
       "plays": 1
-    },
-    {
-      "id": "16NcMWsWD1r00pJzcvGzgv",
-      "name": "Ti3a",
-      "plays": 1
     }
   ],
   "top_tracks": [
+    {
+      "id": "7CmRsh8wYGHVdDdRCYPz0u",
+      "name": "Bukan Pujangga",
+      "plays": 2
+    },
     {
       "id": "5bRMHG4XlYlbISP2EjSpx0",
       "name": "Jatuh Cinta",
@@ -61,11 +70,6 @@
     {
       "id": "6aD0LhQgOB3RTaKKRrKvQD",
       "name": "Takkan Berpaling Cinta - 2001 Version",
-      "plays": 1
-    },
-    {
-      "id": "7CmRsh8wYGHVdDdRCYPz0u",
-      "name": "Bukan Pujangga",
       "plays": 1
     }
   ],

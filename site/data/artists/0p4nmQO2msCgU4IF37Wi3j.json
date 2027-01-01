@@ -10,6 +10,10 @@
     {
       "month": "2026-12",
       "plays": 7
+    },
+    {
+      "month": "2027-01",
+      "plays": 0
     }
   ],
   "name": "Avril Lavigne",
@@ -18,7 +22,7 @@
     "week": "2026-W51"
   },
   "plays": 7,
-  "rank": 10,
+  "rank": 11,
   "schema_version": 2,
   "top_albums": [
     {

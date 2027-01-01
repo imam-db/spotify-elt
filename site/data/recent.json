@@ -1,6 +1,60 @@
 {
   "plays": [
     {
+      "album": "Jangan - Jangan",
+      "album_id": "4FPi3mlqrGOaK3tJCabnmj",
+      "artist": "D.O.T",
+      "artist_id": "26ueIhokPkgre7idgcGBuW",
+      "played_at": "2027-01-01T08:09:26.949000Z",
+      "track": "Jangan - Jangan",
+      "track_id": "1aTu6lelEuwsjSHuWMcAh4"
+    },
+    {
+      "album": "AkustiChrisye",
+      "album_id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "played_at": "2027-01-01T08:05:51.851000Z",
+      "track": "Kesan Di Matamu",
+      "track_id": "4M8GWntMnJ6aCCfXJuo1Al"
+    },
+    {
+      "album": "Sahabat Lama",
+      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "played_at": "2027-01-01T08:01:52.743000Z",
+      "track": "Bersama",
+      "track_id": "764kjTp5BboOQdRY8cb4ql"
+    },
+    {
+      "album": "Gemini",
+      "album_id": "0e1ZgRDpjXSQr92pbikwiB",
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "played_at": "2027-01-01T07:57:39.948000Z",
+      "track": "Cinta Putih",
+      "track_id": "5ylNhNzmJJx7WlmSYKxDMv"
+    },
+    {
+      "album": "Ti3a",
+      "album_id": "16NcMWsWD1r00pJzcvGzgv",
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "played_at": "2027-01-01T07:52:46.151000Z",
+      "track": "Bukan Pujangga",
+      "track_id": "7CmRsh8wYGHVdDdRCYPz0u"
+    },
+    {
+      "album": "Songs From The Big Chair",
+      "album_id": "5STbVtgFy6y7uPshY1RRqb",
+      "artist": "Tears For Fears",
+      "artist_id": "4bthk9UfsYUYdcFyqxmSUU",
+      "played_at": "2026-12-31T08:57:51.472000Z",
+      "track": "Everybody Wants To Rule The World",
+      "track_id": "2YiCMmONQcoMPX2bV1LxE0"
+    },
+    {
       "album": "Metallica (Remastered Deluxe Box Set)",
       "album_id": "7h5xn0Olvx2p0eQcSt1Osy",
       "artist": "Metallica",
@@ -845,60 +899,6 @@
       "played_at": "2026-12-28T00:52:21.818000Z",
       "track": "Mengapa Baru Sekarang?",
       "track_id": "7oJ3KNewJQBc73WbRVJKiN"
-    },
-    {
-      "album": "Festival Rock Ke-V",
-      "album_id": "1Ct0Tbkx7r9KF49FVIq525",
-      "artist": "Roxx",
-      "artist_id": "4dxp8G2IM5xkHfwLKKyRuP",
-      "played_at": "2026-12-28T00:48:25.863000Z",
-      "track": "Rock Bergema",
-      "track_id": "1qleDQcfiiYuu7D40NX5nf"
-    },
-    {
-      "album": "Gadis Manis",
-      "album_id": "2V1oAfdS3ZspmCN5C1y064",
-      "artist": "Senjien",
-      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
-      "played_at": "2026-12-28T00:43:49.892000Z",
-      "track": "Gadis Manis",
-      "track_id": "0RrHzc8wBjMf1YqocOErl8"
-    },
-    {
-      "album": "Hasratku Saja",
-      "album_id": "5N2QXpgn7mIWr5Pq7JTEyk",
-      "artist": "Harra.",
-      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
-      "played_at": "2026-12-28T00:38:18.993000Z",
-      "track": "Hasratku Saja",
-      "track_id": "2ZHlHrwrOYQUXw8tROgVTF"
-    },
-    {
-      "album": "Kenanglah",
-      "album_id": "6LBNqfGDIZRUB2gDtHYlA3",
-      "artist": "Zigaz",
-      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
-      "played_at": "2026-12-28T00:34:10.292000Z",
-      "track": "Kenanglah",
-      "track_id": "2z9by5o4GZDe1OQEwXSvq4"
-    },
-    {
-      "album": "Tak Pernah Kubayangkan",
-      "album_id": "3lAhEalHEINaJ8xWQinbHO",
-      "artist": "Nindy",
-      "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
-      "played_at": "2026-12-28T00:30:22.081000Z",
-      "track": "Buktikan",
-      "track_id": "2YHvzOEz9rSIZHbRIeRWzb"
-    },
-    {
-      "album": "Ribas",
-      "album_id": "7I3T8Nr5mXxaaNeVUlUeeH",
-      "artist": "Ribas",
-      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
-      "played_at": "2026-12-28T00:26:55.692000Z",
-      "track": "Sebelah Hati",
-      "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
     }
   ],
   "schema_version": 2

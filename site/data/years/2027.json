@@ -1,0 +1,439 @@
+{
+  "albums": 5,
+  "artists": 5,
+  "busiest_day": {
+    "date": "2027-01-01",
+    "plays": 5
+  },
+  "days_played": 1,
+  "first_played_at": "2027-01-01T07:52:46.151000Z",
+  "hourly_plays": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "last_played_at": "2027-01-01T08:09:26.949000Z",
+  "minutes": 20.76,
+  "monthly": [
+    {
+      "month": "2027-01",
+      "new_artists": 1,
+      "plays": 5
+    },
+    {
+      "month": "2027-02",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-03",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-04",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-05",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-06",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-07",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-08",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-09",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-10",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-11",
+      "new_artists": 0,
+      "plays": 0
+    },
+    {
+      "month": "2027-12",
+      "new_artists": 0,
+      "plays": 0
+    }
+  ],
+  "origin": {
+    "groups": {
+      "abroad": {
+        "plays": 0,
+        "share": 0.0
+      },
+      "local": {
+        "plays": 5,
+        "share": 1.0
+      },
+      "unknown": {
+        "plays": 0,
+        "share": 0.0
+      }
+    },
+    "monthly": [
+      {
+        "abroad": 0,
+        "local": 5,
+        "month": "2027-01",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-02",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-03",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-04",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-05",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-06",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-07",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-08",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-09",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-10",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-11",
+        "unknown": 0
+      },
+      {
+        "abroad": 0,
+        "local": 0,
+        "month": "2027-12",
+        "unknown": 0
+      }
+    ],
+    "top_local_artists": [
+      {
+        "id": "4RSTuj15Y2BjrXR5fTDh2m",
+        "name": "Katon Bagaskara",
+        "plays": 1,
+        "rank": 1
+      },
+      {
+        "id": "1R5epBLStJFYOgdgP0UbjY",
+        "name": "Humania",
+        "plays": 1,
+        "rank": 2
+      },
+      {
+        "id": "1cmNv6nRmcxsTGv3o8PHoB",
+        "name": "Base Jam",
+        "plays": 1,
+        "rank": 3
+      },
+      {
+        "id": "2NteKKMj3takKR3ABTd279",
+        "name": "Chrisye",
+        "plays": 1,
+        "rank": 4
+      },
+      {
+        "id": "26ueIhokPkgre7idgcGBuW",
+        "name": "D.O.T",
+        "plays": 1,
+        "rank": 5
+      }
+    ]
+  },
+  "plays": 5,
+  "schema_version": 2,
+  "time_machine": {
+    "dated_plays": 5,
+    "decades": [
+      {
+        "decade": 1990,
+        "plays": 5,
+        "share": 1.0
+      }
+    ],
+    "mean_age_years": 30.0,
+    "median_age_years": 30.0,
+    "monthly": [
+      {
+        "dated_plays": 5,
+        "low_sample": true,
+        "median_age_years": 30.0,
+        "month": "2027-01"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-02"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-03"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-04"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-05"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-06"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-07"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-08"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-09"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-10"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-11"
+      },
+      {
+        "dated_plays": 0,
+        "low_sample": true,
+        "median_age_years": null,
+        "month": "2027-12"
+      }
+    ],
+    "new_music_share": 0.0,
+    "oldest_track": {
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "id": "764kjTp5BboOQdRY8cb4ql",
+      "is_reissue": false,
+      "name": "Bersama",
+      "plays": 1,
+      "release_year": 1996
+    },
+    "reissue_share": 0.0
+  },
+  "top_albums": [
+    {
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "id": "0e1ZgRDpjXSQr92pbikwiB",
+      "name": "Gemini",
+      "plays": 1,
+      "rank": 1
+    },
+    {
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "id": "1HpKkIrNOHjJoFMzWMEjAk",
+      "name": "Sahabat Lama",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "16NcMWsWD1r00pJzcvGzgv",
+      "name": "Ti3a",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "6iIf3xZaCirFK8OD8YZ2T1",
+      "name": "AkustiChrisye",
+      "plays": 1,
+      "rank": 4
+    },
+    {
+      "artist": "D.O.T",
+      "artist_id": "26ueIhokPkgre7idgcGBuW",
+      "id": "4FPi3mlqrGOaK3tJCabnmj",
+      "name": "Jangan - Jangan",
+      "plays": 1,
+      "rank": 5
+    }
+  ],
+  "top_artists": [
+    {
+      "id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "name": "Katon Bagaskara",
+      "plays": 1,
+      "rank": 1
+    },
+    {
+      "id": "1R5epBLStJFYOgdgP0UbjY",
+      "name": "Humania",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "name": "Base Jam",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "id": "2NteKKMj3takKR3ABTd279",
+      "name": "Chrisye",
+      "plays": 1,
+      "rank": 4
+    },
+    {
+      "id": "26ueIhokPkgre7idgcGBuW",
+      "name": "D.O.T",
+      "plays": 1,
+      "rank": 5
+    }
+  ],
+  "top_tracks": [
+    {
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "id": "5ylNhNzmJJx7WlmSYKxDMv",
+      "name": "Cinta Putih",
+      "plays": 1,
+      "rank": 1
+    },
+    {
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "id": "764kjTp5BboOQdRY8cb4ql",
+      "name": "Bersama",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "7CmRsh8wYGHVdDdRCYPz0u",
+      "name": "Bukan Pujangga",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "4M8GWntMnJ6aCCfXJuo1Al",
+      "name": "Kesan Di Matamu",
+      "plays": 1,
+      "rank": 4
+    },
+    {
+      "artist": "D.O.T",
+      "artist_id": "26ueIhokPkgre7idgcGBuW",
+      "id": "1aTu6lelEuwsjSHuWMcAh4",
+      "name": "Jangan - Jangan",
+      "plays": 1,
+      "rank": 5
+    }
+  ],
+  "tracks": 5,
+  "year": 2027
+}
