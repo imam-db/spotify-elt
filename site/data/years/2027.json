@@ -1,9 +1,9 @@
 {
-  "albums": 12,
-  "artists": 12,
+  "albums": 29,
+  "artists": 29,
   "busiest_day": {
     "date": "2027-01-01",
-    "plays": 12
+    "plays": 29
   },
   "days_played": 1,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
@@ -29,17 +29,17 @@
     0,
     0,
     2,
-    4,
-    0,
+    16,
+    5,
     0
   ],
-  "last_played_at": "2027-01-01T14:14:19.104000Z",
-  "minutes": 45.16,
+  "last_played_at": "2027-01-01T15:14:26.004000Z",
+  "minutes": 104.7,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 5,
-      "plays": 12
+      "new_artists": 17,
+      "plays": 29
     },
     {
       "month": "2027-02",
@@ -100,24 +100,24 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 4,
+        "share": 0.14
       },
       "local": {
-        "plays": 7,
-        "share": 0.58
+        "plays": 11,
+        "share": 0.38
       },
       "unknown": {
-        "plays": 5,
-        "share": 0.42
+        "plays": 14,
+        "share": 0.48
       }
     },
     "monthly": [
       {
-        "abroad": 0,
-        "local": 7,
+        "abroad": 4,
+        "local": 11,
         "month": "2027-01",
-        "unknown": 5
+        "unknown": 14
       },
       {
         "abroad": 0,
@@ -194,66 +194,84 @@
         "rank": 1
       },
       {
+        "id": "68LnYWYS7UQ67awNV3RO6a",
+        "name": "Luvia band",
+        "plays": 1,
+        "rank": 2
+      },
+      {
+        "id": "5ZLrUYtJDZYWQXicVVO8On",
+        "name": "Putri Ariani",
+        "plays": 1,
+        "rank": 3
+      },
+      {
+        "id": "6oM1PyiV3LidEUIHKubg3W",
+        "name": "Melly Goeslaw",
+        "plays": 1,
+        "rank": 4
+      },
+      {
         "id": "1R5epBLStJFYOgdgP0UbjY",
         "name": "Humania",
         "plays": 1,
-        "rank": 2
+        "rank": 5
       },
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
         "plays": 1,
-        "rank": 3
+        "rank": 6
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 1,
-        "rank": 4
+        "rank": 7
       },
       {
         "id": "5fS7aONqrIhiw6YzgKVOsd",
         "name": "Judika",
         "plays": 1,
-        "rank": 5
+        "rank": 8
+      },
+      {
+        "id": "5oUYeVZbEceqPxzpOVxKJN",
+        "name": "PASSEDOUT!",
+        "plays": 1,
+        "rank": 9
       },
       {
         "id": "5V4Bmxj6CowUoOdcLUEQPt",
         "name": "Iwa K",
         "plays": 1,
-        "rank": 6
-      },
-      {
-        "id": "26ueIhokPkgre7idgcGBuW",
-        "name": "D.O.T",
-        "plays": 1,
-        "rank": 7
+        "rank": 10
       }
     ]
   },
-  "plays": 12,
+  "plays": 29,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 12,
+    "dated_plays": 29,
     "decades": [
       {
         "decade": 1990,
         "plays": 6,
-        "share": 0.5
+        "share": 0.21
       },
       {
         "decade": 2020,
-        "plays": 6,
-        "share": 0.5
+        "plays": 23,
+        "share": 0.79
       }
     ],
-    "mean_age_years": 15.8,
-    "median_age_years": 15.0,
+    "mean_age_years": 7.1,
+    "median_age_years": 1.0,
     "monthly": [
       {
-        "dated_plays": 12,
+        "dated_plays": 29,
         "low_sample": false,
-        "median_age_years": 15.0,
+        "median_age_years": 1.0,
         "month": "2027-01"
       },
       {
@@ -323,7 +341,7 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.5,
+    "new_music_share": 0.79,
     "oldest_track": {
       "artist": "Iwa K",
       "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
@@ -345,12 +363,44 @@
       "rank": 1
     },
     {
+      "artist": "Luvia band",
+      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
+      "id": "0a4XSwvMSHTjYmUFNSgFxi",
+      "name": "Cinta Dibalas Dusta",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "3rJ9ExLolwIQV00hzp4AGg",
+      "name": "TOO LATE",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "artist": "Melly Goeslaw",
+      "artist_id": "6oM1PyiV3LidEUIHKubg3W",
+      "id": "6SOs1NEHAhF0roV38shp7Z",
+      "name": "Doa",
+      "plays": 1,
+      "rank": 4
+    },
+    {
       "artist": "Humania",
       "artist_id": "1R5epBLStJFYOgdgP0UbjY",
       "id": "1HpKkIrNOHjJoFMzWMEjAk",
       "name": "Sahabat Lama",
       "plays": 1,
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "artist": "Olivia Escuyos",
+      "artist_id": "3PCJrL2hXcXraI9EXA2mYM",
+      "id": "7zNgLzwWuBM6Rd0bAsw7Jc",
+      "name": "BEFORE I GIVE MY LOVE AWAY",
+      "plays": 1,
+      "rank": 6
     },
     {
       "artist": "Adhitia Sofyan",
@@ -358,7 +408,7 @@
       "id": "4RNmOViTJ7iYW1Ji1FwpPU",
       "name": "Berbaring dan Menangis",
       "plays": 1,
-      "rank": 3
+      "rank": 7
     },
     {
       "artist": "Base Jam",
@@ -366,53 +416,21 @@
       "id": "16NcMWsWD1r00pJzcvGzgv",
       "name": "Ti3a",
       "plays": 1,
-      "rank": 4
-    },
-    {
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "id": "6iIf3xZaCirFK8OD8YZ2T1",
-      "name": "AkustiChrisye",
-      "plays": 1,
-      "rank": 5
-    },
-    {
-      "artist": "Judika",
-      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
-      "id": "5UWNZaGfRTzYgWYlLnI9tJ",
-      "name": "Juara",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "id": "25Z8rOQfqkOspgEjVmZdCM",
-      "name": "Topeng",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "D.O.T",
-      "artist_id": "26ueIhokPkgre7idgcGBuW",
-      "id": "4FPi3mlqrGOaK3tJCabnmj",
-      "name": "Jangan - Jangan",
-      "plays": 1,
       "rank": 8
     },
     {
-      "artist": "Kenshi Yonezu",
-      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
-      "id": "5UfGCgXzoPFzDMMTmPwDMs",
-      "name": "春が灯り - When Spring Glows",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "id": "4hOpnm35ml3eazNlJwaItd",
+      "name": "Dispel",
       "plays": 1,
       "rank": 9
     },
     {
-      "artist": "JASP.ER",
-      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
-      "id": "1TaXESxkcJJLn75F7G95S4",
-      "name": "Yes Sir",
+      "artist": "YOOK SUNGJAE",
+      "artist_id": "7mFGOWJEkdlJBCXcJ5EWi9",
+      "id": "6SsvtHDtdcb3aUy6cM6Upi",
+      "name": "Our Separate Ways",
       "plays": 1,
       "rank": 10
     }
@@ -425,56 +443,56 @@
       "rank": 1
     },
     {
+      "id": "68LnYWYS7UQ67awNV3RO6a",
+      "name": "Luvia band",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "id": "5ZLrUYtJDZYWQXicVVO8On",
+      "name": "Putri Ariani",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "id": "6oM1PyiV3LidEUIHKubg3W",
+      "name": "Melly Goeslaw",
+      "plays": 1,
+      "rank": 4
+    },
+    {
       "id": "1R5epBLStJFYOgdgP0UbjY",
       "name": "Humania",
       "plays": 1,
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "id": "3PCJrL2hXcXraI9EXA2mYM",
+      "name": "Olivia Escuyos",
+      "plays": 1,
+      "rank": 6
     },
     {
       "id": "3UlOKNAlGyi7POSE9kyhfR",
       "name": "Adhitia Sofyan",
       "plays": 1,
-      "rank": 3
+      "rank": 7
     },
     {
       "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "name": "Base Jam",
       "plays": 1,
-      "rank": 4
-    },
-    {
-      "id": "2NteKKMj3takKR3ABTd279",
-      "name": "Chrisye",
-      "plays": 1,
-      "rank": 5
-    },
-    {
-      "id": "5fS7aONqrIhiw6YzgKVOsd",
-      "name": "Judika",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "name": "Iwa K",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "id": "26ueIhokPkgre7idgcGBuW",
-      "name": "D.O.T",
-      "plays": 1,
       "rank": 8
     },
     {
-      "id": "1snhtMLeb2DYoMOcVbb8iB",
-      "name": "Kenshi Yonezu",
+      "id": "6S8w5rLsEwjN21jQeRES0n",
+      "name": "Hitsujibungaku",
       "plays": 1,
       "rank": 9
     },
     {
-      "id": "1wBe2nbEVc01LGBk4YCxER",
-      "name": "JASP.ER",
+      "id": "7mFGOWJEkdlJBCXcJ5EWi9",
+      "name": "YOOK SUNGJAE",
       "plays": 1,
       "rank": 10
     }
@@ -489,12 +507,44 @@
       "rank": 1
     },
     {
+      "artist": "Luvia band",
+      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
+      "id": "7BaK6OjMQ8UCbXMCjW7XDd",
+      "name": "Cinta Dibalas Dusta",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "38qM3oUtXQrx8F8o8cwheQ",
+      "name": "TOO LATE",
+      "plays": 1,
+      "rank": 3
+    },
+    {
+      "artist": "Melly Goeslaw",
+      "artist_id": "6oM1PyiV3LidEUIHKubg3W",
+      "id": "5eE7GmlQLLbgGUAaPIrg84",
+      "name": "Doa",
+      "plays": 1,
+      "rank": 4
+    },
+    {
       "artist": "Humania",
       "artist_id": "1R5epBLStJFYOgdgP0UbjY",
       "id": "764kjTp5BboOQdRY8cb4ql",
       "name": "Bersama",
       "plays": 1,
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "artist": "Olivia Escuyos",
+      "artist_id": "3PCJrL2hXcXraI9EXA2mYM",
+      "id": "6aHbgqCZWG2ObzZVUigaQU",
+      "name": "BEFORE I GIVE MY LOVE AWAY",
+      "plays": 1,
+      "rank": 6
     },
     {
       "artist": "Adhitia Sofyan",
@@ -502,7 +552,7 @@
       "id": "1E8NSFuObRZlHtHbHEg7o5",
       "name": "Berbaring dan Menangis",
       "plays": 1,
-      "rank": 3
+      "rank": 7
     },
     {
       "artist": "Base Jam",
@@ -510,57 +560,25 @@
       "id": "7CmRsh8wYGHVdDdRCYPz0u",
       "name": "Bukan Pujangga",
       "plays": 1,
-      "rank": 4
-    },
-    {
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "id": "4M8GWntMnJ6aCCfXJuo1Al",
-      "name": "Kesan Di Matamu",
-      "plays": 1,
-      "rank": 5
-    },
-    {
-      "artist": "Judika",
-      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
-      "id": "0Gxcp1mjFnSl10XAhuVkPR",
-      "name": "Juara",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "id": "7uNOlS0fNOYI1ZSzpvGqGm",
-      "name": "Bebas",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "D.O.T",
-      "artist_id": "26ueIhokPkgre7idgcGBuW",
-      "id": "1aTu6lelEuwsjSHuWMcAh4",
-      "name": "Jangan - Jangan",
-      "plays": 1,
       "rank": 8
     },
     {
-      "artist": "Kenshi Yonezu",
-      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
-      "id": "6YRbYPBqvwosSDIak2jkS7",
-      "name": "春が灯り - When Spring Glows",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "id": "4Obzjubi0jNVMGQywDCR3l",
+      "name": "Dispel",
       "plays": 1,
       "rank": 9
     },
     {
-      "artist": "JASP.ER",
-      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
-      "id": "0tAKNZXRgveQe647KEiBpP",
-      "name": "Yes Sir",
+      "artist": "YOOK SUNGJAE",
+      "artist_id": "7mFGOWJEkdlJBCXcJ5EWi9",
+      "id": "3tqmJUcvBqXHyhLWONbRa4",
+      "name": "Our Separate Ways",
       "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 12,
+  "tracks": 29,
   "year": 2027
 }

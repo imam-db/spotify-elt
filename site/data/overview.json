@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 586,
-      "median_age_years": 17.0,
-      "new_music_share": 0.14
+      "dated_plays": 603,
+      "median_age_years": 16.0,
+      "new_music_share": 0.16
     },
     "365d": {
-      "dated_plays": 586,
-      "median_age_years": 17.0,
-      "new_music_share": 0.14
+      "dated_plays": 603,
+      "median_age_years": 16.0,
+      "new_music_share": 0.16
     },
     "7d": {
-      "dated_plays": 146,
-      "median_age_years": 19.5,
-      "new_music_share": 0.08
+      "dated_plays": 163,
+      "median_age_years": 16.0,
+      "new_music_share": 0.17
     },
     "90d": {
-      "dated_plays": 586,
-      "median_age_years": 17.0,
-      "new_music_share": 0.14
+      "dated_plays": 603,
+      "median_age_years": 16.0,
+      "new_music_share": 0.16
     },
     "all": {
-      "dated_plays": 586,
-      "median_age_years": 17.0,
-      "new_music_share": 0.14
+      "dated_plays": 603,
+      "median_age_years": 16.0,
+      "new_music_share": 0.16
     }
   },
-  "as_of": "2027-01-01T14:14:19.104000Z",
+  "as_of": "2027-01-01T15:14:26.004000Z",
   "chart": {
     "albums": [
       {
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 213,
+        "plays": 217,
         "share": 0.36
       },
       "local": {
-        "plays": 278,
+        "plays": 282,
         "share": 0.47
       },
       "unknown": {
-        "plays": 95,
-        "share": 0.16
+        "plays": 104,
+        "share": 0.17
       }
     },
     "365d": {
       "abroad": {
-        "plays": 213,
+        "plays": 217,
         "share": 0.36
       },
       "local": {
-        "plays": 278,
+        "plays": 282,
         "share": 0.47
       },
       "unknown": {
-        "plays": 95,
-        "share": 0.16
+        "plays": 104,
+        "share": 0.17
       }
     },
     "7d": {
       "abroad": {
-        "plays": 16,
-        "share": 0.11
+        "plays": 20,
+        "share": 0.12
       },
       "local": {
-        "plays": 57,
-        "share": 0.39
+        "plays": 61,
+        "share": 0.37
       },
       "unknown": {
-        "plays": 73,
+        "plays": 82,
         "share": 0.5
       }
     },
     "90d": {
       "abroad": {
-        "plays": 213,
+        "plays": 217,
         "share": 0.36
       },
       "local": {
-        "plays": 278,
+        "plays": 282,
         "share": 0.47
       },
       "unknown": {
-        "plays": 95,
-        "share": 0.16
+        "plays": 104,
+        "share": 0.17
       }
     },
     "all": {
       "abroad": {
-        "plays": 213,
+        "plays": 217,
         "share": 0.36
       },
       "local": {
-        "plays": 278,
+        "plays": 282,
         "share": 0.47
       },
       "unknown": {
-        "plays": 95,
-        "share": 0.16
+        "plays": 104,
+        "share": 0.17
       }
     }
   },
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "Juara",
-      "album_id": "5UWNZaGfRTzYgWYlLnI9tJ",
-      "artist": "Judika",
-      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
-      "played_at": "2027-01-01T14:14:19.104000Z",
-      "track": "Juara",
-      "track_id": "0Gxcp1mjFnSl10XAhuVkPR"
+      "album": "Lean (PUBG MOBILE 2026 THEME SONG)",
+      "album_id": "28j3vMUvQzKa69fJppJtXS",
+      "artist": "OneRepublic",
+      "artist_id": "5Pwc4xIPtQLFEnJriah9YJ",
+      "played_at": "2027-01-01T15:14:26.004000Z",
+      "track": "Lean - PUBG MOBILE 2026 THEME SONG",
+      "track_id": "1u7I6Y3s3VSFQ7JdKw1Eh7"
     },
     {
-      "album": "Midnight Magic",
-      "album_id": "3FSzxwhqbpw9izIsWhCPUP",
-      "artist": "U-KNOW",
-      "artist_id": "4lqxrwkJ16gYkKNumLA3SL",
-      "played_at": "2027-01-01T14:10:20.256000Z",
-      "track": "Midnight Magic",
-      "track_id": "53hgyzEeBXp6y1BZ97zBX6"
+      "album": "Morning Acid Rain",
+      "album_id": "2QcPs93S8H9cvmWAGK2qfr",
+      "artist": "HOME",
+      "artist_id": "05TvJ2uTExkaxykVebDcJB",
+      "played_at": "2027-01-01T15:11:25.204000Z",
+      "track": "Morning Acid Rain",
+      "track_id": "2XZ9DAIxYZJjLBesJMxugt"
     },
     {
-      "album": "Berbaring dan Menangis",
-      "album_id": "4RNmOViTJ7iYW1Ji1FwpPU",
-      "artist": "Adhitia Sofyan",
-      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-      "played_at": "2027-01-01T14:07:18.529000Z",
-      "track": "Berbaring dan Menangis",
-      "track_id": "1E8NSFuObRZlHtHbHEg7o5"
+      "album": "How Did You Save Me (from Maxton Hall)",
+      "album_id": "0TbcUlnAXKlHQaUv9NJpQT",
+      "artist": "SYML",
+      "artist_id": "6AyATGg7mDgBlZ4N5uNog0",
+      "played_at": "2027-01-01T15:08:39.604000Z",
+      "track": "How Did You Save Me - from Maxton Hall",
+      "track_id": "7moeXg3AnDh87iX6iWZaWx"
     },
     {
-      "album": "春が灯り - When Spring Glows",
-      "album_id": "5UfGCgXzoPFzDMMTmPwDMs",
-      "artist": "Kenshi Yonezu",
-      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
-      "played_at": "2027-01-01T14:03:09.493000Z",
-      "track": "春が灯り - When Spring Glows",
-      "track_id": "6YRbYPBqvwosSDIak2jkS7"
+      "album": "Cinta Dibalas Dusta",
+      "album_id": "0a4XSwvMSHTjYmUFNSgFxi",
+      "artist": "Luvia band",
+      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
+      "played_at": "2027-01-01T15:05:03.931000Z",
+      "track": "Cinta Dibalas Dusta",
+      "track_id": "7BaK6OjMQ8UCbXMCjW7XDd"
     },
     {
-      "album": "CBA (Cinta Beda Agama)",
-      "album_id": "1kWgWHNOOOnA2kAl5Qux8Q",
-      "artist": "L0NeL",
-      "artist_id": "4XP9zejE5ctxa0FVQTnRtJ",
-      "played_at": "2027-01-01T13:59:44.190000Z",
-      "track": "CBA (Cinta Beda Agama)",
-      "track_id": "3Wcr9A57tKGurWX3O6IzEQ"
+      "album": "How Do You Know",
+      "album_id": "7fxhVj4tvjEE180UppMngu",
+      "artist": "IDER",
+      "artist_id": "2LOwKJMjuv7VsprtYaFzl0",
+      "played_at": "2027-01-01T15:00:32.104000Z",
+      "track": "How Do You Know",
+      "track_id": "0g55aHuZdref5hQlXUOZEX"
     },
     {
-      "album": "Yes Sir",
-      "album_id": "1TaXESxkcJJLn75F7G95S4",
-      "artist": "JASP.ER",
-      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
-      "played_at": "2027-01-01T13:56:44.104000Z",
-      "track": "Yes Sir",
-      "track_id": "0tAKNZXRgveQe647KEiBpP"
+      "album": "I Like It",
+      "album_id": "0lagUaeuIAs6urT4H43oYt",
+      "artist": "earthsignchels",
+      "artist_id": "0O9Ul0wyw5ZstCJ7e3egUu",
+      "played_at": "2027-01-01T14:56:37.948000Z",
+      "track": "I Like It",
+      "track_id": "3gSaAwG1iBJLSD5VXD7zn3"
     },
     {
-      "album": "Topeng",
-      "album_id": "25Z8rOQfqkOspgEjVmZdCM",
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "played_at": "2027-01-01T08:12:05.619000Z",
-      "track": "Bebas",
-      "track_id": "7uNOlS0fNOYI1ZSzpvGqGm"
+      "album": "TOO LATE",
+      "album_id": "3rJ9ExLolwIQV00hzp4AGg",
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "played_at": "2027-01-01T14:53:04.985000Z",
+      "track": "TOO LATE",
+      "track_id": "38qM3oUtXQrx8F8o8cwheQ"
     },
     {
-      "album": "Jangan - Jangan",
-      "album_id": "4FPi3mlqrGOaK3tJCabnmj",
-      "artist": "D.O.T",
-      "artist_id": "26ueIhokPkgre7idgcGBuW",
-      "played_at": "2027-01-01T08:09:26.949000Z",
-      "track": "Jangan - Jangan",
-      "track_id": "1aTu6lelEuwsjSHuWMcAh4"
+      "album": "Kembali Melangkah",
+      "album_id": "3yvA3OV4C2OfmBlRfLI2Ij",
+      "artist": "Lomba Sihir",
+      "artist_id": "6wD3vtAV0P3gWB9zLs7I4j",
+      "played_at": "2027-01-01T14:48:34.204000Z",
+      "track": "Kembali Melangkah",
+      "track_id": "5PhAKbGCmIVuLSIwSI1Gtx"
     },
     {
-      "album": "AkustiChrisye",
-      "album_id": "6iIf3xZaCirFK8OD8YZ2T1",
-      "artist": "Chrisye",
-      "artist_id": "2NteKKMj3takKR3ABTd279",
-      "played_at": "2027-01-01T08:05:51.851000Z",
-      "track": "Kesan Di Matamu",
-      "track_id": "4M8GWntMnJ6aCCfXJuo1Al"
+      "album": "Dispel",
+      "album_id": "4hOpnm35ml3eazNlJwaItd",
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "played_at": "2027-01-01T14:45:37.505000Z",
+      "track": "Dispel",
+      "track_id": "4Obzjubi0jNVMGQywDCR3l"
     },
     {
-      "album": "Sahabat Lama",
-      "album_id": "1HpKkIrNOHjJoFMzWMEjAk",
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "played_at": "2027-01-01T08:01:52.743000Z",
-      "track": "Bersama",
-      "track_id": "764kjTp5BboOQdRY8cb4ql"
+      "album": "Dogfight",
+      "album_id": "7zykgQs5IjufeOb5U46bej",
+      "artist": "Carrie Okay",
+      "artist_id": "5Xcl05w3NMn0R7SEcfIWjT",
+      "played_at": "2027-01-01T14:41:35.003000Z",
+      "track": "Dogfight",
+      "track_id": "2Vs5hiO0uAIyjNA8r0H1vl"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 556,
+      "plays": 573,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 556,
+      "plays": 573,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 467,
-    "artists": 345,
+    "albums": 479,
+    "artists": 357,
     "days_played": 17,
     "first_day": "2026-12-15",
     "last_day": "2027-01-01",
-    "minutes": 2456.1,
-    "plays": 586,
-    "tracks": 530
+    "minutes": 2515.63,
+    "plays": 603,
+    "tracks": 542
   }
 }
