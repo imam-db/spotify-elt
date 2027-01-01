@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 579,
+      "dated_plays": 586,
       "median_age_years": 17.0,
-      "new_music_share": 0.13
+      "new_music_share": 0.14
     },
     "365d": {
-      "dated_plays": 579,
+      "dated_plays": 586,
       "median_age_years": 17.0,
-      "new_music_share": 0.13
+      "new_music_share": 0.14
     },
     "7d": {
-      "dated_plays": 147,
-      "median_age_years": 19.0,
-      "new_music_share": 0.03
+      "dated_plays": 146,
+      "median_age_years": 19.5,
+      "new_music_share": 0.08
     },
     "90d": {
-      "dated_plays": 579,
+      "dated_plays": 586,
       "median_age_years": 17.0,
-      "new_music_share": 0.13
+      "new_music_share": 0.14
     },
     "all": {
-      "dated_plays": 579,
+      "dated_plays": 586,
       "median_age_years": 17.0,
-      "new_music_share": 0.13
+      "new_music_share": 0.14
     }
   },
-  "as_of": "2027-01-01T08:09:26.949000Z",
+  "as_of": "2027-01-01T14:14:19.104000Z",
   "chart": {
     "albums": [
       {
@@ -242,9 +242,9 @@
         "weeks_on_chart": 3
       },
       {
-        "id": "033CdeW2csj8cY3XYDunkH",
+        "id": "3UlOKNAlGyi7POSE9kyhfR",
         "movement": "new",
-        "name": "The Fly",
+        "name": "Adhitia Sofyan",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -382,70 +382,70 @@
     "30d": {
       "abroad": {
         "plays": 213,
-        "share": 0.37
+        "share": 0.36
       },
       "local": {
-        "plays": 276,
-        "share": 0.48
+        "plays": 278,
+        "share": 0.47
       },
       "unknown": {
-        "plays": 90,
+        "plays": 95,
         "share": 0.16
       }
     },
     "365d": {
       "abroad": {
         "plays": 213,
-        "share": 0.37
+        "share": 0.36
       },
       "local": {
-        "plays": 276,
-        "share": 0.48
+        "plays": 278,
+        "share": 0.47
       },
       "unknown": {
-        "plays": 90,
+        "plays": 95,
         "share": 0.16
       }
     },
     "7d": {
       "abroad": {
-        "plays": 23,
-        "share": 0.16
+        "plays": 16,
+        "share": 0.11
       },
       "local": {
-        "plays": 55,
-        "share": 0.37
+        "plays": 57,
+        "share": 0.39
       },
       "unknown": {
-        "plays": 69,
-        "share": 0.47
+        "plays": 73,
+        "share": 0.5
       }
     },
     "90d": {
       "abroad": {
         "plays": 213,
-        "share": 0.37
+        "share": 0.36
       },
       "local": {
-        "plays": 276,
-        "share": 0.48
+        "plays": 278,
+        "share": 0.47
       },
       "unknown": {
-        "plays": 90,
+        "plays": 95,
         "share": 0.16
       }
     },
     "all": {
       "abroad": {
         "plays": 213,
-        "share": 0.37
+        "share": 0.36
       },
       "local": {
-        "plays": 276,
-        "share": 0.48
+        "plays": 278,
+        "share": 0.47
       },
       "unknown": {
-        "plays": 90,
+        "plays": 95,
         "share": 0.16
       }
     }
@@ -2231,9 +2231,9 @@
           ]
         },
         {
-          "id": "4LEiUm1SRbFMgfqnQTwUbQ",
-          "minutes": 12.3,
-          "name": "Bon Iver",
+          "id": "3dEgx5Jp6QjQOAkjvqsYJN",
+          "minutes": 11.01,
+          "name": "Senjien",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2247,8 +2247,8 @@
             0,
             0,
             0,
-            2,
-            0
+            0,
+            2
           ]
         }
       ],
@@ -3844,6 +3844,69 @@
   },
   "recent": [
     {
+      "album": "Juara",
+      "album_id": "5UWNZaGfRTzYgWYlLnI9tJ",
+      "artist": "Judika",
+      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
+      "played_at": "2027-01-01T14:14:19.104000Z",
+      "track": "Juara",
+      "track_id": "0Gxcp1mjFnSl10XAhuVkPR"
+    },
+    {
+      "album": "Midnight Magic",
+      "album_id": "3FSzxwhqbpw9izIsWhCPUP",
+      "artist": "U-KNOW",
+      "artist_id": "4lqxrwkJ16gYkKNumLA3SL",
+      "played_at": "2027-01-01T14:10:20.256000Z",
+      "track": "Midnight Magic",
+      "track_id": "53hgyzEeBXp6y1BZ97zBX6"
+    },
+    {
+      "album": "Berbaring dan Menangis",
+      "album_id": "4RNmOViTJ7iYW1Ji1FwpPU",
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "played_at": "2027-01-01T14:07:18.529000Z",
+      "track": "Berbaring dan Menangis",
+      "track_id": "1E8NSFuObRZlHtHbHEg7o5"
+    },
+    {
+      "album": "春が灯り - When Spring Glows",
+      "album_id": "5UfGCgXzoPFzDMMTmPwDMs",
+      "artist": "Kenshi Yonezu",
+      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
+      "played_at": "2027-01-01T14:03:09.493000Z",
+      "track": "春が灯り - When Spring Glows",
+      "track_id": "6YRbYPBqvwosSDIak2jkS7"
+    },
+    {
+      "album": "CBA (Cinta Beda Agama)",
+      "album_id": "1kWgWHNOOOnA2kAl5Qux8Q",
+      "artist": "L0NeL",
+      "artist_id": "4XP9zejE5ctxa0FVQTnRtJ",
+      "played_at": "2027-01-01T13:59:44.190000Z",
+      "track": "CBA (Cinta Beda Agama)",
+      "track_id": "3Wcr9A57tKGurWX3O6IzEQ"
+    },
+    {
+      "album": "Yes Sir",
+      "album_id": "1TaXESxkcJJLn75F7G95S4",
+      "artist": "JASP.ER",
+      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
+      "played_at": "2027-01-01T13:56:44.104000Z",
+      "track": "Yes Sir",
+      "track_id": "0tAKNZXRgveQe647KEiBpP"
+    },
+    {
+      "album": "Topeng",
+      "album_id": "25Z8rOQfqkOspgEjVmZdCM",
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "played_at": "2027-01-01T08:12:05.619000Z",
+      "track": "Bebas",
+      "track_id": "7uNOlS0fNOYI1ZSzpvGqGm"
+    },
+    {
       "album": "Jangan - Jangan",
       "album_id": "4FPi3mlqrGOaK3tJCabnmj",
       "artist": "D.O.T",
@@ -3869,69 +3932,6 @@
       "played_at": "2027-01-01T08:01:52.743000Z",
       "track": "Bersama",
       "track_id": "764kjTp5BboOQdRY8cb4ql"
-    },
-    {
-      "album": "Gemini",
-      "album_id": "0e1ZgRDpjXSQr92pbikwiB",
-      "artist": "Katon Bagaskara",
-      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
-      "played_at": "2027-01-01T07:57:39.948000Z",
-      "track": "Cinta Putih",
-      "track_id": "5ylNhNzmJJx7WlmSYKxDMv"
-    },
-    {
-      "album": "Ti3a",
-      "album_id": "16NcMWsWD1r00pJzcvGzgv",
-      "artist": "Base Jam",
-      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
-      "played_at": "2027-01-01T07:52:46.151000Z",
-      "track": "Bukan Pujangga",
-      "track_id": "7CmRsh8wYGHVdDdRCYPz0u"
-    },
-    {
-      "album": "Songs From The Big Chair",
-      "album_id": "5STbVtgFy6y7uPshY1RRqb",
-      "artist": "Tears For Fears",
-      "artist_id": "4bthk9UfsYUYdcFyqxmSUU",
-      "played_at": "2026-12-31T08:57:51.472000Z",
-      "track": "Everybody Wants To Rule The World",
-      "track_id": "2YiCMmONQcoMPX2bV1LxE0"
-    },
-    {
-      "album": "Metallica (Remastered Deluxe Box Set)",
-      "album_id": "7h5xn0Olvx2p0eQcSt1Osy",
-      "artist": "Metallica",
-      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
-      "played_at": "2026-12-31T08:47:48.770000Z",
-      "track": "Nothing Else Matters - Remastered 2021",
-      "track_id": "6QAsrXPnMSXIbV0yEJHlEX"
-    },
-    {
-      "album": "American Idiot (20th Anniversary Deluxe Edition)",
-      "album_id": "19ObsGobUuBr11M6ysFMug",
-      "artist": "Green Day",
-      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
-      "played_at": "2026-12-31T08:41:19.591000Z",
-      "track": "Boulevard of Broken Dreams",
-      "track_id": "0U87auHx1iZTEFcq9KVdmO"
-    },
-    {
-      "album": "Bohemian Rhapsody (The Original Soundtrack)",
-      "album_id": "69RZR37WFgxDDdfxAPz9pk",
-      "artist": "Queen",
-      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "played_at": "2026-12-31T08:36:58.067000Z",
-      "track": "Don't Stop Me Now - ...Revisited",
-      "track_id": "2JmZGZMlDu90ngd74T05Ue"
-    },
-    {
-      "album": "Use Your Illusion I",
-      "album_id": "0CxPbTRARqKUYighiEY9Sz",
-      "artist": "Guns N' Roses",
-      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-      "played_at": "2026-12-31T08:31:34.692000Z",
-      "track": "Don't Cry (Original)",
-      "track_id": "2N2yrmodOnVF10mKvItC9P"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 549,
+      "plays": 556,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 16,
       "end": "2027-01-01",
-      "plays": 549,
+      "plays": 556,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 461,
-    "artists": 341,
+    "albums": 467,
+    "artists": 345,
     "days_played": 17,
     "first_day": "2026-12-15",
     "last_day": "2027-01-01",
-    "minutes": 2431.69,
-    "plays": 579,
-    "tracks": 524
+    "minutes": 2456.1,
+    "plays": 586,
+    "tracks": 530
   }
 }

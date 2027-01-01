@@ -1,9 +1,9 @@
 {
-  "albums": 5,
-  "artists": 5,
+  "albums": 12,
+  "artists": 12,
   "busiest_day": {
     "date": "2027-01-01",
-    "plays": 5
+    "plays": 12
   },
   "days_played": 1,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
@@ -23,23 +23,23 @@
     0,
     0,
     2,
-    3,
+    4,
     0,
     0,
     0,
     0,
-    0,
-    0,
+    2,
+    4,
     0,
     0
   ],
-  "last_played_at": "2027-01-01T08:09:26.949000Z",
-  "minutes": 20.76,
+  "last_played_at": "2027-01-01T14:14:19.104000Z",
+  "minutes": 45.16,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 1,
-      "plays": 5
+      "new_artists": 5,
+      "plays": 12
     },
     {
       "month": "2027-02",
@@ -104,20 +104,20 @@
         "share": 0.0
       },
       "local": {
-        "plays": 5,
-        "share": 1.0
+        "plays": 7,
+        "share": 0.58
       },
       "unknown": {
-        "plays": 0,
-        "share": 0.0
+        "plays": 5,
+        "share": 0.42
       }
     },
     "monthly": [
       {
         "abroad": 0,
-        "local": 5,
+        "local": 7,
         "month": "2027-01",
-        "unknown": 0
+        "unknown": 5
       },
       {
         "abroad": 0,
@@ -212,31 +212,48 @@
         "rank": 4
       },
       {
+        "id": "5fS7aONqrIhiw6YzgKVOsd",
+        "name": "Judika",
+        "plays": 1,
+        "rank": 5
+      },
+      {
+        "id": "5V4Bmxj6CowUoOdcLUEQPt",
+        "name": "Iwa K",
+        "plays": 1,
+        "rank": 6
+      },
+      {
         "id": "26ueIhokPkgre7idgcGBuW",
         "name": "D.O.T",
         "plays": 1,
-        "rank": 5
+        "rank": 7
       }
     ]
   },
-  "plays": 5,
+  "plays": 12,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 5,
+    "dated_plays": 12,
     "decades": [
       {
         "decade": 1990,
-        "plays": 5,
-        "share": 1.0
+        "plays": 6,
+        "share": 0.5
+      },
+      {
+        "decade": 2020,
+        "plays": 6,
+        "share": 0.5
       }
     ],
-    "mean_age_years": 30.0,
-    "median_age_years": 30.0,
+    "mean_age_years": 15.8,
+    "median_age_years": 15.0,
     "monthly": [
       {
-        "dated_plays": 5,
-        "low_sample": true,
-        "median_age_years": 30.0,
+        "dated_plays": 12,
+        "low_sample": false,
+        "median_age_years": 15.0,
         "month": "2027-01"
       },
       {
@@ -306,15 +323,15 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.0,
+    "new_music_share": 0.5,
     "oldest_track": {
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "id": "764kjTp5BboOQdRY8cb4ql",
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "id": "7uNOlS0fNOYI1ZSzpvGqGm",
       "is_reissue": false,
-      "name": "Bersama",
+      "name": "Bebas",
       "plays": 1,
-      "release_year": 1996
+      "release_year": 1994
     },
     "reissue_share": 0.0
   },
@@ -336,12 +353,20 @@
       "rank": 2
     },
     {
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "id": "4RNmOViTJ7iYW1Ji1FwpPU",
+      "name": "Berbaring dan Menangis",
+      "plays": 1,
+      "rank": 3
+    },
+    {
       "artist": "Base Jam",
       "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
       "id": "16NcMWsWD1r00pJzcvGzgv",
       "name": "Ti3a",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Chrisye",
@@ -349,7 +374,23 @@
       "id": "6iIf3xZaCirFK8OD8YZ2T1",
       "name": "AkustiChrisye",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Judika",
+      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
+      "id": "5UWNZaGfRTzYgWYlLnI9tJ",
+      "name": "Juara",
+      "plays": 1,
+      "rank": 6
+    },
+    {
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "id": "25Z8rOQfqkOspgEjVmZdCM",
+      "name": "Topeng",
+      "plays": 1,
+      "rank": 7
     },
     {
       "artist": "D.O.T",
@@ -357,7 +398,23 @@
       "id": "4FPi3mlqrGOaK3tJCabnmj",
       "name": "Jangan - Jangan",
       "plays": 1,
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "artist": "Kenshi Yonezu",
+      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
+      "id": "5UfGCgXzoPFzDMMTmPwDMs",
+      "name": "春が灯り - When Spring Glows",
+      "plays": 1,
+      "rank": 9
+    },
+    {
+      "artist": "JASP.ER",
+      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
+      "id": "1TaXESxkcJJLn75F7G95S4",
+      "name": "Yes Sir",
+      "plays": 1,
+      "rank": 10
     }
   ],
   "top_artists": [
@@ -374,22 +431,52 @@
       "rank": 2
     },
     {
+      "id": "3UlOKNAlGyi7POSE9kyhfR",
+      "name": "Adhitia Sofyan",
+      "plays": 1,
+      "rank": 3
+    },
+    {
       "id": "1cmNv6nRmcxsTGv3o8PHoB",
       "name": "Base Jam",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "2NteKKMj3takKR3ABTd279",
       "name": "Chrisye",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "5fS7aONqrIhiw6YzgKVOsd",
+      "name": "Judika",
+      "plays": 1,
+      "rank": 6
+    },
+    {
+      "id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "name": "Iwa K",
+      "plays": 1,
+      "rank": 7
     },
     {
       "id": "26ueIhokPkgre7idgcGBuW",
       "name": "D.O.T",
       "plays": 1,
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "id": "1snhtMLeb2DYoMOcVbb8iB",
+      "name": "Kenshi Yonezu",
+      "plays": 1,
+      "rank": 9
+    },
+    {
+      "id": "1wBe2nbEVc01LGBk4YCxER",
+      "name": "JASP.ER",
+      "plays": 1,
+      "rank": 10
     }
   ],
   "top_tracks": [
@@ -410,12 +497,20 @@
       "rank": 2
     },
     {
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "id": "1E8NSFuObRZlHtHbHEg7o5",
+      "name": "Berbaring dan Menangis",
+      "plays": 1,
+      "rank": 3
+    },
+    {
       "artist": "Base Jam",
       "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
       "id": "7CmRsh8wYGHVdDdRCYPz0u",
       "name": "Bukan Pujangga",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Chrisye",
@@ -423,7 +518,23 @@
       "id": "4M8GWntMnJ6aCCfXJuo1Al",
       "name": "Kesan Di Matamu",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Judika",
+      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
+      "id": "0Gxcp1mjFnSl10XAhuVkPR",
+      "name": "Juara",
+      "plays": 1,
+      "rank": 6
+    },
+    {
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "id": "7uNOlS0fNOYI1ZSzpvGqGm",
+      "name": "Bebas",
+      "plays": 1,
+      "rank": 7
     },
     {
       "artist": "D.O.T",
@@ -431,9 +542,25 @@
       "id": "1aTu6lelEuwsjSHuWMcAh4",
       "name": "Jangan - Jangan",
       "plays": 1,
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "artist": "Kenshi Yonezu",
+      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
+      "id": "6YRbYPBqvwosSDIak2jkS7",
+      "name": "春が灯り - When Spring Glows",
+      "plays": 1,
+      "rank": 9
+    },
+    {
+      "artist": "JASP.ER",
+      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
+      "id": "0tAKNZXRgveQe647KEiBpP",
+      "name": "Yes Sir",
+      "plays": 1,
+      "rank": 10
     }
   ],
-  "tracks": 5,
+  "tracks": 12,
   "year": 2027
 }

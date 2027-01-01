@@ -1,6 +1,69 @@
 {
   "plays": [
     {
+      "album": "Juara",
+      "album_id": "5UWNZaGfRTzYgWYlLnI9tJ",
+      "artist": "Judika",
+      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
+      "played_at": "2027-01-01T14:14:19.104000Z",
+      "track": "Juara",
+      "track_id": "0Gxcp1mjFnSl10XAhuVkPR"
+    },
+    {
+      "album": "Midnight Magic",
+      "album_id": "3FSzxwhqbpw9izIsWhCPUP",
+      "artist": "U-KNOW",
+      "artist_id": "4lqxrwkJ16gYkKNumLA3SL",
+      "played_at": "2027-01-01T14:10:20.256000Z",
+      "track": "Midnight Magic",
+      "track_id": "53hgyzEeBXp6y1BZ97zBX6"
+    },
+    {
+      "album": "Berbaring dan Menangis",
+      "album_id": "4RNmOViTJ7iYW1Ji1FwpPU",
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "played_at": "2027-01-01T14:07:18.529000Z",
+      "track": "Berbaring dan Menangis",
+      "track_id": "1E8NSFuObRZlHtHbHEg7o5"
+    },
+    {
+      "album": "春が灯り - When Spring Glows",
+      "album_id": "5UfGCgXzoPFzDMMTmPwDMs",
+      "artist": "Kenshi Yonezu",
+      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
+      "played_at": "2027-01-01T14:03:09.493000Z",
+      "track": "春が灯り - When Spring Glows",
+      "track_id": "6YRbYPBqvwosSDIak2jkS7"
+    },
+    {
+      "album": "CBA (Cinta Beda Agama)",
+      "album_id": "1kWgWHNOOOnA2kAl5Qux8Q",
+      "artist": "L0NeL",
+      "artist_id": "4XP9zejE5ctxa0FVQTnRtJ",
+      "played_at": "2027-01-01T13:59:44.190000Z",
+      "track": "CBA (Cinta Beda Agama)",
+      "track_id": "3Wcr9A57tKGurWX3O6IzEQ"
+    },
+    {
+      "album": "Yes Sir",
+      "album_id": "1TaXESxkcJJLn75F7G95S4",
+      "artist": "JASP.ER",
+      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
+      "played_at": "2027-01-01T13:56:44.104000Z",
+      "track": "Yes Sir",
+      "track_id": "0tAKNZXRgveQe647KEiBpP"
+    },
+    {
+      "album": "Topeng",
+      "album_id": "25Z8rOQfqkOspgEjVmZdCM",
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "played_at": "2027-01-01T08:12:05.619000Z",
+      "track": "Bebas",
+      "track_id": "7uNOlS0fNOYI1ZSzpvGqGm"
+    },
+    {
       "album": "Jangan - Jangan",
       "album_id": "4FPi3mlqrGOaK3tJCabnmj",
       "artist": "D.O.T",
@@ -836,69 +899,6 @@
       "played_at": "2026-12-28T01:22:58.693000Z",
       "track": "Tempat Yang Paling Indah",
       "track_id": "3qvoAJRlQEJQL616jxpZkr"
-    },
-    {
-      "album": "Robby Valentine (Expanded Edition)",
-      "album_id": "00smO3DWBKWV5yjIEbdHRN",
-      "artist": "Robby Valentine",
-      "artist_id": "4MpKh03230fbjqA2cwsvZh",
-      "played_at": "2026-12-28T01:19:00.887000Z",
-      "track": "Over And Over Again",
-      "track_id": "4iYDggcUrhO8h99n0gYCto"
-    },
-    {
-      "album": "Java Jive III",
-      "album_id": "14t3aXTg38lexW5gsiWouP",
-      "artist": "Java Jive",
-      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
-      "played_at": "2026-12-28T01:14:41.392000Z",
-      "track": "Buah Hati",
-      "track_id": "0lIsf5gME6G3z7i1dGflDt"
-    },
-    {
-      "album": "Kasmaran (Remastered 2024)",
-      "album_id": "5lDbFKhkTmhtmZfqrwGbr9",
-      "artist": "Phantom",
-      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
-      "played_at": "2026-12-28T01:10:42.187000Z",
-      "track": "Kasmaran - Remastered 2024",
-      "track_id": "0KqwWszoNUpDUxOiMaVoa4"
-    },
-    {
-      "album": "V",
-      "album_id": "0XCiq3SMhjLMgPYOULAhRI",
-      "artist": "Kla Project",
-      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-      "played_at": "2026-12-28T01:06:43.892000Z",
-      "track": "Bahagia Tanpamu",
-      "track_id": "5VsesTULQByUen72s7ZvpG"
-    },
-    {
-      "album": "Rusuk",
-      "album_id": "4cLrMz5zfE7JgxDLylxbvt",
-      "artist": "Gery Gany",
-      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
-      "played_at": "2026-12-28T01:01:24.791000Z",
-      "track": "Rusuk",
-      "track_id": "6fEOGx8QEljOO88YuzgemL"
-    },
-    {
-      "album": "Gundah",
-      "album_id": "2Y60nyeWqn232OvImtDWlR",
-      "artist": "The Cottons",
-      "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
-      "played_at": "2026-12-28T00:57:08.363000Z",
-      "track": "Gundah",
-      "track_id": "0SElxObcnx9UAB6Mc2Xrxz"
-    },
-    {
-      "album": "Bermain Rintik Di Musim Hujan",
-      "album_id": "57J3gIZUVCLSnj3f9fWE8R",
-      "artist": "Hivi!",
-      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
-      "played_at": "2026-12-28T00:52:21.818000Z",
-      "track": "Mengapa Baru Sekarang?",
-      "track_id": "7oJ3KNewJQBc73WbRVJKiN"
     }
   ],
   "schema_version": 2
