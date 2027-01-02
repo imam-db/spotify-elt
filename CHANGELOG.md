@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2027-01-02 | [#49](https://github.com/imam-db/spotify-elt/pull/49) | Docs: the new look is done and runs smoothly on the owner's phone | [Spec](docs/specs/visual-style.md) |
 | 2027-01-02 | [#48](https://github.com/imam-db/spotify-elt/pull/48) | New look for the whole site: the home page opens with the last 30 days as a lit vinyl record | [Spec](docs/specs/visual-style.md), [ADR 0014](docs/adr/0014-a-lit-record-as-the-site-look.md) |
 | 2027-01-02 | [#47](https://github.com/imam-db/spotify-elt/pull/47) | Listening clock: plays by hour on a 24-hour dial, on the overview and the year page | [Spec](docs/specs/listening-stats.md) |
 | 2027-01-02 | [#46](https://github.com/imam-db/spotify-elt/pull/46) | Seed: `origin` filled by the owner for 16 more artists | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |

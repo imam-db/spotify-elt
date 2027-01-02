@@ -1,6 +1,6 @@
 # Visual style
 
-Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). Stages 1 (version A below), 2 and 3 are approved. Stage 4 is built except for the card on vvizh.com, which needs the live site. The owner asked for the release the same day ("Ya, rilis"), in #48. Not tested on a phone yet.
+Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). All four stages are done and live since the same day (#48, "Ya, rilis"). The owner tried the live site on their phone: "Lancar".
 
 ## Aim
 
@@ -22,7 +22,7 @@ The listening history is a vinyl record, seen from above on a yellow page.
 
 | Attempt | File | Verdict | On the phone |
 | --- | --- | --- | --- |
-| 1. Lit vinyl record on yellow, 2027-01-02 | `tools/style-sample.html` | Approved 2027-01-02: "Ya, ini gayanya" | Not tested yet |
+| 1. Lit vinyl record on yellow, 2027-01-02 | `tools/style-sample.html` | Approved 2027-01-02: "Ya, ini gayanya" | The sample was not tried; the live site on 2027-01-02: "Lancar" |
 
 After the first build the owner asked for changes to the dots, colours, type and layout, and chose between three versions on 2 January 2027:
 
@@ -62,11 +62,11 @@ Each stage is judged before the next starts. All of them stay on a branch until 
 4. **Around it** (released on 2 January 2027: "Ya, rilis"):
    - **Link preview.** `site/preview.png` shows the record with the last 16 days at most, the title and the Spotify logo. `tools/link-preview.html` draws it with the site's own `record.js`. It is a still picture and does not follow the hourly data. It names no song.
    - **Font.** Archivo is served from `site/fonts/` with its licence, so a visit no longer calls Google. A page normally loads one file of 90 KB; the other two are for accented and Vietnamese letters. `site/_headers` lets browsers keep them for a year, since the version is in the file name.
-   - **Card on vvizh.com** (to do after the release). The first screen of the home page at 1200 × 720, taken once the first hourly run has written `record.json`.
+   - **Card on vvizh.com** ([vvizh #136](https://github.com/imam-db/vvizh/pull/136)). The first screen of the home page at 1200 × 720, taken once the first hourly run has written `record.json`.
 
 ## Done when
 
 - [x] The owner approves the look.
-- [ ] It runs smoothly on the owner's phone.
+- [x] It runs smoothly on the owner's phone.
 - [x] An ADR records the choice.
-- [ ] Stages 1 to 4 are done.
+- [x] Stages 1 to 4 are done.
