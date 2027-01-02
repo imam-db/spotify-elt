@@ -13,7 +13,7 @@ async function main() {
   const { index, pages } = await artistPages();
   const years = index?.years ?? [];
   if (!years.length) {
-    $("main").innerHTML = `<section class="section"><div class="empty">No plays yet.</div></section>`;
+    $("main").innerHTML = `<section class="wrap hero"><p class="empty">No plays yet.</p></section>`;
     return;
   }
   const asked = Number(new URLSearchParams(location.search).get("y"));
@@ -24,12 +24,12 @@ async function main() {
   $("year").textContent = year;
   const first = fmtDay(localDay(y.first_played_at), { day: "numeric", month: "short" });
   const last = fmtDay(localDay(y.last_played_at), { day: "numeric", month: "short" });
-  $("range").textContent = `Year in review · ${first} – ${last}`;
+  $("range").textContent = `Year in review, ${first} – ${last}`;
   $("summary").innerHTML = `<b>${plural(y.plays, "play")}</b> and <b>${hoursAndMinutes(y.minutes)}</b> of music across <b>${plural(
     y.artists,
     "artist",
   )}</b>. The busiest day was <em>${fmtDay(y.busiest_day.date, { day: "numeric", month: "long" })}</em>, with ${plural(y.busiest_day.plays, "play")}.`;
-  $("pager").innerHTML = years.length > 1 ? years.map((v) => (v === year ? `<span>${v}</span>` : `<a href="/year?y=${v}">${v}</a>`)).join("") : "";
+  $("pager").innerHTML = years.length > 1 ? years.map((v) => (v === year ? `<span aria-current="page">${v}</span>` : `<a href="/year?y=${v}">${v}</a>`)).join("") : "";
 
   const [artist] = y.top_artists;
   const [album] = y.top_albums;
@@ -82,7 +82,6 @@ function renderOrigin(y, year, pages) {
     caption: `Month: share of plays by Indonesian artists per month in ${year}`,
     valueLabel: "Indonesian share, %",
     format: (v) => `${v}% Indonesian`,
-    width: 560,
   });
   const top = o.top_local_artists;
   $("local-artists").innerHTML = top.length ? rankTable("artist", top, { pages }) : `<p class="note">No Indonesian artists yet.</p>`;
@@ -94,12 +93,12 @@ function renderAge(y, year) {
   if (!t || t.median_age_years === null || t.median_age_years === undefined) return;
   $("age-sec").hidden = false;
   const median = Math.round(t.median_age_years);
-  $("age-big").innerHTML = `${median}<span> ${median === 1 ? "year" : "years"}</span>`;
+  $("age-big").innerHTML = `<b>${plural(median, "year")}</b>`;
   const reissue = t.reissue_share ? ` Remasters and reissues, counted from their own release, were <b>${pct(t.reissue_share)}</b>.` : "";
   $("age-lead").innerHTML = `is the median age of what I played in ${year}. <em>${pct(t.new_music_share ?? 0)}</em> came out within a year of the play.${reissue}`;
   const old = t.oldest_track;
   $("oldest").innerHTML = old
-    ? `<a class="oldest" href="${spotifyUrl("track", old.id)}" target="_blank" rel="noopener">${cover({ name: old.name })}<span><span class="label" style="display:block">Oldest track played</span><span class="title" style="display:block">${esc(
+    ? `<a class="oldest" href="${spotifyUrl("track", old.id)}" target="_blank" rel="noopener">${cover({ name: old.name })}<span><span class="label" style="display:block">Oldest track played</span><span class="title">${esc(
         old.name,
       )}</span><span class="num">${esc(old.artist)} · ${old.release_year} · ${plural(old.plays, "play")}</span></span></a>`
     : "";
@@ -108,10 +107,10 @@ function renderAge(y, year) {
   decades.innerHTML = t.decades
     .map(
       (d) =>
-        `<li class="${d.plays === most ? "most" : ""}"><span class="num">${d.decade}s</span><span class="track" aria-hidden="true"><span class="fill" style="display:block;width:${Math.max(
+        `<li class="${d.plays === most ? "most" : ""}"><span class="num">${d.decade}s</span><span class="track" aria-hidden="true"><span class="fill" style="width:${Math.max(
           (d.plays / most) * 100,
           1.5,
-        ).toFixed(1)}%"></span></span><span class="v">${pct(d.share)}<span class="num">· ${fmtInt.format(d.plays)}</span></span></li>`,
+        ).toFixed(1)}%"></span></span><span class="v">${d.plays && d.share < 0.005 ? "&lt;1%" : pct(d.share)}<span class="num">${fmtInt.format(d.plays)}</span></span></li>`,
     )
     .join("");
   $("decades-table").innerHTML = `<summary>Show as table</summary><table class="plain"><thead><tr><th scope="col">Decade</th><th scope="col">Plays</th><th scope="col">Share</th></tr></thead><tbody>${t.decades

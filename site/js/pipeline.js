@@ -40,7 +40,8 @@ async function fetchRuns(since) {
 }
 
 function stripSvg(rows) {
-  const CW = 40;
+  const small = window.innerWidth < 800; // narrow cells; the strip then scrolls at full size
+  const CW = small ? 22 : 40;
   const CH = 26;
   const GX = 4;
   const GY = 6;
@@ -48,7 +49,7 @@ function stripSvg(rows) {
   const TY = 22;
   const W = LX + 24 * (CW + GX) - GX;
   const H = TY + rows.length * (CH + GY) - GY;
-  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "strip", "aria-hidden": "true" });
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, class: "strip", style: `min-width: ${small ? W : W * 0.85}px`, "aria-hidden": "true" });
   for (let h = 0; h < 24; h += 3) {
     const t = svgEl("text", { x: LX + h * (CW + GX) + CW / 2, y: 12, "text-anchor": "middle" }, svg);
     t.textContent = String(h).padStart(2, "0");
@@ -103,7 +104,7 @@ function renderRuns(runs, now, lastPlay) {
   const fresh = [];
   if (s.lastSuccess) fresh.push(`last successful run ${ago(now - s.lastSuccess)} ago`);
   if (lastPlay) fresh.push(`last play ${ago(now - lastPlay)} ago`);
-  $("fresh").textContent = `Runs read live from GitHub${fresh.length ? ` · ${fresh.join(" · ")}` : ""}`;
+  $("fresh").textContent = `Runs read live from GitHub${fresh.length ? `: ${fresh.join(", ")}` : ""}`;
   const missed = s.statuses.missed + s.statuses.failed;
   const stats = [
     ["On time", s.statuses.ontime, "hours run on schedule"],
@@ -112,7 +113,7 @@ function renderRuns(runs, now, lastPlay) {
     ["Longest gap", s.longestGap ? ago(s.longestGap) : "–", "between two successful runs"],
   ];
   $("runs").innerHTML = `<dl class="stats tiles">${stats
-    .map(([k, v, sub]) => `<div><dt>${k}</dt><dd>${typeof v === "number" ? fmtInt.format(v) : v}</dd><dd class="num sub2">${esc(sub)}</dd></div>`)
+    .map(([k, v, sub]) => `<div><dt>${k}</dt><dd>${typeof v === "number" ? fmtInt.format(v) : v}</dd><dd class="sub2">${esc(sub)}</dd></div>`)
     .join("")}</dl>
     <figure class="figure strip-fig">
       <div class="strip-scroll" role="img" aria-label="${esc(
@@ -127,7 +128,7 @@ function renderRuns(runs, now, lastPlay) {
       </ul></figcaption>
     </figure>
     ${stripTable(rows)}
-    <p class="note"><a class="more" href="${RUNS_PAGE}">Every run on GitHub →</a></p>`;
+    <p class="note"><a class="more" href="${RUNS_PAGE}">Every run on GitHub</a></p>`;
   $("strip").appendChild(stripSvg(rows));
 }
 
@@ -150,10 +151,10 @@ function renderBuild(facts) {
   const fresh = facts.freshness?.[0];
   const verdict = ran === 0 ? "Not run" : allPass ? "All pass" : b.fail + b.error ? `${fmtInt.format(b.fail + b.error)} failing` : `${fmtInt.format(b.warn)} warning`;
   const tiles = [
-    ["Models", fmtInt.format(models), `${c.models.staging ?? 0} staging · ${c.models.intermediate ?? 0} intermediate · ${c.models.marts ?? 0} marts`, false],
-    ["Tests", fmtInt.format(tests), `${c.data_tests} data tests · ${c.unit_tests} unit tests`, false],
-    ["Last build", verdict, `${b.pass} pass · ${b.warn} warn · ${b.fail + b.error} fail`, allPass],
-    ["Freshness rule", fresh?.warn_after ? `${fresh.warn_after.replace(/ (\w+)$/, (m, unit) => ` ${unit}s`)}` : "–", "warns when no new data for longer", false],
+    ["Models", fmtInt.format(models), `${c.models.staging ?? 0} staging · ${c.models.intermediate ?? 0} intermediate · ${c.models.marts ?? 0} marts`],
+    ["Tests", fmtInt.format(tests), `${c.data_tests} data tests · ${c.unit_tests} unit tests`],
+    ["Last build", verdict, `${b.pass} pass · ${b.warn} warn · ${b.fail + b.error} fail`],
+    ["Freshness rule", fresh?.warn_after ? `${fresh.warn_after.replace(/ (\w+)$/, (m, unit) => ` ${unit}s`)}` : "–", "warns when no new data for longer"],
   ];
   const order = { unit: 0, singular: 1, data: 2 };
   const kindOf = (t) => (t.kind === "unit" ? "unit" : !t.check || t.check === "singular" ? "singular" : "data");
@@ -161,14 +162,14 @@ function renderBuild(facts) {
     (x, y) => (x.status === "pass") - (y.status === "pass") || order[kindOf(x)] - order[kindOf(y)] || (x.model ?? "").localeCompare(y.model ?? "") || x.name.localeCompare(y.name),
   );
   const row = (t) =>
-    `<tr><th scope="row"><a href="${esc(t.url)}" target="_blank" rel="noopener" class="mono">${esc(testName(t))}</a></th><td>${t.model ? esc(t.model) : kindOf(t) === "data" ? "raw source" : "–"}</td><td class="num">${
+    `<tr><th scope="row"><a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(testName(t))}</a>${t.model ? `<span class="sub small-only">${esc(t.model)}</span>` : ""}</th><td>${t.model ? esc(t.model) : kindOf(t) === "data" ? "raw source" : "–"}</td><td class="num">${
       kindOf(t) === "unit" ? "unit test" : kindOf(t) === "singular" ? "singular" : esc(t.check)
     }</td><td class="r"><span class="badge ${esc(t.status)}">${esc(t.status.toUpperCase())}</span></td></tr>`;
   const head = `<thead><tr><th scope="col" style="width:40%">Test</th><th scope="col" style="width:30%">Model</th><th scope="col" style="width:18%">Check</th><th scope="col" class="r" style="width:12%">Status</th></tr></thead>`;
   const first = sorted.slice(0, 8);
   const rest = sorted.slice(8);
-  $("build").innerHTML = `<dl class="tiles-card">${tiles
-    .map(([k, v, sub, hi]) => `<div class="${hi ? "hi" : ""}"><dt class="label">${k}</dt><dd class="v">${esc(v)}</dd><dd class="num">${esc(sub)}</dd></div>`)
+  $("build").innerHTML = `<dl class="stats tiles">${tiles
+    .map(([k, v, sub]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd><dd class="sub2">${esc(sub)}</dd></div>`)
     .join("")}</dl>
     <table class="rk tests">${head}<tbody>${first.map(row).join("")}</tbody></table>
     ${rest.length ? `<details><summary>Show all ${fmtInt.format(sorted.length)} tests</summary><table class="rk tests">${head}<tbody>${rest.map(row).join("")}</tbody></table></details>` : ""}`;
@@ -186,7 +187,7 @@ async function main() {
     renderRuns(runs, now, lastPlay);
   } catch (error) {
     console.error(error);
-    $("runs").innerHTML = `<div class="empty">Could not read the runs from GitHub just now (its API allows 60 calls an hour per visitor). <a class="more" href="${RUNS_PAGE}">See them on GitHub →</a></div>`;
+    $("runs").innerHTML = `<div class="empty">Could not read the runs from GitHub just now (its API allows 60 calls an hour per visitor). <a class="more" href="${RUNS_PAGE}">See them on GitHub</a></div>`;
   }
 }
 

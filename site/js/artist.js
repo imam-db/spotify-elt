@@ -11,9 +11,10 @@ async function main() {
 
   document.title = `${a.name} · vvizh.`;
   $("name").textContent = a.name;
+  $("name").style.setProperty("--word", Math.max(...a.name.split(/\s+/).map((w) => w.length)));
   $("rank").textContent = `#${a.rank} artist of all time`;
   $("open").href = spotifyUrl("artist", a.id);
-  $("dates").textContent = `First played ${fmtInstant(a.first_played_at)} · last played ${fmtInstant(a.last_played_at)}`;
+  $("dates").textContent = `First played ${fmtInstant(a.first_played_at)}, last played ${fmtInstant(a.last_played_at)}`;
   const stats = [
     ["Plays", fmtInt.format(a.plays)],
     ["Minutes", a.minutes.toLocaleString("en-GB", { maximumFractionDigits: 1 })],
@@ -37,6 +38,6 @@ async function main() {
 
 main().catch((error) => {
   document.title = "Artist not found · vvizh.";
-  $("main").innerHTML = `<section class="section"><h1>Artist not found</h1><p class="lede">Only artists with five plays or more have a page. <a class="more" href="/artists">See all artists →</a></p></section>`;
+  $("main").innerHTML = `<section class="wrap hero lost"><div><h1 class="title">Artist not found</h1><p class="lede">Only artists with five plays or more have a page.</p><p class="pager"><a href="/artists">See all artists</a></p></div><div class="disc" aria-hidden="true"></div></section>`;
   console.error(error);
 });
