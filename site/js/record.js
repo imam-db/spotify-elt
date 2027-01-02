@@ -7,7 +7,14 @@ const TURN = Math.PI * 2;
 // Geometry in units of the record's radius. VIEW is half the canvas.
 const DISC = { view: 1.2, inner: 0.38, outer: 0.955, label: 0.3 };
 const MIN_RINGS = 10; // a young history keeps normal bands instead of a few huge ones
-const MIN_BAND = 5.2; // px; narrower bands are hard to read, so a phone shows fewer days
+// A large dial has room for round dots. On a small one the songs of an hour sit a few pixels
+// apart, so each becomes a slim notch across its ring. `band` is the narrowest ring in px:
+// what does not fit is left out, so a phone shows fewer days.
+const LARGE = { band: 11, height: 0.0155, fill: 0.72, round: true };
+const SMALL = { band: 8, height: 0.05, fill: 0.86, round: false };
+const dialStyle = (width) => (width >= 900 ? LARGE : SMALL);
+const SONG = 3.1 / 60; // hours; a short song, so dots of one ring share a size and rarely touch
+const MAX_PIXELS = 2000; // canvas width; a large dial on a sharp screen needs no more
 
 const clockAngle = (hour) => (hour / 24) * TURN;
 const twoDigits = (n) => String(n).padStart(2, "0");
@@ -22,24 +29,27 @@ function readPlays(record) {
 
 // How many days a dial of this width can show.
 function daysThatFit(width, days) {
-  const band = ((width / 2 / DISC.view) * (DISC.outer - DISC.inner)) / MIN_BAND;
+  const band = ((width / 2 / DISC.view) * (DISC.outer - DISC.inner)) / dialStyle(width).band;
   return Math.min(days, Math.max(MIN_RINGS, Math.floor(band)));
 }
 
 // The plays of the last `shown` days, each with its place on the record. The newest day is on
-// the outside. Songs in a row get narrower beads, so the gap between two songs stays visible.
-function placeBeads(plays, days, shown) {
+// the outside. A bead is never wider than the time to the next song allows, so the gap between
+// two songs stays visible.
+function placeBeads(plays, days, shown, style = LARGE) {
   const rings = Math.max(shown, MIN_RINGS);
   const band = (DISC.outer - DISC.inner) / rings;
   const beads = plays
     .filter((p) => p.day >= days - shown)
     .map((p) => {
       const radius = DISC.outer - band * (days - 1 - p.day + 0.5);
-      return { ...p, angle: clockAngle(p.hour), radius, height: Math.min(0.026, band * 0.72) };
+      return { ...p, angle: clockAngle(p.hour), radius, height: Math.min(style.height, band * style.fill) };
     });
   beads.forEach((bead, i) => {
     const gaps = [beads[i - 1], beads[i + 1]].filter((other) => other?.day === bead.day).map((other) => Math.abs(other.angle - bead.angle) * bead.radius);
-    bead.width = Math.min(bead.height, Math.max(0.004, Math.min(...gaps, 1) * 0.74));
+    const gap = Math.min(...gaps, 1);
+    if (style.round) bead.width = bead.height = Math.min(bead.height, Math.max(0.0055, Math.min(gap, clockAngle(SONG) * bead.radius) * 0.86));
+    else bead.width = Math.min(bead.height, Math.max(0.004, Math.min(gap, 0.0105) * 0.62));
   });
   return { rings, beads };
 }
@@ -233,7 +243,7 @@ function recordPainter(canvas) {
       gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW);
     },
     draw({ light, sweep, pick, sharp }) {
-      const size = Math.max(1, Math.round(canvas.clientWidth * sharp));
+      const size = Math.min(MAX_PIXELS, Math.max(1, Math.round(canvas.clientWidth * sharp)));
       if (canvas.width !== size) canvas.width = canvas.height = size;
       gl.viewport(0, 0, size, size);
       gl.clearColor(0, 0, 0, 0);
@@ -315,17 +325,20 @@ function renderRecord(record, pages) {
   }
 
   let shown = 0;
+  let style = null;
   let beads = [];
   let hours = [];
   let pick = -1;
   let pinned = false;
   function layOut() {
     const fit = daysThatFit(canvas.clientWidth, days);
-    if (fit === shown) return;
+    const look = dialStyle(canvas.clientWidth);
+    if (fit === shown && look === style) return;
     shown = fit;
+    style = look;
     pick = -1;
     pinned = false;
-    const placed = placeBeads(plays, days, shown);
+    const placed = placeBeads(plays, days, shown, style);
     beads = placed.beads;
     hours = hoursByOrigin(beads);
     painter.load(placed);
@@ -377,8 +390,23 @@ function renderRecord(record, pages) {
     }
     if (html === said) return;
     said = html;
+    showCard(pick >= 0 ? html : null);
     $("record-said").setAttribute("aria-live", mode === "rest" ? "polite" : "off");
     $("record-said").innerHTML = html;
+  }
+
+  // A large record is taller than the screen, so the song is also named beside its dot.
+  const card = $("record-card");
+  function showCard(html) {
+    card.hidden = html === null;
+    if (html === null) return;
+    card.innerHTML = html;
+    const { angle, radius } = beads[pick];
+    const x = 50 + (50 * radius * Math.sin(angle)) / DISC.view;
+    const y = 50 - (50 * radius * Math.cos(angle)) / DISC.view;
+    card.style.left = `${x}%`;
+    card.style.top = `${y}%`;
+    card.classList.toggle("left", x > 72);
   }
 
   let music = null;
@@ -532,11 +560,11 @@ function renderRecord(record, pages) {
   });
   canvas.addEventListener("webglcontextrestored", () => {
     painter = recordPainter(canvas);
-    painter?.load(placeBeads(plays, days, shown));
+    painter?.load(placeBeads(plays, days, shown, style));
     wake();
   });
   wake();
   return true;
 }
 
-if (typeof module !== "undefined") module.exports = { readPlays, daysThatFit, placeBeads, nearestBead, hoursByOrigin, hourAt, DISC };
+if (typeof module !== "undefined") module.exports = { readPlays, daysThatFit, dialStyle, placeBeads, nearestBead, hoursByOrigin, hourAt, DISC };

@@ -3,7 +3,7 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { readPlays, daysThatFit, placeBeads, nearestBead, hoursByOrigin, hourAt, DISC } = require("../../site/js/record.js");
+const { readPlays, daysThatFit, dialStyle, placeBeads, nearestBead, hoursByOrigin, hourAt, DISC } = require("../../site/js/record.js");
 
 const record = {
   tracks: [
@@ -21,9 +21,8 @@ test("a packed play becomes a day, an hour and a track", () => {
 });
 
 test("a phone shows fewer days than a desktop, never fewer than ten when there are more", () => {
-  assert.equal(daysThatFit(700, 30), 30);
-  const phone = daysThatFit(363, 30);
-  assert.ok(phone >= 14 && phone < 20, `phone shows ${phone}`);
+  assert.equal(daysThatFit(1180, 30), 25);
+  assert.equal(daysThatFit(363, 30), 10);
   assert.equal(daysThatFit(100, 30), 10);
   assert.equal(daysThatFit(700, 3), 3);
 });
@@ -35,12 +34,14 @@ test("the newest day is on the outside and older days drop off the inside", () =
   assert.deepEqual(placeBeads(plays, 20, 14).beads.map((b) => b.day), [19]);
 });
 
-test("songs in a row leave a gap, a song alone stays round", () => {
-  const [first, second, alone] = placeBeads(plays, 20, 20).beads;
-  const between = (second.angle - first.angle) * first.radius;
-  assert.ok(first.width < between);
-  assert.ok(first.width < first.height);
-  assert.equal(alone.width, alone.height);
+test("songs in a row leave a gap: round dots on a large dial, slim notches on a small one", () => {
+  for (const width of [1180, 363]) {
+    const style = dialStyle(width);
+    const [first, second, alone] = placeBeads(plays, 20, 20, style).beads;
+    const between = (second.angle - first.angle) * first.radius;
+    assert.ok(first.width < between, `no gap at ${width}px`);
+    assert.equal(alone.width === alone.height, style.round);
+  }
 });
 
 test("the nearest song answers, and none when the pointer is far away", () => {

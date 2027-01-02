@@ -57,7 +57,7 @@ Notable changes to spotify-elt, newest first.
 ## Not released: new look, stage 1 (branch `feat/record-home`)
 
 ### Added
-- The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. A lamp follows the pointer, a dot names its song, and "Play the day" turns 24 hours into 26 seconds of music box.
+- The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. On wide screens the record takes nearly the full width. A lamp follows the pointer, a dot names its song on a card, and "Play the day" turns 24 hours into 26 seconds of music box.
 - `record.json`: every play of the last 30 days with its minute, track and origin.
 - `site/js/record.js` and `site/record.css`, with tests in `tests/site/record.test.cjs`; the Spotify logo in black for light pages.
 - ADR 0014 on the site's own look, its spec with four stages, and the approved sample in `tools/style-sample.html`.
