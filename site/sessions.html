@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Listening sessions · vvizh.</title>
+    <meta name="description" content="My Spotify listening of the last 30 days as sessions: songs with less than half an hour between them, on one long cassette tape." />
+    <meta name="theme-color" content="#F3B21C" />
+    <link rel="canonical" href="https://listening.vvizh.com/sessions" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://listening.vvizh.com/sessions" />
+    <meta property="og:title" content="Listening sessions · vvizh." />
+    <meta property="og:description" content="My Spotify listening of the last 30 days as sessions: songs with less than half an hour between them, on one long cassette tape." />
+    <meta property="og:image" content="https://listening.vvizh.com/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="My days, pressed into a record: a vinyl record with one ring per day and one dot per song" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/archivo-v25-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/sessions.css" />
+    <script src="/js/common.js" defer></script>
+    <script src="/js/sessions.js" defer></script>
+  </head>
+  <body>
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / <a href="/">listening</a> / sessions</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/">Overview</a>
+        <a href="/sessions" aria-current="page">Sessions</a>
+        <a href="/chart">Charts</a>
+        <a href="/artists">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, black on a light colour, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-black.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="stage" id="stage" aria-label="My listening sessions on one tape">
+        <canvas id="tape" aria-hidden="true"></canvas>
+        <div class="wrap">
+          <div class="words" id="words">
+            <h1 id="title">My music on one tape</h1>
+            <p class="how">
+              <span id="how">It starts with my last song and goes back in time. A white piece marks a break of half an
+              hour or more, so the tape between two of them is one session.</span> <span id="session-count"></span>
+            </p>
+            <ul class="tape-key" id="tape-key" aria-label="Where the artists are from"></ul>
+          </div>
+        </div>
+        <p class="case" id="case"><b id="case-name"></b><span id="case-info"></span></p>
+        <div id="tags"></div>
+        <p class="tape-card" id="tape-card" hidden></p>
+      </section>
+      <div id="empty" class="wrap" hidden>
+        <h1>My music on one tape</h1>
+        <p class="empty">No sessions to show yet. This page fills itself in with the next hourly run that stores some plays.</p>
+      </div>
+      <details class="wrap as-table" id="as-table">
+        <summary>Show as table</summary>
+        <table class="plain">
+          <thead><tr><th scope="col">Day</th><th scope="col">Start</th><th scope="col">End</th><th scope="col">Length</th><th scope="col">Songs</th><th scope="col">Indonesian</th></tr></thead>
+          <tbody id="session-table"></tbody>
+        </table>
+      </details>
+    </main>
+
+    <div class="block black">
+      <footer class="wrap foot">
+        <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+        <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="/pipeline">How it is made</a></span>
+      </footer>
+    </div>
+    <div class="tooltip" id="tooltip" role="status" hidden></div>
+  </body>
+</html>

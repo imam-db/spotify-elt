@@ -117,6 +117,7 @@ def test_one_file_per_page(files):
         "overview.json",
         "recent.json",
         "record.json",
+        "sessions.json",
         "years/2026.json",
     ]
     index = files["index.json"]
@@ -181,6 +182,30 @@ def test_record_keeps_only_the_last_days(db, monkeypatch):
         record = export_stats.build(con)["record.json"]
     assert (record["first_day"], len(record["plays"])) == ("2026-11-23", 7)
     assert record["plays"][0] == "0 725 0"
+
+
+def test_sessions_hold_their_plays_by_start_and_length(files):
+    sessions = files["sessions.json"]
+    assert (sessions["first_day"], sessions["last_day"]) == ("2026-11-02", "2026-11-24")
+    assert [len(s["plays"]) for s in sessions["sessions"]] == [3, 1, 3, 1, 2, 5]
+    # A play is stamped when it ends: the first ended at 12:05 and lasted three minutes.
+    first = sessions["sessions"][0]
+    assert (first["start"], first["minutes"]) == ("2026-11-02T12:02", 13.0)
+    assert first["plays"] == ["0.0 3.0 0", "5.0 3.0 0", "10.0 3.0 1"]
+    assert sessions["tracks"][0] == {
+        "id": "tA1",
+        "name": "Song tA1",
+        "artist_id": "artA",
+        "artist": "Artist artA",
+        "origin": "local",
+    }
+
+
+def test_sessions_keep_only_the_last_days(db, monkeypatch):
+    monkeypatch.setattr(export_stats, "SESSION_DAYS", 2)
+    with duckdb.connect(str(db)) as con:
+        sessions = export_stats.build(con)["sessions.json"]
+    assert (sessions["first_day"], len(sessions["sessions"])) == ("2026-11-23", 2)
 
 
 def test_artist_and_year_pages(files):

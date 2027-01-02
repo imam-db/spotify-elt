@@ -10,4 +10,5 @@
 | Local vs abroad, time machine and data kitchen (`/pipeline`) | Built: origin (#25), time machine (#26), pipeline facts (#27), site pages (#29) | [Spec](specs/listening-angles.md), [ADR 0011](adr/0011-artist-origin-from-a-seed.md) |
 | Weekly pull request with origin suggestions for new artists | Done: built (#39), started from Cloudflare (#40), first pull request opened 2026-12-22 (#41) | [Spec](specs/weekly-origin-suggestions.md), [ADR 0011](adr/0011-artist-origin-from-a-seed.md) |
 | New look: the listening history as a lit vinyl record | Done 2027-01-02, smooth on the owner's phone | [Spec](specs/visual-style.md), [ADR 0014](adr/0014-a-lit-record-as-the-site-look.md) |
+| Listening sessions: songs played in a row as one strip of cassette tape | Version A built from dbt model to page (`/sessions`); waits for the release | [Spec](specs/listening-sessions.md) |
 | Write-up of findings (listening hours, top artists, heavy rotation) | Planned | — |

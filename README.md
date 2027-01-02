@@ -4,7 +4,7 @@ My Spotify listening history, fetched **every hour** by GitHub Actions, stored a
 
 [![My days, pressed into a record: a vinyl record with one ring per day and one dot per song](site/preview.png)](https://listening.vvizh.com)
 
-**Site: [listening.vvizh.com](https://listening.vvizh.com)**. It opens with the last days as a vinyl record: one ring per day, one dot per song. Behind it are rankings by period, weekly charts with movement, a page per artist, a year in review, Indonesian music vs music from abroad, and a page on how the pipeline itself is doing. The site is static and reads JSON exports of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
+**Site: [listening.vvizh.com](https://listening.vvizh.com)**. It opens with the last days as a vinyl record: one ring per day, one dot per song. Behind it are the listening sessions on one long cassette tape, rankings by period, weekly charts with movement, a page per artist, a year in review, Indonesian music vs music from abroad, and a page on how the pipeline itself is doing. The site is static and reads JSON exports of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
 
 ![Architecture: a Cloudflare cron starts a GitHub Actions job every hour. It fetches Spotify plays, commits monthly NDJSON to this repo, builds staging, dimension, fact and mart models with dbt in DuckDB, and exports JSON for the site](docs/architecture.svg)
 
@@ -14,8 +14,8 @@ Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it 
 | --- | --- | --- |
 | Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Cursor read from the data itself; no state file |
 | Raw storage | Monthly NDJSON in `data/raw/` | Idempotent, de-duplicated, readable diffs |
-| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 30 models: 1 staging, 4 intermediate, 4 dimension, 2 fact and 19 marts; 116 data tests and 2 unit tests |
-| Serve | JSON export per page ([pipeline/export_stats.py](pipeline/export_stats.py)) + static site ([site/](site/)) on Cloudflare | Totals, and the single plays of the last 30 days for the record; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
+| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 32 models: 1 staging, 5 intermediate, 4 dimension, 2 fact and 20 marts; 129 data tests and 4 unit tests |
+| Serve | JSON export per page ([pipeline/export_stats.py](pipeline/export_stats.py)) + static site ([site/](site/)) on Cloudflare | Totals, and the single plays of the last 30 days for the record and the tape; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
 | Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` every hour, started by a Cloudflare cron; `ci` on every PR |
 
 Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one is simpler: [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md).
@@ -43,6 +43,7 @@ npx wrangler secret put GH_DISPATCH_TOKEN
 | `top_artists_daily` | Top 10 artists per day |
 | `track_popularity` | Play frequency next to Spotify popularity |
 | `int_plays` | One row per play for the stats marts, with the album's release year, the age of the music at the play and a reissue flag |
+| `int_session_plays`, `listening_sessions` | Sessionization: plays with less than 30 minutes of silence between them form one session ([spec](docs/specs/listening-sessions.md)) |
 | `int_artist_origin` | Each artist as local, abroad or unknown ([Artist origin](#artist-origin)) |
 | `top_by_period`, `weekly_charts`, `chart_movement`, `artist_stats`, `year_summary`, … | Rankings and pages of the site ([spec](docs/specs/listening-stats.md)) |
 | `origin_by_period`, `origin_monthly`, `top_local_artists` | Share of Indonesian music per period and month |

@@ -349,6 +349,7 @@ summary { cursor: pointer; font: 15px var(--sans); color: var(--text-2); }
 }
 @media (max-width: 800px) {
   .wrap { padding-inline: 20px; }
+  .nav { gap: 0 16px; font-size: 15px; }
   .block > .wrap { padding-block: 56px; }
   .block.label-blue > .wrap { padding-block: 48px 56px; }
   .block > .foot { padding-block: 28px 40px; }

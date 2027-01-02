@@ -14,7 +14,7 @@ test("every font file in the stylesheet exists", () => {
   assert.ok(existsSync(join(SITE, "fonts/OFL.txt")), "the licence travels with the font");
 });
 
-for (const page of ["index", "chart", "artists", "artist", "year", "pipeline", "404"]) {
+for (const page of ["index", "chart", "artists", "artist", "year", "sessions", "pipeline", "404"]) {
   test(`${page}.html loads the font from the site`, () => {
     const html = read(`${page}.html`);
     assert.doesNotMatch(html, /fonts\.(googleapis|gstatic)\.com/);

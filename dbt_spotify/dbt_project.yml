@@ -16,6 +16,8 @@ clean-targets:
 vars:
   # Time zone for listening hour/day. Raw data stays in UTC.
   timezone: 'Asia/Jakarta'
+  # Silence that ends a listening session (spec listening-sessions).
+  session_gap_minutes: 30
 
 models:
   spotify_analytics:

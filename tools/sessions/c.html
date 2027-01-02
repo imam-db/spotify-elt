@@ -1,0 +1,234 @@
+<!doctype html>
+<!-- Version C: a cassette deck that plays one session, and all sessions by the hour they began. Made-up data, not part of the site. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sessions C · the deck</title>
+    <link rel="stylesheet" href="kit.css" />
+    <style>
+      .intro { display: flex; flex-wrap: wrap; gap: 12px 56px; align-items: end; justify-content: space-between; padding-block: 22px 26px; }
+      .intro h1 { max-width: 12ch; }
+      .intro .how { margin: 0 0 6px; max-width: 40ch; }
+      .deck { position: relative; }
+      .deck canvas { position: absolute; left: -30px; top: -14px; width: calc(100% + 60px); height: calc(100% + 64px); pointer-events: none; }
+      .deck .case { z-index: 0; }
+      .well { position: absolute; overflow: hidden; pointer-events: none; }
+      .glass { position: absolute; pointer-events: none; border-radius: 8px; background: linear-gradient(112deg, transparent 20%, rgba(235, 242, 255, 0.13) 20.5% 31%, transparent 31.5% 34%, rgba(235, 242, 255, 0.08) 34.5% 37%, transparent 37.5%); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.1); }
+      .show { position: absolute; color: var(--paper); display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+      .time { font: 800 clamp(3.2rem, 7.6vw, 7.4rem)/0.84 Archivo; font-stretch: 100%; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+      .song { min-width: 0; }
+      .song b, .song span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .song b { font-size: clamp(1.25rem, 2vw, 1.8rem); font-weight: 700; line-height: 1.2; }
+      .song span { color: #cfc5b9; }
+      .run { position: relative; height: 26px; }
+      .run svg { position: absolute; left: 0; top: 4px; }
+      .run i { position: absolute; top: -3px; left: 0; width: 3px; height: 32px; margin-left: -1.5px; background: #fff; border-radius: 2px; box-shadow: 0 0 0 2px #0c0908; }
+      .keys { position: absolute; display: flex; gap: 3px; }
+      .keys button { flex: 1; min-width: 44px; border: 0; border-radius: 3px 3px 7px 7px; cursor: pointer; color: var(--paper); display: grid; place-items: center; transition: transform 0.08s, box-shadow 0.08s;
+        background: linear-gradient(#5b4b43 0 2px, #2c211d 3px, #1d1512 70%, #0e0908); box-shadow: 0 5px 0 #0a0706, 0 9px 10px rgba(30, 15, 0, 0.5); }
+      .keys button[aria-pressed="true"], .keys button:active { transform: translateY(4px); box-shadow: 0 1px 0 #0a0706, 0 2px 4px rgba(30, 15, 0, 0.5); }
+      .keys svg { width: 24px; height: 24px; fill: currentColor; }
+
+      .black { margin-top: 64px; background: var(--ink); color: var(--paper); }
+      .black .wrap { position: relative; padding-block: 72px 110px; }
+      .head { display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: end; justify-content: space-between; margin-bottom: 34px; }
+      .black .legend { padding-inline: 0; }
+      .days { position: relative; }
+      .hours { position: relative; height: 26px; margin-left: 108px; font-size: 15px; color: #cfc5b9; font-variant-numeric: tabular-nums; }
+      .hours span { position: absolute; transform: translateX(-50%); }
+      .line { position: absolute; top: 28px; bottom: 0; width: 1px; background: #3a2e29; }
+      .day { position: relative; height: 32px; }
+      .day > span { position: absolute; left: 0; top: 4px; font-size: 15px; color: #cfc5b9; white-space: nowrap; }
+      .day button { position: absolute; top: 2px; height: 28px; padding: 6px 0; border: 0; background: none; cursor: pointer; line-height: 0; border-radius: 3px; }
+      .day button span { display: block; height: 16px; overflow: hidden; background: #2b211d; border-radius: 1px; }
+      .day button::before { content: ""; position: absolute; inset: 0 -5px; }
+      .day button[aria-pressed="true"] { box-shadow: 0 0 0 3px #fff; }
+      .starts { position: absolute; top: 28px; bottom: 0; background: rgba(246, 239, 230, 0.1); }
+      .starts b { position: absolute; font-style: normal; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); font-weight: 500; font-size: 15px; width: max-content; color: #cfc5b9; }
+      @media (max-width: 899px) {
+        .intro { padding-block: 18px 18px; }
+        .deck canvas { left: -20px; width: calc(100% + 40px); }
+        .time { font-size: 4rem; }
+        .black { margin-top: 48px; } .black .wrap { padding-block: 52px 110px; }
+        .hours, .day > span { font-size: 13px; }
+        .hours { margin-left: 62px; }
+        .day { height: 34px; } .day > span { top: 7px; }
+        .starts b { left: 0; transform: none; font-size: 13px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="wrap intro"><h1 id="title"></h1><p class="how" id="how"></p></div>
+      <div class="wrap"><section class="deck" id="deck" aria-label="Cassette deck">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="well" id="well"><div class="case" id="case"></div></div><div class="glass" id="glass"></div>
+        <div class="show" id="show"><div class="time" id="time"></div><div class="song"><b id="song"></b><span id="artist"></span></div><div class="run" id="run"></div></div>
+        <div class="keys" id="keys">
+          <button type="button" data-do="back" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M5 5h3v14H5zM20 5v14L9 12z" /></svg></button>
+          <button type="button" data-do="play" aria-label="Play" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" /></svg></button>
+          <button type="button" data-do="stop" aria-label="Stop" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 6h12v12H6z" /></svg></button>
+          <button type="button" data-do="next" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M16 5h3v14h-3zM4 5l11 7-11 7z" /></svg></button>
+          <button type="button" data-do="eject" aria-label="Another session"><svg viewBox="0 0 24 24"><path d="M12 4l8 10H4zM4 17h16v3H4z" /></svg></button>
+        </div>
+      </section></div>
+      <section class="black"><div class="wrap">
+        <div class="head"><h2 id="list-title">When each session started and ended</h2><ul class="legend"></ul></div>
+        <div class="days" id="days"></div>
+      </div></section>
+    </main>
+    <script src="kit.js"></script>
+    <script>
+      const starts = Array(24).fill(0);
+      for (const s of all) starts[Math.floor((s.from % 1440) / 60)]++;
+      const top1 = starts.indexOf(Math.max(...starts));
+      $("title").textContent = `I press play around ${two(top1)}:00`;
+      $("how").textContent = `More of my sessions start in that hour than in any other. A session is a run of songs with less than half an hour between them: ${all.length} in the last ${DAYS} days, half of them longer than ${Math.round(half)} minutes.`;
+      const gl = glOn($("scene")), cassette = cassetteOn(gl), quad = quadOn(gl);
+      // The deck: brushed aluminium with a well for the cassette and a dark window for the display
+      const metal = program(gl, `#version 300 es
+        in vec2 a; out vec2 p; uniform vec2 uRes; void main() { p = (a * .5 + .5) * uRes; gl_Position = vec4(a.x, -a.y, 0, 1); }`, `${COMMON}
+        in vec2 p; out vec4 col; uniform vec4 uBox, uWell, uShow; uniform float uPx;
+        float box(vec2 q, vec4 r, float k) { vec2 h = r.zw * .5; q = abs(q - r.xy - h) - h + k; return length(max(q, 0.)) + min(max(q.x, q.y), 0.) - k; }
+        void main() {
+          float d = box(p, uBox, 12.), on = 1. - smoothstep(-uPx, uPx * .5, d);
+          float sh = .5 * pow(1. - smoothstep(-16., 30., box(p - vec2(8., 18.), uBox, 20.)), 1.5);
+          sh = max(sh, .55 * (1. - smoothstep(-2., 6., box(p - vec2(1., 3.), uBox, 12.))));
+          vec2 q = (p - uBox.xy) / uBox.zw;
+          // Brushing runs along the front, so the lamp stretches into upright bands
+          float brush = noise(vec2(p.x * .012, p.y * 1.9)) * .55 + noise(vec2(p.x * .05 + 9., p.y * 3.7)) * .45;
+          float band = .62 * exp(-pow((q.x - .30 + .04 * brush) / .17, 2.)) + .34 * exp(-pow((q.x - .86) / .10, 2.)) + .14 * exp(-pow((q.x - .58) / .05, 2.));
+          vec3 c = mix(vec3(.50, .47, .43), vec3(.97, .94, .89), clamp(.20 + band * (.82 + .36 * brush) + .12 * (1. - q.y), 0., 1.));
+          c *= .93 + .13 * brush;
+          c = mix(c, vec3(1., .98, .94), .7 * smoothstep(-3.2, -1.4, d) * (1. - smoothstep(.0, .25, q.y)));   // edge that catches the light
+          c *= 1. - .42 * smoothstep(-4.5, -.5, d) * smoothstep(.5, 1., q.y);
+          // Screws in the corners
+          vec2 k = vec2(p.x < uBox.x + uBox.z * .5 ? p.x - uBox.x - 19. : uBox.x + uBox.z - 19. - p.x, p.y < uBox.y + uBox.w * .5 ? p.y - uBox.y - 19. : uBox.y + uBox.w - 19. - p.y);
+          float r = length(k);
+          if (uBox.z > 600.) c *= 1. - .5 * (1. - smoothstep(0., 1.6, abs(r - 6.2)));
+          if (r < 6. && uBox.z > 600.) { c = vec3(.60, .56, .51) * (.72 + .5 * dot(normalize(p * 0. + k + 1e-3), vec2(-.5, -.7))); c *= 1. - .75 * (1. - smoothstep(.6, 1.3, abs(k.x * .8 + k.y * .6))); }
+          // Two openings with a bevelled edge
+          for (int i = 0; i < 2; i++) {
+            vec4 b = i == 0 ? uWell : uShow;
+            float w = box(p, b, 9.), y = (p.y - b.y) / b.w;
+            c *= 1. - .30 * (1. - smoothstep(0., 7., w)) * step(0., w);
+            c = mix(c, mix(vec3(.20, .17, .15), vec3(1., .97, .92), y), (1. - smoothstep(1.6, 2.6, w)) * step(0., w));
+            vec3 in0 = i == 0 ? vec3(.235, .205, .185) * (.55 + .65 * y) * (.9 + .2 * brush) : vec3(.030, .022, .020);
+            in0 *= 1. - .75 * (1. - smoothstep(0., 34., p.y - b.y)) * (i == 0 ? 1. : .5);
+            in0 *= 1. - .5 * (1. - smoothstep(0., 16., p.x - b.x));
+            if (i == 1) in0 += vec3(.05, .055, .065) * smoothstep(.0, .9, 1. - abs((p.x - b.x) / b.z * 1.6 - y * .5 - .9) * 3.);
+            c = mix(c, in0, 1. - smoothstep(-uPx, uPx * .5, w));
+          }
+          col = mix(vec4(vec3(.10, .055, .02) * sh, sh), vec4(c, 1.), on);
+        }`);
+      // The lower edge of the well lies over the cassette's foot, with its shadow
+      let box, now = byLength[0], minute = 0, play = !still, drop = still ? 0 : 1, fall = 0, coming = null, song = null, sharp = Math.min(devicePixelRatio || 1, 2);
+      const SPEED = () => Math.max(1.2, now.mins / 48); // minutes of listening a second
+      function layOut() {
+        const W = $("deck").clientWidth, phone = innerWidth < 900, side = phone ? 20 : 30;
+        const in1 = phone ? 16 : 34, H = phone ? 560 : Math.max(380, Math.min(470, W * 0.34)), keys = phone ? 54 : 50;
+        const well = phone ? [in1, in1, W - 2 * in1, 232] : [in1, in1, (H - 2 * in1) * 1.46, H - 2 * in1];
+        const show = phone ? [in1, 268, W - 2 * in1, 194] : [well[0] + well[2] + 30, in1, W - well[2] - 2 * in1 - 30, H - 2 * in1 - keys - 28];
+        const set = (id, r, m = 0) => Object.assign($(id).style, { left: `${r[0] + m}px`, top: `${r[1] + m}px`, width: `${r[2] - 2 * m}px`, height: `${r[3] - 2 * m}px` });
+        $("deck").style.height = `${H}px`;
+        set("well", well); set("glass", well); set("show", show, phone ? 18 : 28);
+        set("keys", phone ? [in1, H - 78, W - 2 * in1, keys] : [show[0], H - in1 - keys, show[2], keys]);
+        const mm = Math.min((well[2] - (phone ? 26 : 44)) / 100, (well[3] - (phone ? 22 : 40)) / 64);
+        box = { W, H, phone, side, well, show, mm, cx: well[0] + well[2] / 2, cy: well[1] + well[3] / 2 };
+        insert(now); list();
+      }
+      function insert(s) {
+        now = s; song = null;
+        labelAt($("case"), s, { x: box.well[2] / 2, y: box.well[3] / 2, mm: box.mm });
+        box.run = $("run").clientWidth / s.mins;
+        $("run").innerHTML = strip(s, box.run, 18) + "<i></i>";
+        document.querySelectorAll(".day button").forEach((b) => b.setAttribute("aria-pressed", Number(b.dataset.id) === s.id));
+      }
+      function tell() {
+        $("time").textContent = clock(now.from + minute);
+        $("run").lastChild.style.transform = `translateX(${minute * box.run}px)`;
+        const p = songAt(now, minute);
+        if (p !== song) { song = p; $("song").textContent = p.name; $("artist").textContent = `${p.artist}. Song ${now.songs.indexOf(p) + 1} of ${now.songs.length}`; }
+      }
+      function draw() {
+        const W = box.W + 2 * box.side, H = box.H + 64, [x, y, w, h] = box.well, X = box.side, Y = 14, k = sharp;
+        sized(gl, W, H, k);
+        const { p, u } = metal;
+        gl.useProgram(p); gl.bindVertexArray(quad);
+        gl.uniform2f(u.uRes, W, H); gl.uniform1f(u.uPx, 1 / k); gl.uniform4f(u.uBox, X, Y, box.W, box.H); gl.uniform4f(u.uWell, x + X, y + Y, w, h); gl.uniform4f(u.uShow, box.show[0] + X, box.show[1] + Y, box.show[2], box.show[3]);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        const gone = (now.before + minute) / total, away = -drop * (h + 30);
+        const packs = [packRadius(1 - gone), packRadius(gone)];
+        gl.enable(gl.SCISSOR_TEST); gl.scissor((x + X) * k, (H - y - Y - h) * k, w * k, h * k);
+        cassette({ W, H, x: box.cx + X, y: box.cy + Y + away, mm: box.mm, packs, turns: [-minute * 46 / packs[0], -minute * 46 / packs[1]], sharp: k });
+        gl.disable(gl.SCISSOR_TEST);
+        labelMove($("case"), { x: w / 2, y: h / 2 + away, mm: box.mm });
+      }
+      let running = false, last = 0, seen = true, frames = 0, since = 0, slow = 0;
+      function frame(t) {
+        const dt = Math.min(0.05, (t - last) / 1000); last = t;
+        if (coming) { fall += 16 * dt; drop += fall * dt; if (drop >= 1) { drop = 1; fall = 0; insert(coming); minute = 0; coming = null; } }
+        else if (drop > 0 || fall) { fall -= 15 * dt; drop += fall * dt; if (drop < 0) { drop = 0; fall = fall < -0.9 ? -fall * 0.22 : 0; } }
+        else if (play) { minute += SPEED() * dt; if (minute >= now.mins) { minute = now.mins - 0.01; coming = next(); } }
+        tell(); draw();
+        frames++;
+        if (t - since > 500) { const f = (frames * 1000) / (t - since); window.fps = Math.round(f); slow = f < 45 ? slow + 1 : 0; if (slow > 1 && sharp > 1) { sharp = Math.max(1, sharp - 0.25); slow = 0; } frames = 0; since = t; }
+        running = seen && (play || !!coming || drop > 0 || fall !== 0);
+        if (running) requestAnimationFrame(frame);
+      }
+      function wake() { if (!running && seen) { running = true; last = since = performance.now(); frames = 0; requestAnimationFrame(frame); } }
+      const next = () => all[(now.id + 1) % all.length];
+      function load(s) {
+        if (s === now && !coming) return;
+        if (still) { insert(s); minute = 0; tell(); draw(); return; }
+        coming = s; fall = 0; wake();
+      }
+      function press(on) { play = on; $("keys").children[1].setAttribute("aria-pressed", on); $("keys").children[2].setAttribute("aria-pressed", !on); wake(); }
+      $("keys").addEventListener("click", (e) => {
+        const what = e.target.closest("button")?.dataset.do, i = now.songs.indexOf(songAt(now, minute));
+        if (what === "play") press(true);
+        if (what === "stop") press(false);
+        if (what === "next" && now.songs[i + 1]) minute = now.songs[i + 1].at - now.from + 0.01;
+        if (what === "back") minute = (now.songs[Math.max(0, i - 1)].at - now.from) + 0.01;
+        if (what === "eject") load(next());
+        tell(); draw();
+      });
+      $("run").addEventListener("pointerdown", (e) => { minute = Math.max(0, Math.min(now.mins - 0.01, (e.clientX - $("run").getBoundingClientRect().left) / box.run)); tell(); draw(); });
+
+      // ---- Days by hours: every session where it began ----
+      function list() {
+        const room = $("days").clientWidth, left = box.phone ? 62 : 108, h0 = Math.floor(Math.min(...all.map((s) => s.from % 1440)) / 60), wide = room - left, scale = wide / ((24 - h0) * 60);
+        const at = (m) => left + (m - h0 * 60) * scale, out = [], lines = [];
+        for (let h = h0; h <= 24; h++) if (h % (box.phone ? 6 : 3) === 0) { lines.push(`<i class="line" style="left:${at(h * 60)}px"></i>`); out.push(`<span style="left:${(h - h0) * 60 * scale}px${h === 24 ? ";transform:translateX(-100%)" : ""}">${two(h % 24)}:00</span>`); }
+        const rows = [];
+        for (let d = DAYS - 1; d >= 0; d--) {
+          const own = all.filter((s) => Math.floor(s.from / 1440) === d).map((s) => {
+            const w = Math.max(3, Math.min(s.mins, 1440 - (s.from % 1440)) * scale);
+            return `<button type="button" data-id="${s.id}" aria-pressed="${s === now}" aria-label="${day(s.from)}, ${clock(s.from)}: ${spell(s.mins)}, ${s.songs.length} songs" style="left:${at(s.from % 1440)}px;width:${w}px"><span>${box.phone ? shares(s, w) : strip(s, scale, 16)}</span></button>`;
+          });
+          rows.push(`<div class="day"><span>${box.phone ? day(d * 1440).slice(4) : day(d * 1440)}</span>${own.join("")}</div>`);
+        }
+        $("days").innerHTML = `<div class="hours">${out.join("")}</div><i class="starts" style="left:${at(top1 * 60)}px;width:${60 * scale}px"><b>${starts[top1]} sessions start here</b></i>${lines.join("")}${rows.join("")}`;
+      }
+      // On a phone a song is thinner than a pixel, so a session shows its shares instead
+      function shares(s, w) {
+        let x = 0;
+        return `<svg width="${w}" height="16" aria-hidden="true">${[0, 1, 2].map((o) => { const n = (s.songs.filter((p) => p.origin === o).length / s.songs.length) * w, r = `<rect x="${x}" width="${n}" height="16" fill="${o === 2 ? "#5d514a" : INK[o]}"/>`; x += n; return r; }).join("")}</svg>`;
+      }
+      $("days").addEventListener("click", (e) => {
+        const b = e.target.closest("button"); if (!b) return;
+        if ($("deck").getBoundingClientRect().bottom < 200) $("deck").scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
+        load(all[Number(b.dataset.id)]);
+      });
+      document.fonts.ready.then(() => {
+        layOut();
+        if (still || ASK.has("m")) { minute = Number(ASK.get("m") ?? 12); drop = Number(ASK.get("drop") ?? 0); play = false; press(false); tell(); draw(); }
+        else { tell(); draw(); setTimeout(wake, 250); }
+        new IntersectionObserver((e) => { seen = e[0].isIntersecting; if (seen && play) wake(); }).observe($("deck"));
+      });
+      let was = innerWidth;
+      addEventListener("resize", () => { if (innerWidth === was) return; was = innerWidth; layOut(); tell(); draw(); });
+    </script>
+  </body>
+</html>

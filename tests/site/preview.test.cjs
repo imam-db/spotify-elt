@@ -7,7 +7,7 @@ const { join } = require("node:path");
 const SITE = join(__dirname, "../../site");
 const ORIGIN = "https://listening.vvizh.com/";
 
-for (const page of ["index", "chart", "artists", "artist", "year", "pipeline"]) {
+for (const page of ["index", "chart", "artists", "artist", "year", "sessions", "pipeline"]) {
   test(`${page}.html has a link preview picture`, () => {
     const html = readFileSync(join(SITE, `${page}.html`), "utf8");
     const tag = (name) => html.match(new RegExp(`<meta (?:property|name)="${name}" content="([^"]*)"`))?.[1];

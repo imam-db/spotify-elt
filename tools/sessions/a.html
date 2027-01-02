@@ -1,0 +1,262 @@
+<!doctype html>
+<!-- Version A: every session on one long tape that unrolls down the page. Made-up data, not part of the site. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sessions A · one long tape</title>
+    <link rel="stylesheet" href="kit.css" />
+    <style>
+      .stage { position: relative; }
+      .stage canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+      .words { position: relative; z-index: 1; max-width: min(52%, 740px); padding-top: 26px; pointer-events: none; }
+      .words .legend { margin-top: 22px; }
+      .tag { position: absolute; z-index: 2; font-size: 15px; line-height: 1; white-space: nowrap; font-weight: 500; font-variant-numeric: tabular-nums; opacity: 0; transform: translateY(6px); transition: opacity 0.35s, transform 0.35s; pointer-events: none; }
+      .tag b { font-weight: 800; }
+      .tag.out { opacity: 1; transform: none; }
+      .tag.most { font-size: 21px; margin-top: -5px; }
+      @media (prefers-reduced-motion: reduce) { .tag { transition: none; } }
+      @media (max-width: 899px) { .words { max-width: none; padding-top: 18px; } .tag { font-size: 13px; } .tag.most { font-size: 16px; margin-top: -3px; } }
+    </style>
+  </head>
+  <body>
+    <main class="stage" id="stage">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="wrap"><div class="words" id="words"><h1 id="title"></h1><p class="how" id="how"></p><ul class="legend"></ul></div></div>
+      <div class="case" id="case"></div>
+      <div id="tags"></div>
+      <p class="said" id="said" hidden></p>
+    </main>
+    <script src="kit.js"></script>
+    <script>
+      $("title").textContent = `${DAYS} days of music on one tape`;
+      $("how").textContent = `It starts with my last song and goes back in time. A white piece marks a break of half an hour or more, so the tape between two of them is one session. I had ${all.length}, half of them longer than ${Math.round(half)} minutes.`;
+      const gl = glOn($("scene")), cassette = cassetteOn(gl), quad = quadOn(gl);
+
+      // A distance along the tape becomes a place on the page through a texture with the path
+      const PATH = `uniform sampler2D uPath; uniform float uStep;
+        vec3 at(float s) { float i = max(s, 0.) / uStep; int k = int(i); return mix(texelFetch(uPath, ivec2(k, 0), 0).xyz, texelFetch(uPath, ivec2(k + 1, 0), 0).xyz, fract(i)); }
+        vec2 along(float s) { return normalize(at(s + 3.).xy - at(max(s - 3., 0.)).xy); }`;
+      const tape = program(gl, `#version 300 es
+        precision highp float;
+        in vec4 a; in vec2 b; uniform vec2 uRes; uniform float uHalf, uShadow; ${PATH}
+        out float s, v, kind, near; out vec3 q; flat out float ses;
+        void main() {
+          s = a.x; v = a.y; kind = a.z; near = a.w; ses = b.x;
+          vec3 p = at(s); vec2 t = along(s), n = vec2(-t.y, t.x);
+          vec2 w = p.xy + n * v * uHalf * p.z * (uShadow > .5 ? 1.5 : 1.) + (uShadow > .5 ? vec2(5., 9.) * p.z : vec2(0.));
+          q = vec3(p.xy, p.z); w = w / uRes * 2. - 1.; gl_Position = vec4(w.x, -w.y, 0, 1);
+        }`, `${COMMON}
+        in float s, v, kind, near; in vec3 q; flat in float ses; out vec4 col;
+        uniform float uEnd, uShadow, uHalf, uPick;
+        void main() {
+          if (s > uEnd) discard;
+          if (uShadow > .5) { float a = .34 * (1. - smoothstep(.3, 1., abs(v))); col = vec4(vec3(.10, .055, .02) * a, a); return; }
+          vec3 c = vec3(.085, .060, .050); float pv = fwidth(v), ps = max(fwidth(near), .01), inside = 0.;
+          if (kind > 3.5) c = vec3(.93, .88, .80);              // leader tape between two sessions
+          else if (kind < 2.5) {
+            float over = .76 - abs(v), edge = near - .9;
+            inside = smoothstep(-pv * .5, pv * .5, over) * smoothstep(-ps * .5, ps * .5, edge);
+            if (kind > 1.5) inside *= 1. - smoothstep(0., pv, over - 2.2 / uHalf) * smoothstep(0., ps, edge - 2.2);
+            c = mix(c, paint(kind), inside);
+          }
+          float slope = .46 * sin(q.x / 128. + q.y * .0105 + .4) + .26 * sin(q.x / 51. - q.y * .02) + (1. - q.z) * .9;
+          float bright = exp(-pow((slope - .5) / .17, 2.)), dark = exp(-pow((slope + .55) / .36, 2.));
+          c *= (1. - (kind > 3.5 ? .08 : .24) * dark - .13 * v * v) * mix(.55, 1., q.z);
+          c += vec3(1., .94, .84) * bright * (.13 + .10 * (1. - inside)) * (1. - .5 * v * v);
+          if (uPick >= 0.) c *= abs(ses - uPick) < .5 ? 1.1 : .42;
+          float al = 1. - smoothstep(1. - pv, 1., abs(v));
+          col = vec4(pow(c, vec3(.92)), 1.) * al;
+        }`);
+      // The roll that lays the tape down, seen from above
+      const roll = program(gl, `#version 300 es
+        precision highp float;
+        in vec2 a; uniform vec2 uRes; uniform float uHalf, uEnd, uR, uShadow; ${PATH} out vec2 p;
+        void main() {
+          vec3 c = at(uEnd); vec2 t = along(uEnd), n = vec2(-t.y, t.x);
+          p = a * vec2(uShadow > .5 ? 1.5 : 1., uShadow > .5 ? 1.5 : 1.12);
+          vec2 w = c.xy + t * p.x * uR + n * p.y * uHalf + (uShadow > .5 ? vec2(.28, .42) * uR : vec2(0.));
+          w = w / uRes * 2. - 1.; gl_Position = vec4(w.x, -w.y, 0, 1);
+        }`, `${COMMON}
+        in vec2 p; out vec4 col; uniform float uEnd, uR, uLong, uShadow, uCore, uHalf; uniform sampler2D uAll; uniform vec2 uLamp;
+        void main() {
+          if (uShadow > .5) { float a = .5 * (1. - smoothstep(.55, 1.5, max(abs(p.x), abs(p.y) * .95))); col = vec4(vec3(.10, .055, .02) * a, a); return; }
+          float an = asin(clamp(p.x, -1., 1.)), up = cos(an), s = uEnd + uR * (3.14159 - an);
+          float o = texture(uAll, vec2(s / uLong, .5)).r * 255.;
+          vec3 c = vec3(.085, .060, .050);
+          if (abs(p.y) < .76 && s < uLong) c = o < 2.5 ? mix(paint(o), vec3(.085, .06, .05), o > 1.5 ? .75 : 0.) : o > 3.5 ? vec3(.93, .88, .80) : c;
+          if (uCore > .5) c = vec3(.90, .86, .80);
+          if (abs(p.y) > 1.) c = vec3(.80, .76, .70) * (uCore > .5 ? 1. : .55);
+          float l = max(dot(vec3(p.x, 0., up), normalize(vec3(uLamp, 1.1))), 0.);
+          c = c * (.20 + .85 * l) + vec3(1., .94, .84) * pow(l, 26.) * .34;
+          float aa = fwidth(p.x), ab = fwidth(p.y);
+          float al = (1. - smoothstep(1. - aa, 1., abs(p.x))) * (1. - smoothstep(1.12 - ab, 1.12, abs(p.y)));
+          col = vec4(pow(c, vec3(.92)), 1.) * al;
+        }`);
+      texture(gl, 1); texture(gl, 2);
+
+      let box, count = 0, sharp = Math.min(devicePixelRatio || 1, 2), end = 0, speed = 0, pick = -1, picked = -1;
+      const vao = gl.createVertexArray(), buffer = gl.createBuffer();
+      gl.bindVertexArray(vao); gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+      gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 24, 0);
+      gl.enableVertexAttribArray(1); gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 24, 16);
+
+      function layOut() {
+        const W = $("stage").clientWidth, phone = innerWidth < 900;
+        const pad = phone ? 20 : Math.max(40, (W - 1480) / 2 + 40), wide = phone ? Math.min(W - 84, 330) : Math.min(560, W * 0.4), mm = wide / 100;
+        const top = phone ? $("words").offsetTop + $("words").offsetHeight + 18 : 26;
+        const x = W - pad - wide / 2 - (phone ? 2 : 6), y = top + mm * 34;
+        const half = phone ? 13 : 22, gap = phone ? 76 : 116, scale = phone ? 2.9 : 4.9, lead = phone ? 6 : 12, core = phone ? 9 : 14, fat = phone ? 30 : 52;
+        // The tape: newest session first, and inside it the last song first
+        let d = phone ? 34 : 60;
+        const parts = [[0, d, 3, -1, null]], places = [];
+        for (const s of [...all].reverse()) {
+          const from = d;
+          let t = s.from + s.mins;
+          for (const p of [...s.songs].reverse()) {
+            const e = Math.min(t, p.at + p.long);
+            if (t - e > 0.05) { parts.push([d, d + (t - e) * scale, 3, s.id, null]); d += (t - e) * scale; }
+            parts.push([d, d + (e - p.at) * scale, p.origin, s.id, p]); d += (e - p.at) * scale; t = p.at;
+          }
+          places.push({ s, from, to: d });
+          parts.push([d, d + lead, 4, -1, null]); d += lead;
+        }
+        const long = d;
+        // The path: down out of the cassette, then to and fro
+        const r = gap / 2, L = pad + r + half, R = W - pad - r - half, out = [x + (phone ? 31 : -30) * mm, y + 27 * mm], row0 = y + 34 * mm + (phone ? 70 : 96);
+        const raw = [], bend = Math.min(out[0] - L, phone ? 90 : 190), B = [out, [out[0] - 2, out[1] + (row0 - out[1]) * 0.75], [out[0] - bend * 0.2, row0], [out[0] - bend, row0]];
+        for (let i = 0; i <= 80; i++) { const t = i / 80, u = 1 - t; raw.push([...[0, 1].map((k) => u * u * u * B[0][k] + 3 * u * u * t * B[1][k] + 3 * u * t * t * B[2][k] + t * t * t * B[3][k]), Math.max(0.06, Math.sin((Math.PI / 2) * Math.min(1, t * 1.12)) ** 2)]); }
+        let run = 0, left = true, yy = row0, xx = B[3][0];
+        const rows = [], far = () => raw.length > 1 ? (run += Math.hypot(raw.at(-1)[0] - raw.at(-2)[0], raw.at(-1)[1] - raw.at(-2)[1])) : 0;
+        run = 0; for (let i = 1; i < raw.length; i++) run += Math.hypot(raw[i][0] - raw[i - 1][0], raw[i][1] - raw[i - 1][1]);
+        const first = run;
+        while (run < long + 160) {
+          const to = left ? L : R;
+          rows.push({ y: yy, from: run, left });
+          for (const dir = Math.sign(to - xx); (to - xx) * dir > 4; ) { xx += dir * 4; raw.push([xx, yy, 1]); far(); }
+          for (let i = 1; i <= 40; i++) { const g = (Math.PI * i) / 40; raw.push([to + (left ? -1 : 1) * Math.sin(g) * r, yy + r - Math.cos(g) * r, 1 - 0.5 * Math.sin(g) ** 2]); far(); }
+          xx = to; yy += gap; left = !left;
+        }
+        // Even steps, so that the shader can look a distance up directly
+        const step = Math.max(3, run / 4000), path = new Float32Array(4096 * 4);
+        for (let i = 0, k = 1, at = 0, seg = Math.hypot(raw[1][0] - raw[0][0], raw[1][1] - raw[0][1]); i < 4096; i++) {
+          while (k < raw.length - 1 && at + seg < i * step) { at += seg; k++; seg = Math.hypot(raw[k][0] - raw[k - 1][0], raw[k][1] - raw[k - 1][1]); }
+          const t = Math.min(1, (i * step - at) / (seg || 1));
+          path.set([0, 1, 2].map((c) => raw[k - 1][c] + (raw[k][c] - raw[k - 1][c]) * t), i * 4);
+        }
+        gl.activeTexture(gl.TEXTURE1); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, 4096, 1, 0, gl.RGBA, gl.FLOAT, path);
+        const colours = new Uint8Array(4096 * 4); let j = 0;
+        for (let i = 0; i < 4096; i++) { const s = ((i + 0.5) / 4096) * long; while (j < parts.length - 1 && parts[j][1] < s) j++; colours[i * 4] = parts[j][2]; }
+        gl.activeTexture(gl.TEXTURE2); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, 4096, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, colours);
+        const data = [];
+        for (const [a, b, kind, ses] of parts) {
+          const n = Math.max(2, 2 * Math.ceil((b - a) / 10));
+          for (let i = 0; i < n; i++) {
+            const s0 = a + ((b - a) * i) / n, s1 = a + ((b - a) * (i + 1)) / n, e0 = Math.min(s0 - a, b - s0), e1 = Math.min(s1 - a, b - s1);
+            for (const [s, v, e] of [[s0, -1, e0], [s0, 1, e0], [s1, -1, e1], [s1, -1, e1], [s0, 1, e0], [s1, 1, e1]]) data.push(s, v, kind, e, ses, 0);
+          }
+        }
+        count = data.length / 6;
+        gl.bindBuffer(gl.ARRAY_BUFFER, buffer); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(data), gl.STATIC_DRAW);
+        const last = rows.findLast((w) => w.from < long), H = last.y + gap * (phone ? 1.4 : 1.2);
+        $("stage").style.height = `${H}px`;
+        box = { W, H, phone, pad, mm, x, y, half, gap, scale, core, fat, long, rows, first, L, R, step, path, parts, places, row0, turn: Math.PI * r };
+        labelAt($("case"), all.at(-1), { x, y, mm, rot: -0.055 });
+        $("case").firstChild.textContent = `${Math.round(total / 60)} hours`;
+        $("case").lastChild.textContent = `${day(0).slice(4)} to ${day(all.at(-1).from).slice(4)}, ${plays.length} songs`;
+        tags();
+      }
+      const place = (s) => { const i = Math.min(4094, Math.floor(Math.max(0, s) / box.step)), t = s / box.step - i, p = box.path; return [0, 1].map((c) => p[i * 4 + c] + (p[i * 4 + 4 + c] - p[i * 4 + c]) * t); };
+
+      // Names of the sessions, above the tape where there is room for them
+      function tags() {
+        const out = [], taken = [];
+        for (const { s, from, to } of [...box.places].sort((a, b) => b.s.mins - a.s.mins)) {
+          const most = s.mins === longest;
+          let best = null;
+          box.rows.forEach((row, i) => {
+            const a = Math.max(from, row.from), b = Math.min(to, row.from + (i ? box.R - box.L : row.left ? place(row.from)[0] - box.L : 0));
+            if (b - a > (best?.long ?? 0)) best = { long: b - a, x: Math.min(place(a)[0], place(b)[0]), y: row.y, at: Math.max(a, b - 1) };
+          });
+          const need = box.phone ? (most ? 205 : 138) : most ? 330 : 190;
+          if (!best || best.long < (box.phone ? 40 : 84)) continue;
+          const x = Math.min(best.x, box.W - box.pad - need), y = best.y - box.half - (box.phone ? 18 : 23);
+          if (taken.some((t) => t[1] === best.y && x < t[2] + 12 && t[0] < x + need + 12)) continue;
+          taken.push([x, best.y, x + need]);
+          out.push(`<span class="tag${most ? " most" : ""}" data-at="${best.at}" style="left:${x}px;top:${y}px">${day(s.from)}, <b>${spell(s.mins)}</b>${most ? ", the longest" : ""}</span>`);
+        }
+        $("tags").innerHTML = out.join("");
+        show();
+      }
+      const show = () => document.querySelectorAll(".tag").forEach((t) => t.classList.toggle("out", end >= Number(t.dataset.at)));
+
+      // The roll follows the reader down the page, and never rolls back
+      function target() {
+        if (still) return box.long;
+        const seen = scrollY + innerHeight - $("stage").offsetTop - (box.phone ? 90 : 120);
+        return Math.max(end, Math.min(box.long, box.first + Math.max(0, (seen - box.row0) / box.gap + 0.35) * (box.R - box.L + box.turn)));
+      }
+      const radius = () => Math.sqrt(box.core ** 2 + (box.fat ** 2 - box.core ** 2) * Math.max(0, 1 - end / box.long));
+      function draw() {
+        const { W, H, mm, x, y } = box, most = Math.sqrt(16e6 / (W * H)), k = Math.min(sharp, most);
+        sized(gl, W, H, k);
+        for (const shadow of [1, 0]) {
+          const { p, u } = tape;
+          gl.useProgram(p); gl.bindVertexArray(vao);
+          gl.uniform2f(u.uRes, W, H); gl.uniform1f(u.uHalf, box.half); gl.uniform1f(u.uShadow, shadow); gl.uniform1f(u.uEnd, end); gl.uniform1f(u.uStep, box.step); gl.uniform1i(u.uPath, 1); gl.uniform1f(u.uPick, pick);
+          gl.drawArrays(gl.TRIANGLES, 0, count);
+        }
+        const r = radius();
+        for (const shadow of [1, 0]) {
+          const { p, u } = roll, a = place(end - 3), b = place(end + 3), l = Math.hypot(b[0] - a[0], b[1] - a[1]), t = [(b[0] - a[0]) / l, (b[1] - a[1]) / l];
+          gl.useProgram(p); gl.bindVertexArray(quad);
+          gl.uniform2f(u.uRes, W, H); gl.uniform1f(u.uHalf, box.half); gl.uniform1f(u.uShadow, shadow); gl.uniform1f(u.uEnd, end); gl.uniform1f(u.uStep, box.step); gl.uniform1i(u.uPath, 1); gl.uniform1i(u.uAll, 2);
+          gl.uniform1f(u.uR, r); gl.uniform1f(u.uLong, box.long); gl.uniform1f(u.uCore, end >= box.long - 1 ? 1 : 0); gl.uniform2f(u.uLamp, t[0] * -0.5 + t[1] * -0.6, 0);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        }
+        cassette({ W, H, x, y, mm, rot: -0.055, packs: [packRadius(1 - end / box.long), HUB + 0.6], turns: [end / mm / 42, 1], sharp: k });
+      }
+      let running = false, last = 0, frames = 0, since = 0, slow = 0;
+      function frame(t) {
+        const dt = Math.min(0.05, (t - last) / 1000), to = target(); last = t;
+        for (let i = 0; i < 4; i++) { const h = dt / 4; speed += ((to - end) * 14 - speed * 7.5) * h; speed = Math.max(0, Math.min(speed, 5200)); end = Math.min(box.long, end + speed * h); }
+        if (Math.abs(to - end) < 0.5 && speed < 4) { end = to; speed = 0; }
+        show(); draw();
+        frames++;
+        if (t - since > 500) { const fps = (frames * 1000) / (t - since); window.fps = Math.round(fps); slow = fps < 45 ? slow + 1 : 0; if (slow > 1 && sharp > 1) { sharp = Math.max(1, sharp - 0.25); slow = 0; } frames = 0; since = t; }
+        running = end !== target();
+        if (running) requestAnimationFrame(frame);
+      }
+      function wake() { if (!running) { running = true; last = since = performance.now(); frames = 0; requestAnimationFrame(frame); } }
+
+      function point(e) {
+        const r = $("scene").getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+        let near = box.half + 8, song = null, where = 0, ses = -1;
+        for (const [a, b, , id, p] of box.parts) {
+          if (!p || a > end) continue;
+          const q = place((a + b) / 2), d = Math.hypot(Math.max(0, Math.abs(q[0] - x) - (b - a) / 2), Math.max(0, Math.abs(q[1] - y) - box.half * 0.6));
+          if (d < near) { near = d; song = p; where = q; ses = id; }
+        }
+        say(song, where, ses);
+      }
+      function say(song, q, ses) {
+        pick = song ? ses : -1; $("said").hidden = !song;
+        if (song) {
+          const s = all[ses];
+          $("said").innerHTML = `<b>${song.name}</b>${song.artist}<br />${day(song.at)}, ${clock(song.at)}. This session: ${s.songs.length} ${s.songs.length === 1 ? "song" : "songs"}, ${spell(s.mins)}`;
+          $("said").style.left = `${Math.max(12, Math.min(box.W - $("said").offsetWidth - 12, q[0] - $("said").offsetWidth / 2))}px`;
+          $("said").style.top = `${q[1] - box.half - $("said").offsetHeight - 10}px`;
+        }
+        if (!running) draw();
+      }
+      $("stage").addEventListener("pointermove", (e) => e.pointerType === "mouse" && point(e));
+      $("stage").addEventListener("pointerdown", point);
+      $("stage").addEventListener("pointerleave", (e) => e.pointerType === "mouse" && say(null));
+      const start = () => { layOut(); if (still) { end = box.long; show(); draw(); } else if (ASK.has("end")) { end = Number(ASK.get("end")) * box.long; show(); draw(); } else wake(); };
+      document.fonts.ready.then(start);
+      if (!ASK.has("end")) addEventListener("scroll", () => box && wake(), { passive: true });
+      let was = innerWidth;
+      addEventListener("resize", () => { if (innerWidth === was) return; was = innerWidth; const share = end / box.long; layOut(); end = share * box.long; show(); draw(); if (!still) wake(); });
+    </script>
+  </body>
+</html>
