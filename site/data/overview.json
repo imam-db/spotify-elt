@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 607,
+      "dated_plays": 611,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 607,
+      "dated_plays": 611,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 167,
-      "median_age_years": 11.0,
+      "dated_plays": 171,
+      "median_age_years": 16.0,
       "new_music_share": 0.19
     },
     "90d": {
-      "dated_plays": 607,
+      "dated_plays": 611,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 607,
+      "dated_plays": 611,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-01T15:27:38.498000Z",
+  "as_of": "2027-01-02T01:13:08.432000Z",
   "chart": {
     "albums": [
       {
@@ -381,7 +381,7 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 218,
+        "plays": 220,
         "share": 0.36
       },
       "local": {
@@ -389,13 +389,13 @@
         "share": 0.46
       },
       "unknown": {
-        "plays": 107,
+        "plays": 109,
         "share": 0.18
       }
     },
     "365d": {
       "abroad": {
-        "plays": 218,
+        "plays": 220,
         "share": 0.36
       },
       "local": {
@@ -403,27 +403,27 @@
         "share": 0.46
       },
       "unknown": {
-        "plays": 107,
+        "plays": 109,
         "share": 0.18
       }
     },
     "7d": {
       "abroad": {
-        "plays": 21,
+        "plays": 23,
         "share": 0.13
       },
       "local": {
         "plays": 61,
-        "share": 0.37
+        "share": 0.36
       },
       "unknown": {
-        "plays": 85,
+        "plays": 87,
         "share": 0.51
       }
     },
     "90d": {
       "abroad": {
-        "plays": 218,
+        "plays": 220,
         "share": 0.36
       },
       "local": {
@@ -431,13 +431,13 @@
         "share": 0.46
       },
       "unknown": {
-        "plays": 107,
+        "plays": 109,
         "share": 0.18
       }
     },
     "all": {
       "abroad": {
-        "plays": 218,
+        "plays": 220,
         "share": 0.36
       },
       "local": {
@@ -445,7 +445,7 @@
         "share": 0.46
       },
       "unknown": {
-        "plays": 107,
+        "plays": 109,
         "share": 0.18
       }
     }
@@ -3844,6 +3844,42 @@
   },
   "recent": [
     {
+      "album": "The Black Parade",
+      "album_id": "0FZK97MXMm5mUQ8mtudjuK",
+      "artist": "My Chemical Romance",
+      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
+      "played_at": "2027-01-02T01:13:08.432000Z",
+      "track": "I Don't Love You",
+      "track_id": "4RAOI1etsgbh5NP3T5R8rN"
+    },
+    {
+      "album": "Away From The Sun",
+      "album_id": "72olNArm75vOycSziqIX9Y",
+      "artist": "3 Doors Down",
+      "artist_id": "2RTUTCvo6onsAnheUk3aL9",
+      "played_at": "2027-01-02T01:09:09.332000Z",
+      "track": "Here Without You",
+      "track_id": "3NLrRZoMF0Lx6zTlYqeIo4"
+    },
+    {
+      "album": "Only By The Night",
+      "album_id": "5CZR6ljD0x9fTiS4mh9wMp",
+      "artist": "Kings of Leon",
+      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+      "played_at": "2027-01-02T01:05:10.031000Z",
+      "track": "Use Somebody",
+      "track_id": "5VGlqQANWDKJFl0MBG3sg2"
+    },
+    {
+      "album": "Allergic To Myself",
+      "album_id": "1sBbQlR531VeQ926QszLnG",
+      "artist": "Palaye Royale",
+      "artist_id": "0hAd6zwEgt9ILuMDY1prcI",
+      "played_at": "2027-01-01T15:40:13.116000Z",
+      "track": "Allergic To Myself",
+      "track_id": "2ODwgq8eRwYbmzHHCoZgZo"
+    },
+    {
       "album": "Orange juice",
       "album_id": "725MFMy0W11qDP84UWPtge",
       "artist": "Aimyon",
@@ -3896,42 +3932,6 @@
       "played_at": "2027-01-01T15:11:25.204000Z",
       "track": "Morning Acid Rain",
       "track_id": "2XZ9DAIxYZJjLBesJMxugt"
-    },
-    {
-      "album": "How Did You Save Me (from Maxton Hall)",
-      "album_id": "0TbcUlnAXKlHQaUv9NJpQT",
-      "artist": "SYML",
-      "artist_id": "6AyATGg7mDgBlZ4N5uNog0",
-      "played_at": "2027-01-01T15:08:39.604000Z",
-      "track": "How Did You Save Me - from Maxton Hall",
-      "track_id": "7moeXg3AnDh87iX6iWZaWx"
-    },
-    {
-      "album": "Cinta Dibalas Dusta",
-      "album_id": "0a4XSwvMSHTjYmUFNSgFxi",
-      "artist": "Luvia band",
-      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
-      "played_at": "2027-01-01T15:05:03.931000Z",
-      "track": "Cinta Dibalas Dusta",
-      "track_id": "7BaK6OjMQ8UCbXMCjW7XDd"
-    },
-    {
-      "album": "How Do You Know",
-      "album_id": "7fxhVj4tvjEE180UppMngu",
-      "artist": "IDER",
-      "artist_id": "2LOwKJMjuv7VsprtYaFzl0",
-      "played_at": "2027-01-01T15:00:32.104000Z",
-      "track": "How Do You Know",
-      "track_id": "0g55aHuZdref5hQlXUOZEX"
-    },
-    {
-      "album": "I Like It",
-      "album_id": "0lagUaeuIAs6urT4H43oYt",
-      "artist": "earthsignchels",
-      "artist_id": "0O9Ul0wyw5ZstCJ7e3egUu",
-      "played_at": "2027-01-01T14:56:37.948000Z",
-      "track": "I Like It",
-      "track_id": "3gSaAwG1iBJLSD5VXD7zn3"
     }
   ],
   "schema_version": 2,
@@ -3951,27 +3951,27 @@
   ],
   "streaks": {
     "current": {
-      "days": 16,
-      "end": "2027-01-01",
-      "plays": 577,
+      "days": 17,
+      "end": "2027-01-02",
+      "plays": 581,
       "start": "2026-12-17"
     },
     "longest": {
-      "days": 16,
-      "end": "2027-01-01",
-      "plays": 577,
+      "days": 17,
+      "end": "2027-01-02",
+      "plays": 581,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 482,
-    "artists": 360,
-    "days_played": 17,
+    "albums": 485,
+    "artists": 362,
+    "days_played": 18,
     "first_day": "2026-12-15",
-    "last_day": "2027-01-01",
-    "minutes": 2528.81,
-    "plays": 607,
-    "tracks": 545
+    "last_day": "2027-01-02",
+    "minutes": 2543.34,
+    "plays": 611,
+    "tracks": 548
   }
 }

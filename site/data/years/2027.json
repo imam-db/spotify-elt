@@ -1,11 +1,11 @@
 {
-  "albums": 33,
-  "artists": 33,
+  "albums": 37,
+  "artists": 37,
   "busiest_day": {
     "date": "2027-01-01",
-    "plays": 33
+    "plays": 34
   },
-  "days_played": 1,
+  "days_played": 2,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
   "hourly_plays": [
     0,
@@ -16,7 +16,7 @@
     0,
     0,
     0,
-    0,
+    3,
     0,
     0,
     0,
@@ -30,16 +30,16 @@
     0,
     2,
     16,
-    9,
+    10,
     0
   ],
-  "last_played_at": "2027-01-01T15:27:38.498000Z",
-  "minutes": 117.87,
+  "last_played_at": "2027-01-02T01:13:08.432000Z",
+  "minutes": 132.41,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 20,
-      "plays": 33
+      "new_artists": 22,
+      "plays": 37
     },
     {
       "month": "2027-02",
@@ -100,24 +100,24 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 5,
-        "share": 0.15
+        "plays": 7,
+        "share": 0.19
       },
       "local": {
         "plays": 11,
-        "share": 0.33
+        "share": 0.3
       },
       "unknown": {
-        "plays": 17,
-        "share": 0.52
+        "plays": 19,
+        "share": 0.51
       }
     },
     "monthly": [
       {
-        "abroad": 5,
+        "abroad": 7,
         "local": 11,
         "month": "2027-01",
-        "unknown": 17
+        "unknown": 19
       },
       {
         "abroad": 0,
@@ -249,27 +249,32 @@
       }
     ]
   },
-  "plays": 33,
+  "plays": 37,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 33,
+    "dated_plays": 37,
     "decades": [
       {
         "decade": 1990,
         "plays": 6,
-        "share": 0.18
+        "share": 0.16
+      },
+      {
+        "decade": 2000,
+        "plays": 3,
+        "share": 0.08
       },
       {
         "decade": 2020,
-        "plays": 27,
-        "share": 0.82
+        "plays": 28,
+        "share": 0.76
       }
     ],
-    "mean_age_years": 6.4,
+    "mean_age_years": 7.5,
     "median_age_years": 1.0,
     "monthly": [
       {
-        "dated_plays": 33,
+        "dated_plays": 37,
         "low_sample": false,
         "median_age_years": 1.0,
         "month": "2027-01"
@@ -341,7 +346,7 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.82,
+    "new_music_share": 0.76,
     "oldest_track": {
       "artist": "Iwa K",
       "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
@@ -579,6 +584,6 @@
       "rank": 10
     }
   ],
-  "tracks": 33,
+  "tracks": 37,
   "year": 2027
 }
