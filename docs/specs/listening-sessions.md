@@ -1,6 +1,6 @@
 # Listening sessions
 
-Status: version A chosen by the owner and built, from the dbt model to the page. Not released, and not tried on a phone yet.
+Status: done. Version A, chosen by the owner, is live at [listening.vvizh.com/sessions](https://listening.vvizh.com/sessions) since 2027-01-02 (#51) and runs smoothly on the owner's phone.
 
 ## Aim
 
@@ -42,7 +42,7 @@ The owner chose version A of the samples: all sessions of the last 30 days on on
 | --- | --- | --- | --- |
 | 1. Cassette with pulled-out tape, 2027-01-02 | `tools/sessions-sample.html` | 2027-01-02: "Ada yang diubah" (cassette and tape, the list, the movement, text and layout), asked for several versions | Not tried |
 | 2. Three versions, 2027-01-02 | `tools/sessions/{a,b,c}.html` | 2027-01-02: "Versi A" | Not tried |
-| 3. Version A as a page of the site, 2027-01-02 | `site/sessions.html` | Not judged yet | Not tried yet |
+| 3. Version A as a page of the site, 2027-01-02 | `site/sessions.html` | 2027-01-02: "Lancar dan pas" | Smooth |
 
 The three versions share the made-up data and the cassette (`kit.js`, `kit.css`):
 
@@ -68,4 +68,4 @@ Weak points: in A a long session runs over several rows, so lengths are hard to 
 - [x] The owner chooses the look (version A)
 - [x] The meaning of `played_at` is checked and written down here
 - [x] The model and its tests are built
-- [ ] The site shows it with real data, and it is smooth on the owner's phone
+- [x] The site shows it with real data, and it is smooth on the owner's phone
