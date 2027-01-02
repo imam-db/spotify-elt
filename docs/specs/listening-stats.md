@@ -78,6 +78,7 @@ Status: built in #18 on the API plays. `int_plays` was created here, ahead of ph
 
 The export is split by page, so each page fetches only what it shows:
 
+- `data/record.json`: every play of the last 30 days, for the record on the home page ([visual style](visual-style.md)).
 - `data/overview.json`: totals, plays per hour of day over all plays (#47), period rankings, recent plays, the current weekly chart, streaks.
 - `data/recent.json`: the last 100 plays, each with its play time.
 - `data/charts/YYYY-Www.json`: one weekly chart per file, each covering the 52 most recent weeks.

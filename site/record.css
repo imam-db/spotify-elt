@@ -1,0 +1,85 @@
+/* The home page's first screen (ADR 0014): a lit record on yellow. The colours are set as the
+   site's own variables, so shared parts such as the listening clock follow them here.
+   Stage 2 and 3 of the spec visual-style move the rest of the site to this palette. */
+.sleeve {
+  color-scheme: light;
+  --page: #f3b21c;
+  --ink: #17110f;
+  --home: #ffbe2e;
+  --away: #a8cdf7;
+  --bg: var(--ink);
+  --text: var(--ink);
+  --text-2: #33260f;
+  --muted: #4a3710;
+  --accent: var(--ink);
+  --series: #6e4d08;
+  --cover: #e3a212;
+  --border: rgba(23, 17, 15, 0.45);
+  --grid: rgba(23, 17, 15, 0.25);
+  --serif: "Archivo", system-ui, sans-serif;
+  --sans: "Archivo", system-ui, sans-serif;
+  --mono: "Archivo", system-ui, sans-serif;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 17px/1.5 var(--sans);
+}
+.sleeve .wrap { max-width: 1480px; }
+.sleeve a:hover { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.sleeve :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.sleeve .crumb { font-size: 16px; font-weight: 700; color: inherit; }
+.sleeve .nav { font-size: 16px; font-weight: 500; }
+.sleeve .nav a[aria-current="page"] { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.sleeve .attribution { font-size: 14px; color: inherit; }
+.sleeve .attribution a { font-size: 13px; letter-spacing: 0; text-transform: none; }
+
+.first { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: center; min-height: calc(100vh - 90px); padding-bottom: 32px; }
+.first h1 { font: 800 clamp(2.7rem, 5.9vw, 6.75rem)/0.98 var(--sans); font-stretch: 112%; letter-spacing: -0.025em; text-wrap: balance; }
+.first .how { max-width: 36ch; margin: 24px 0 0; font-size: 1.125rem; }
+.first .made { margin: 12px 0 0; font-size: 1rem; color: var(--text-2); }
+.first .made a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pill { display: inline-flex; flex-wrap: wrap; gap: 6px 22px; margin: 22px 0 0; padding: 11px 20px; list-style: none; border-radius: 26px; background: var(--ink); color: #f6efe6; font-size: 15px; }
+.pill i { display: inline-block; width: 11px; height: 11px; margin-right: 8px; border-radius: 50%; }
+.pill .local { background: var(--home); }
+.pill .abroad { background: var(--away); }
+.pill .unknown { border: 2px solid #b7ada4; }
+
+.player { display: flex; flex-wrap: wrap; gap: 14px 12px; align-items: center; margin-top: 26px; }
+.player button { min-width: 48px; min-height: 48px; padding: 0 22px; border: 2px solid var(--ink); border-radius: 24px; background: transparent; color: var(--ink); font: 700 16px var(--sans); cursor: pointer; }
+.player button.turn { padding: 0; }
+@media (hover: hover) {
+  .player button:hover { background: var(--ink); color: var(--page); }
+}
+.player button:active { background: var(--ink); color: var(--page); }
+.player button svg { display: block; margin: auto; }
+.said { flex: 1 1 100%; min-height: 3em; margin: 0; max-width: 40ch; overflow-wrap: anywhere; }
+.said a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.sleeve details { margin-top: 4px; }
+.sleeve summary { font-size: 15px; }
+
+.dial { position: relative; justify-self: center; width: min(100%, calc(100vh - 120px), 900px); aspect-ratio: 1; }
+.dial canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; touch-action: pan-y; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dial .hour { position: absolute; transform: translate(-50%, -50%); font-weight: 700; font-size: clamp(15px, 1.5vw, 20px); font-variant-numeric: tabular-nums; pointer-events: none; }
+.dial .label { position: absolute; left: 50%; top: 50%; width: 22%; margin: 0; transform: translate(-50%, -50%); font: 600 clamp(11px, 1.1vw, 16px)/1 var(--sans); letter-spacing: 0; text-align: center; text-transform: none; color: var(--ink); font-variant-numeric: tabular-nums; pointer-events: none; }
+.dial .label b { display: block; font-size: clamp(18px, 2.5vw, 38px); font-weight: 800; font-stretch: 105%; letter-spacing: -0.02em; }
+.dial .label span { display: block; margin-top: 1.9em; }
+/* Without WebGL2 the listening clock takes the record's place. */
+.first .clock-row { grid-template-columns: minmax(0, 1fr); gap: 8px; max-width: 560px; justify-self: center; width: 100%; margin: 0; }
+.first .prose { margin: 8px 0 12px; font-size: 1.25rem; }
+.no-record :is(.dial, .player, .pill, .first .how, .by-hour) { display: none; }
+
+@media (max-width: 800px), (max-aspect-ratio: 1/1) {
+  .sleeve .nav { gap: 4px 20px; }
+  .first { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-height: 0; padding-top: 8px; padding-bottom: 40px; }
+  .first > .text { display: contents; }
+  .first .dial { order: 1; width: calc(100% + 28px); margin: 12px -14px 4px; }
+  .first .clock-row { order: 1; margin-top: 16px; }
+  /* The song's name sits right under the record, where a tap is answered, and keeps two lines. */
+  .first .player { order: 2; margin-top: 4px; }
+  .first .said { order: -1; max-width: none; }
+  .first .said .song { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .first .said .song + br { display: none; }
+  .first .by-hour { order: 6; }
+  .first .how { order: 3; max-width: none; margin-top: 12px; }
+  .first .pill { order: 4; align-self: start; margin-top: 16px; }
+  .first .made { order: 5; }
+}

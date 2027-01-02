@@ -116,6 +116,7 @@ def test_one_file_per_page(files):
         "index.json",
         "overview.json",
         "recent.json",
+        "record.json",
         "years/2026.json",
     ]
     index = files["index.json"]
@@ -160,6 +161,26 @@ def test_overview_periods_end_at_the_latest_play(files):
     assert overview["streaks"]["current"]["end"] == "2026-11-24"
     assert len(overview["recent"]) == 10
     assert files["recent.json"]["plays"][0]["artist_id"] == "bad-id!"
+
+
+def test_record_has_every_play_by_day_and_minute(files):
+    record = files["record.json"]
+    assert (record["first_day"], record["last_day"]) == ("2026-11-02", "2026-11-24")
+    assert len(record["plays"]) == 15
+    # Midday in Jakarta plus five minutes per play; the third play is another track.
+    assert record["plays"][:3] == ["0 725 0", "0 730 0", "0 735 1"]
+    assert record["plays"][-1].startswith("22 ")
+    assert [t["id"] for t in record["tracks"]] == ["tA1", "tA2", "tB1", "tX1"]
+    origin = {t["id"]: t["origin"] for t in record["tracks"]}
+    assert (origin["tA1"], origin["tB1"]) == ("local", "unknown")  # artA has an Indonesian ISRC
+
+
+def test_record_keeps_only_the_last_days(db, monkeypatch):
+    monkeypatch.setattr(export_stats, "RECORD_DAYS", 2)
+    with duckdb.connect(str(db)) as con:
+        record = export_stats.build(con)["record.json"]
+    assert (record["first_day"], len(record["plays"])) == ("2026-11-23", 7)
+    assert record["plays"][0] == "0 725 0"
 
 
 def test_artist_and_year_pages(files):

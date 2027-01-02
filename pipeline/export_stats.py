@@ -5,6 +5,7 @@ Writes under site/data/:
 - overview.json: totals, streaks, period rankings with sparklines, the latest
   weekly chart and the last plays;
 - recent.json: the last 100 plays;
+- record.json: every play of the last 30 days, for the record on the home page;
 - charts/YYYY-Www.json: one weekly chart per file, the 52 latest weeks;
 - artists/<artist_id>.json: one per artist with at least 5 plays;
 - years/YYYY.json: one per local calendar year;
@@ -37,6 +38,7 @@ KINDS = {"artist": "artists", "album": "albums", "track": "tracks"}
 OVERVIEW_TOP = 10
 OVERVIEW_RECENT = 10
 RECENT = 100
+RECORD_DAYS = 30
 SPARK_WEEKS = 12
 CHART_WEEKS = 52
 ARTIST_MIN_PLAYS = 5
@@ -117,6 +119,50 @@ def _play(row: dict) -> dict:
         "artist": row["artist_name"],
         "album_id": row["album_id"],
         "album": row["album_name"],
+    }
+
+
+def _record(con: duckdb.DuckDBPyConnection, last_day: date) -> dict:
+    """Single plays for the record (spec visual-style), oldest first.
+
+    A play is "day minute track": days since first_day, minutes since local midnight, and
+    the position in tracks. One short string per play keeps the file small and its diffs
+    to a line per play.
+    """
+    rows = _rows(
+        con,
+        """
+        select p.played_date, p.played_hour * 60 + minute(p.played_at_local) as minute,
+            p.track_id, p.track_name, p.artist_id, p.artist_name,
+            coalesce(o.origin_group, 'unknown') as origin
+        from intermediate.int_plays as p
+        left join intermediate.int_artist_origin as o using (artist_id)
+        where p.played_date > ?
+        order by p.played_at, p.track_id
+        """,
+        [last_day - timedelta(days=RECORD_DAYS)],
+    )
+    first_day = rows[0]["played_date"]
+    tracks, position, plays = [], {}, []
+    for r in rows:
+        key = r["track_id"] or (r["track_name"], r["artist_name"])
+        if key not in position:
+            position[key] = len(tracks)
+            tracks.append(
+                {
+                    "id": r["track_id"],
+                    "name": r["track_name"],
+                    "artist_id": r["artist_id"],
+                    "artist": r["artist_name"],
+                    "origin": r["origin"],
+                }
+            )
+        plays.append(f"{(r['played_date'] - first_day).days} {int(r['minute'])} {position[key]}")
+    return {
+        "first_day": _iso_day(first_day),
+        "last_day": _iso_day(last_day),
+        "tracks": tracks,
+        "plays": plays,
     }
 
 
@@ -431,6 +477,14 @@ def empty() -> dict[str, dict]:
             "recent": [],
         },
         "recent.json": {"schema_version": SCHEMA_VERSION, "plays": []},
+        "record.json": {
+            "schema_version": SCHEMA_VERSION,
+            "timezone": TIMEZONE,
+            "first_day": None,
+            "last_day": None,
+            "tracks": [],
+            "plays": [],
+        },
         "index.json": {
             "schema_version": SCHEMA_VERSION,
             "periods": PERIODS,
@@ -525,6 +579,7 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
     ]
     files["recent.json"]["plays"] = plays
     overview["recent"] = plays[:OVERVIEW_RECENT]
+    files["record.json"].update(_record(con, totals["last_day"]))
 
     charts = _charts(con)
     if charts:

@@ -21,6 +21,17 @@ function renderTotals(data) {
   $("as-of").textContent = `Updated hourly · last play ${fmtInstant(data.as_of)}`;
 }
 
+// The record, or the listening clock where it cannot be drawn: no WebGL2, or an export from
+// before record.json (spec visual-style).
+function renderFirst(record, data, pages) {
+  if (record && renderRecord(record, pages)) return;
+  $("sleeve").classList.add("no-record");
+  document.querySelector("h1").textContent = "What I listen to";
+  if (!data.hourly_plays?.length) return;
+  $("instead").hidden = false;
+  hourClock($("instead"), data.hourly_plays, { period: "all plays, WIB" });
+}
+
 function renderPeriod(data, pages, moves, period) {
   const [, , long] = PERIODS.find(([key]) => key === period);
   const ranks = data.periods[period];
@@ -131,12 +142,18 @@ function renderRecent(data, pages) {
 }
 
 async function main() {
-  const [data, { pages }] = await Promise.all([getJSON("/data/overview.json"), artistPages()]);
+  const [data, { pages }, record] = await Promise.all([
+    getJSON("/data/overview.json"),
+    artistPages(),
+    getJSON("/data/record.json").catch(() => null),
+  ]);
   if (!data.totals.plays) {
     $("empty").hidden = false;
+    $("sleeve").classList.add("no-record");
     return;
   }
   renderTotals(data);
+  renderFirst(record, data, pages);
   const moves = { artist: new Map(), track: new Map() };
   for (const a of data.chart?.artists ?? []) moves.artist.set(a.id, a);
   for (const t of data.chart?.tracks ?? []) moves.track.set(t.id, t);
