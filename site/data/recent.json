@@ -1,6 +1,60 @@
 {
   "plays": [
     {
+      "album": "The Best Thing (Alt Version 2026)",
+      "album_id": "1Y2ofnFQn8sBLOPscjXipW",
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "played_at": "2027-01-02T09:13:54.115000Z",
+      "track": "The Best Thing - Alt Version 2026",
+      "track_id": "5n8RyA4QyskvfdkFrXLVjN"
+    },
+    {
+      "album": "If You Know That I'm Lonely",
+      "album_id": "3Yu98xOo5qwPjK7fN3gctY",
+      "artist": "FUR",
+      "artist_id": "0e0z6v7dIm0XM7BgQTtB0a",
+      "played_at": "2027-01-02T09:10:42.231000Z",
+      "track": "If You Know That I'm Lonely",
+      "track_id": "5gCTgcvFfs0d9ShWLY2S1V"
+    },
+    {
+      "album": "Last Chapter",
+      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "played_at": "2027-01-02T09:07:55.233000Z",
+      "track": "Back to Reality",
+      "track_id": "7GboXuQoFbERuCVdujXuHP"
+    },
+    {
+      "album": "Jordan",
+      "album_id": "0Oen6xqyueJY7WTL2OzGOD",
+      "artist": "Jordan Susanto",
+      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
+      "played_at": "2027-01-02T09:03:35.033000Z",
+      "track": "Senopati in the Rain",
+      "track_id": "4T5h5k1W84Pu6IqwhkIGQS"
+    },
+    {
+      "album": "Eyes Open",
+      "album_id": "3k7bXPw2u0C0SBKPMsgMS3",
+      "artist": "Snow Patrol",
+      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "played_at": "2027-01-02T08:59:13.729000Z",
+      "track": "Chasing Cars",
+      "track_id": "5hnyJvgoWiQUYZttV4wXy6"
+    },
+    {
+      "album": "Use Your Illusion I",
+      "album_id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2027-01-02T01:44:16.289000Z",
+      "track": "November Rain",
+      "track_id": "3YRCqOhFifThpSRFJ1VWFM"
+    },
+    {
       "album": "Audioslave",
       "album_id": "7ysDeat0kDelEE7M6MUwXZ",
       "artist": "Audioslave",
@@ -845,60 +899,6 @@
       "played_at": "2026-12-29T01:15:35.361000Z",
       "track": "Hasratku Saja",
       "track_id": "2ZHlHrwrOYQUXw8tROgVTF"
-    },
-    {
-      "album": "Gadis Manis",
-      "album_id": "2V1oAfdS3ZspmCN5C1y064",
-      "artist": "Senjien",
-      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
-      "played_at": "2026-12-29T01:11:26.563000Z",
-      "track": "Gadis Manis",
-      "track_id": "0RrHzc8wBjMf1YqocOErl8"
-    },
-    {
-      "album": "Rebuttahtakembali,Vol.1",
-      "album_id": "0948C0Vllja2VD6HtRRXor",
-      "artist": "Tahta band",
-      "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
-      "played_at": "2026-12-29T01:05:55.651000Z",
-      "track": "Tempat Yang Paling Indah",
-      "track_id": "3qvoAJRlQEJQL616jxpZkr"
-    },
-    {
-      "album": "New Beginning '09",
-      "album_id": "5KCoanYDWF8LFCwXND4ykz",
-      "artist": "The Moon",
-      "artist_id": "3V0QXa0lUPw2C8uOv8nInC",
-      "played_at": "2026-12-29T01:01:57.793000Z",
-      "track": "Embun",
-      "track_id": "7yMfhDnkgQwmXtKqitkFAr"
-    },
-    {
-      "album": "Ribas",
-      "album_id": "7I3T8Nr5mXxaaNeVUlUeeH",
-      "artist": "Ribas",
-      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
-      "played_at": "2026-12-29T00:57:19.461000Z",
-      "track": "Sebelah Hati",
-      "track_id": "2XtHuYlIpR6AyyHNyFdp3J"
-    },
-    {
-      "album": "Pemuda (Remastered 2024)",
-      "album_id": "1aewFqL1dnNUnMbcIfR5BL",
-      "artist": "Chaseiro",
-      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
-      "played_at": "2026-12-29T00:52:45.465000Z",
-      "track": "Dara - Remastered 2024",
-      "track_id": "7iSzjQxfMQ4ebgeSSPlkS1"
-    },
-    {
-      "album": "Lagu Pop Seleksi",
-      "album_id": "4K8TYLEj594a84lW6PV5Cd",
-      "artist": "Achmad Albar",
-      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
-      "played_at": "2026-12-29T00:49:17.864000Z",
-      "track": "Lenggang Puspita",
-      "track_id": "6tcW5CmPr6UBIgGDJF9srB"
     }
   ],
   "schema_version": 2

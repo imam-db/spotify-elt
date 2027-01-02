@@ -1,6 +1,6 @@
 {
-  "albums": 41,
-  "artists": 41,
+  "albums": 47,
+  "artists": 47,
   "busiest_day": {
     "date": "2027-01-01",
     "plays": 34
@@ -16,15 +16,15 @@
     0,
     0,
     0,
-    7,
+    8,
     0,
     0,
     0,
     0,
     0,
     2,
+    5,
     4,
-    0,
     0,
     0,
     0,
@@ -33,13 +33,13 @@
     10,
     0
   ],
-  "last_played_at": "2027-01-02T01:30:51.832000Z",
-  "minutes": 150.1,
+  "last_played_at": "2027-01-02T09:13:54.115000Z",
+  "minutes": 178.14,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 23,
-      "plays": 41
+      "new_artists": 26,
+      "plays": 47
     },
     {
       "month": "2027-02",
@@ -101,23 +101,23 @@
     "groups": {
       "abroad": {
         "plays": 9,
-        "share": 0.22
+        "share": 0.19
       },
       "local": {
-        "plays": 13,
+        "plays": 15,
         "share": 0.32
       },
       "unknown": {
-        "plays": 19,
-        "share": 0.46
+        "plays": 23,
+        "share": 0.49
       }
     },
     "monthly": [
       {
         "abroad": 9,
-        "local": 13,
+        "local": 15,
         "month": "2027-01",
-        "unknown": 19
+        "unknown": 23
       },
       {
         "abroad": 0,
@@ -212,69 +212,74 @@
         "rank": 4
       },
       {
+        "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+        "name": "Rnjb Beats",
+        "plays": 1,
+        "rank": 5
+      },
+      {
         "id": "6oM1PyiV3LidEUIHKubg3W",
         "name": "Melly Goeslaw",
         "plays": 1,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "1R5epBLStJFYOgdgP0UbjY",
         "name": "Humania",
         "plays": 1,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
         "plays": 1,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 1,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "5fS7aONqrIhiw6YzgKVOsd",
         "name": "Judika",
         "plays": 1,
-        "rank": 9
-      },
-      {
-        "id": "5oUYeVZbEceqPxzpOVxKJN",
-        "name": "PASSEDOUT!",
-        "plays": 1,
         "rank": 10
       }
     ]
   },
-  "plays": 41,
+  "plays": 47,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 41,
+    "dated_plays": 47,
     "decades": [
       {
         "decade": 1990,
-        "plays": 7,
+        "plays": 8,
         "share": 0.17
       },
       {
         "decade": 2000,
-        "plays": 6,
+        "plays": 7,
         "share": 0.15
       },
       {
+        "decade": 2010,
+        "plays": 1,
+        "share": 0.02
+      },
+      {
         "decade": 2020,
-        "plays": 28,
-        "share": 0.68
+        "plays": 31,
+        "share": 0.66
       }
     ],
-    "mean_age_years": 9.3,
+    "mean_age_years": 9.7,
     "median_age_years": 1.0,
     "monthly": [
       {
-        "dated_plays": 41,
+        "dated_plays": 47,
         "low_sample": false,
         "median_age_years": 1.0,
         "month": "2027-01"
@@ -346,26 +351,34 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.68,
+    "new_music_share": 0.62,
     "oldest_track": {
-      "artist": "Iwa K",
-      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
-      "id": "7uNOlS0fNOYI1ZSzpvGqGm",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "3YRCqOhFifThpSRFJ1VWFM",
       "is_reissue": false,
-      "name": "Bebas",
+      "name": "November Rain",
       "plays": 1,
-      "release_year": 1994
+      "release_year": 1991
     },
     "reissue_share": 0.0
   },
   "top_albums": [
+    {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "0CxPbTRARqKUYighiEY9Sz",
+      "name": "Use Your Illusion I",
+      "plays": 1,
+      "rank": 1
+    },
     {
       "artist": "Audioslave",
       "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
       "id": "7ysDeat0kDelEE7M6MUwXZ",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 1
+      "rank": 2
     },
     {
       "artist": "Katon Bagaskara",
@@ -373,7 +386,7 @@
       "id": "0e1ZgRDpjXSQr92pbikwiB",
       "name": "Gemini",
       "plays": 1,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Boomerang",
@@ -381,7 +394,7 @@
       "id": "3HDXOkDlasGIrkhIoLz5Dj",
       "name": "X'TRAVAGANZA",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Luvia band",
@@ -389,7 +402,15 @@
       "id": "0a4XSwvMSHTjYmUFNSgFxi",
       "name": "Cinta Dibalas Dusta",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Snow Patrol",
+      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "id": "3k7bXPw2u0C0SBKPMsgMS3",
+      "name": "Eyes Open",
+      "plays": 1,
+      "rank": 6
     },
     {
       "artist": "Putri Ariani",
@@ -397,7 +418,23 @@
       "id": "3rJ9ExLolwIQV00hzp4AGg",
       "name": "TOO LATE",
       "plays": 1,
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "artist": "Jordan Susanto",
+      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
+      "id": "0Oen6xqyueJY7WTL2OzGOD",
+      "name": "Jordan",
+      "plays": 1,
+      "rank": 8
+    },
+    {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7HR1fm1dJEryGWTo2pTDTA",
+      "name": "Last Chapter",
+      "plays": 1,
+      "rank": 9
     },
     {
       "artist": "Radiohead",
@@ -405,111 +442,87 @@
       "id": "35UJLpClj5EDrhpNIi4DFg",
       "name": "The Bends",
       "plays": 1,
-      "rank": 6
-    },
-    {
-      "artist": "Melly Goeslaw",
-      "artist_id": "6oM1PyiV3LidEUIHKubg3W",
-      "id": "6SOs1NEHAhF0roV38shp7Z",
-      "name": "Doa",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "id": "1HpKkIrNOHjJoFMzWMEjAk",
-      "name": "Sahabat Lama",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Olivia Escuyos",
-      "artist_id": "3PCJrL2hXcXraI9EXA2mYM",
-      "id": "7zNgLzwWuBM6Rd0bAsw7Jc",
-      "name": "BEFORE I GIVE MY LOVE AWAY",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Adhitia Sofyan",
-      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-      "id": "4RNmOViTJ7iYW1Ji1FwpPU",
-      "name": "Berbaring dan Menangis",
-      "plays": 1,
       "rank": 10
     }
   ],
   "top_artists": [
     {
+      "id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "name": "Guns N' Roses",
+      "plays": 1,
+      "rank": 1
+    },
+    {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "4RSTuj15Y2BjrXR5fTDh2m",
       "name": "Katon Bagaskara",
       "plays": 1,
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "38WNCkKE1yfMPShLzqvSDR",
       "name": "Boomerang",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "68LnYWYS7UQ67awNV3RO6a",
       "name": "Luvia band",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "name": "Snow Patrol",
+      "plays": 1,
+      "rank": 6
     },
     {
       "id": "5ZLrUYtJDZYWQXicVVO8On",
       "name": "Putri Ariani",
       "plays": 1,
-      "rank": 5
-    },
-    {
-      "id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "name": "Radiohead",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "id": "6oM1PyiV3LidEUIHKubg3W",
-      "name": "Melly Goeslaw",
-      "plays": 1,
       "rank": 7
     },
     {
-      "id": "1R5epBLStJFYOgdgP0UbjY",
-      "name": "Humania",
+      "id": "3VTinmaVJ65oaRB2QYynkI",
+      "name": "Jordan Susanto",
       "plays": 1,
       "rank": 8
     },
     {
-      "id": "3PCJrL2hXcXraI9EXA2mYM",
-      "name": "Olivia Escuyos",
+      "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "name": "Rnjb Beats",
       "plays": 1,
       "rank": 9
     },
     {
-      "id": "3UlOKNAlGyi7POSE9kyhfR",
-      "name": "Adhitia Sofyan",
+      "id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "name": "Radiohead",
       "plays": 1,
       "rank": 10
     }
   ],
   "top_tracks": [
     {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "3YRCqOhFifThpSRFJ1VWFM",
+      "name": "November Rain",
+      "plays": 1,
+      "rank": 1
+    },
+    {
       "artist": "Audioslave",
       "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
       "id": "2xt2piJx6jlFkjS77YiqpL",
       "name": "Like a Stone",
       "plays": 1,
-      "rank": 1
+      "rank": 2
     },
     {
       "artist": "Katon Bagaskara",
@@ -517,7 +530,7 @@
       "id": "5ylNhNzmJJx7WlmSYKxDMv",
       "name": "Cinta Putih",
       "plays": 1,
-      "rank": 2
+      "rank": 3
     },
     {
       "artist": "Boomerang",
@@ -525,7 +538,7 @@
       "id": "0F4TOQnb8DUUDXILOoGOfi",
       "name": "Pelangi",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Luvia band",
@@ -533,7 +546,15 @@
       "id": "7BaK6OjMQ8UCbXMCjW7XDd",
       "name": "Cinta Dibalas Dusta",
       "plays": 1,
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "artist": "Snow Patrol",
+      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "id": "5hnyJvgoWiQUYZttV4wXy6",
+      "name": "Chasing Cars",
+      "plays": 1,
+      "rank": 6
     },
     {
       "artist": "Putri Ariani",
@@ -541,7 +562,23 @@
       "id": "38qM3oUtXQrx8F8o8cwheQ",
       "name": "TOO LATE",
       "plays": 1,
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "artist": "Jordan Susanto",
+      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
+      "id": "4T5h5k1W84Pu6IqwhkIGQS",
+      "name": "Senopati in the Rain",
+      "plays": 1,
+      "rank": 8
+    },
+    {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7GboXuQoFbERuCVdujXuHP",
+      "name": "Back to Reality",
+      "plays": 1,
+      "rank": 9
     },
     {
       "artist": "Radiohead",
@@ -549,41 +586,9 @@
       "id": "2a1iMaoWQ5MnvLFBDv4qkf",
       "name": "High and Dry",
       "plays": 1,
-      "rank": 6
-    },
-    {
-      "artist": "Melly Goeslaw",
-      "artist_id": "6oM1PyiV3LidEUIHKubg3W",
-      "id": "5eE7GmlQLLbgGUAaPIrg84",
-      "name": "Doa",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "Humania",
-      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
-      "id": "764kjTp5BboOQdRY8cb4ql",
-      "name": "Bersama",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Olivia Escuyos",
-      "artist_id": "3PCJrL2hXcXraI9EXA2mYM",
-      "id": "6aHbgqCZWG2ObzZVUigaQU",
-      "name": "BEFORE I GIVE MY LOVE AWAY",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Adhitia Sofyan",
-      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
-      "id": "1E8NSFuObRZlHtHbHEg7o5",
-      "name": "Berbaring dan Menangis",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 41,
+  "tracks": 47,
   "year": 2027
 }

@@ -104,11 +104,11 @@
         "share": 0.37
       },
       "local": {
-        "plays": 271,
+        "plays": 272,
         "share": 0.47
       },
       "unknown": {
-        "plays": 90,
+        "plays": 89,
         "share": 0.16
       }
     },
@@ -181,9 +181,9 @@
       },
       {
         "abroad": 213,
-        "local": 271,
+        "local": 272,
         "month": "2026-12",
-        "unknown": 90
+        "unknown": 89
       }
     ],
     "top_local_artists": [

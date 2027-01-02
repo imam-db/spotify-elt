@@ -1,11 +1,11 @@
 {
   "albums": [
     {
-      "artist": "Sounds From The Corner",
-      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-      "id": "09ieE3d8evT7u4BP8CaLBl",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "0CxPbTRARqKUYighiEY9Sz",
       "movement": "new",
-      "name": "Dongker di Gema Loka (Live di Gema Loka)",
+      "name": "Use Your Illusion I",
       "peak_rank": 1,
       "plays": 4,
       "previous_rank": null,
@@ -13,13 +13,13 @@
       "weeks_on_chart": 1
     },
     {
-      "artist": "Guns N' Roses",
-      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-      "id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "id": "09ieE3d8evT7u4BP8CaLBl",
       "movement": "new",
-      "name": "Use Your Illusion I",
+      "name": "Dongker di Gema Loka (Live di Gema Loka)",
       "peak_rank": 2,
-      "plays": 3,
+      "plays": 4,
       "previous_rank": null,
       "rank": 2,
       "weeks_on_chart": 1
@@ -267,7 +267,7 @@
       "movement": "new",
       "name": "Guns N' Roses",
       "peak_rank": 3,
-      "plays": 4,
+      "plays": 5,
       "previous_rank": null,
       "rank": 3,
       "weeks_on_chart": 1
@@ -448,15 +448,27 @@
   "schema_version": 2,
   "tracks": [
     {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "3YRCqOhFifThpSRFJ1VWFM",
+      "movement": "new",
+      "name": "November Rain",
+      "peak_rank": 1,
+      "plays": 2,
+      "previous_rank": null,
+      "rank": 1,
+      "weeks_on_chart": 1
+    },
+    {
       "artist": "Senjien",
       "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
       "id": "0RrHzc8wBjMf1YqocOErl8",
       "movement": "new",
       "name": "Gadis Manis",
-      "peak_rank": 1,
+      "peak_rank": 2,
       "plays": 2,
       "previous_rank": null,
-      "rank": 1,
+      "rank": 2,
       "weeks_on_chart": 1
     },
     {
@@ -465,10 +477,10 @@
       "id": "5VsesTULQByUen72s7ZvpG",
       "movement": "new",
       "name": "Bahagia Tanpamu",
-      "peak_rank": 2,
+      "peak_rank": 3,
       "plays": 2,
       "previous_rank": null,
-      "rank": 2,
+      "rank": 3,
       "weeks_on_chart": 1
     },
     {
@@ -477,10 +489,10 @@
       "id": "2lXkLvDQeFyz7XA1tvfdcc",
       "movement": "new",
       "name": "Terbang 2019 Version",
-      "peak_rank": 3,
+      "peak_rank": 4,
       "plays": 2,
       "previous_rank": null,
-      "rank": 3,
+      "rank": 4,
       "weeks_on_chart": 1
     },
     {
@@ -489,10 +501,10 @@
       "id": "2N2yrmodOnVF10mKvItC9P",
       "movement": "new",
       "name": "Don't Cry (Original)",
-      "peak_rank": 4,
+      "peak_rank": 5,
       "plays": 2,
       "previous_rank": null,
-      "rank": 4,
+      "rank": 5,
       "weeks_on_chart": 1
     },
     {
@@ -501,10 +513,10 @@
       "id": "4zRVHzy5KpKn2eyu02jnGp",
       "movement": "new",
       "name": "Terminal Tirtonadi",
-      "peak_rank": 5,
+      "peak_rank": 6,
       "plays": 2,
       "previous_rank": null,
-      "rank": 5,
+      "rank": 6,
       "weeks_on_chart": 1
     },
     {
@@ -513,10 +525,10 @@
       "id": "2XtHuYlIpR6AyyHNyFdp3J",
       "movement": "new",
       "name": "Sebelah Hati",
-      "peak_rank": 6,
+      "peak_rank": 7,
       "plays": 2,
       "previous_rank": null,
-      "rank": 6,
+      "rank": 7,
       "weeks_on_chart": 1
     },
     {
@@ -525,10 +537,10 @@
       "id": "3ZOEytgrvLwQaqXreDs2Jx",
       "movement": "new",
       "name": "Can't Stop",
-      "peak_rank": 7,
+      "peak_rank": 8,
       "plays": 2,
       "previous_rank": null,
-      "rank": 7,
+      "rank": 8,
       "weeks_on_chart": 1
     },
     {
@@ -537,10 +549,10 @@
       "id": "778gcpK6ogycvq88hEK7Zf",
       "movement": "new",
       "name": "Delusi",
-      "peak_rank": 8,
+      "peak_rank": 9,
       "plays": 2,
       "previous_rank": null,
-      "rank": 8,
+      "rank": 9,
       "weeks_on_chart": 1
     },
     {
@@ -549,10 +561,10 @@
       "id": "6fEOGx8QEljOO88YuzgemL",
       "movement": "new",
       "name": "Rusuk",
-      "peak_rank": 9,
+      "peak_rank": 10,
       "plays": 2,
       "previous_rank": null,
-      "rank": 9,
+      "rank": 10,
       "weeks_on_chart": 1
     },
     {
@@ -561,10 +573,10 @@
       "id": "2ZHlHrwrOYQUXw8tROgVTF",
       "movement": "new",
       "name": "Hasratku Saja",
-      "peak_rank": 10,
+      "peak_rank": 11,
       "plays": 2,
       "previous_rank": null,
-      "rank": 10,
+      "rank": 11,
       "weeks_on_chart": 1
     },
     {
@@ -573,10 +585,10 @@
       "id": "7gr8qf34LfuTCyNm74srAf",
       "movement": "new",
       "name": "7 Sumpah",
-      "peak_rank": 11,
+      "peak_rank": 12,
       "plays": 2,
       "previous_rank": null,
-      "rank": 11,
+      "rank": 12,
       "weeks_on_chart": 1
     },
     {
@@ -585,10 +597,10 @@
       "id": "3Ha2gD6TD417m2MDFUqHqz",
       "movement": "new",
       "name": "You Are the Best Thing in My Life",
-      "peak_rank": 12,
+      "peak_rank": 13,
       "plays": 2,
       "previous_rank": null,
-      "rank": 12,
+      "rank": 13,
       "weeks_on_chart": 1
     },
     {
@@ -597,10 +609,10 @@
       "id": "0rRFSlThrIKpZS6M2Uj9pd",
       "movement": "new",
       "name": "Funchopat 2",
-      "peak_rank": 13,
+      "peak_rank": 14,
       "plays": 2,
       "previous_rank": null,
-      "rank": 13,
+      "rank": 14,
       "weeks_on_chart": 1
     },
     {
@@ -609,10 +621,10 @@
       "id": "0KqwWszoNUpDUxOiMaVoa4",
       "movement": "new",
       "name": "Kasmaran - Remastered 2024",
-      "peak_rank": 14,
+      "peak_rank": 15,
       "plays": 2,
       "previous_rank": null,
-      "rank": 14,
+      "rank": 15,
       "weeks_on_chart": 1
     },
     {
@@ -621,10 +633,10 @@
       "id": "3qvoAJRlQEJQL616jxpZkr",
       "movement": "new",
       "name": "Tempat Yang Paling Indah",
-      "peak_rank": 15,
+      "peak_rank": 16,
       "plays": 2,
       "previous_rank": null,
-      "rank": 15,
+      "rank": 16,
       "weeks_on_chart": 1
     },
     {
@@ -633,10 +645,10 @@
       "id": "7oJ3KNewJQBc73WbRVJKiN",
       "movement": "new",
       "name": "Mengapa Baru Sekarang?",
-      "peak_rank": 16,
+      "peak_rank": 17,
       "plays": 2,
       "previous_rank": null,
-      "rank": 16,
+      "rank": 17,
       "weeks_on_chart": 1
     },
     {
@@ -645,10 +657,10 @@
       "id": "6sPYbCzVjZkfkru0llKLh2",
       "movement": "new",
       "name": "Rimba Raya",
-      "peak_rank": 17,
+      "peak_rank": 18,
       "plays": 2,
       "previous_rank": null,
-      "rank": 17,
+      "rank": 18,
       "weeks_on_chart": 1
     },
     {
@@ -657,10 +669,10 @@
       "id": "2z9by5o4GZDe1OQEwXSvq4",
       "movement": "new",
       "name": "Kenanglah",
-      "peak_rank": 18,
+      "peak_rank": 19,
       "plays": 2,
       "previous_rank": null,
-      "rank": 18,
+      "rank": 19,
       "weeks_on_chart": 1
     },
     {
@@ -669,18 +681,6 @@
       "id": "27JBYWc4xN7OY4NJQ68pni",
       "movement": "new",
       "name": "Senja Sudut Kota",
-      "peak_rank": 19,
-      "plays": 2,
-      "previous_rank": null,
-      "rank": 19,
-      "weeks_on_chart": 1
-    },
-    {
-      "artist": "Stars and Rabbit",
-      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
-      "id": "3oL2Ss8MkEGOTWraNqKQ0U",
-      "movement": "new",
-      "name": "Worth It",
       "peak_rank": 20,
       "plays": 2,
       "previous_rank": null,

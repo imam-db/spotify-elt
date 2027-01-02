@@ -1,40 +1,40 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 615,
+      "dated_plays": 621,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 615,
+      "dated_plays": 621,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 175,
+      "dated_plays": 181,
       "median_age_years": 16.0,
       "new_music_share": 0.19
     },
     "90d": {
-      "dated_plays": 615,
+      "dated_plays": 621,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 615,
+      "dated_plays": 621,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-02T01:30:51.832000Z",
+  "as_of": "2027-01-02T09:13:54.115000Z",
   "chart": {
     "albums": [
       {
-        "artist": "Sounds From The Corner",
-        "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-        "id": "09ieE3d8evT7u4BP8CaLBl",
+        "artist": "Guns N' Roses",
+        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "0CxPbTRARqKUYighiEY9Sz",
         "movement": "new",
-        "name": "Dongker di Gema Loka (Live di Gema Loka)",
+        "name": "Use Your Illusion I",
         "peak_rank": 1,
         "plays": 4,
         "previous_rank": null,
@@ -42,13 +42,13 @@
         "weeks_on_chart": 1
       },
       {
-        "artist": "Guns N' Roses",
-        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-        "id": "0CxPbTRARqKUYighiEY9Sz",
+        "artist": "Sounds From The Corner",
+        "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+        "id": "09ieE3d8evT7u4BP8CaLBl",
         "movement": "new",
-        "name": "Use Your Illusion I",
+        "name": "Dongker di Gema Loka (Live di Gema Loka)",
         "peak_rank": 2,
-        "plays": 3,
+        "plays": 4,
         "previous_rank": null,
         "rank": 2,
         "weeks_on_chart": 1
@@ -176,7 +176,7 @@
         "movement": "new",
         "name": "Guns N' Roses",
         "peak_rank": 3,
-        "plays": 4,
+        "plays": 5,
         "previous_rank": null,
         "rank": 3,
         "weeks_on_chart": 1
@@ -254,15 +254,27 @@
     ],
     "tracks": [
       {
+        "artist": "Guns N' Roses",
+        "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+        "id": "3YRCqOhFifThpSRFJ1VWFM",
+        "movement": "new",
+        "name": "November Rain",
+        "peak_rank": 1,
+        "plays": 2,
+        "previous_rank": null,
+        "rank": 1,
+        "weeks_on_chart": 1
+      },
+      {
         "artist": "Senjien",
         "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
         "id": "0RrHzc8wBjMf1YqocOErl8",
         "movement": "new",
         "name": "Gadis Manis",
-        "peak_rank": 1,
+        "peak_rank": 2,
         "plays": 2,
         "previous_rank": null,
-        "rank": 1,
+        "rank": 2,
         "weeks_on_chart": 1
       },
       {
@@ -271,10 +283,10 @@
         "id": "5VsesTULQByUen72s7ZvpG",
         "movement": "new",
         "name": "Bahagia Tanpamu",
-        "peak_rank": 2,
+        "peak_rank": 3,
         "plays": 2,
         "previous_rank": null,
-        "rank": 2,
+        "rank": 3,
         "weeks_on_chart": 1
       },
       {
@@ -283,10 +295,10 @@
         "id": "2lXkLvDQeFyz7XA1tvfdcc",
         "movement": "new",
         "name": "Terbang 2019 Version",
-        "peak_rank": 3,
+        "peak_rank": 4,
         "plays": 2,
         "previous_rank": null,
-        "rank": 3,
+        "rank": 4,
         "weeks_on_chart": 1
       },
       {
@@ -295,10 +307,10 @@
         "id": "2N2yrmodOnVF10mKvItC9P",
         "movement": "new",
         "name": "Don't Cry (Original)",
-        "peak_rank": 4,
+        "peak_rank": 5,
         "plays": 2,
         "previous_rank": null,
-        "rank": 4,
+        "rank": 5,
         "weeks_on_chart": 1
       },
       {
@@ -307,10 +319,10 @@
         "id": "4zRVHzy5KpKn2eyu02jnGp",
         "movement": "new",
         "name": "Terminal Tirtonadi",
-        "peak_rank": 5,
+        "peak_rank": 6,
         "plays": 2,
         "previous_rank": null,
-        "rank": 5,
+        "rank": 6,
         "weeks_on_chart": 1
       },
       {
@@ -319,10 +331,10 @@
         "id": "2XtHuYlIpR6AyyHNyFdp3J",
         "movement": "new",
         "name": "Sebelah Hati",
-        "peak_rank": 6,
+        "peak_rank": 7,
         "plays": 2,
         "previous_rank": null,
-        "rank": 6,
+        "rank": 7,
         "weeks_on_chart": 1
       },
       {
@@ -331,10 +343,10 @@
         "id": "3ZOEytgrvLwQaqXreDs2Jx",
         "movement": "new",
         "name": "Can't Stop",
-        "peak_rank": 7,
+        "peak_rank": 8,
         "plays": 2,
         "previous_rank": null,
-        "rank": 7,
+        "rank": 8,
         "weeks_on_chart": 1
       },
       {
@@ -343,10 +355,10 @@
         "id": "778gcpK6ogycvq88hEK7Zf",
         "movement": "new",
         "name": "Delusi",
-        "peak_rank": 8,
+        "peak_rank": 9,
         "plays": 2,
         "previous_rank": null,
-        "rank": 8,
+        "rank": 9,
         "weeks_on_chart": 1
       },
       {
@@ -355,18 +367,6 @@
         "id": "6fEOGx8QEljOO88YuzgemL",
         "movement": "new",
         "name": "Rusuk",
-        "peak_rank": 9,
-        "plays": 2,
-        "previous_rank": null,
-        "rank": 9,
-        "weeks_on_chart": 1
-      },
-      {
-        "artist": "Harra.",
-        "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
-        "id": "2ZHlHrwrOYQUXw8tROgVTF",
-        "movement": "new",
-        "name": "Hasratku Saja",
         "peak_rank": 10,
         "plays": 2,
         "previous_rank": null,
@@ -385,11 +385,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 284,
+        "plays": 287,
         "share": 0.46
       },
       "unknown": {
-        "plays": 109,
+        "plays": 112,
         "share": 0.18
       }
     },
@@ -399,11 +399,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 284,
+        "plays": 287,
         "share": 0.46
       },
       "unknown": {
-        "plays": 109,
+        "plays": 112,
         "share": 0.18
       }
     },
@@ -413,11 +413,11 @@
         "share": 0.14
       },
       "local": {
-        "plays": 63,
+        "plays": 65,
         "share": 0.36
       },
       "unknown": {
-        "plays": 87,
+        "plays": 91,
         "share": 0.5
       }
     },
@@ -427,11 +427,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 284,
+        "plays": 287,
         "share": 0.46
       },
       "unknown": {
-        "plays": 109,
+        "plays": 112,
         "share": 0.18
       }
     },
@@ -441,11 +441,11 @@
         "share": 0.36
       },
       "local": {
-        "plays": 284,
+        "plays": 287,
         "share": 0.46
       },
       "unknown": {
-        "plays": 109,
+        "plays": 112,
         "share": 0.18
       }
     }
@@ -523,13 +523,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 27.33,
+          "name": "Use Your Illusion I",
+          "plays": 4,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "6mkU1z9nlxjLcmFHz7TsX1",
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -552,7 +575,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -569,13 +592,36 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7HR1fm1dJEryGWTo2pTDTA",
+          "minutes": 16.9,
+          "name": "Last Chapter",
+          "plays": 4,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -598,7 +644,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -615,57 +661,11 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 18.39,
-          "name": "Use Your Illusion I",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 16.03,
-          "name": "Best Of",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -678,9 +678,9 @@
             0,
             0,
             0,
-            3,
             0,
-            0
+            0,
+            3
           ]
         }
       ],
@@ -921,13 +921,59 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7GboXuQoFbERuCVdujXuHP",
+          "minutes": 12.99,
+          "name": "Back to Reality",
+          "plays": 3,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "3YRCqOhFifThpSRFJ1VWFM",
+          "minutes": 17.87,
+          "name": "November Rain",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "3PrvYgv97s5U752pIpDMNf",
           "minutes": 17.55,
           "name": "M.I.A.",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -950,7 +996,7 @@
           "minutes": 12.96,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -973,7 +1019,7 @@
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -996,7 +1042,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1019,7 +1065,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1042,7 +1088,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1065,52 +1111,6 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Kla Project",
-          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-          "id": "6lAHOdZU7xlQmbjXDpNWxs",
-          "minutes": 9.84,
-          "name": "Gerimis (Klakustik)",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Audioslave",
-          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-          "id": "2xt2piJx6jlFkjS77YiqpL",
-          "minutes": 9.8,
-          "name": "Like a Stone",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1123,8 +1123,8 @@
             0,
             0,
             1,
-            0,
-            1
+            1,
+            0
           ]
         }
       ]
@@ -1201,13 +1201,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 27.33,
+          "name": "Use Your Illusion I",
+          "plays": 4,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "6mkU1z9nlxjLcmFHz7TsX1",
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1230,7 +1253,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1247,13 +1270,36 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7HR1fm1dJEryGWTo2pTDTA",
+          "minutes": 16.9,
+          "name": "Last Chapter",
+          "plays": 4,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1276,7 +1322,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1293,57 +1339,11 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 18.39,
-          "name": "Use Your Illusion I",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 16.03,
-          "name": "Best Of",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -1356,9 +1356,9 @@
             0,
             0,
             0,
-            3,
             0,
-            0
+            0,
+            3
           ]
         }
       ],
@@ -1599,13 +1599,59 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7GboXuQoFbERuCVdujXuHP",
+          "minutes": 12.99,
+          "name": "Back to Reality",
+          "plays": 3,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "3YRCqOhFifThpSRFJ1VWFM",
+          "minutes": 17.87,
+          "name": "November Rain",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "3PrvYgv97s5U752pIpDMNf",
           "minutes": 17.55,
           "name": "M.I.A.",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1628,7 +1674,7 @@
           "minutes": 12.96,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1651,7 +1697,7 @@
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1674,7 +1720,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1697,7 +1743,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1720,7 +1766,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1743,52 +1789,6 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Kla Project",
-          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-          "id": "6lAHOdZU7xlQmbjXDpNWxs",
-          "minutes": 9.84,
-          "name": "Gerimis (Klakustik)",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Audioslave",
-          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-          "id": "2xt2piJx6jlFkjS77YiqpL",
-          "minutes": 9.8,
-          "name": "Like a Stone",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -1801,8 +1801,8 @@
             0,
             0,
             1,
-            0,
-            1
+            1,
+            0
           ]
         }
       ]
@@ -1810,11 +1810,11 @@
     "7d": {
       "albums": [
         {
-          "artist": "Sounds From The Corner",
-          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
-          "id": "09ieE3d8evT7u4BP8CaLBl",
-          "minutes": 17.22,
-          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 27.33,
+          "name": "Use Your Illusion I",
           "plays": 4,
           "rank": 1,
           "spark": [
@@ -1833,12 +1833,12 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 18.39,
-          "name": "Use Your Illusion I",
-          "plays": 3,
+          "artist": "Sounds From The Corner",
+          "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+          "id": "09ieE3d8evT7u4BP8CaLBl",
+          "minutes": 17.22,
+          "name": "Dongker di Gema Loka (Live di Gema Loka)",
+          "plays": 4,
           "rank": 2,
           "spark": [
             0,
@@ -1852,7 +1852,7 @@
             0,
             0,
             0,
-            3
+            4
           ]
         },
         {
@@ -2085,9 +2085,9 @@
         },
         {
           "id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "minutes": 23.99,
+          "minutes": 32.93,
           "name": "Guns N' Roses",
-          "plays": 4,
+          "plays": 5,
           "rank": 3,
           "spark": [
             0,
@@ -2101,7 +2101,7 @@
             0,
             0,
             0,
-            4
+            5
           ]
         },
         {
@@ -2254,13 +2254,36 @@
       ],
       "tracks": [
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "3YRCqOhFifThpSRFJ1VWFM",
+          "minutes": 17.87,
+          "name": "November Rain",
+          "plays": 2,
+          "rank": 1,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Senjien",
           "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
           "id": "0RrHzc8wBjMf1YqocOErl8",
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 1,
+          "rank": 2,
           "spark": [
             0,
             0,
@@ -2283,7 +2306,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2306,7 +2329,7 @@
           "minutes": 9.7,
           "name": "Terbang 2019 Version",
           "plays": 2,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2329,7 +2352,7 @@
           "minutes": 9.46,
           "name": "Don't Cry (Original)",
           "plays": 2,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2352,7 +2375,7 @@
           "minutes": 9.25,
           "name": "Terminal Tirtonadi",
           "plays": 2,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2375,7 +2398,7 @@
           "minutes": 9.11,
           "name": "Sebelah Hati",
           "plays": 2,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2398,7 +2421,7 @@
           "minutes": 8.97,
           "name": "Can't Stop",
           "plays": 2,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2421,7 +2444,7 @@
           "minutes": 8.67,
           "name": "Delusi",
           "plays": 2,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2443,29 +2466,6 @@
           "id": "6fEOGx8QEljOO88YuzgemL",
           "minutes": 8.53,
           "name": "Rusuk",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        },
-        {
-          "artist": "Harra.",
-          "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
-          "id": "2ZHlHrwrOYQUXw8tROgVTF",
-          "minutes": 8.28,
-          "name": "Hasratku Saja",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -2557,13 +2557,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 27.33,
+          "name": "Use Your Illusion I",
+          "plays": 4,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "6mkU1z9nlxjLcmFHz7TsX1",
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2586,7 +2609,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2603,13 +2626,36 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7HR1fm1dJEryGWTo2pTDTA",
+          "minutes": 16.9,
+          "name": "Last Chapter",
+          "plays": 4,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2632,7 +2678,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2649,57 +2695,11 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 18.39,
-          "name": "Use Your Illusion I",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 16.03,
-          "name": "Best Of",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -2712,9 +2712,9 @@
             0,
             0,
             0,
-            3,
             0,
-            0
+            0,
+            3
           ]
         }
       ],
@@ -2955,13 +2955,59 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7GboXuQoFbERuCVdujXuHP",
+          "minutes": 12.99,
+          "name": "Back to Reality",
+          "plays": 3,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "3YRCqOhFifThpSRFJ1VWFM",
+          "minutes": 17.87,
+          "name": "November Rain",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "3PrvYgv97s5U752pIpDMNf",
           "minutes": 17.55,
           "name": "M.I.A.",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2984,7 +3030,7 @@
           "minutes": 12.96,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3007,7 +3053,7 @@
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3030,7 +3076,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3053,7 +3099,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3076,7 +3122,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3099,52 +3145,6 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Kla Project",
-          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-          "id": "6lAHOdZU7xlQmbjXDpNWxs",
-          "minutes": 9.84,
-          "name": "Gerimis (Klakustik)",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Audioslave",
-          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-          "id": "2xt2piJx6jlFkjS77YiqpL",
-          "minutes": 9.8,
-          "name": "Like a Stone",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3157,8 +3157,8 @@
             0,
             0,
             1,
-            0,
-            1
+            1,
+            0
           ]
         }
       ]
@@ -3235,13 +3235,36 @@
           ]
         },
         {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "0CxPbTRARqKUYighiEY9Sz",
+          "minutes": 27.33,
+          "name": "Use Your Illusion I",
+          "plays": 4,
+          "rank": 4,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
           "artist": "Padi",
           "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
           "id": "6mkU1z9nlxjLcmFHz7TsX1",
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3264,7 +3287,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3281,13 +3304,36 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7HR1fm1dJEryGWTo2pTDTA",
+          "minutes": 16.9,
+          "name": "Last Chapter",
+          "plays": 4,
+          "rank": 7,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1
+          ]
+        },
+        {
           "artist": "Raim Laode",
           "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
           "id": "4FiZgqcHTC0jmfnnG2pDp0",
           "minutes": 14.26,
           "name": "iqro'",
           "plays": 4,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3310,7 +3356,7 @@
           "minutes": 13.7,
           "name": "Feels Like Home",
           "plays": 4,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3327,57 +3373,11 @@
           ]
         },
         {
-          "artist": "Guns N' Roses",
-          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-          "id": "0CxPbTRARqKUYighiEY9Sz",
-          "minutes": 18.39,
-          "name": "Use Your Illusion I",
-          "plays": 3,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
           "artist": "Dongker",
           "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
           "id": "4alQcP4rbpg9jQRfp5DCtZ",
           "minutes": 16.48,
           "name": "I Don't Know and I Dongker",
-          "plays": 3,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            3
-          ]
-        },
-        {
-          "artist": "Anggun",
-          "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
-          "id": "1ZaJ0s1WB4e0OlwmQu332v",
-          "minutes": 16.03,
-          "name": "Best Of",
           "plays": 3,
           "rank": 10,
           "spark": [
@@ -3390,9 +3390,9 @@
             0,
             0,
             0,
-            3,
             0,
-            0
+            0,
+            3
           ]
         }
       ],
@@ -3633,13 +3633,59 @@
           ]
         },
         {
+          "artist": "Rnjb Beats",
+          "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+          "id": "7GboXuQoFbERuCVdujXuHP",
+          "minutes": 12.99,
+          "name": "Back to Reality",
+          "plays": 3,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "artist": "Guns N' Roses",
+          "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+          "id": "3YRCqOhFifThpSRFJ1VWFM",
+          "minutes": 17.87,
+          "name": "November Rain",
+          "plays": 2,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        },
+        {
           "artist": "Avenged Sevenfold",
           "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
           "id": "3PrvYgv97s5U752pIpDMNf",
           "minutes": 17.55,
           "name": "M.I.A.",
           "plays": 2,
-          "rank": 2,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3662,7 +3708,7 @@
           "minutes": 12.96,
           "name": "Nothing Else Matters - Remastered 2021",
           "plays": 2,
-          "rank": 3,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3685,7 +3731,7 @@
           "minutes": 11.31,
           "name": "Semua Tak Sama",
           "plays": 2,
-          "rank": 4,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3708,7 +3754,7 @@
           "minutes": 11.27,
           "name": "Mimpi",
           "plays": 2,
-          "rank": 5,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3731,7 +3777,7 @@
           "minutes": 11.01,
           "name": "Gadis Manis",
           "plays": 2,
-          "rank": 6,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3754,7 +3800,7 @@
           "minutes": 10.62,
           "name": "Bahagia Tanpamu",
           "plays": 2,
-          "rank": 7,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3777,52 +3823,6 @@
           "minutes": 10.01,
           "name": "Kuingin Kembali",
           "plays": 2,
-          "rank": 8,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Kla Project",
-          "artist_id": "14kOlzXpWXGqpmhb05NcyU",
-          "id": "6lAHOdZU7xlQmbjXDpNWxs",
-          "minutes": 9.84,
-          "name": "Gerimis (Klakustik)",
-          "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ]
-        },
-        {
-          "artist": "Audioslave",
-          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-          "id": "2xt2piJx6jlFkjS77YiqpL",
-          "minutes": 9.8,
-          "name": "Like a Stone",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -3835,14 +3835,68 @@
             0,
             0,
             1,
-            0,
-            1
+            1,
+            0
           ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "The Best Thing (Alt Version 2026)",
+      "album_id": "1Y2ofnFQn8sBLOPscjXipW",
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "played_at": "2027-01-02T09:13:54.115000Z",
+      "track": "The Best Thing - Alt Version 2026",
+      "track_id": "5n8RyA4QyskvfdkFrXLVjN"
+    },
+    {
+      "album": "If You Know That I'm Lonely",
+      "album_id": "3Yu98xOo5qwPjK7fN3gctY",
+      "artist": "FUR",
+      "artist_id": "0e0z6v7dIm0XM7BgQTtB0a",
+      "played_at": "2027-01-02T09:10:42.231000Z",
+      "track": "If You Know That I'm Lonely",
+      "track_id": "5gCTgcvFfs0d9ShWLY2S1V"
+    },
+    {
+      "album": "Last Chapter",
+      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "played_at": "2027-01-02T09:07:55.233000Z",
+      "track": "Back to Reality",
+      "track_id": "7GboXuQoFbERuCVdujXuHP"
+    },
+    {
+      "album": "Jordan",
+      "album_id": "0Oen6xqyueJY7WTL2OzGOD",
+      "artist": "Jordan Susanto",
+      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
+      "played_at": "2027-01-02T09:03:35.033000Z",
+      "track": "Senopati in the Rain",
+      "track_id": "4T5h5k1W84Pu6IqwhkIGQS"
+    },
+    {
+      "album": "Eyes Open",
+      "album_id": "3k7bXPw2u0C0SBKPMsgMS3",
+      "artist": "Snow Patrol",
+      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "played_at": "2027-01-02T08:59:13.729000Z",
+      "track": "Chasing Cars",
+      "track_id": "5hnyJvgoWiQUYZttV4wXy6"
+    },
+    {
+      "album": "Use Your Illusion I",
+      "album_id": "0CxPbTRARqKUYighiEY9Sz",
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "played_at": "2027-01-02T01:44:16.289000Z",
+      "track": "November Rain",
+      "track_id": "3YRCqOhFifThpSRFJ1VWFM"
+    },
     {
       "album": "Audioslave",
       "album_id": "7ysDeat0kDelEE7M6MUwXZ",
@@ -3878,60 +3932,6 @@
       "played_at": "2027-01-02T01:18:00.069000Z",
       "track": "Pelangi",
       "track_id": "0F4TOQnb8DUUDXILOoGOfi"
-    },
-    {
-      "album": "The Black Parade",
-      "album_id": "0FZK97MXMm5mUQ8mtudjuK",
-      "artist": "My Chemical Romance",
-      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
-      "played_at": "2027-01-02T01:13:08.432000Z",
-      "track": "I Don't Love You",
-      "track_id": "4RAOI1etsgbh5NP3T5R8rN"
-    },
-    {
-      "album": "Away From The Sun",
-      "album_id": "72olNArm75vOycSziqIX9Y",
-      "artist": "3 Doors Down",
-      "artist_id": "2RTUTCvo6onsAnheUk3aL9",
-      "played_at": "2027-01-02T01:09:09.332000Z",
-      "track": "Here Without You",
-      "track_id": "3NLrRZoMF0Lx6zTlYqeIo4"
-    },
-    {
-      "album": "Only By The Night",
-      "album_id": "5CZR6ljD0x9fTiS4mh9wMp",
-      "artist": "Kings of Leon",
-      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
-      "played_at": "2027-01-02T01:05:10.031000Z",
-      "track": "Use Somebody",
-      "track_id": "5VGlqQANWDKJFl0MBG3sg2"
-    },
-    {
-      "album": "Allergic To Myself",
-      "album_id": "1sBbQlR531VeQ926QszLnG",
-      "artist": "Palaye Royale",
-      "artist_id": "0hAd6zwEgt9ILuMDY1prcI",
-      "played_at": "2027-01-01T15:40:13.116000Z",
-      "track": "Allergic To Myself",
-      "track_id": "2ODwgq8eRwYbmzHHCoZgZo"
-    },
-    {
-      "album": "Orange juice",
-      "album_id": "725MFMy0W11qDP84UWPtge",
-      "artist": "Aimyon",
-      "artist_id": "5kVZa4lFUmAQlBogl1fkd6",
-      "played_at": "2027-01-01T15:27:38.498000Z",
-      "track": "Orange juice",
-      "track_id": "2NtAgWZ1GEgVNPoctnmORn"
-    },
-    {
-      "album": "My mess",
-      "album_id": "0E2GmI9pfshtMd9OjNVPhj",
-      "artist": "Lucy Blue",
-      "artist_id": "2bhd3BPOa3430RfyyB6moo",
-      "played_at": "2027-01-01T15:24:09.099000Z",
-      "track": "My mess",
-      "track_id": "7vWAiI1ApTNL6cWKqOaat2"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 585,
+      "plays": 591,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 585,
+      "plays": 591,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 488,
-    "artists": 363,
+    "albums": 492,
+    "artists": 366,
     "days_played": 18,
     "first_day": "2026-12-15",
     "last_day": "2027-01-02",
-    "minutes": 2561.03,
-    "plays": 615,
-    "tracks": 551
+    "minutes": 2589.07,
+    "plays": 621,
+    "tracks": 555
   }
 }

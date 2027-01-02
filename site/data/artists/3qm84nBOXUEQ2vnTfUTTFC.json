@@ -1,0 +1,58 @@
+{
+  "albums": 2,
+  "best_chart_rank": 3,
+  "days_played": 3,
+  "first_played_at": "2026-12-30T01:02:17.497000Z",
+  "id": "3qm84nBOXUEQ2vnTfUTTFC",
+  "last_played_at": "2027-01-02T01:44:16.289000Z",
+  "minutes": 32.93,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 4
+    },
+    {
+      "month": "2027-01",
+      "plays": 1
+    }
+  ],
+  "name": "Guns N' Roses",
+  "peak_week": {
+    "plays": 5,
+    "week": "2026-W53"
+  },
+  "plays": 5,
+  "rank": 12,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "0CxPbTRARqKUYighiEY9Sz",
+      "name": "Use Your Illusion I",
+      "plays": 4
+    },
+    {
+      "id": "00eiw4KOJZ7eC3NBEpmH4C",
+      "name": "Use Your Illusion II",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "3YRCqOhFifThpSRFJ1VWFM",
+      "name": "November Rain",
+      "plays": 2
+    },
+    {
+      "id": "2N2yrmodOnVF10mKvItC9P",
+      "name": "Don't Cry (Original)",
+      "plays": 2
+    },
+    {
+      "id": "4JiEyzf0Md7KEFFGWDDdCr",
+      "name": "Knockin' On Heaven's Door",
+      "plays": 1
+    }
+  ],
+  "tracks": 3,
+  "weeks_on_chart": 1
+}
