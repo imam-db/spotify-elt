@@ -42,8 +42,7 @@ async function main() {
     track && card("Top track", spotifyUrl("track", track.id), track.name, `${esc(track.artist)} · ${plural(track.plays, "play")}`, true),
   ].join("");
 
-  const hours = y.hourly_plays.map((n, h) => ({ label: `${String(h).padStart(2, "0")}:00`, tick: String(h).padStart(2, "0"), value: n }));
-  barChart($("hours"), hours, { tickEvery: 3, caption: `Hour: plays by hour of day in ${year}, WIB` });
+  hourClock($("hours"), y.hourly_plays, { period: `${year}, WIB` });
   const months = y.monthly.map((m, i) => ({ label: `${MONTH_NAMES[i]} ${year}`, tick: MONTH_NAMES[i], value: m.plays }));
   barChart($("months"), months, { caption: `Month: plays per month in ${year}` });
   const newArtists = y.monthly.reduce((sum, m) => sum + m.new_artists, 0);

@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2027-01-02 | [#47](https://github.com/imam-db/spotify-elt/pull/47) | Listening clock: plays by hour on a 24-hour dial, on the overview and the year page | [Spec](docs/specs/listening-stats.md) |
 | 2027-01-02 | [#46](https://github.com/imam-db/spotify-elt/pull/46) | Seed: `origin` filled by the owner for 16 more artists | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2027-01-02 | [#45](https://github.com/imam-db/spotify-elt/pull/45) | Seed: 62 new artists; `origin` filled for 46 found by Spotify artist ID | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-31 | — | Link preview picture on every page | — |
@@ -51,6 +52,16 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2027-01-02: listening clock ([#47](https://github.com/imam-db/spotify-elt/pull/47))
+
+### Added
+- "When I listen" on the overview: every play so far on a 24-hour clock, midnight on top, with the busiest hour in the accent colour and the half from 18:00 to 06:00 shaded. It stays hidden until the next hourly run writes the numbers.
+- `hourly_plays` in `overview.json`: 24 counts in WIB, hour 0 first.
+- `site/js/clock.js`, with tests for its sums and shapes in `tests/site/clock.test.cjs`.
+
+### Changed
+- The year page shows the same clock instead of its bar chart by hour.
 
 ## 2027-01-02: origins the owner knew ([#46](https://github.com/imam-db/spotify-elt/pull/46))
 

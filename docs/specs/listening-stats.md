@@ -78,7 +78,7 @@ Status: built in #18 on the API plays. `int_plays` was created here, ahead of ph
 
 The export is split by page, so each page fetches only what it shows:
 
-- `data/overview.json`: totals, period rankings, recent plays, the current weekly chart, streaks.
+- `data/overview.json`: totals, plays per hour of day over all plays (#47), period rankings, recent plays, the current weekly chart, streaks.
 - `data/recent.json`: the last 100 plays, each with its play time.
 - `data/charts/YYYY-Www.json`: one weekly chart per file, each covering the 52 most recent weeks.
 - `data/artists/<artist_id>.json`: one per artist with at least 5 plays.
@@ -127,4 +127,5 @@ Mock-ups come first, for approval. The direction:
 - Links: an artist with a page links to it, and every other name opens on Spotify, as do all albums and tracks (ADR 0007).
 - Album art shows a tinted square with the album's first letter until the catalog adds `image` URLs. Covers then render as `<img>` at their rendered size, lazy-loaded, never cropped.
 - Period tabs follow the ARIA tabs pattern (arrow keys, Home, End), and the period is kept in `?period=`.
+- **Listening clock (#47):** `js/clock.js` draws plays per hour on a 24-hour dial, on the overview (all plays, whatever period tab is picked) and on the year page (that year). A bar's length from the inner ring is its number of plays. Only the busiest hour takes the accent colour; on a tie the earliest hour is named and the sentence says so. The half from 18:00 to 06:00 is shaded. Every hour has a tooltip, zeros included, and a table follows. The overview keeps all plays on one clock because a 7-day period has too few plays per hour to show a habit.
 - The year page's top lists are `top_artists`, `top_albums` and `top_tracks` in `years/YYYY.json`. The plain `artists`, `albums` and `tracks` keys are counts. The first version of the export reused the same keys, and the lists overwrote the counts.

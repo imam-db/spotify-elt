@@ -421,6 +421,7 @@ def empty() -> dict[str, dict]:
                 "first_day": None,
                 "last_day": None,
             },
+            "hourly_plays": [],
             "streaks": {"current": None, "longest": None},
             "sparkline_weeks": [],
             "periods": {p: {key: [] for key in KINDS.values()} for p in PERIODS},
@@ -460,6 +461,14 @@ def build(con: duckdb.DuckDBPyConnection) -> dict[str, dict]:
 
     overview = files["overview.json"]
     overview["as_of"] = _iso_utc(totals["as_of"])
+    by_hour = {
+        int(r["played_hour"]): int(r["plays"])
+        for r in _rows(
+            con,
+            "select played_hour, count(*) as plays from intermediate.int_plays group by 1",
+        )
+    }
+    overview["hourly_plays"] = [by_hour.get(h, 0) for h in range(24)]
     overview["totals"] = {
         "plays": int(totals["plays"]),
         "minutes": _num(totals["minutes"]),
