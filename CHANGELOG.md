@@ -54,13 +54,15 @@ Notable changes to spotify-elt, newest first.
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## Not released: new look, stages 1 to 3 (branch `feat/record-home`)
+## Not released: new look, stages 1 to 4 (branch `feat/record-home`)
 
 ### Added
 - The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. On wide screens the record takes nearly the full width. A lamp follows the pointer, a dot names its song on a card, and "Play the day" turns 24 hours into 26 seconds of music box.
 - `record.json`: every play of the last 30 days with its minute, track and origin.
 - `site/js/record.js` and `site/record.css`, with tests in `tests/site/record.test.cjs`; the Spotify logo in black for light pages.
 - Albums without artwork are drawn as records with their rank on the label.
+- The Archivo font files and their licence in `site/fonts/`, kept by browsers for a year (`site/_headers`), with a test that no page asks Google for a font.
+- `tools/link-preview.html`, which draws the picture for shared links with the site's own record.
 - ADR 0014 on the site's own look, its spec with four stages, and the approved sample in `tools/style-sample.html`.
 
 ### Changed
@@ -70,6 +72,8 @@ Notable changes to spotify-elt, newest first.
 - `site/styles.css` is written again: one palette and one typeface (Archivo) for every page, as full-width yellow, blue and black blocks. The green on black and the three DM typefaces are gone.
 - Charts, artists, artist, year, pipeline and 404 use the new look. The artist index is a festival poster: the more plays, the larger the name.
 - Weekly chart on a phone: peak and weeks sit under the artist's name instead of squeezing it.
+- Shared links show the record (`site/preview.png`) instead of a bar chart of hours. Like the old one, it is a still picture from real plays and names no song.
+- Pages no longer call Google's font servers.
 
 ### Fixed
 - Text in the bar charts shrank to a few pixels on a phone. The charts are now drawn at the width they are shown at.

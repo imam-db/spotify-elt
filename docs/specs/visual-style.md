@@ -1,6 +1,6 @@
 # Visual style
 
-Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). On the branch `feat/record-home`, stages 1 (version A below) and 2 are approved, and stage 3 is built and waits for the owner's verdict. Not tested on a phone yet. Nothing on the live site has changed.
+Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). On the branch `feat/record-home`, stages 1 (version A below), 2 and 3 are approved. Stage 4 is built except for the card on vvizh.com, which needs the live site. Not tested on a phone yet. Nothing on the live site has changed.
 
 ## Aim
 
@@ -51,7 +51,7 @@ Each stage is judged before the next starts. All of them stay on a branch until 
 
 1. **Home, first screen** (approved on 2 January 2027: "Pas, lanjut tahap 2"). Export `data/record.json`: the plays of the last 30 days with their time, track, artist and origin. Draw the record from it. On a phone, a tap picks the nearest play and the gaps between songs in a row stay visible. Without WebGL2, show the listening clock (#47).
 2. **Home, the rest** (approved on 2 January 2027: "Pas, lanjut tahap 3"). The page follows the object: a yellow sleeve, a pale blue label with what was played in the chosen period, and black vinyl with the weekly chart and the last songs. The four totals became one sentence. Origin colours always sit on black, as on the record. An album without artwork is drawn as a record with its rank on the label; artwork, once the catalog has it, is shown whole (ADR 0007). The listening clock left the home page, since the record shows the same hours, and stays only as the fallback. Shared rules are in `site/styles.css`.
-3. **The other pages** (built, waiting for the verdict). `styles.css` was written again for the new look, so the old one is gone. Every page opens on yellow with one very large word or name, then goes on in blue and black blocks:
+3. **The other pages** (approved on 2 January 2027: "Pas, lanjut tahap 4"). `styles.css` was written again for the new look, so the old one is gone. Every page opens on yellow with one very large word or name, then goes on in blue and black blocks:
    - **Charts:** the week number, the artist chart on black, albums and tracks on blue. On a phone the peak and the weeks sit under the name.
    - **Artists:** a festival poster. Three headliners, then names in three smaller sizes, in order of plays.
    - **Artist:** the name as large as its longest word allows, six totals, plays by month, top tracks and albums.
@@ -59,9 +59,10 @@ Each stage is judged before the next starts. All of them stay on a branch until 
    - **Pipeline:** the six steps on one line, the hourly slots on black (pale blue on time, amber made up, outlines for missed and failed), the dbt checks on blue.
    - **404 and unknown artist:** a record with 404 on its label.
    Bar charts are drawn at the width they are shown at, so their text keeps its size on a phone. Text has a contrast of at least 5.9:1 and chart marks at least 3.9:1 on their block.
-4. **Around it.** Link preview picture, and new screenshots for the card on vvizh.com.
-
-To make: the black Spotify logo, a fallback picture of the record for link previews, and the Archivo font files served from the site itself.
+4. **Around it** (built, waiting for the verdict):
+   - **Link preview.** `site/preview.png` shows the record with the last 16 days at most, the title and the Spotify logo. `tools/link-preview.html` draws it with the site's own `record.js`. It is a still picture and does not follow the hourly data. It names no song.
+   - **Font.** Archivo is served from `site/fonts/` with its licence, so a visit no longer calls Google. A page normally loads one file of 90 KB; the other two are for accented and Vietnamese letters. `site/_headers` lets browsers keep them for a year, since the version is in the file name.
+   - **Card on vvizh.com** (to do after the release). The first screen of the home page at 1200 × 720, taken once the first hourly run has written `record.json`.
 
 ## Done when
 
