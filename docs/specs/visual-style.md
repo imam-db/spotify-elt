@@ -1,6 +1,6 @@
 # Visual style
 
-Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). On the branch `feat/record-home`, stages 1 (version A below), 2 and 3 are approved. Stage 4 is built except for the card on vvizh.com, which needs the live site. Not tested on a phone yet. Nothing on the live site has changed.
+Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). Stages 1 (version A below), 2 and 3 are approved. Stage 4 is built except for the card on vvizh.com, which needs the live site. The owner asked for the release the same day ("Ya, rilis"), in #48. Not tested on a phone yet.
 
 ## Aim
 
@@ -59,7 +59,7 @@ Each stage is judged before the next starts. All of them stay on a branch until 
    - **Pipeline:** the six steps on one line, the hourly slots on black (pale blue on time, amber made up, outlines for missed and failed), the dbt checks on blue.
    - **404 and unknown artist:** a record with 404 on its label.
    Bar charts are drawn at the width they are shown at, so their text keeps its size on a phone. Text has a contrast of at least 5.9:1 and chart marks at least 3.9:1 on their block.
-4. **Around it** (built, waiting for the verdict):
+4. **Around it** (released on 2 January 2027: "Ya, rilis"):
    - **Link preview.** `site/preview.png` shows the record with the last 16 days at most, the title and the Spotify logo. `tools/link-preview.html` draws it with the site's own `record.js`. It is a still picture and does not follow the hourly data. It names no song.
    - **Font.** Archivo is served from `site/fonts/` with its licence, so a visit no longer calls Google. A page normally loads one file of 90 KB; the other two are for accented and Vietnamese letters. `site/_headers` lets browsers keep them for a year, since the version is in the file name.
    - **Card on vvizh.com** (to do after the release). The first screen of the home page at 1200 × 720, taken once the first hourly run has written `record.json`.

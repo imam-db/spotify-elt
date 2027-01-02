@@ -4,7 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
-| 2027-01-02 | not released | New look, stage 1: the home page opens with the last 30 days as a lit vinyl record | [Spec](docs/specs/visual-style.md), [ADR 0014](docs/adr/0014-a-lit-record-as-the-site-look.md) |
+| 2027-01-02 | [#48](https://github.com/imam-db/spotify-elt/pull/48) | New look for the whole site: the home page opens with the last 30 days as a lit vinyl record | [Spec](docs/specs/visual-style.md), [ADR 0014](docs/adr/0014-a-lit-record-as-the-site-look.md) |
 | 2027-01-02 | [#47](https://github.com/imam-db/spotify-elt/pull/47) | Listening clock: plays by hour on a 24-hour dial, on the overview and the year page | [Spec](docs/specs/listening-stats.md) |
 | 2027-01-02 | [#46](https://github.com/imam-db/spotify-elt/pull/46) | Seed: `origin` filled by the owner for 16 more artists | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2027-01-02 | [#45](https://github.com/imam-db/spotify-elt/pull/45) | Seed: 62 new artists; `origin` filled for 46 found by Spotify artist ID | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -54,7 +54,7 @@ Notable changes to spotify-elt, newest first.
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## Not released: new look, stages 1 to 4 (branch `feat/record-home`)
+## 2027-01-02: new look ([#48](https://github.com/imam-db/spotify-elt/pull/48))
 
 ### Added
 - The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. On wide screens the record takes nearly the full width. A lamp follows the pointer, a dot names its song on a card, and "Play the day" turns 24 hours into 26 seconds of music box.
