@@ -59,6 +59,15 @@ function renderAngles(data, period) {
     .join("");
 }
 
+// All plays on one clock, whatever period is picked above. Hidden until the export has it.
+function renderHours(data) {
+  if (!data.hourly_plays?.length) return;
+  const since = fmtDay(data.totals.first_day, { day: "numeric", month: "short", year: "numeric" });
+  $("hours-sec").hidden = false;
+  $("n-hours").textContent = `All plays since ${since}, WIB`;
+  hourClock($("hours"), data.hourly_plays, { period: `all plays since ${since}, WIB` });
+}
+
 function renderTabs(onPick, current) {
   const box = $("tabs");
   box.innerHTML = PERIODS.map(
@@ -143,6 +152,7 @@ async function main() {
     renderPeriod(data, pages, moves, next);
   }, period);
   renderPeriod(data, pages, moves, period);
+  renderHours(data);
   renderChart(data.chart, pages);
   renderRecent(data, pages);
   $("content").hidden = false;

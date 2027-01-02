@@ -136,6 +136,19 @@ img.cover { display: block; width: 100%; height: auto; padding: 0; object-fit: c
 .figure .bar.hollow.on { fill: none; stroke: var(--accent); }
 .figure .hit { fill: transparent; }
 details { margin-top: 16px; }
+/* The listening clock: one hue, the busiest hour in the accent, the night half shaded. */
+.clock-row { display: grid; grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 32px 64px; align-items: center; margin-top: 24px; }
+.clock { margin: 0; }
+.clock svg { display: block; width: 100%; height: auto; }
+.clock text { fill: var(--muted); font: 14px var(--mono); }
+.clock text.main { fill: var(--text); font-size: 16px; }
+.clock text.big { fill: var(--text); font: 400 32px var(--serif); }
+.clock .night { fill: var(--cover); }
+.clock .rim { fill: none; stroke: var(--border); stroke-dasharray: 3 4; }
+.clock .wedge { fill: var(--series); }
+.clock .wedge.peak { fill: var(--accent); }
+.clock .wedge.on { fill: var(--text); }
+.clock .hit { fill: transparent; }
 summary { cursor: pointer; font: 13px var(--mono); color: var(--text-2); }
 .plain { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 14px; }
 .plain th, .plain td { padding: 6px 12px 6px 0; border-bottom: 1px solid var(--grid); text-align: left; }
@@ -231,6 +244,7 @@ summary { cursor: pointer; font: 13px var(--mono); color: var(--text-2); }
 
 @media (max-width: 720px) {
   .wrap { padding: 0 20px; }
+  .clock-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .hero { gap: 28px; padding-block: 28px 32px; }
   .stats { --n: 2 !important; }
   .stats dd { font-size: 2.25rem; }

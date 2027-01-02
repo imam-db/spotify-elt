@@ -147,6 +147,7 @@ def test_chart_movement(files):
 def test_overview_periods_end_at_the_latest_play(files):
     overview = files["overview.json"]
     assert overview["totals"]["plays"] == 15
+    assert overview["hourly_plays"] == [15 if h == 12 else 0 for h in range(24)]
     seven = overview["periods"]["7d"]["artists"]
     assert [(a["id"], a["plays"]) for a in seven] == [("bad-id!", 5), ("artA", 2)]
     everything = overview["periods"]["all"]["artists"]

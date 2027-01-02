@@ -22,6 +22,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
     <script src="/js/common.js" defer></script>
+    <script src="/js/clock.js" defer></script>
     <script src="/js/overview.js" defer></script>
   </head>
   <body>
@@ -88,6 +89,11 @@
             <div class="head"><h2>Top tracks</h2><span class="note" id="n-tracks"></span></div>
             <div id="tracks"></div>
           </div>
+        </section>
+
+        <section class="section" id="hours-sec" aria-labelledby="h-hours" style="padding-bottom: 0" hidden>
+          <div class="head"><h2 id="h-hours">When I listen</h2><span class="note" id="n-hours"></span></div>
+          <div id="hours"></div>
         </section>
 
         <section class="cols section">
