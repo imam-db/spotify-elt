@@ -1,0 +1,4678 @@
+{
+  "first_day": "2026-12-15",
+  "last_day": "2027-01-02",
+  "plays": [
+    "0 686 0",
+    "0 691 1",
+    "0 696 2",
+    "0 700 3",
+    "0 705 4",
+    "0 710 5",
+    "0 713 6",
+    "0 719 7",
+    "0 724 8",
+    "0 729 9",
+    "0 733 10",
+    "0 738 11",
+    "0 742 12",
+    "0 747 13",
+    "0 751 14",
+    "0 755 15",
+    "0 760 16",
+    "0 766 17",
+    "0 770 18",
+    "0 775 19",
+    "0 778 20",
+    "0 783 21",
+    "0 787 22",
+    "0 791 23",
+    "0 795 24",
+    "0 796 25",
+    "0 799 5",
+    "0 803 6",
+    "0 808 7",
+    "0 812 8",
+    "2 837 26",
+    "2 840 27",
+    "2 845 28",
+    "2 851 29",
+    "2 857 30",
+    "2 862 31",
+    "2 866 32",
+    "2 871 33",
+    "2 876 34",
+    "2 880 35",
+    "2 884 36",
+    "2 888 37",
+    "2 892 38",
+    "2 897 39",
+    "2 902 40",
+    "2 908 41",
+    "2 912 42",
+    "2 917 43",
+    "2 921 44",
+    "2 924 45",
+    "2 929 46",
+    "2 933 47",
+    "2 936 48",
+    "2 944 49",
+    "2 948 50",
+    "2 952 51",
+    "2 959 52",
+    "2 963 53",
+    "2 966 54",
+    "2 970 55",
+    "2 974 56",
+    "2 980 57",
+    "2 1203 58",
+    "2 1207 59",
+    "2 1212 60",
+    "2 1216 61",
+    "2 1221 62",
+    "2 1224 63",
+    "2 1229 64",
+    "2 1234 65",
+    "2 1237 66",
+    "2 1242 67",
+    "2 1246 68",
+    "2 1251 69",
+    "2 1255 70",
+    "2 1259 71",
+    "2 1265 72",
+    "2 1270 73",
+    "2 1274 74",
+    "2 1280 75",
+    "2 1284 76",
+    "2 1289 77",
+    "2 1295 78",
+    "2 1299 79",
+    "2 1304 31",
+    "2 1308 80",
+    "2 1313 81",
+    "2 1317 82",
+    "2 1321 83",
+    "2 1325 84",
+    "2 1330 85",
+    "2 1334 48",
+    "2 1339 86",
+    "2 1343 87",
+    "2 1347 88",
+    "2 1351 89",
+    "2 1355 90",
+    "2 1360 28",
+    "2 1365 91",
+    "2 1370 92",
+    "2 1374 93",
+    "2 1377 94",
+    "3 838 9",
+    "3 842 95",
+    "3 845 96",
+    "3 849 97",
+    "3 854 98",
+    "3 858 99",
+    "3 862 100",
+    "3 866 101",
+    "3 869 102",
+    "3 872 103",
+    "3 884 104",
+    "3 904 105",
+    "3 907 106",
+    "3 930 107",
+    "3 1229 108",
+    "3 1234 109",
+    "3 1240 110",
+    "3 1247 111",
+    "3 1249 112",
+    "3 1252 113",
+    "3 1258 114",
+    "3 1291 115",
+    "4 399 116",
+    "4 404 117",
+    "4 408 118",
+    "4 412 119",
+    "4 416 120",
+    "4 435 121",
+    "4 467 121",
+    "4 471 122",
+    "4 474 123",
+    "4 484 124",
+    "4 490 125",
+    "4 494 126",
+    "4 498 127",
+    "4 506 128",
+    "4 628 129",
+    "4 632 130",
+    "4 636 131",
+    "4 638 132",
+    "4 647 133",
+    "4 655 134",
+    "4 658 135",
+    "4 662 136",
+    "4 667 137",
+    "4 672 138",
+    "4 675 139",
+    "4 678 140",
+    "4 682 141",
+    "4 683 142",
+    "4 687 143",
+    "4 698 144",
+    "4 942 145",
+    "4 947 146",
+    "4 951 147",
+    "4 955 148",
+    "4 960 149",
+    "4 971 150",
+    "4 1063 151",
+    "4 1066 152",
+    "4 1070 153",
+    "4 1074 154",
+    "4 1077 155",
+    "4 1080 156",
+    "4 1085 157",
+    "4 1089 158",
+    "4 1092 159",
+    "4 1096 160",
+    "4 1100 161",
+    "4 1104 162",
+    "4 1108 163",
+    "4 1111 164",
+    "4 1116 165",
+    "4 1120 166",
+    "4 1122 167",
+    "4 1127 168",
+    "4 1132 169",
+    "4 1136 170",
+    "4 1139 171",
+    "4 1145 172",
+    "4 1150 173",
+    "4 1154 174",
+    "4 1157 175",
+    "4 1162 176",
+    "4 1166 177",
+    "4 1170 178",
+    "4 1174 179",
+    "4 1177 180",
+    "4 1182 181",
+    "4 1186 182",
+    "4 1190 183",
+    "4 1194 184",
+    "4 1197 185",
+    "4 1202 186",
+    "4 1205 187",
+    "4 1210 188",
+    "4 1214 189",
+    "4 1219 190",
+    "4 1222 191",
+    "4 1227 192",
+    "4 1231 193",
+    "4 1234 194",
+    "4 1237 195",
+    "4 1241 196",
+    "4 1244 197",
+    "4 1248 198",
+    "4 1251 199",
+    "4 1254 200",
+    "4 1257 200",
+    "4 1260 197",
+    "4 1272 201",
+    "5 311 202",
+    "5 316 203",
+    "5 320 204",
+    "5 324 205",
+    "5 329 206",
+    "5 333 207",
+    "5 336 208",
+    "5 340 209",
+    "5 345 210",
+    "5 351 211",
+    "5 356 212",
+    "5 360 213",
+    "5 363 214",
+    "5 367 215",
+    "5 371 216",
+    "5 374 217",
+    "5 378 218",
+    "5 383 219",
+    "5 387 220",
+    "5 391 221",
+    "5 394 222",
+    "5 407 223",
+    "5 1035 224",
+    "5 1039 225",
+    "5 1044 226",
+    "5 1047 227",
+    "5 1055 228",
+    "5 1058 229",
+    "5 1061 230",
+    "5 1063 231",
+    "5 1067 232",
+    "5 1071 233",
+    "5 1139 234",
+    "5 1171 235",
+    "5 1175 236",
+    "5 1179 237",
+    "5 1184 238",
+    "5 1187 239",
+    "5 1191 240",
+    "5 1196 241",
+    "5 1202 242",
+    "5 1206 243",
+    "5 1211 244",
+    "5 1214 245",
+    "5 1216 246",
+    "5 1221 247",
+    "5 1225 248",
+    "5 1230 249",
+    "5 1234 250",
+    "5 1240 251",
+    "5 1245 252",
+    "5 1249 253",
+    "5 1253 254",
+    "5 1258 255",
+    "5 1262 256",
+    "5 1267 257",
+    "5 1272 30",
+    "5 1277 258",
+    "5 1281 259",
+    "5 1286 260",
+    "5 1290 36",
+    "5 1294 261",
+    "5 1307 26",
+    "6 738 262",
+    "6 741 263",
+    "6 747 264",
+    "6 750 265",
+    "6 753 266",
+    "6 758 267",
+    "6 763 268",
+    "6 774 269",
+    "6 919 269",
+    "6 981 270",
+    "6 983 271",
+    "6 987 272",
+    "6 991 273",
+    "6 996 274",
+    "6 999 275",
+    "6 1002 276",
+    "6 1006 277",
+    "6 1019 278",
+    "6 1138 44",
+    "6 1144 279",
+    "6 1148 280",
+    "6 1151 281",
+    "6 1157 282",
+    "6 1163 283",
+    "6 1168 284",
+    "6 1171 285",
+    "6 1176 286",
+    "6 1188 287",
+    "7 669 288",
+    "7 673 289",
+    "7 675 290",
+    "7 679 291",
+    "7 682 292",
+    "7 686 293",
+    "7 689 294",
+    "7 692 295",
+    "7 694 296",
+    "7 698 297",
+    "7 702 298",
+    "7 705 299",
+    "7 708 300",
+    "7 712 301",
+    "7 715 302",
+    "7 719 303",
+    "7 731 304",
+    "7 753 305",
+    "7 1256 306",
+    "7 1260 307",
+    "7 1263 308",
+    "7 1266 309",
+    "7 1272 310",
+    "7 1276 311",
+    "7 1280 312",
+    "7 1284 313",
+    "7 1288 314",
+    "7 1292 315",
+    "7 1296 316",
+    "7 1299 317",
+    "7 1303 318",
+    "7 1306 319",
+    "7 1310 320",
+    "7 1314 321",
+    "7 1318 322",
+    "7 1322 323",
+    "7 1327 324",
+    "7 1331 325",
+    "7 1335 326",
+    "7 1339 327",
+    "7 1342 328",
+    "7 1346 107",
+    "7 1350 329",
+    "7 1353 330",
+    "8 296 331",
+    "8 737 111",
+    "8 741 332",
+    "8 746 333",
+    "8 750 334",
+    "8 755 335",
+    "8 761 336",
+    "8 765 337",
+    "8 772 338",
+    "8 778 339",
+    "8 785 340",
+    "8 789 341",
+    "8 795 342",
+    "8 801 343",
+    "8 808 344",
+    "8 812 345",
+    "8 815 346",
+    "8 829 347",
+    "8 1201 348",
+    "8 1206 349",
+    "8 1208 350",
+    "8 1212 351",
+    "8 1217 352",
+    "8 1221 353",
+    "8 1225 354",
+    "8 1229 355",
+    "8 1232 356",
+    "8 1237 357",
+    "8 1241 358",
+    "8 1245 359",
+    "8 1249 360",
+    "8 1252 361",
+    "8 1258 362",
+    "8 1263 363",
+    "8 1268 364",
+    "8 1273 365",
+    "8 1287 366",
+    "9 461 366",
+    "9 468 367",
+    "9 472 368",
+    "9 476 369",
+    "9 480 370",
+    "9 484 371",
+    "9 489 372",
+    "9 494 373",
+    "9 498 374",
+    "9 503 375",
+    "9 508 376",
+    "9 511 377",
+    "9 516 378",
+    "9 521 379",
+    "9 526 380",
+    "9 530 381",
+    "9 534 382",
+    "9 539 83",
+    "9 543 383",
+    "9 547 384",
+    "9 551 385",
+    "9 555 386",
+    "9 560 387",
+    "9 565 388",
+    "9 572 389",
+    "9 578 58",
+    "9 583 31",
+    "9 588 390",
+    "9 607 237",
+    "9 769 391",
+    "9 774 392",
+    "9 778 393",
+    "9 782 394",
+    "9 787 395",
+    "9 791 396",
+    "9 796 397",
+    "9 800 398",
+    "9 805 235",
+    "9 811 399",
+    "9 815 400",
+    "9 820 401",
+    "9 826 402",
+    "9 831 403",
+    "9 836 238",
+    "9 842 404",
+    "9 847 405",
+    "9 881 406",
+    "10 1061 407",
+    "10 1064 408",
+    "10 1067 409",
+    "10 1070 410",
+    "10 1077 411",
+    "10 1082 412",
+    "10 1086 413",
+    "10 1105 414",
+    "11 1241 415",
+    "11 1246 416",
+    "11 1252 417",
+    "11 1257 418",
+    "11 1261 419",
+    "11 1265 420",
+    "11 1278 421",
+    "12 393 422",
+    "12 402 423",
+    "12 406 424",
+    "12 410 425",
+    "12 413 426",
+    "12 418 427",
+    "12 423 428",
+    "12 427 429",
+    "12 433 430",
+    "12 438 431",
+    "12 442 432",
+    "12 446 433",
+    "12 450 39",
+    "12 453 389",
+    "13 394 434",
+    "13 399 435",
+    "13 403 436",
+    "13 408 437",
+    "13 412 438",
+    "13 416 439",
+    "13 419 440",
+    "13 423 441",
+    "13 429 442",
+    "13 435 443",
+    "13 438 444",
+    "13 442 445",
+    "13 446 446",
+    "13 450 447",
+    "13 454 448",
+    "13 458 449",
+    "13 463 450",
+    "13 468 451",
+    "13 472 452",
+    "13 477 453",
+    "13 481 454",
+    "13 486 455",
+    "13 490 456",
+    "13 494 457",
+    "13 499 458",
+    "13 502 459",
+    "13 507 460",
+    "13 510 461",
+    "13 594 462",
+    "13 595 463",
+    "13 596 464",
+    "13 606 465",
+    "13 610 466",
+    "13 614 467",
+    "13 617 468",
+    "13 620 469",
+    "13 625 470",
+    "13 628 471",
+    "13 633 472",
+    "13 638 473",
+    "13 642 474",
+    "13 648 475",
+    "13 650 476",
+    "13 651 477",
+    "14 429 448",
+    "14 433 447",
+    "14 438 437",
+    "14 442 435",
+    "14 446 478",
+    "14 450 441",
+    "14 454 439",
+    "14 458 452",
+    "14 462 438",
+    "14 465 440",
+    "14 469 444",
+    "14 472 436",
+    "14 477 446",
+    "14 481 479",
+    "14 485 459",
+    "14 491 450",
+    "14 495 449",
+    "14 499 460",
+    "14 503 454",
+    "14 508 443",
+    "14 511 434",
+    "14 515 445",
+    "14 520 455",
+    "14 524 456",
+    "15 466 480",
+    "15 468 481",
+    "15 473 482",
+    "15 482 483",
+    "15 486 484",
+    "15 519 484",
+    "15 523 485",
+    "15 527 486",
+    "15 532 487",
+    "15 534 488",
+    "15 538 489",
+    "15 542 490",
+    "15 545 491",
+    "15 550 492",
+    "15 556 493",
+    "15 561 494",
+    "15 567 495",
+    "15 571 496",
+    "15 575 497",
+    "15 581 498",
+    "15 585 499",
+    "15 589 500",
+    "15 593 501",
+    "15 597 502",
+    "15 601 503",
+    "15 607 504",
+    "15 612 505",
+    "15 615 45",
+    "15 619 506",
+    "15 624 507",
+    "15 629 508",
+    "15 636 509",
+    "15 641 510",
+    "15 644 511",
+    "15 649 512",
+    "15 654 513",
+    "15 659 514",
+    "15 663 515",
+    "15 668 516",
+    "15 727 517",
+    "16 931 517",
+    "16 936 518",
+    "16 941 519",
+    "16 947 29",
+    "16 957 520",
+    "17 892 35",
+    "17 897 521",
+    "17 901 240",
+    "17 905 522",
+    "17 909 523",
+    "17 912 524",
+    "17 1256 525",
+    "17 1259 526",
+    "17 1263 527",
+    "17 1267 528",
+    "17 1270 529",
+    "17 1274 312",
+    "17 1278 530",
+    "17 1281 531",
+    "17 1284 106",
+    "17 1287 532",
+    "17 1290 533",
+    "17 1294 534",
+    "17 1299 535",
+    "17 1301 536",
+    "17 1305 537",
+    "17 1308 538",
+    "17 1313 313",
+    "17 1316 539",
+    "17 1320 307",
+    "17 1325 540",
+    "17 1328 317",
+    "17 1331 328",
+    "17 1334 541",
+    "17 1338 542",
+    "17 1341 543",
+    "17 1344 288",
+    "17 1347 544",
+    "17 1360 545",
+    "18 485 270",
+    "18 489 546",
+    "18 493 547",
+    "18 498 548",
+    "18 502 549",
+    "18 505 550",
+    "18 510 220",
+    "18 524 483",
+    "18 959 551",
+    "18 963 552",
+    "18 967 9",
+    "18 970 553",
+    "18 973 554",
+    "18 977 555",
+    "18 982 244",
+    "18 986 556",
+    "18 990 557",
+    "18 993 558",
+    "18 997 559",
+    "18 1001 560",
+    "18 1005 561",
+    "18 1010 352",
+    "18 1014 49",
+    "18 1018 263",
+    "18 1022 562",
+    "18 1026 563",
+    "18 1030 332",
+    "18 1034 564",
+    "18 1038 565",
+    "18 1042 337",
+    "18 1049 367",
+    "18 1053 348",
+    "18 1057 182",
+    "18 1061 566",
+    "18 1066 567",
+    "18 1070 568",
+    "18 1074 196",
+    "18 1077 366",
+    "18 1081 569",
+    "18 1084 462",
+    "18 1088 570",
+    "18 1093 571",
+    "18 1096 111",
+    "18 1100 572",
+    "18 1103 368",
+    "18 1107 47",
+    "18 1110 152",
+    "18 1114 171",
+    "18 1117 361"
+  ],
+  "schema_version": 2,
+  "timezone": "Asia/Jakarta",
+  "tracks": [
+    {
+      "artist": "Fabio Asher",
+      "artist_id": "6FTLayBxjkQeanFdUusk1I",
+      "id": "1JY28TB6eJHaPw4dhTKWze",
+      "name": "Since I Found You",
+      "origin": "local"
+    },
+    {
+      "artist": "Tatjana Saphira",
+      "artist_id": "3HOa5hXtbHiiWZmMVmRatl",
+      "id": "71clx8rX1OPSHUpdaH5Bwa",
+      "name": "Kemanakah Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Skastra",
+      "artist_id": "29sYgtFF2sRAVbzZ64rbkB",
+      "id": "6fG1SaZo1nFbcZQRU95rUs",
+      "name": "Oh Malam",
+      "origin": "local"
+    },
+    {
+      "artist": "Neo Funk Therapy",
+      "artist_id": "1cc0WUSacEoEBKgJagvZq9",
+      "id": "1azkTvPUSLkS7V22torHx6",
+      "name": "Kita Ke Sana - NFT Remix",
+      "origin": "local"
+    },
+    {
+      "artist": "Rio Clappy",
+      "artist_id": "16B3ICSQCPu4C6L5TEHXQe",
+      "id": "2XxZXKf4QpJAlGg8p7xHVe",
+      "name": "Belia",
+      "origin": "local"
+    },
+    {
+      "artist": "Alexa",
+      "artist_id": "19aDvXqd8iJncnUTcxy4Ge",
+      "id": "2A0O5BDYaSrrEcDKvF9Aoo",
+      "name": "Sampai Kapan",
+      "origin": "local"
+    },
+    {
+      "artist": "Orkes Pensil Alis",
+      "artist_id": "1AeEfjFOH9wilAH7eYeETa",
+      "id": "0UymVZCHlAqzoX66OC0Qx8",
+      "name": "Mata Roda",
+      "origin": "local"
+    },
+    {
+      "artist": "Tarrarin",
+      "artist_id": "0KKh5D2k0gvbsSKwDiR00f",
+      "id": "5p1DHBFL8o3NZRJFsnE4c1",
+      "name": "Wanita",
+      "origin": "local"
+    },
+    {
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "0BunGQl83pcs99Gx6YgGNX",
+      "name": "Semesra Pesona",
+      "origin": "local"
+    },
+    {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "7GboXuQoFbERuCVdujXuHP",
+      "name": "Back to Reality",
+      "origin": "local"
+    },
+    {
+      "artist": "RAN",
+      "artist_id": "5DSVjHy2YWufmRUHBM3PLX",
+      "id": "7D4owue92VTPPMG0nNc4b5",
+      "name": "Kulakukan Semua Untukmu",
+      "origin": "local"
+    },
+    {
+      "artist": "Gabriella Fernaldi",
+      "artist_id": "5zGnoscN1lVq4vWNExbDZO",
+      "id": "05IKmQI4vHtPYOyE1ohc78",
+      "name": "Jemariku",
+      "origin": "local"
+    },
+    {
+      "artist": "Traffic Jam",
+      "artist_id": "1CNVTPOO0uV2uXIILfHMPM",
+      "id": "4Z4yvYpa8Ek9KkHzGyzFo1",
+      "name": "Untuk Apa?",
+      "origin": "local"
+    },
+    {
+      "artist": "Yovie Widianto",
+      "artist_id": "7Ln5yumFjHCkeZ8bAzHUcp",
+      "id": "2csojibYw7PNHidPfgiZ3K",
+      "name": "Janji Di Atas Ingkar (Mendua)",
+      "origin": "local"
+    },
+    {
+      "artist": "DEABDIL",
+      "artist_id": "0DdKmEBoSQuTWY9Mo2EQm2",
+      "id": "2OWqiT4J3WDvd5gTirnXm3",
+      "name": "( bukan ) pandangan pertama",
+      "origin": "local"
+    },
+    {
+      "artist": "Owen Krisnadi",
+      "artist_id": "0TKDsPGN5WLpKesq2R5atk",
+      "id": "5qFH6WnA0oPNDZlva0U2pO",
+      "name": "Aku Mencoba",
+      "origin": "local"
+    },
+    {
+      "artist": "Basboi",
+      "artist_id": "0mmlthXmJKSeIhvmXso3z9",
+      "id": "5jSsYb2otlowbQELi1HHmc",
+      "name": "Bismillah",
+      "origin": "local"
+    },
+    {
+      "artist": "Al-Ghazali",
+      "artist_id": "574Sftrqpo7OKHWPXprSMx",
+      "id": "1ltqjgdkalJm0ZYtmj4eSP",
+      "name": "Kisah Kehidupan",
+      "origin": "local"
+    },
+    {
+      "artist": "Salma Salsabil",
+      "artist_id": "1y46m0kIaKwnodL0ElvQIs",
+      "id": "6UJFGCz35aKNBt4m8X9xWd",
+      "name": "Jenuh Tapi Butuh",
+      "origin": "local"
+    },
+    {
+      "artist": "Ahmad Abdul",
+      "artist_id": "7LISjRSYAaiWJsuqY4wez7",
+      "id": "7t5LCgZkSlwt5xhma7oDZX",
+      "name": "Setelah Sekian Lama",
+      "origin": "local"
+    },
+    {
+      "artist": "Dina",
+      "artist_id": "1xDaRoX2eqLbaQYoZwxX7Y",
+      "id": "4cn024QVTjS5ZCFsJCBjCO",
+      "name": "Tanjung Perak",
+      "origin": "local"
+    },
+    {
+      "artist": "Aaliyah Massaid",
+      "artist_id": "6gSGaTsik09nJP5sfJPel1",
+      "id": "3g5bX1MK3utWUZFEdSkJmf",
+      "name": "Ulangi",
+      "origin": "local"
+    },
+    {
+      "artist": "Fatin",
+      "artist_id": "4HeEXMr62GWTKpnqEiFOkC",
+      "id": "0s1Y8BSLYknO0TXShpQgfj",
+      "name": "Jingga",
+      "origin": "local"
+    },
+    {
+      "artist": "Dipha Barus",
+      "artist_id": "0UtZ0DRiE8usRg9GyjCPCr",
+      "id": "5gpFiRxXwNTt88wOMyJVHa",
+      "name": "Money Honey (Count Me In)",
+      "origin": "local"
+    },
+    {
+      "artist": "Alfin Harce",
+      "artist_id": "42eVd9A0XjQMzlPErbPIvy",
+      "id": "1JmcvojMr3Fhg1SpynrnyT",
+      "name": "Pertama Kali",
+      "origin": "local"
+    },
+    {
+      "artist": "Rahmania Astrini",
+      "artist_id": "0e5blBgpur3Y18wS1bzXQC",
+      "id": "224atdPauEbKCbcz7a2JwK",
+      "name": "Aku Cinta Dia",
+      "origin": "local"
+    },
+    {
+      "artist": "Boomerang",
+      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+      "id": "2y9L7Aibzu9wvVUhWYERvg",
+      "name": "Kisah",
+      "origin": "local"
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "5dQqOR0NAC6k1URN007bpS",
+      "name": "Kau Yang Terindah",
+      "origin": "local"
+    },
+    {
+      "artist": "Ahmad Band",
+      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "0YXvBsyi6PWxVva36Ducsa",
+      "name": "Aku Cinta Kau dan Dia",
+      "origin": "local"
+    },
+    {
+      "artist": "Metallica",
+      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "id": "6QAsrXPnMSXIbV0yEJHlEX",
+      "name": "Nothing Else Matters - Remastered 2021",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "3OBfA30SZZcnxvunS4NtOU",
+      "name": "Mimpi",
+      "origin": "local"
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0GI6KBji23F1191IABn0FL",
+      "name": "Begitu Indah",
+      "origin": "local"
+    },
+    {
+      "artist": "T A T O",
+      "artist_id": "2IJ8oh3Gh6pX8RSJ4mLo2U",
+      "id": "2QhxrzDmyZZAS4sXl7jNCt",
+      "name": "Satu Senyum Saja",
+      "origin": "local"
+    },
+    {
+      "artist": "dr.pm",
+      "artist_id": "6K8PNgfYdYhkfiOrBYaqWq",
+      "id": "2YgCQs02ZXcNR4Kyqxswus",
+      "name": "Damai Mimpi",
+      "origin": "local"
+    },
+    {
+      "artist": "Reza Artamevia",
+      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "3ABVIB4QRVutz31C5uGSmP",
+      "name": "Pertama",
+      "origin": "local"
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "7CmRsh8wYGHVdDdRCYPz0u",
+      "name": "Bukan Pujangga",
+      "origin": "local"
+    },
+    {
+      "artist": "Eric Martin",
+      "artist_id": "6WCm2GGhHPv9hNDbirGHKZ",
+      "id": "6RW5iCYkTOmfuDn53yqOiZ",
+      "name": "I Love The Way You Love Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Mr. Big",
+      "artist_id": "5OfhOoKunSnuubxxRML8J3",
+      "id": "2kj5f1eRhUFhW6K0qUwoD8",
+      "name": "Wild World",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Protonema",
+      "artist_id": "5t4mkvV2Yzx8UXFGaFOM2w",
+      "id": "1awOkg1anPlfYXPLGzi2vW",
+      "name": "Kiranya",
+      "origin": "local"
+    },
+    {
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "id": "0J7eKnQIrajXmR5VePSvTx",
+      "name": "Aku Disini Untukmu",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "62pM3uBfRYhAvJQzvJSFBQ",
+      "name": "Pagi",
+      "origin": "local"
+    },
+    {
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "3X14QAmAzGweqpmCHSjkxp",
+      "name": "Terbang",
+      "origin": "local"
+    },
+    {
+      "artist": "Bunga",
+      "artist_id": "1pELtwHOyeDM1ecKfux8Tw",
+      "id": "2cF7TjJ8gMRNq7bgJFSvKh",
+      "name": "Kasih Jangan Pergi",
+      "origin": "local"
+    },
+    {
+      "artist": "Wong",
+      "artist_id": "7v6IIFpLYnp34paTPfFGnV",
+      "id": "2WGMJlGP8tp0hJe2F4heFI",
+      "name": "Tak Ingin",
+      "origin": "local"
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "5bRMHG4XlYlbISP2EjSpx0",
+      "name": "Jatuh Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Fools Garden",
+      "artist_id": "0jRqFvRKCDryHOgrgFqsKG",
+      "id": "2epbL7s3RFV81K5UhTgZje",
+      "name": "Lemon Tree",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Arkarna",
+      "artist_id": "66HrV4IC0VbLmy0vF3sqty",
+      "id": "4zuJ2WhamXtMObfpXtwpFu",
+      "name": "So Little Time",
+      "origin": "abroad"
+    },
+    {
+      "artist": "New Radicals",
+      "artist_id": "0Grjlu7ncIuCaSYvCs9fcd",
+      "id": "5X0zqWSaSnulsbf74CrljV",
+      "name": "Someday We'll Know",
+      "origin": "abroad"
+    },
+    {
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "id": "70JTKMRMXueCMdBmvfCnPY",
+      "name": "Salah",
+      "origin": "local"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3AJwUDP919kvQ9QcozQPxg",
+      "name": "Yellow",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "1ZqHjApl3pfzwjweTfMi0g",
+      "name": "Violet Hill",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "4fzyvSu73BhGvi96p2zwjL",
+      "name": "Christmas Lights",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "4HXOBjwv2RnLpGG4xWOO6N",
+      "name": "Princess of China",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "03T4ttRCiLXST6MZjeMwmR",
+      "name": "Orphans",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "3HWDWyIqWuLsTHECx9DvXF",
+      "name": "Birds",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "1YsU8rW2u8z4F0pwOBQ4Ea",
+      "name": "feelslikeimfallinginlove - Single Version",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "2RZ8SjEJYJHZ8YCUzls77w",
+      "name": "Flags",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "31L9yLXSj6LpCFupyMV6CR",
+      "name": "Up&Up",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "4DSOQ3kfCw70iWDswduLGN",
+      "name": "Semua Tak Sama",
+      "origin": "local"
+    },
+    {
+      "artist": "Titi DJ",
+      "artist_id": "2XHFhl3jenckLAT8SWVegS",
+      "id": "3LRWiR47CbjuU7Jb2AcuVc",
+      "name": "Jangan Berhenti Mencintaiku",
+      "origin": "local"
+    },
+    {
+      "artist": "Dea Mirella",
+      "artist_id": "78i9tlFRGQDDTeWAxzEjbs",
+      "id": "5PgVQ3G4C6P4CW2n9Y3Ktc",
+      "name": "Miliki Aku",
+      "origin": "local"
+    },
+    {
+      "artist": "Reza Artamevia",
+      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "5xKovpSlp7iKLMQTwGhOaD",
+      "name": "Berharap Tak Berpisah",
+      "origin": "local"
+    },
+    {
+      "artist": "Kahitna",
+      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
+      "id": "7Ehk7Ml72Hhe4ASO2Wa16j",
+      "name": "Cerita Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "5cGvCQYsh98oklfvH6Dl0n",
+      "name": "Mengejar Matahari",
+      "origin": "local"
+    },
+    {
+      "artist": "Keenan Nasution & His Gank",
+      "artist_id": "1bA79z6y0GLpJGDUxGWRXS",
+      "id": "0LMn25FEPgSBslmq2GDcjh",
+      "name": "Nuansa Bening",
+      "origin": "local"
+    },
+    {
+      "artist": "Marcello Tahitoe",
+      "artist_id": "3Al8UPsWIzZPMApZDU9Isp",
+      "id": "1WS4gL6sXWZ832B2SKYMq2",
+      "name": "Pergi Untuk Kembali",
+      "origin": "local"
+    },
+    {
+      "artist": "Naif",
+      "artist_id": "69kihYAcQNLmqq6uJWulyP",
+      "id": "0Z3E3USDNRILRhQBwy0ljP",
+      "name": "Air & Api",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "4Guc4Epn4ZzeJlfEobL7wi",
+      "name": "Yogyakarta",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "51UJt6m37i6zpHEsASEdi7",
+      "name": "Kamulah Satu - Satunya",
+      "origin": "local"
+    },
+    {
+      "artist": "Once Mekel",
+      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
+      "id": "3v8trqA4NUcQhZLBk6jRWa",
+      "name": "Sabda Alam",
+      "origin": "local"
+    },
+    {
+      "artist": "Ratu",
+      "artist_id": "44XAmn8OQeCCeigsJuju7D",
+      "id": "47ZMWI1QLORF4wGMd9YpZa",
+      "name": "Salahkah Aku Terlalu Mencintaimu",
+      "origin": "local"
+    },
+    {
+      "artist": "Yovie & Nuno",
+      "artist_id": "3DHOtJqv0Bw65ENlK4FiSF",
+      "id": "54aLrbeFF2z98O4sbkdny1",
+      "name": "Tak Setampan Romeo",
+      "origin": "local"
+    },
+    {
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "id": "0lfIelUJKd6KktxK21o3FT",
+      "name": "Kemesraan",
+      "origin": "local"
+    },
+    {
+      "artist": "Bebi Romeo",
+      "artist_id": "4zUazOJyoPHwJcwFDL6mtJ",
+      "id": "0Sc9gR17FPe35uRtVe1rD3",
+      "name": "Bunga Terakhir",
+      "origin": "local"
+    },
+    {
+      "artist": "Andra & The Backbone",
+      "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "6y80ayvbK3OIi2pLvRY0tn",
+      "name": "Hitamku",
+      "origin": "local"
+    },
+    {
+      "artist": "Dato' Sri Siti Nurhaliza",
+      "artist_id": "5d0bxRte3J74ZXyEGRL8uU",
+      "id": "3rqpxF2ZSnlRIdb85ecaId",
+      "name": "Betapa Ku Cinta Padamu",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "6TDxFogJOtrsVVK5eNWjIP",
+      "name": "Arti Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "7LJ0zta34UcEez8sIyGfWz",
+      "name": "Pergilah Kasih",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "2kajLENh5WrHs5rllnE6fF",
+      "name": "Yogyakarta (Klakustik)",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa",
+      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "id": "4SBtl9yUdMjc8erkDiKzxG",
+      "name": "Lagu Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "2Ev8mNT9YHaUIELEKKf4ld",
+      "name": "11 Januari",
+      "origin": "local"
+    },
+    {
+      "artist": "Once Mekel",
+      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
+      "id": "7i63IvLBT5XdTtgHd9rG8k",
+      "name": "Karena Kucinta Kau",
+      "origin": "local"
+    },
+    {
+      "artist": "Andra & The Backbone",
+      "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "7FIexxwjbX5IJ9LxawSdjL",
+      "name": "Main Hati",
+      "origin": "local"
+    },
+    {
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "59l92FgZxqRAAat5pc5P09",
+      "name": "Sedari Dulu",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "5fdq6hoCr2w5KOd59yEr3J",
+      "name": "Kau Yang Kusayang",
+      "origin": "local"
+    },
+    {
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "id": "6qwfoMraQPpe9dYhx78EsO",
+      "name": "Terpesona",
+      "origin": "local"
+    },
+    {
+      "artist": "Andra & The Backbone",
+      "artist_id": "4ucwey7FxkHXkLK7jSfevU",
+      "id": "4GTl1yGggDLDtbjd8icOYI",
+      "name": "Tak Ada Yang Bisa",
+      "origin": "local"
+    },
+    {
+      "artist": "Juliette",
+      "artist_id": "3D8nTpWtMvOKTU0ovYthOj",
+      "id": "15hkZfdl2cQYQfNwqfFlpS",
+      "name": "Bukannya Aku Takut",
+      "origin": "local"
+    },
+    {
+      "artist": "Citra Scholastika",
+      "artist_id": "1jWIP5sLhDZttQeR0mPffn",
+      "id": "3MMnLUF9wFCRBCMmQIBNXM",
+      "name": "Everybody Knew",
+      "origin": "local"
+    },
+    {
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "2x7FNOlOS0ZYn0Bsv8S3FG",
+      "name": "Rahasia Perempuan",
+      "origin": "local"
+    },
+    {
+      "artist": "Iwan Fals",
+      "artist_id": "7LkkXDrBNVODZKIJlWGwbX",
+      "id": "0VEi2YozjoLjpxJkSyUXxj",
+      "name": "Yang Terlupakan",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "7yBLhTjRstDTodjeNiij6i",
+      "name": "Tak Kan Ada Cinta Yang Lain",
+      "origin": "local"
+    },
+    {
+      "artist": "Once Mekel",
+      "artist_id": "57rIw0vk3eEuJlVblR4CrE",
+      "id": "0wSoLJv6R8yrJF88iyii0z",
+      "name": "Symphoni Yang Indah - Remastered 2026",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa",
+      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "id": "3qTMi0kMvqMHiZ0vZD9Q6G",
+      "name": "Kosong",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "1b2jYMszVkouMDrlw8f1SA",
+      "name": "Satu",
+      "origin": "local"
+    },
+    {
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "id": "5drW6PGRxkE6MxttzVLNk5",
+      "name": "Secukupnya",
+      "origin": "local"
+    },
+    {
+      "artist": "Lady Gaga",
+      "artist_id": "1HY2Jd0NmPuamShAr6KMms",
+      "id": "2rbDhOo9Fh61Bbu23T2qCk",
+      "name": "Always Remember Us This Way",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Mahalini",
+      "artist_id": "3wOsYKZM0zcKNasi3I7fP4",
+      "id": "6H7lvP0NgAF39Rn3qve4Og",
+      "name": "Melawan Restu",
+      "origin": "local"
+    },
+    {
+      "artist": "raissa anggiani",
+      "artist_id": "11k3Y6uyixbyGfgPl8qZTZ",
+      "id": "7nQoDLkzCcoIpKPQt3eCdN",
+      "name": "Kau Rumahku",
+      "origin": "local"
+    },
+    {
+      "artist": "MahadewA",
+      "artist_id": "62iHk6QVt1QjJ1hsYMb5Zm",
+      "id": "7fVE7nYoeQl4Eciml52QHt",
+      "name": "Immortal Love Song",
+      "origin": "local"
+    },
+    {
+      "artist": "Afgan",
+      "artist_id": "4cgBCGxtlfap2g6jveB7du",
+      "id": "4csPgl0UlCya7pFqxEwoes",
+      "name": "Jodoh Pasti Bertemu",
+      "origin": "local"
+    },
+    {
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "id": "10nyNJ6zNy2YVYLrcwLccB",
+      "name": "No Surprises",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Donne Maula",
+      "artist_id": "5DKFj8QL05LWzVG82W29CG",
+      "id": "4snIhdHJ9q2ZNR7egVpG5v",
+      "name": "Bercinta Lewat Kata - From \"Jatuh Cinta Seperti di Film-Film\"",
+      "origin": "local"
+    },
+    {
+      "artist": "Kings of Convenience",
+      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
+      "id": "6R8agdKCfA4Poo0vnRKQKo",
+      "name": "Cayman Islands",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Monita Tahalea",
+      "artist_id": "1xQXTnhREkLm14Wvrogo1g",
+      "id": "7hUIyCWlieYBICMoa3SynY",
+      "name": "Memulai Kembali",
+      "origin": "local"
+    },
+    {
+      "artist": "WONHO",
+      "artist_id": "6pC3vnUgNVITdYMMXefi6D",
+      "id": "0ohwDadM2JJ7AmAtFUv89W",
+      "name": "Blinded By Yellow",
+      "origin": "abroad"
+    },
+    {
+      "artist": "MISTER TWO FIVE",
+      "artist_id": "3ktfXasHfUIS1KgXvjkg1o",
+      "id": "72SRtu3qWReFJhSGq0EroC",
+      "name": "mister kawasaki",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Semora",
+      "artist_id": "3wEzYDj4twhFM4WqKCcQcg",
+      "id": "6AwLOdadRBnVUre8IeBinh",
+      "name": "Sinting",
+      "origin": "local"
+    },
+    {
+      "artist": "Jonas Wall",
+      "artist_id": "2Fawi4h6lz8tvYaHRkq7fo",
+      "id": "0Y2ILiQA9YbWev5YpkzOu9",
+      "name": "Find Someone Like You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Boney James",
+      "artist_id": "1sBRcMH8DDR8Nsk2RoJmjS",
+      "id": "5qsm0eGh4vPXOOEKNrH6cX",
+      "name": "Hold On Tight",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Dave Koz",
+      "artist_id": "0ZcJXldoq09BRIMl0Qh1Vm",
+      "id": "6O4i4aMjDM7JVexa5hA3sk",
+      "name": "If Only For One Night",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "1zNXF2svmdlNxfS5XeNUgr",
+      "name": "Don't Know Why",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3oBsEd0mQKKge4HSSt5yV8",
+      "name": "Seven Years",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "1SqwLblPWSihJlNC1AK0mz",
+      "name": "Good Morning",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "11F7j5xGRbsajmUPrwkqDP",
+      "name": "It Was You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3dQGIaKFqXMaWunmfxPNjN",
+      "name": "April's Gone (with Chris Stapleton)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Panic! At The Disco",
+      "artist_id": "20JZFwl6HVl6yg8a4H3ZqK",
+      "id": "4V9UHgbaP7tXRFJ0y86507",
+      "name": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off - 2025 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Gerard Way",
+      "artist_id": "4YZ5ECfbM2xSTSQTJGBbO5",
+      "id": "28u3vSLy2OyVsZOlIAR6ba",
+      "name": "Don't Try",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Sleeping With Sirens",
+      "artist_id": "3N8Hy6xQnQv1F1XCiyGQqA",
+      "id": "4FlTTDBPpmQO08EeF8GI8V",
+      "name": "Who Are You Now",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "id": "6JmV5cyTQ934NxLY4Z0tg1",
+      "name": "(One of Those) Crazy Girls",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Muse",
+      "artist_id": "12Chz98pHFMPJEknJQMWvI",
+      "id": "0knbMPVHpFbsx38pLoYSRs",
+      "name": "Hysteria",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
+      "id": "3PrvYgv97s5U752pIpDMNf",
+      "name": "M.I.A.",
+      "origin": "abroad"
+    },
+    {
+      "artist": "My Chemical Romance",
+      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
+      "id": "7HKfrU3iuEFrKxTAfVznrG",
+      "name": "The Jetset Life Is Gonna Kill You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The All-American Rejects",
+      "artist_id": "3vAaWhdBR38Q02ohXqaNHT",
+      "id": "1kk6dap3AnDSs3p7pufUBy",
+      "name": "Stab My Back",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Neck Deep",
+      "artist_id": "2TM0qnbJH4QPhGMCdPt7fH",
+      "id": "0lgiIwUU7Y10uXfKkgXdjk",
+      "name": "In Bloom",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "id": "11I3KKHv7g2pXiuqRDabRA",
+      "name": "Give Me Novacaine / She's a Rebel",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Pierce The Veil",
+      "artist_id": "4iJLPqClelZOBCBifm8Fzv",
+      "id": "5u2FOoFhp495GIj5BJC77J",
+      "name": "Hold On Till May",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Academy Is...",
+      "artist_id": "3jwm6OBdUY5xzFiFIPhMHu",
+      "id": "5johpJIVjqU2Ki03DOA7Jr",
+      "name": "About a Girl",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "id": "0q99swv2f9L5m8JHkF3sDC",
+      "name": "Turn It Off",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "2ihCaVdNZmnHZWt0fvAM7B",
+      "name": "Little Talks",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "0NTvHRakuujdGeObYQE2Ed",
+      "name": "Skeletons",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4PQsjg2Bfm7b7OhwLsbtio",
+      "name": "This Happiness",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "2xC8hhXv0bs9idCEQLs6Un",
+      "name": "Sinking Man - The Walking Dead Soundtrack",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "6JUErtHigVLVCTKrNcgaEA",
+      "name": "The Actor",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "6DZ5EOzz715nW5UIovhIWD",
+      "name": "Wars",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "5lSsADkyQcMlmKgrPXs0ja",
+      "name": "Dream Team",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4eBJVNnyNtmw4D4bnpUk9L",
+      "name": "Numb Bears - The Cabin Sessions",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "0dGVOz8yFNtoF9TNOLv4MW",
+      "name": "Little Talks",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "310d8Vawp5kYDYrGrrTAzl",
+      "name": "King And Lionheart",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "4hIE3oiWIoevdtFMywJgOu",
+      "name": "Ordinary Creature",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "5gdyRfsh9WnlmXshalldJ4",
+      "name": "Tuna in a Can",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "7f8iBUiwio1oX5lAFwC5xI",
+      "name": "Wild Roses",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Rnjb Beats",
+      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
+      "id": "4wyjvxLxB63yJbdlcoV51C",
+      "name": "Tentang Kamu",
+      "origin": "local"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "7gyrD315yebtMgzOzjAE7u",
+      "name": "Television Love",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Of Monsters and Men",
+      "artist_id": "4dwdTW1Lfiq0cM8nBAqIIz",
+      "id": "12o5Dx6tvMTxyhqWO3BcRj",
+      "name": "Sleepwalker",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "6jGnykaS6TkWp15utXSAeI",
+      "name": "Come Away With Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Sade",
+      "artist_id": "47zz7sob9NUcODy0BTDvKx",
+      "id": "7H3ojI1BsVy0dEJENqMt1k",
+      "name": "By Your Side",
+      "origin": "abroad"
+    },
+    {
+      "artist": "RAYE",
+      "artist_id": "5KKpBU5eC2tJDzf0wmlRp2",
+      "id": "1cq6HORyFRru04fKA5PJ5Z",
+      "name": "What a Difference a Day Makes (from the Netflix Limited Series \"Black Rabbit\")",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Carla Bruni",
+      "artist_id": "1HVwzNriKEjaeE06okqSpx",
+      "id": "3sICyTPASesVzpfGc1nM2t",
+      "name": "Moon River",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "id": "1GGK81j5LaThJjnJHhfGDq",
+      "name": "Just The Way You Are",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "2MKLbFPQ3QDXpQ0KnS06Kl",
+      "name": "Those Sweet Words",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "7zkLpY72g6lKQbiHDqri1S",
+      "name": "Sunrise",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Paper Kites",
+      "artist_id": "79hrYiudVcFyyxyJW0ipTy",
+      "id": "1HMQmOWrkieKYWlFsjUP3D",
+      "name": "Bloom - Bonus Track",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "7ExSGiqt0W5xu3XoAwjnDm",
+      "name": "Time After Time (Time After Time)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Dionne Warwick",
+      "artist_id": "2JSjCHK79gdaiPWdKiNUNp",
+      "id": "6QhJngmKqelOcCc3bUiKYY",
+      "name": "What the World Needs Now (Is Love)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "id": "0JCfVb2qlq79Q479BUb0jK",
+      "name": "Alone Again (Naturally)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "57Uj1R74XAM4cSkgSWgAF7",
+      "name": "Feelin' The Same Way",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Stacey Kent",
+      "artist_id": "03EYBMnqSchCMp5D9qmFXi",
+      "id": "7a4zmOB89TE5AC3nAMwhMN",
+      "name": "What a Wonderful World",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Lake Street Dive",
+      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
+      "id": "6xsJn5g4oc2GYax11iFwCS",
+      "name": "I Want You Back",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "id": "2gs8HVC6KXOQe76XggzZH5",
+      "name": "Stand by Me - Live at the Late Show with David Letterman",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Corinne Bailey Rae",
+      "artist_id": "29WzbAQtDnBJF09es0uddn",
+      "id": "7m8PDR3PRg5lPhWMdYrktc",
+      "name": "Trouble Sleeping",
+      "origin": "abroad"
+    },
+    {
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "75zIfJpcYFYHSBMVlmdiYc",
+      "name": "Slow Dancing in a Burning Room",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Leon Bridges",
+      "artist_id": "3qnGvpP8Yth1AqSBMqON5x",
+      "id": "1Omt5bfz1tZUCqd26HxbS0",
+      "name": "Beyond",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Charlie Hunter",
+      "artist_id": "0si9BxvM2C33fAIkr1pgUc",
+      "id": "2xb1HCvRkwY0vof2Z6VMe9",
+      "name": "More Than This",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "0suRVpl5fIZVm7PuROSRsQ",
+      "name": "Thinking About You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "id": "2M9ro2krNb7nr7HSprkEgo",
+      "name": "Fast Car",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Renee Olstead",
+      "artist_id": "19B0pJt4UEl3fUijGTRzxB",
+      "id": "4bJbSERtCqK9D6DRUPMmMh",
+      "name": "A Love That Will Last",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Angelina Jordan",
+      "artist_id": "0iQDOaYEA5i9RAF0Z73iXb",
+      "id": "3pPHbJUQ7BjG7FWXn1uLcD",
+      "name": "Fly Me to the Moon - Acoustic",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Billy Joel",
+      "artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
+      "id": "06RdYCp0UxsBtWsonHfSZz",
+      "name": "Just the Way You Are",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Ray LaMontagne",
+      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
+      "id": "0OiCqRaoKK6nuSIty8zHjl",
+      "name": "Hold You in My Arms",
+      "origin": "abroad"
+    },
+    {
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "1lRmQ9D6oNYiuCXdGlKCs0",
+      "name": "Waiting On the World to Change",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "0AMKZWRgdFfGYYTxiWrwwH",
+      "name": "What Am I To You?",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bonnie Raitt",
+      "artist_id": "4KDyYWR7IpxZ7xrdYbKrqY",
+      "id": "69uJi5QsBtqlYkGURTBli8",
+      "name": "I Can't Make You Love Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "7iYvpjSQ9OuXTAMGSRiLJZ",
+      "name": "True Colors (American Tune)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Macy Gray",
+      "artist_id": "4ylR3zwA0zaapAu94fktwa",
+      "id": "5TAf4lnZCZTLlZHNZMLFLi",
+      "name": "I Try",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Kings of Convenience",
+      "artist_id": "41AbNVba2ccpmcc9QtOJE7",
+      "id": "3iQH0cryu5TRe2GMhF9ZFZ",
+      "name": "Mrs. Cold",
+      "origin": "abroad"
+    },
+    {
+      "artist": "James Taylor",
+      "artist_id": "0vn7UBvSQECKJm2817Yf1P",
+      "id": "6zV8IpLvw0tkRSVCFQJB1y",
+      "name": "You've Got a Friend - 2019 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Tracy Chapman",
+      "artist_id": "7oPgCQqMMXEXrNau5vxYZP",
+      "id": "4vDBJeeQCbhP9FaPPMsYkY",
+      "name": "Give Me One Reason",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3URb74mrpnRWY1HtTBEUKH",
+      "name": "Be Here To Love Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Damien Rice",
+      "artist_id": "14r9dR01KeBLFfylVSKCZQ",
+      "id": "5yyRH93h4Pm6tXXYTxt7ea",
+      "name": "The Blower's Daughter",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "1qzHqfvKrZWo6dVHM1dXrj",
+      "name": "Turn Me On",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Roberta Flack",
+      "artist_id": "0W498bDDNlJIrYMKXdpLHA",
+      "id": "58o1XVr12bLTOuH61FpnLP",
+      "name": "Killing Me Softly With His Song - 2025 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "John Mayer",
+      "artist_id": "0hEurMDQu99nJRq8pTxO14",
+      "id": "67ZToNMUVrEPd4LppSTjH7",
+      "name": "Gravity",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "7G86DBnh06o8lrS5FLmriW",
+      "name": "Songbird (Eva By Heart)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Ray LaMontagne",
+      "artist_id": "6DoH7ywD5BcQvjloe9OcIj",
+      "id": "24CcvMOaNniXXcxA8HjUw1",
+      "name": "I Was Born To Love You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "4ZFhVVawR0xMJ5dJFNxFRl",
+      "name": "Carry On",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Peter Malick Group",
+      "artist_id": "2KQp9h8634hhAdwmgJ3bjD",
+      "id": "4HQwRgC3tueJnqHQaLUXtf",
+      "name": "New York City",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Al Green",
+      "artist_id": "3dkbV4qihUeMsqN4vBGg93",
+      "id": "63xdwScd1Ai1GigAwQxE8y",
+      "name": "Let's Stay Together",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bill Withers",
+      "artist_id": "1ThoqLcyIYvZn7iWbj8fsj",
+      "id": "3M8FzayQWtkvOhqMn2V4T2",
+      "name": "Lean on Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "6Ji1sHZczmntLaTrQa1uLg",
+      "name": "Shoot The Moon",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Neil Young",
+      "artist_id": "6v8FB84lnmJs434UJf2Mrm",
+      "id": "5l9c6bJmzvftumhz4TMPgk",
+      "name": "Harvest Moon",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Donny Hathaway",
+      "artist_id": "0HU0U9kdXEHZVxUNbuQe8S",
+      "id": "4ZMofBIe1948b23GZJriAd",
+      "name": "Jealous Guy",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Inger Marie Gundersen",
+      "artist_id": "1J2TFd0Li2fs50iJBS5MOq",
+      "id": "2pzhO7ZJ3tQGnnkxI6sc5o",
+      "name": "Will you still love me tomorrow",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Diana Krall",
+      "artist_id": "5z1VAFwT35EVvCp1XlZZuL",
+      "id": "3CDHydgW0ssTh59f0jy1y3",
+      "name": "The Look Of Love",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Natalie Merchant",
+      "artist_id": "73JEBdDEFeVaOLg3y0HhBD",
+      "id": "2CA4geWmbThuxj1BDaeBfy",
+      "name": "One Fine Day - Remastered",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Elvis Costello",
+      "artist_id": "2BGRfQgtzikz1pzAD0kaEn",
+      "id": "31Tp5iKrVUayn65qhg06nE",
+      "name": "She",
+      "origin": "abroad"
+    },
+    {
+      "artist": "James Morrison",
+      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
+      "id": "6bFsQ6yOp3z5mGNkhWP0P1",
+      "name": "You Give Me Something",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Olivia Dean",
+      "artist_id": "00x1fYSGhdqScXBRpSj3DW",
+      "id": "031T6v4JIcPlkbzOrpzOnv",
+      "name": "Float",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "4cOtcRXI3a2v1gEsI1Meeo",
+      "name": "Cold Cold Heart",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Eva Cassidy",
+      "artist_id": "6fNmOWQzfOVyHLQ2UqUQew",
+      "id": "7JskklMjLX2Jhoc5XkwMZE",
+      "name": "At Last (Time After Time)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "id": "3HuLpW8NmFFO5GKY8andY2",
+      "name": "The Nearness Of You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Lake Street Dive",
+      "artist_id": "3nuc29fYGlQbIrwh4yrNWd",
+      "id": "0Sox7tv3MK5h6AkFLUPHtY",
+      "name": "Mistakes",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "6aD0LhQgOB3RTaKKRrKvQD",
+      "name": "Takkan Berpaling Cinta - 2001 Version",
+      "origin": "local"
+    },
+    {
+      "artist": "Piyu",
+      "artist_id": "5GxOy6YOaYJ9IaLSlwfoss",
+      "id": "2rXxg0zpMKkmXVi3EXHuIx",
+      "name": "Firasatku",
+      "origin": "local"
+    },
+    {
+      "artist": "Kikan Namara",
+      "artist_id": "4vKgqCyGDbbjLCerXo0AVN",
+      "id": "2Nmh9V2opJ3Y0Di6kOxY9V",
+      "name": "Serasa",
+      "origin": "local"
+    },
+    {
+      "artist": "The Rain",
+      "artist_id": "76FV2FPEhMQj3GZPIkAJP2",
+      "id": "6edeJnYoXuxmr0i6iFL08q",
+      "name": "Getir Menjadi Tawa Bila Kubersamanya",
+      "origin": "local"
+    },
+    {
+      "artist": "T.R.I.A.D",
+      "artist_id": "3gp2fVD2tUwoq42eZ7DK3l",
+      "id": "44OpxxsbGkigRXzr4b4cfg",
+      "name": "Istimewa",
+      "origin": "local"
+    },
+    {
+      "artist": "Pandawa",
+      "artist_id": "1f71HDlZ82mRPlk3PPt56V",
+      "id": "7jKvHIyMVW1L7t9gjD2cpn",
+      "name": "Batin dan Ragaku",
+      "origin": "local"
+    },
+    {
+      "artist": "noatress",
+      "artist_id": "2NkgnKEmWce7h8RPPCCg2M",
+      "id": "2h5cboR5Nsx3j0YH0hHOgW",
+      "name": "My Jiba",
+      "origin": "unknown"
+    },
+    {
+      "artist": "D’MASIV",
+      "artist_id": "1hioeMAsVwJ3bvcb9lxBpB",
+      "id": "3NtMGKYtgRfC6PSxvnluM5",
+      "name": "Tak Punya Nyali",
+      "origin": "local"
+    },
+    {
+      "artist": "Owl City",
+      "artist_id": "07QEuhtrNmmZ0zEcqE9SF6",
+      "id": "3DamFFqW32WihKkTVlwTYQ",
+      "name": "Fireflies",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "id": "2aibwv5hGXSgw7Yru8IYTO",
+      "name": "Snow (Hey Oh)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Black Eyed Peas",
+      "artist_id": "1yxSLGMDHlW21z4YXirZDS",
+      "id": "0KxU9wjCedUxSGdjuFdBDu",
+      "name": "Shut Up",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Budapest",
+      "artist_id": "5YlxkQVXVioESz27HnltnS",
+      "id": "5jJLanI6c7RVjn0yNGgh71",
+      "name": "Is This the Best It Gets?",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Jimmy Eat World",
+      "artist_id": "3Ayl7mCk0nScecqOzvNp6s",
+      "id": "6GG73Jik4jUlQCkKg9JuGO",
+      "name": "The Middle",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "id": "2nvC4i2aMo4CzRjRflysah",
+      "name": "In My Place",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Matchbox Twenty",
+      "artist_id": "3Ngh2zDBRPEriyxQDAMKd1",
+      "id": "6Bm6qUCSatPAqkQllFL7oA",
+      "name": "Unwell",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Robbie Williams",
+      "artist_id": "2HcwFjNelS49kFbfvMxQYw",
+      "id": "4w2Yq2cklbssmUtUy5Vh6H",
+      "name": "Better Man",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Fall Out Boy",
+      "artist_id": "4UXqAaa6dQYAk18Lv7PEgX",
+      "id": "29g8TANm3twLJM2oFw90uI",
+      "name": "Sugar, We're Goin Down",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "id": "6ZpVPGKuSrAYQEEkYYCAF6",
+      "name": "Tentang Hidup",
+      "origin": "local"
+    },
+    {
+      "artist": "Audioslave",
+      "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+      "id": "2xt2piJx6jlFkjS77YiqpL",
+      "name": "Like a Stone",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Secondhand Serenade",
+      "artist_id": "6eouuqqGggqDlYRV63cgPo",
+      "id": "0bJ7Fs6uqdILGFy8O7Stz7",
+      "name": "Fall For You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "00Mb3DuaIH1kjrwOku9CGU",
+      "name": "Sk8er Boi",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Paramore",
+      "artist_id": "74XFHRwlV6OrjEM0A2NCMF",
+      "id": "7hInOqJnlEayXao08yVYAn",
+      "name": "Playing God",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Iron & Wine",
+      "artist_id": "4M5nCE77Qaxayuhp3fVn4V",
+      "id": "6UIxGIqWlO5wsddY44AV1R",
+      "name": "Naked as We Came",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Band of Horses",
+      "artist_id": "0OdUWJ0sBjDrqHygGUXeCF",
+      "id": "2IvNxLl01CTAfCOA103Tgx",
+      "name": "No One's Gonna Love You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Alexi Murdoch",
+      "artist_id": "25mrbNwFzoqPWyYXLhiDRw",
+      "id": "5NwpfDSHmNc7gu23GQK5DF",
+      "name": "All My Days",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "id": "5Civg4JEWHLe2gqMG5vW6E",
+      "name": "Montezuma",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "5xEM5hIgJ1jjgcEBfpkt2F",
+      "name": "Complicated",
+      "origin": "abroad"
+    },
+    {
+      "artist": "MOD SUN",
+      "artist_id": "3u2R8st1bb6zfBqNWceRXG",
+      "id": "4nEYidcaoFBLj9veMFc0Qf",
+      "name": "Flames (feat. Avril Lavigne)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "6xF5RkVUNl7YkNapPCk2Ds",
+      "name": "Knockin' on Heaven's Door - Studio Version",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "2lHktSigIAZqf7BkA7NRS7",
+      "name": "Bois Lie (feat. Machine Gun Kelly)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "0cZDC7uxNK8lqQ3GgyvCnD",
+      "name": "Nobody's Home",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "2o0V0AATmWmCmMOAFWDuEV",
+      "name": "Let Me Go (feat. Chad Kroeger)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Avril Lavigne",
+      "artist_id": "0p4nmQO2msCgU4IF37Wi3j",
+      "id": "1yvArCvZLTHiawRdWKSAWj",
+      "name": "I’m a Mess (with YUNGBLUD)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "id": "5HA2YM7QOZDj0BCKb06skG",
+      "name": "Kuingin Kembali",
+      "origin": "local"
+    },
+    {
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "id": "1Kl3enI6gh7RLUg4RaTwn0",
+      "name": "She Wants To",
+      "origin": "local"
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "2YiMdiqqE2fWIYuwH8Djk3",
+      "name": "Mahadewi",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "6lAHOdZU7xlQmbjXDpNWxs",
+      "name": "Gerimis (Klakustik)",
+      "origin": "local"
+    },
+    {
+      "artist": "Sublime",
+      "artist_id": "0EdvGhlC1FkGItLOWQzG4J",
+      "id": "2hnMS47jN0etwvFPzYk11f",
+      "name": "Santeria",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Humania",
+      "artist_id": "1R5epBLStJFYOgdgP0UbjY",
+      "id": "764kjTp5BboOQdRY8cb4ql",
+      "name": "Bersama",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "5VsdyGSPzQkL18KKHLmZbj",
+      "name": "Kala Cinta Menggoda",
+      "origin": "local"
+    },
+    {
+      "artist": "Sheila Majid",
+      "artist_id": "6ccyDNcfDQR2yDbF3JV0xl",
+      "id": "6Q8jU793gPlIorzo7ziOv2",
+      "name": "Hadirmu",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "id": "70LcF31zb1H0PyJoS1Sx1r",
+      "name": "Creep",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Goo Goo Dolls",
+      "artist_id": "2sil8z5kiy4r76CRTXxBCA",
+      "id": "6Qyc6fS4DsZjB2mRW9DsQs",
+      "name": "Iris",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Sixpence None The Richer",
+      "artist_id": "0lJlKQvuM2Sd9DPPyUXcHg",
+      "id": "754kgU5rWscRTfvlsuEwFp",
+      "name": "Kiss Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Nirvana",
+      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
+      "id": "3BtHClmMmURD8UHF2fiyxt",
+      "name": "Sliver",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Sahara",
+      "artist_id": "2k7tmFcua8QWDMZUNPMjAq",
+      "id": "57j5HiGfZ69nCXbp8VWaGz",
+      "name": "Biarlah Sepi",
+      "origin": "local"
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "49pW7GKv7sY7FJTTNDAh8b",
+      "name": "Bermimpi",
+      "origin": "local"
+    },
+    {
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "id": "5CPjScFT4kp0qlyRNUCMrz",
+      "name": "Esok Kan Masih Ada",
+      "origin": "local"
+    },
+    {
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "id": "3k8qSv5e8ALW6tA9cpY9mm",
+      "name": "Ode To My Family - 2025 Remastered",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "6XljlXVa4RwDlmSRalfhF8",
+      "name": "Belahan Jiwa",
+      "origin": "local"
+    },
+    {
+      "artist": "Anggun",
+      "artist_id": "3ahVFszO9ucf8JQLCNQeYA",
+      "id": "3hefnaOaBImnPDGgnXYLSQ",
+      "name": "Bayang-Bayang Ilusi",
+      "origin": "local"
+    },
+    {
+      "artist": "POTRET",
+      "artist_id": "5E0ZEllVLvhodbjpK5k9s1",
+      "id": "62xgCMZyLnH7JJTSJlGiCD",
+      "name": "Terbujuk",
+      "origin": "local"
+    },
+    {
+      "artist": "Andy Liany",
+      "artist_id": "6r3MHyL0bFdOlXVcIXNS2J",
+      "id": "1S85j7oHptnHawNHuIzHgG",
+      "name": "Sanggupkah",
+      "origin": "local"
+    },
+    {
+      "artist": "Mayang Sari",
+      "artist_id": "6bhLnfkKiudS5Hyn9OErVP",
+      "id": "4LgNta7Ptccevof5zZBDkV",
+      "name": "Rasa Cintaku",
+      "origin": "local"
+    },
+    {
+      "artist": "Def Leppard",
+      "artist_id": "6H1RjVyNruCmrBEWRbD0VZ",
+      "id": "0hJnqEmo8DeMmRhh6mwAof",
+      "name": "Two Steps Behind - String / Acoustic Version",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "id": "5vw4kVuPFfAOXRB1k1HtKg",
+      "name": "Dinda, Dimana",
+      "origin": "local"
+    },
+    {
+      "artist": "Charles & Eddie",
+      "artist_id": "5rIhaCHkbFVvLJpKHWwOJD",
+      "id": "3PkvYP6223QO3xlW2THd1x",
+      "name": "Would I Lie To You?",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Mariah Carey",
+      "artist_id": "4iHNK0tOyZPYnBU7nGAgpQ",
+      "id": "6xkryXuiZU360Lngd4sx13",
+      "name": "Fantasy",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Yana Julio",
+      "artist_id": "1P5ZkOEU00s2RZrKiFRhAj",
+      "id": "2qYqhTgcbMOkYAs7SJ6QXb",
+      "name": "Selamanya Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Base Jam",
+      "artist_id": "1cmNv6nRmcxsTGv3o8PHoB",
+      "id": "0IBAoGjKwjoHCDToDvghZa",
+      "name": "Rindu",
+      "origin": "local"
+    },
+    {
+      "artist": "Riri Mestica",
+      "artist_id": "0RzC1yc3iBGr5Vqr8WHz41",
+      "id": "4HEfDVLEUYkU1XVpHZICvs",
+      "name": "Rusty Guitar 2018",
+      "origin": "local"
+    },
+    {
+      "artist": "Dreane",
+      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+      "id": "0VuFk53c4raMOONjMCvT8E",
+      "name": "Take Me",
+      "origin": "local"
+    },
+    {
+      "artist": "Ratu",
+      "artist_id": "44XAmn8OQeCCeigsJuju7D",
+      "id": "7hVEbkNPvMhhKM1R6UMnJK",
+      "name": "Semakin Hari Semakin Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Pinkan Mambo",
+      "artist_id": "0x2UsqHWuuMOm3UV4kyzpZ",
+      "id": "1qlmjwK10E5WyevBuOgT8J",
+      "name": "Kasmaran",
+      "origin": "local"
+    },
+    {
+      "artist": "Matter Mos",
+      "artist_id": "3BdGivzytiHhSHQ7VF58jL",
+      "id": "41uRMOLg22R2CgQfPiF00L",
+      "name": "Aturan Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Nora",
+      "artist_id": "6SjcUon0IVBu3SwvwyXlkb",
+      "id": "0enUXoZNWeWfeHWA6KLmqh",
+      "name": "Di Persimpangan Dilema",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Widya",
+      "artist_id": "1J5FRGnTQHfy4WLZgOP8OY",
+      "id": "6hRy885HAjfFXJXgOuaKcb",
+      "name": "Gambang Semarang",
+      "origin": "local"
+    },
+    {
+      "artist": "Danar",
+      "artist_id": "324cP6fYaUtaQiGyc2UViq",
+      "id": "3LwX0Ikils12jvt5sWsAmo",
+      "name": "Nuansa Romansa",
+      "origin": "local"
+    },
+    {
+      "artist": "Kings of Leon",
+      "artist_id": "2qk9voo8llSGYcZ6xrBzKx",
+      "id": "5VGlqQANWDKJFl0MBG3sg2",
+      "name": "Use Somebody",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Fleet Foxes",
+      "artist_id": "4EVpmkEwrLYEg6jIsiPMIb",
+      "id": "0GegHVxeozw3rdjte45Bfx",
+      "name": "White Winter Hymnal",
+      "origin": "abroad"
+    },
+    {
+      "artist": "MGMT",
+      "artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
+      "id": "3FtYbEfBqAlGO46NUDQSAt",
+      "name": "Electric Feel",
+      "origin": "abroad"
+    },
+    {
+      "artist": "fun.",
+      "artist_id": "5nCi3BB41mBaMH9gfr6Su0",
+      "id": "5rgy6ghBq1eRApCkeUdJXf",
+      "name": "We Are Young (feat. Janelle Monáe)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Radical Face",
+      "artist_id": "5EM6xJN2QNk0cL7EEm9HR9",
+      "id": "6HTVZeVQ9J6Uiq6tHESxU9",
+      "name": "Welcome Home, Son",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Death Cab for Cutie",
+      "artist_id": "0YrtvWJMgSdVrk3SfNjTbx",
+      "id": "2ndWbjiiNBEOrlfToKlABE",
+      "name": "I Will Follow You into the Dark",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Capital Cities",
+      "artist_id": "4gwpcMTbLWtBUlOijbVpuu",
+      "id": "5JVbvCHX10U2pLa5DEqGav",
+      "name": "Safe and Sound",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Hollow Coves",
+      "artist_id": "7IAFAOtc9kTYNTizhLSWM6",
+      "id": "4sDbdBjuYQVdNNB4PiHUPo",
+      "name": "Coastline",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Temper Trap",
+      "artist_id": "4W48hZAnAHVOC2c8WH8pcq",
+      "id": "1jUkHIMc7UaJQuzWe5Iop2",
+      "name": "Sweet Disposition",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Reza Artamevia",
+      "artist_id": "6ZKqWNmLTzV5kMwIh3VeVF",
+      "id": "3U8WVBu4vhuEosVEXWZCrN",
+      "name": "Cinta 'Kan Membawamu Kembali",
+      "origin": "local"
+    },
+    {
+      "artist": "M.E Voices",
+      "artist_id": "5KbHRNGU5YhwSsszd7iPsB",
+      "id": "24ETDpSetzGcvY58alp1nG",
+      "name": "Inikah Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "D'Cinnamons",
+      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
+      "id": "41c2k5itZnYZ2irOFkIEDt",
+      "name": "Kuyakin Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Andre Hehanussa",
+      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
+      "id": "32FowAZyZNaOuC64N6h9Q8",
+      "name": "Kuta Bali",
+      "origin": "local"
+    },
+    {
+      "artist": "Oppie Andaresta",
+      "artist_id": "1iMVhtvdTb9TEQ7NLM9KB9",
+      "id": "691vNcEaQ42kP6GdBUqTiP",
+      "name": "Hanya Kau Yang Bisa",
+      "origin": "local"
+    },
+    {
+      "artist": "Utha Likumahuwa",
+      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
+      "id": "1FgpaesxEW8wfOJDCEEEOg",
+      "name": "Tersiksa Lagi",
+      "origin": "local"
+    },
+    {
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "id": "6nvGrb4m89DNunTWOVHtaI",
+      "name": "Hanya Untuk-Mu",
+      "origin": "local"
+    },
+    {
+      "artist": "D'Cinnamons",
+      "artist_id": "7mW0FqPhqBN7ixFImDMEYA",
+      "id": "4DX8Ejmm8dMRklWeSnOckn",
+      "name": "Selamanya Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Nugie",
+      "artist_id": "1Oj7SCUvNSDZuRFQKeQlnq",
+      "id": "2vkCBcgqkGZniZmlAzi8JF",
+      "name": "Burung Gereja",
+      "origin": "local"
+    },
+    {
+      "artist": "Lucy Blue",
+      "artist_id": "2bhd3BPOa3430RfyyB6moo",
+      "id": "7vWAiI1ApTNL6cWKqOaat2",
+      "name": "My mess",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Zia Victoria",
+      "artist_id": "2nbcrlus9x9MaFzxi8nhNE",
+      "id": "7mFjWEYOCaolF0EafTq9yQ",
+      "name": "new year's kiss",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Leanys",
+      "artist_id": "0e1Zih19iuVEnhZPOuqL9V",
+      "id": "0OjpKgvK8Z6ChtoyTs6cP0",
+      "name": "Escape",
+      "origin": "unknown"
+    },
+    {
+      "artist": "sriyam",
+      "artist_id": "4x4yvxLpjikj9ixZAqHXE2",
+      "id": "7r79YP2R0NwFRvDGNJ3lnI",
+      "name": "false fate",
+      "origin": "unknown"
+    },
+    {
+      "artist": "dearest",
+      "artist_id": "63nfkiGvTNEHhYfTIQnNfT",
+      "id": "1YX2MrQDltSt319snb1Elh",
+      "name": "Something to Believe In",
+      "origin": "unknown"
+    },
+    {
+      "artist": "The Kid LAROI",
+      "artist_id": "2tIP7SsRs7vjIcLrU85W8J",
+      "id": "1sCi4rGpZTqajyJufnrbhb",
+      "name": "A PLACE TO GO",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Girl Group",
+      "artist_id": "4v9htNDv5ZTWn8JiMZx7S4",
+      "id": "6xB8EagkK3LUFe9w18xb80",
+      "name": "Deceptacon",
+      "origin": "abroad"
+    },
+    {
+      "artist": "CLAUDIA",
+      "artist_id": "2kUBwtoPkA9ZoJxcQUtL2P",
+      "id": "7HUTlR9mMvMzsUaC6DGpSH",
+      "name": "tell me what u came here for",
+      "origin": "abroad"
+    },
+    {
+      "artist": "MARIS",
+      "artist_id": "4s4sHVaj6CRcClZ7SFSKzE",
+      "id": "1A21VRW2dCMgJiyOljFQbV",
+      "name": "KM$",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Baby Nova",
+      "artist_id": "2dvThKiNFqpd5CVFCtJuFf",
+      "id": "71iKv8tOzcyVSRbeYAeepM",
+      "name": "...And The Band Plays On",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Aaron Rowe",
+      "artist_id": "1wskVZXoUsbxB5mBhR9Oke",
+      "id": "5I7ZR8Nk04WGoDXEmeq68k",
+      "name": "What A Life",
+      "origin": "abroad"
+    },
+    {
+      "artist": "violet",
+      "artist_id": "68OwxpDzPPFefjTPcViAf8",
+      "id": "1sFquUokpPc1Ac74XrLwju",
+      "name": "First Time",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Emei",
+      "artist_id": "7E2aQQjErJocovYFjYLzWU",
+      "id": "0IKeyxXtkLIYBNMOM4cO0n",
+      "name": "The Understudy",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Seb Torgus",
+      "artist_id": "39fzQ0Vv8BJ3J8bkf1VFUz",
+      "id": "2VFl3biwGCDj2q3i5vPmnn",
+      "name": "One Night Stand",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Ronia",
+      "artist_id": "4L4QpdKFBYczH54017Zh3Z",
+      "id": "2Oxy6BOQ67zYz2LXqnAjfx",
+      "name": "King Street",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Julia Campbell",
+      "artist_id": "0WiKqOGwY43CFTWlz23Yud",
+      "id": "7ovXa6X91yNWK1Zpse2WYs",
+      "name": "JUST ENOUGH OF YOU (TO GET ME BY)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "GUZO",
+      "artist_id": "5kYNsgbRhmiRs9FZxwaFwV",
+      "id": "3lDXbWPcHuIC0nqIpiyQk7",
+      "name": "I Hate Endings",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Friedberg",
+      "artist_id": "0lqPfG8vAR30UX3cWDbCEn",
+      "id": "5XYQSJNuTtZYcndBeWWBcy",
+      "name": "Mitsubishi",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Natalie Imbruglia",
+      "artist_id": "0dlOr0VIysztGWvU1dpjmP",
+      "id": "5oFha7qrlyy6QEV1c77VLG",
+      "name": "Darling There's Another Me",
+      "origin": "abroad"
+    },
+    {
+      "artist": "IDER",
+      "artist_id": "2LOwKJMjuv7VsprtYaFzl0",
+      "id": "0g55aHuZdref5hQlXUOZEX",
+      "name": "How Do You Know",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Astrid",
+      "artist_id": "6GxmlugWFw4hmhUQ5uP93l",
+      "id": "0SrMk8U7ItJ9ewbAIWuWou",
+      "name": "Jadi Orang Baik",
+      "origin": "local"
+    },
+    {
+      "artist": "Wayang",
+      "artist_id": "5V9J1S3UkLy41GPRi0Kvx2",
+      "id": "2dIRZeRlFcKOxaHSAoIec4",
+      "name": "Lagi dan Lagi",
+      "origin": "local"
+    },
+    {
+      "artist": "Arash Buana",
+      "artist_id": "3OFUmiZcD0AWtjOYFJVpwM",
+      "id": "5llewQ2x7CSqysYj4lWGZG",
+      "name": "Kite",
+      "origin": "local"
+    },
+    {
+      "artist": "Faye Wong",
+      "artist_id": "3df3XLKuqTQ6iOSmi0K3Wp",
+      "id": "1GpPvnWbKUWAGxrNaJ3kDs",
+      "name": "不無非",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Judika",
+      "artist_id": "5fS7aONqrIhiw6YzgKVOsd",
+      "id": "0Gxcp1mjFnSl10XAhuVkPR",
+      "name": "Juara",
+      "origin": "local"
+    },
+    {
+      "artist": "Putri Ariani",
+      "artist_id": "5ZLrUYtJDZYWQXicVVO8On",
+      "id": "38qM3oUtXQrx8F8o8cwheQ",
+      "name": "TOO LATE",
+      "origin": "local"
+    },
+    {
+      "artist": "Taxman",
+      "artist_id": "468r7StWj0OQhDHGuqxyVI",
+      "id": "55lA4UPhClG2ydYLwGWfeK",
+      "name": "Besotted",
+      "origin": "local"
+    },
+    {
+      "artist": "Satrio Rachmadi",
+      "artist_id": "6ijmsL08ScEX44davlIGV5",
+      "id": "59wY85ifDCJIRlU85CCZh9",
+      "name": "Menafsir Mesra",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Obongjayar",
+      "artist_id": "6l7R1jntPahGxwJt7Tky8h",
+      "id": "0Y0ORZkcNj3bCdC7VPk9IP",
+      "name": "Something Good",
+      "origin": "abroad"
+    },
+    {
+      "artist": "SYML",
+      "artist_id": "6AyATGg7mDgBlZ4N5uNog0",
+      "id": "7moeXg3AnDh87iX6iWZaWx",
+      "name": "How Did You Save Me - from Maxton Hall",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Last Child",
+      "artist_id": "1v1khTmozNfxB2ET1Ep288",
+      "id": "3nN7eP8QQLq33eL6PkaorG",
+      "name": "Cara",
+      "origin": "local"
+    },
+    {
+      "artist": "EZMNY",
+      "artist_id": "0HZkAiKdcDbVNHvsWsHudM",
+      "id": "1WNavBsDtX3SrXKcuWvx4L",
+      "name": "EZ(MNY)",
+      "origin": "unknown"
+    },
+    {
+      "artist": "WONPIL",
+      "artist_id": "3XGQthj0oqc8xGx3wRe4hP",
+      "id": "6VPQYcN1GdyzW4xU6QsJUO",
+      "name": "Echoes of You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "CHAMELEON LIME WHOOPIEPIE",
+      "artist_id": "1uP5mPkWII7Tcxp7xtqPmj",
+      "id": "5BNkwtGOGR6NCLPvVZ7Mp9",
+      "name": "Eat (feat. valknee)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Rain Premiera",
+      "artist_id": "5rK3miz7KZTAujUlqXQJCM",
+      "id": "7xmNDKlS6vsEQ6FTRlUZuk",
+      "name": "Persona",
+      "origin": "local"
+    },
+    {
+      "artist": "WAYF BOYS",
+      "artist_id": "1jTKZZY2LPLQxovKq7vIFC",
+      "id": "4P4fxUZA1OPWSbzl6TGUH0",
+      "name": "Crater in My Heart",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Rafli Pradanto",
+      "artist_id": "0izdWpzfkXzgI7IZqpj1xX",
+      "id": "1Q4xq8s8841rPPnTooplFK",
+      "name": "Relung Hangat Lara",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Holy City Rollers",
+      "artist_id": "1xX7RmaDFxsvVtR9l8qJ4v",
+      "id": "7s87ztOAmHZXue3EpXKvkz",
+      "name": "It's Only A Dream",
+      "origin": "unknown"
+    },
+    {
+      "artist": "colby!",
+      "artist_id": "7hIwzGVyJCBJqYust8VyDl",
+      "id": "6vG2jwdsDUIg3S0jxSYrG5",
+      "name": "Cigarette Daydreams",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bialystocks",
+      "artist_id": "3y24PAHjsJ3rWvMWERM7Oe",
+      "id": "4T6NQ91roe1SKvAOn2rY2F",
+      "name": "Flashback",
+      "origin": "abroad"
+    },
+    {
+      "artist": "HOME",
+      "artist_id": "05TvJ2uTExkaxykVebDcJB",
+      "id": "2XZ9DAIxYZJjLBesJMxugt",
+      "name": "Morning Acid Rain",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Putri Jasmin",
+      "artist_id": "6Pl3FO3ZfzNMhQtHWnXe1O",
+      "id": "6x6W3pWIZllA2C8vWfEfgd",
+      "name": "Hilang",
+      "origin": "unknown"
+    },
+    {
+      "artist": "N.Flying",
+      "artist_id": "2ZmXexIJAD7PgABrj0qQRb",
+      "id": "5V6mifJFHI5xr9Ywi9rg0f",
+      "name": "Snowball",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Maharani",
+      "artist_id": "4JNHXMx2g1NYT92mzEiNXz",
+      "id": "3n3T9ZDaSUMyYC6DOIwWuJ",
+      "name": "Pull Me Closer",
+      "origin": "unknown"
+    },
+    {
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "id": "4B7HlckUObfIFzhWHtfS6c",
+      "name": "Liil Thing",
+      "origin": "local"
+    },
+    {
+      "artist": "Ten2Five",
+      "artist_id": "5Tl7XjM9Y7Q2D9eIHz5GTO",
+      "id": "7HYdjS3uRAoW2nUVvv0QMU",
+      "name": "Kau",
+      "origin": "local"
+    },
+    {
+      "artist": "Indra Lesmana",
+      "artist_id": "4DnkJItO6woQAeq1eEv6c7",
+      "id": "24qduxpF51czPXza8q6ymP",
+      "name": "Sedalam Cintamu",
+      "origin": "local"
+    },
+    {
+      "artist": "Erwin Gutawa",
+      "artist_id": "0WlOmBhUcwcMtzJd0GLwWN",
+      "id": "4gcvbJosfuTkuBDoiK3zL7",
+      "name": "Melayang - Live",
+      "origin": "local"
+    },
+    {
+      "artist": "Rafika Duri",
+      "artist_id": "3ErcfJwO96HGsKIyGOjvfI",
+      "id": "7dMI4ZnDnmFU7MvBBYm4tn",
+      "name": "Tersiksa Lagi",
+      "origin": "local"
+    },
+    {
+      "artist": "Jo Soegono",
+      "artist_id": "4g10GFwD6GAtYbugb9Ur7p",
+      "id": "3NeXQoh5xzwjUQMrvd2GCC",
+      "name": "Sio Nona",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Eldhy Victor",
+      "artist_id": "1M2r6drZKKx40iwgn7EEdJ",
+      "id": "0svWBYeyQLaSswqMDl9mkM",
+      "name": "You Are My Everything",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Karimata",
+      "artist_id": "3uml27dlkZH4fmfJnMOty7",
+      "id": "0q95NH1xL4xUeyB0oNwUzg",
+      "name": "Rainy Days And You",
+      "origin": "local"
+    },
+    {
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "6nVbQC4CpoynzALFmjWah0",
+      "name": "Selalu Denganmu",
+      "origin": "local"
+    },
+    {
+      "artist": "Ricky Rantung",
+      "artist_id": "3qa1tJNaxHvJ8GyRilzMR6",
+      "id": "7A2C5M5abB5Q1lUHRSbudI",
+      "name": "Haruskah Ku Mati",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Muthia Nadhira",
+      "artist_id": "7wBJWyjzlqa8tcLeq4N3lh",
+      "id": "1SQsMiTpXb6X8fP6tiXfLs",
+      "name": "Simpan Saja",
+      "origin": "local"
+    },
+    {
+      "artist": "Dua Empat",
+      "artist_id": "5dPAU1hj01l7evl47KdU9L",
+      "id": "7xQBqTQbsrKmF8l2SE2c6m",
+      "name": "For a Moment",
+      "origin": "local"
+    },
+    {
+      "artist": "Barry Likumahuwa",
+      "artist_id": "2AdFUyPR5XxpgOI6QYfVDz",
+      "id": "1C418Ja0Nq4ukC43WSmffS",
+      "name": "Aku & Hadirmu",
+      "origin": "local"
+    },
+    {
+      "artist": "Utha Likumahuwa",
+      "artist_id": "5CqfTDAytUttoCHfln3Wl9",
+      "id": "45O0iH1FpCfbPHKSlc5v71",
+      "name": "Esok Kan Masih Ada",
+      "origin": "local"
+    },
+    {
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "id": "0njlZ3O5tHVc3COQJ6B4Jw",
+      "name": "Swing It Bob!",
+      "origin": "local"
+    },
+    {
+      "artist": "Mirriam Eka",
+      "artist_id": "245kyQmT6Bi2pNLiOSewiW",
+      "id": "23g0Wr4Zb4xUN4VqYI8UiB",
+      "name": "I Will Fly",
+      "origin": "local"
+    },
+    {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "2ImWVGyYTRMi64861WCCcq",
+      "name": "iqro'",
+      "origin": "local"
+    },
+    {
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "id": "13CwOTXUgBugeBByE9oIWb",
+      "name": "kota ini tak sama tanpamu",
+      "origin": "local"
+    },
+    {
+      "artist": "Alex Crichton",
+      "artist_id": "25JtC3l1STnE2GptoHKXdD",
+      "id": "3zBdVzYsuqVPyMk1YFiPcg",
+      "name": "What If I Call",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Ifan Seventeen",
+      "artist_id": "2vbWy0ntJGJ2H1erLJFMZZ",
+      "id": "79tbBuciPV221EozY3RKQv",
+      "name": "Jangan Paksa Rindu",
+      "origin": "local"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "artist_id": "1McMsnEElThX1knmY4oliG",
+      "id": "55pBIZO1cqoldeqpp5WR7H",
+      "name": "the cure",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "4DrJqdZgPBHoMNVG5iOLlG",
+      "name": "Bersenja Gurau",
+      "origin": "local"
+    },
+    {
+      "artist": "Kahitna",
+      "artist_id": "2WhoMc7XqIzVXWbQqSoqe7",
+      "id": "52m690jqpxP1tHHkRNdl5p",
+      "name": "Titik Nadir (feat. Monita Tahalea)",
+      "origin": "local"
+    },
+    {
+      "artist": "Katy Perry",
+      "artist_id": "6jJ0s89eD6GaHleKKya26X",
+      "id": "4uQY80TKE1u4ZQZQKHzVEi",
+      "name": "The One That Got Away",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "id": "5WOSNVChcadlsCRiqXE45K",
+      "name": "everything u are",
+      "origin": "local"
+    },
+    {
+      "artist": "Nidji",
+      "artist_id": "4sEWznAKWWNcicTuLxzb6d",
+      "id": "6zrnrcry6OHVFo3EDt6PYa",
+      "name": "Rahasia Hati",
+      "origin": "local"
+    },
+    {
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "id": "6i9Ci0IN1q1GcnhdbKU7kZ",
+      "name": "penjaga hati",
+      "origin": "local"
+    },
+    {
+      "artist": "Utopia",
+      "artist_id": "4oAZA3aniPjL9XINSvj7VP",
+      "id": "30nitOpjzC3rV54QbLHTV8",
+      "name": "Hujan",
+      "origin": "local"
+    },
+    {
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "7gB98EWp4p9VKxOToaqrhM",
+      "name": "Cinta Terakhir",
+      "origin": "local"
+    },
+    {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "1sVQuuvFDKu6vklPVeiUXT",
+      "name": "Dunia Yang Nanti",
+      "origin": "local"
+    },
+    {
+      "artist": "Muslih Fvnky",
+      "artist_id": "0IMAJ9BK0WcEm3CYyBSBW8",
+      "id": "0RMd2sfxpmlZ9cP8XqP4LM",
+      "name": "Negoro Angin",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Noah",
+      "artist_id": "31aMmlq8isIAgojvmIwiS4",
+      "id": "4sJmv194lQKWjytpaxH1Vj",
+      "name": "Separuh Aku",
+      "origin": "local"
+    },
+    {
+      "artist": "Denny Caknan",
+      "artist_id": "3Gr3opnAGpJiTowsTyJFWG",
+      "id": "3kfVlzPUsy7x1MiPHRuFr0",
+      "name": "Negoro Angin",
+      "origin": "local"
+    },
+    {
+      "artist": "Lealona",
+      "artist_id": "2x1DNuXSksxjEjQK8UE3WD",
+      "id": "41jLKrK1nJisuz8JJ2t09Y",
+      "name": "Sekian, Terima Kasih",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "6v5RJuJ9yhvaXkMXMeMZBw",
+      "name": "Ini Abadi",
+      "origin": "local"
+    },
+    {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "2pOLzpYmuDlcbTJUXYkPSr",
+      "name": "33x",
+      "origin": "local"
+    },
+    {
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "id": "4R9G7azXaZe93KTX65P9fU",
+      "name": "Teh Hijau",
+      "origin": "local"
+    },
+    {
+      "artist": "Pamungkas",
+      "artist_id": "7d86ERlvO5UG44j7Va0Y0C",
+      "id": "7c03QS94XIfcetKSNDhUdd",
+      "name": "Berapa Kali Kita Akan Saling Memaafkan",
+      "origin": "local"
+    },
+    {
+      "artist": "eńau",
+      "artist_id": "0agUNq8PH1QSgm88EuhM1u",
+      "id": "4xoY4lZNoTjEuHsSmhgF1G",
+      "name": "Sesi Potret",
+      "origin": "local"
+    },
+    {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "4GSwtvjwdbUmb4blyUyCnD",
+      "name": "Lesung Pipi",
+      "origin": "local"
+    },
+    {
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "id": "78tfcz1aUQlCzd3lkr614r",
+      "name": "Memori Baik",
+      "origin": "local"
+    },
+    {
+      "artist": "Sal Priadi",
+      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
+      "id": "1E7zLPDdqo0OvzVmGj5aoV",
+      "name": "Ada titik-titik di ujung doa",
+      "origin": "local"
+    },
+    {
+      "artist": "Fourtwnty",
+      "artist_id": "46cVq2dwPgzPE3X1VR9TMj",
+      "id": "4e6TmHCC4PRUj75knNplNP",
+      "name": "Mangu",
+      "origin": "local"
+    },
+    {
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "id": "5DqSZFvWvSWg5eyCDi0CuW",
+      "name": "Kita Ke Sana",
+      "origin": "local"
+    },
+    {
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "id": "4aGodOZLFHb6NfExt9nV0b",
+      "name": "Romansa Ke Masa Depan",
+      "origin": "local"
+    },
+    {
+      "artist": "Nadhif Basalamah",
+      "artist_id": "6UgERnTHmjk3qXM9x5vzyO",
+      "id": "0ql6fgz8qk0pAEKrGeSppJ",
+      "name": "bergema sampai selamanya",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "5HrF8yLnr3CbK4Aap7YDGy",
+      "name": "Seperti Yang Kau Minta",
+      "origin": "local"
+    },
+    {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "7EPJbZ3UygY2fqhOdqOSaT",
+      "name": "Gemilang",
+      "origin": "local"
+    },
+    {
+      "artist": "Barasuara",
+      "artist_id": "5RbI1PF4n02wWKmgjk7hAE",
+      "id": "5fmyW3X3kncOOVlmcWhORH",
+      "name": "Terbuang Dalam Waktu",
+      "origin": "local"
+    },
+    {
+      "artist": "Bernadya",
+      "artist_id": "47z98pKd71yIbgXwe9LPVC",
+      "id": "06g1HH10NwKAiHn8Kr68Fi",
+      "name": "Kita Buat Menyenangkan",
+      "origin": "local"
+    },
+    {
+      "artist": "Ahmad Dhani",
+      "artist_id": "2TSeIynP2u22bqZOgKkbZm",
+      "id": "6cUZcDFEMH31IGfaSDiTwj",
+      "name": "Masih Ada",
+      "origin": "local"
+    },
+    {
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "id": "6PqWdGIYq5xdLaa4zCZfRp",
+      "name": "Jatuh Suka",
+      "origin": "local"
+    },
+    {
+      "artist": "Piche Kota",
+      "artist_id": "5zAYPlhV1TirCul0R4NKGM",
+      "id": "5tZaKZPJtiHh6teQfVEHB5",
+      "name": "Bahagia Lagi",
+      "origin": "local"
+    },
+    {
+      "artist": "Hindia",
+      "artist_id": "51kyrUsAVqUBcoDEMFkX12",
+      "id": "7J0isBrUxhIYZVdrBOOlIh",
+      "name": "Cincin",
+      "origin": "local"
+    },
+    {
+      "artist": "Glenn Fredly",
+      "artist_id": "4rUYk0fV0Z4pOtwVbEAyK9",
+      "id": "3h3BXv7Iq5CTTiN9CHgkNe",
+      "name": "Januari",
+      "origin": "local"
+    },
+    {
+      "artist": "The Bakuucakar",
+      "artist_id": "3yJ1arup3yyqX2GbCs3PUs",
+      "id": "1QbeE4BGsSqYkepVDB2QzC",
+      "name": "Kisah Romantis",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "3X6FkQdkjjanaqc6SdvIDw",
+      "name": "Kisah Cintaku",
+      "origin": "local"
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "1oAWbr6TXkRajJKgSm1vF5",
+      "name": "Kasih Tak Sampai",
+      "origin": "local"
+    },
+    {
+      "artist": "Padi",
+      "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
+      "id": "0ZiMNsLNdvq4KWSPBi71DK",
+      "name": "Menanti Sebuah Jawaban",
+      "origin": "local"
+    },
+    {
+      "artist": "Atiek CB",
+      "artist_id": "70aLfobQfRHIKpTDimluea",
+      "id": "5nNDmDsHoMHTjxlxXKDnvm",
+      "name": "Kau Dimana",
+      "origin": "local"
+    },
+    {
+      "artist": "Adegan",
+      "artist_id": "2WesZQbmMVktIMsl2Y1szZ",
+      "id": "10z0mTVZpeLizMI5ElPpCX",
+      "name": "Satu Kata",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "0mNd940C1LCbb5oibYY5Xc",
+      "name": "Lirih",
+      "origin": "local"
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "5j7RCls7gcCTZB5JQRP7eI",
+      "name": "Menikah",
+      "origin": "local"
+    },
+    {
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "3pHmR15vqoOPOgugrLhnhD",
+      "name": "Damainya... Cinta",
+      "origin": "local"
+    },
+    {
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "id": "1gavGS3p6Emi1XQZVk42yF",
+      "name": "Negeri Di Awan",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "5fJz517lST3WI1vYcex7cX",
+      "name": "Tentang Kita",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "4Dn5UlASnXcq1Bc95DqbWT",
+      "name": "Menjemput Impian",
+      "origin": "local"
+    },
+    {
+      "artist": "Memes",
+      "artist_id": "23FAusP01zQUBEdq02lFeC",
+      "id": "37WM7OSKPSLcMvvMjWdGUp",
+      "name": "Terlanjur Sayang",
+      "origin": "local"
+    },
+    {
+      "artist": "Fatur",
+      "artist_id": "68v2wNmrKf1vIJp52qqiOm",
+      "id": "6gREixevxLKkmapABErTya",
+      "name": "Selalu Untuk Selamanya",
+      "origin": "local"
+    },
+    {
+      "artist": "Rida Sita Dewi",
+      "artist_id": "38C4mwWGvG6lMeHNEDt0r7",
+      "id": "15TAxS0GSCaeguieeTBkwm",
+      "name": "Antara Kita",
+      "origin": "local"
+    },
+    {
+      "artist": "Rita Effendy",
+      "artist_id": "64DCrjUnRi1h8dugMhHJQa",
+      "id": "4efDQuKJ5Y8oOPOB8LkYxL",
+      "name": "Menepis Bayang Kasih",
+      "origin": "local"
+    },
+    {
+      "artist": "dr.pm",
+      "artist_id": "6K8PNgfYdYhkfiOrBYaqWq",
+      "id": "0mer1k8L4Stpm6lev2ZqTH",
+      "name": "Pernah Mencoba",
+      "origin": "local"
+    },
+    {
+      "artist": "Memes",
+      "artist_id": "23FAusP01zQUBEdq02lFeC",
+      "id": "1zUL1arxsMZNhEdIwXH0kU",
+      "name": "Pesawatku",
+      "origin": "local"
+    },
+    {
+      "artist": "Cool Colours",
+      "artist_id": "6HqBEvtEOsKOIiocTgt19x",
+      "id": "7DQTDIWOZixofSxeEF3171",
+      "name": "Tataplah",
+      "origin": "local"
+    },
+    {
+      "artist": "Bayou",
+      "artist_id": "5R5am9lFAmLUD26zWmWSrt",
+      "id": "187mtR9seFfTEYPozJ7YJe",
+      "name": "Hanya Dirimu",
+      "origin": "local"
+    },
+    {
+      "artist": "Bon Iver",
+      "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
+      "id": "35KiiILklye1JRRctaLUb4",
+      "name": "Holocene",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bright Eyes",
+      "artist_id": "5o206eFLx38glA2bb4zqIU",
+      "id": "0eBryM7ePQH3Klt3jz8xZd",
+      "name": "First Day of My Life",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Angus & Julia Stone",
+      "artist_id": "4tvKz56Tr39bkhcQUTO0Xr",
+      "id": "2GiYPEgOA7hb7sqsEWX8df",
+      "name": "Stay With Me - Live From Spotify Berlin",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Old Sea Brigade",
+      "artist_id": "6vUNwmljZAcn7tNtUoxG45",
+      "id": "6zZJ3GsrwkRYNbJfJ3CXYi",
+      "name": "Love Brought Weight",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Bon Iver",
+      "artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
+      "id": "20AC70RUlVz6A6dCcQ5tRS",
+      "name": "Re: Stacks",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Blind Pilot",
+      "artist_id": "6qiGjRyN7TJ1GA2nXF68Hi",
+      "id": "2aniiMAbFXjyUPPg3wpDpo",
+      "name": "The Story I Heard",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Iron & Wine",
+      "artist_id": "4M5nCE77Qaxayuhp3fVn4V",
+      "id": "1MxHIIzcTeFnaNsDGY3pfj",
+      "name": "Call It Dreaming",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Milk Carton Kids",
+      "artist_id": "7fxtWEwKKrFaykKItspdYg",
+      "id": "6RGGOBfNQLOvQhyl1oG2oD",
+      "name": "Michigan",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "6QSltrozphtnN4YZAro6kz",
+      "name": "Permataku",
+      "origin": "local"
+    },
+    {
+      "artist": "Ari Lasso",
+      "artist_id": "1sqYIwXAmhrcSTsYmsTFAr",
+      "id": "5TZ5s7tJ4cgqyoCfWSzXCh",
+      "name": "Perbedaan",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "1sjWFctD14b2KrmiQxkk1I",
+      "name": "Terpuruk Ku Disini",
+      "origin": "local"
+    },
+    {
+      "artist": "Gigi",
+      "artist_id": "2Gp3RWqEXPEV38Oqv5ZiNf",
+      "id": "0uN5GDIGF9YY9DbXKHGwTd",
+      "name": "Janji",
+      "origin": "local"
+    },
+    {
+      "artist": "Daniel Sahuleka",
+      "artist_id": "2a9vDCEondy3O4h3Pz0V9p",
+      "id": "1lHgujedbS7vd2IEOa05p6",
+      "name": "Don't Sleep Away the Night",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "5KN8uJQdnzLqSaMWbzBtuw",
+      "name": "Anggrek Bulan",
+      "origin": "local"
+    },
+    {
+      "artist": "Andre Hehanussa",
+      "artist_id": "76uP2Wqg5YSfW8JLOQk4Qb",
+      "id": "71NQP11KgFDEJzzrks7wcn",
+      "name": "KKEB",
+      "origin": "local"
+    },
+    {
+      "artist": "Ghost",
+      "artist_id": "1Qp56T7n950O3EGMsSl81D",
+      "id": "2wBnZdVWa5jVpvYRfGU7rP",
+      "name": "Mary On A Cross",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "7drYGCH0QN4ODrpkUW1hzd",
+      "name": "Mahameru",
+      "origin": "local"
+    },
+    {
+      "artist": "Sal Priadi",
+      "artist_id": "1NjxFrpEGZTV2Ny0OJxeWu",
+      "id": "5POrnkQAprvkordH0kB25O",
+      "name": "Foto kita blur",
+      "origin": "local"
+    },
+    {
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "id": "6zqzQuWvPU4fvgOWq9mloU",
+      "name": "Aduh",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "6JusI70TeT9M2O1MXyXRRv",
+      "name": "Separuh Nafas",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa",
+      "artist_id": "35dWPb7Tmq0WESp6KAUJ8w",
+      "id": "2a9UQRKzLgWQGf4sL5XXXm",
+      "name": "Roman Picisan",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "3ggprg4FIiLi87bmNWyIuA",
+      "name": "Restoe Boemi",
+      "origin": "local"
+    },
+    {
+      "artist": "Sheila On 7",
+      "artist_id": "6q87vizIEdEN4NvlR6mjfT",
+      "id": "4idi4ZCAle2ZTsY1DDwZUM",
+      "name": "Itu Aku",
+      "origin": "local"
+    },
+    {
+      "artist": "Dewa 19",
+      "artist_id": "48bKH1ugFBhERC1rdojP9d",
+      "id": "5JESuE80fvausWHjcT9QVh",
+      "name": "Aku Milikmu",
+      "origin": "local"
+    },
+    {
+      "artist": "Ada Band",
+      "artist_id": "2owBL6a90fnWufVtP70K8f",
+      "id": "2EHQj8X7KUJrEY0svesMP5",
+      "name": "Masih Sahabatku Kekasihku",
+      "origin": "local"
+    },
+    {
+      "artist": "Ahmad Band",
+      "artist_id": "5YgSS2wjwdK1AwdWRDBjRa",
+      "id": "4qJkRSU8wzM6dN0xXtQZWy",
+      "name": "Sudah",
+      "origin": "local"
+    },
+    {
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "6VmfI8TnfhrFHqImmvubvZ",
+      "name": "Menghujam Jantungku",
+      "origin": "local"
+    },
+    {
+      "artist": "Suara Kayu",
+      "artist_id": "327ipGIr9bD3MkLb2eucqC",
+      "id": "1C9eQfX4lEkbkVoFLcXSet",
+      "name": "Satu Frekuensi",
+      "origin": "local"
+    },
+    {
+      "artist": "L.Y.O.N",
+      "artist_id": "011lDaj7WzDKxGzz3pFGHA",
+      "id": "778gcpK6ogycvq88hEK7Zf",
+      "name": "Delusi",
+      "origin": "local"
+    },
+    {
+      "artist": "Chaseiro",
+      "artist_id": "3cWhTURNoVUEdmNFzmfgms",
+      "id": "7iSzjQxfMQ4ebgeSSPlkS1",
+      "name": "Dara - Remastered 2024",
+      "origin": "local"
+    },
+    {
+      "artist": "The Fly",
+      "artist_id": "033CdeW2csj8cY3XYDunkH",
+      "id": "2lXkLvDQeFyz7XA1tvfdcc",
+      "name": "Terbang 2019 Version",
+      "origin": "local"
+    },
+    {
+      "artist": "Rimba",
+      "artist_id": "0ejPHB5hhzjG2JtglWKjlZ",
+      "id": "6sPYbCzVjZkfkru0llKLh2",
+      "name": "Rimba Raya",
+      "origin": "local"
+    },
+    {
+      "artist": "FUNKOP",
+      "artist_id": "4aR0TQTGQ2qkUrx4RO4ZZQ",
+      "id": "0rRFSlThrIKpZS6M2Uj9pd",
+      "name": "Funchopat 2",
+      "origin": "local"
+    },
+    {
+      "artist": "Samuel Cipta",
+      "artist_id": "7zJZ3KU0oAP3yxu0HzYnOc",
+      "id": "27JBYWc4xN7OY4NJQ68pni",
+      "name": "Senja Sudut Kota",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Skool Boyz",
+      "artist_id": "1HUoouYbs4mUsHyRJ6dvOu",
+      "id": "3Ha2gD6TD417m2MDFUqHqz",
+      "name": "You Are the Best Thing in My Life",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "id": "3467wY1wEt54M81LkKKnnp",
+      "name": "Sesuatu Di Jogja 2024",
+      "origin": "local"
+    },
+    {
+      "artist": "Liesta",
+      "artist_id": "1rsoXD6LIoAS14STRaxWYt",
+      "id": "4zRVHzy5KpKn2eyu02jnGp",
+      "name": "Terminal Tirtonadi",
+      "origin": "local"
+    },
+    {
+      "artist": "Achmad Albar",
+      "artist_id": "4ysofssF3Jayfpuo5FBUKV",
+      "id": "6tcW5CmPr6UBIgGDJF9srB",
+      "name": "Lenggang Puspita",
+      "origin": "local"
+    },
+    {
+      "artist": "Stars and Rabbit",
+      "artist_id": "6q7u2CQJKa5j7CpMNT66LD",
+      "id": "3oL2Ss8MkEGOTWraNqKQ0U",
+      "name": "Worth It",
+      "origin": "local"
+    },
+    {
+      "artist": "Ribas",
+      "artist_id": "5NLjSvyYNsyX1fyVFpgaGv",
+      "id": "2XtHuYlIpR6AyyHNyFdp3J",
+      "name": "Sebelah Hati",
+      "origin": "local"
+    },
+    {
+      "artist": "Nindy",
+      "artist_id": "2YrFBuZ3Ws9HvFhDfj3CAt",
+      "id": "2YHvzOEz9rSIZHbRIeRWzb",
+      "name": "Buktikan",
+      "origin": "local"
+    },
+    {
+      "artist": "Zigaz",
+      "artist_id": "5PQrhZxL9I7l0kvMBUc5fp",
+      "id": "2z9by5o4GZDe1OQEwXSvq4",
+      "name": "Kenanglah",
+      "origin": "local"
+    },
+    {
+      "artist": "Harra.",
+      "artist_id": "0bPHN5TpcAXxpuPjgNbh7O",
+      "id": "2ZHlHrwrOYQUXw8tROgVTF",
+      "name": "Hasratku Saja",
+      "origin": "local"
+    },
+    {
+      "artist": "Senjien",
+      "artist_id": "3dEgx5Jp6QjQOAkjvqsYJN",
+      "id": "0RrHzc8wBjMf1YqocOErl8",
+      "name": "Gadis Manis",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Roxx",
+      "artist_id": "4dxp8G2IM5xkHfwLKKyRuP",
+      "id": "1qleDQcfiiYuu7D40NX5nf",
+      "name": "Rock Bergema",
+      "origin": "local"
+    },
+    {
+      "artist": "Hivi!",
+      "artist_id": "4ubEZ6sMsrrbQChueyouCC",
+      "id": "7oJ3KNewJQBc73WbRVJKiN",
+      "name": "Mengapa Baru Sekarang?",
+      "origin": "local"
+    },
+    {
+      "artist": "The Cottons",
+      "artist_id": "4q6wWCZAcdPF5cjP3AhOBy",
+      "id": "0SElxObcnx9UAB6Mc2Xrxz",
+      "name": "Gundah",
+      "origin": "local"
+    },
+    {
+      "artist": "Gery Gany",
+      "artist_id": "4zw9fpiPphR8PBEiMLVT2e",
+      "id": "6fEOGx8QEljOO88YuzgemL",
+      "name": "Rusuk",
+      "origin": "local"
+    },
+    {
+      "artist": "Kla Project",
+      "artist_id": "14kOlzXpWXGqpmhb05NcyU",
+      "id": "5VsesTULQByUen72s7ZvpG",
+      "name": "Bahagia Tanpamu",
+      "origin": "local"
+    },
+    {
+      "artist": "Phantom",
+      "artist_id": "7zIk4ub8J4RgBgtSrMxTvO",
+      "id": "0KqwWszoNUpDUxOiMaVoa4",
+      "name": "Kasmaran - Remastered 2024",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Java Jive",
+      "artist_id": "74gLVxOL0zRcLIpZfYS0nf",
+      "id": "0lIsf5gME6G3z7i1dGflDt",
+      "name": "Buah Hati",
+      "origin": "local"
+    },
+    {
+      "artist": "Robby Valentine",
+      "artist_id": "4MpKh03230fbjqA2cwsvZh",
+      "id": "4iYDggcUrhO8h99n0gYCto",
+      "name": "Over And Over Again",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Tahta band",
+      "artist_id": "7BFLQOtMxZ3IwmRhIjL3Yg",
+      "id": "3qvoAJRlQEJQL616jxpZkr",
+      "name": "Tempat Yang Paling Indah",
+      "origin": "local"
+    },
+    {
+      "artist": "New Eta",
+      "artist_id": "54MtarS1T9nLsy1AFUxKuH",
+      "id": "7gr8qf34LfuTCyNm74srAf",
+      "name": "7 Sumpah",
+      "origin": "local"
+    },
+    {
+      "artist": "Safitri",
+      "artist_id": "6qS2fHITi3EzUVa1KkDX5N",
+      "id": "3TVFz4TOr0eoBd5uTSbfH2",
+      "name": "Fly Me to the Moon",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "5VyWqCgmRSa1o364B4UGI8",
+      "name": "Disarankan di Bandung",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "2quaRosC1NzpHKLNKfEfWO",
+      "name": "Batas Pedut",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "7waJSIrn75LoYhYNw1JQ6s",
+      "name": "Merajam Dendam",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "68kSc9eXPKnr5yPCqdARWg",
+      "name": "konservasi konflik dan hal-hal yang lain (reprise)",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "7zmJB0FuFohHJki2EONggj",
+      "name": "Sepenggal Sadar",
+      "origin": "local"
+    },
+    {
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "id": "49zSfoWDNccrnLY03FlcFK",
+      "name": "Sedih Memandang Mimpi - Live di Gema Loka",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "707PaImucqTzUyMD50yce5",
+      "name": "Tuhan di Reruntuh Kota",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "4sO6fCMER2FByNbcUnKkOS",
+      "name": "Metafora Berpelukan",
+      "origin": "local"
+    },
+    {
+      "artist": "Mote Soundsystem",
+      "artist_id": "7clHI88xPUtvr6Q3DRDgYy",
+      "id": "4KmOuamfQQaP4cnxhU8QcE",
+      "name": "Sepenggal Sadar",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "1x56JU9KaafLH7HvxjUJAN",
+      "name": "kabur dari rumah",
+      "origin": "local"
+    },
+    {
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "id": "7lysbGTFsuLDumupXHkJ34",
+      "name": "Dengarkan Tanah - Live di Gema Loka",
+      "origin": "local"
+    },
+    {
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "id": "4mVGxpPMWWOvDvVP6mcToy",
+      "name": "Bertaruh Pada Api - Live di Gema Loka",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "0vJ3fh4hdFMVqmGXUHTKmP",
+      "name": "Lautan Bunga Warna Terang",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "4e15EYSGmknMOnXQrrRQ4Q",
+      "name": "Sedih Memandang Mimpi",
+      "origin": "local"
+    },
+    {
+      "artist": "Dongker",
+      "artist_id": "6sf1OnuDZM48bgFQvPkbYm",
+      "id": "4xYEJThtK88ZnqvyDjJmGa",
+      "name": "tang ting tung",
+      "origin": "local"
+    },
+    {
+      "artist": "Sounds From The Corner",
+      "artist_id": "4as27KzKPWkXzKvXHvL0Rg",
+      "id": "5Shj3gtnJsfbpK4DrYITFA",
+      "name": "Di Neraka - Live di Gema Loka",
+      "origin": "local"
+    },
+    {
+      "artist": "NINEBALL",
+      "artist_id": "1qAwDrmiiBt6JjepLcjXdp",
+      "id": "310ZBlYal3Ht7lEnQ2n91U",
+      "name": "Ingin (Tapi Ku Tak Bisa)",
+      "origin": "local"
+    },
+    {
+      "artist": "The Moon",
+      "artist_id": "3V0QXa0lUPw2C8uOv8nInC",
+      "id": "7yMfhDnkgQwmXtKqitkFAr",
+      "name": "Embun",
+      "origin": "abroad"
+    },
+    {
+      "artist": "ABBA",
+      "artist_id": "0LcJLqbBmaGUft1e9Mm8HV",
+      "id": "0GjEhVFGZW8afUYGChu3Rr",
+      "name": "Dancing Queen",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "id": "4VaY2XLQi9ztmiLxJGjs4E",
+      "name": "Good Riddance (Time of Your Life)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Stevie Wonder",
+      "artist_id": "7guDJrEfX3qb6FEbdPA5qi",
+      "id": "6RNDeRnWsRMjPdNVgupZCs",
+      "name": "I Just Called To Say I Love You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "3YRCqOhFifThpSRFJ1VWFM",
+      "name": "November Rain",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "id": "3ZOEytgrvLwQaqXreDs2Jx",
+      "name": "Can't Stop",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Police",
+      "artist_id": "5NGO30tJxFlKixkPSgXcFE",
+      "id": "1JSTJqkT5qHq8MDJnJbRE1",
+      "name": "Every Breath You Take",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "id": "3IVRacQwKGORqcxNEPMXlA",
+      "name": "Basket Case",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "7uON6DWIjXgmLQIfGsWXpV",
+      "name": "Crazy Little Thing Called Love",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Creedence Clearwater Revival",
+      "artist_id": "3IYUhFvPQItj6xySrBmZkd",
+      "id": "2LawezPeJhN4AWuSB0GtAU",
+      "name": "Have You Ever Seen The Rain",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "id": "1f2V8U1BiWaC9aJWmpOARe",
+      "name": "By the Way",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Chicago",
+      "artist_id": "3iDD7bnsjL9J4fO298r0L0",
+      "id": "0KMGxYKeUzK9wc5DZCt3HT",
+      "name": "If You Leave Me Now",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "0saBeiGcu2dECTvAknHPzL",
+      "name": "We Are the Champions",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "id": "3gjHnylel3PTRpjS44ocqr",
+      "name": "Zombie - 2025 Remastered",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "2JiDi0qAXsPwhPqA2qaKGt",
+      "name": "Bohemian Rhapsody",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Nirvana",
+      "artist_id": "6olE6TJLqED3rqDCT0FyPh",
+      "id": "4CeeEOM32jQcH3eN9Q2dGj",
+      "name": "Smells Like Teen Spirit",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "4JiEyzf0Md7KEFFGWDDdCr",
+      "name": "Knockin' On Heaven's Door",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "5lmMeytpSOBTzFYRS32fwA",
+      "name": "I Want To Break Free",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Lenny Kravitz",
+      "artist_id": "5gznATMVO85ZcLTkE9ULU7",
+      "id": "6VnpKLtfNH4Dk09YSGPSyR",
+      "name": "It Ain't Over 'Til It's Over",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Eagles",
+      "artist_id": "0ECwFtbIWEVNwjlrfc6xoL",
+      "id": "40riOy7x9W7GXjyGp4pjAv",
+      "name": "Hotel California - 2013 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "id": "63CHa6rmamv9OsehkRD8oz",
+      "name": "Against All Odds (Take a Look at Me Now) - 2016 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bee Gees",
+      "artist_id": "1LZEQNv7sE11VDY3SdxQeN",
+      "id": "2tAaAsvb9tqyMKBC2sbQid",
+      "name": "How Deep Is Your Love",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "46L5lm1Xzwr0TExEMpObtq",
+      "name": "Killer Queen",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Roxette",
+      "artist_id": "2SHhfs4BiDxGQ3oxqf0UHY",
+      "id": "6kvoHl80mfCVTv7XnZkjQn",
+      "name": "It Must Have Been Love - From the Film \"Pretty Woman\"",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Oasis",
+      "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
+      "id": "5qqabIl2vWzo9ApSC317sa",
+      "name": "Wonderwall - Remastered",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Phil Collins",
+      "artist_id": "4lxfqrEsLX6N1N4OCSkILp",
+      "id": "1NCuYqMc8hKMb4cpNTcJbD",
+      "name": "Another Day in Paradise - 2016 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Extreme",
+      "artist_id": "6w7j5wQ5AI5OQYlcM15s2L",
+      "id": "1gVgkQFOKa8Wc1HYsJtPdH",
+      "name": "More Than Words",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "1NHWG8zxSEypSRF3UufrnO",
+      "name": "Don't Stop Me Now",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Red Hot Chili Peppers",
+      "artist_id": "0L8ExT028jH3ddEcZwqJJ5",
+      "id": "48UPSzbZjgc449aqz8bxox",
+      "name": "Californication",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Starship",
+      "artist_id": "0kObWap02DEg9EAJ3PBxzf",
+      "id": "3X7uFMzJrEE0sxn62qd8Ch",
+      "name": "Nothing's Gonna Stop Us Now",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Metallica",
+      "artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
+      "id": "5lqyqPU3JkpCbUbLmTVQPW",
+      "name": "The Unforgiven - Remastered 2021",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Oasis",
+      "artist_id": "2DaxqgrOhkeH0fpeiQq2f4",
+      "id": "0UvCh63URrLFcPkKt99hHd",
+      "name": "Don't Look Back in Anger - Remastered",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Fleetwood Mac",
+      "artist_id": "08GQAI4eElDnROBrJRGE0X",
+      "id": "254bXAqt3zP6P50BdQvEsq",
+      "name": "Everywhere - 2017 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "18OMrZoyyZuVy06FttIFhq",
+      "name": "Somebody To Love",
+      "origin": "abroad"
+    },
+    {
+      "artist": "U2",
+      "artist_id": "51Blml2LZPmy7TTiAg47vQ",
+      "id": "5JGEAz15LkPoOtFHttDtVs",
+      "name": "With Or Without You - Remastered 2007",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Chicago",
+      "artist_id": "3iDD7bnsjL9J4fO298r0L0",
+      "id": "07TnWCHrFkvF61GzJuLVt0",
+      "name": "Hard to Say I'm Sorry / Get Away - 2006 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Alphaville",
+      "artist_id": "0xliTEbFfy5HQHvsTknTkX",
+      "id": "6XHNIbru8xGohLzHNgxQvF",
+      "name": "Forever Young - 2019 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "The Cranberries",
+      "artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
+      "id": "1WYrTfvKjQYaYfVziGG1ET",
+      "name": "Linger - Remastered 2026",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Guns N' Roses",
+      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
+      "id": "2N2yrmodOnVF10mKvItC9P",
+      "name": "Don't Cry (Original)",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Queen",
+      "artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
+      "id": "2JmZGZMlDu90ngd74T05Ue",
+      "name": "Don't Stop Me Now - ...Revisited",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Green Day",
+      "artist_id": "7oPftvlwr6VrsViSDV7fJY",
+      "id": "0U87auHx1iZTEFcq9KVdmO",
+      "name": "Boulevard of Broken Dreams",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Tears For Fears",
+      "artist_id": "4bthk9UfsYUYdcFyqxmSUU",
+      "id": "2YiCMmONQcoMPX2bV1LxE0",
+      "name": "Everybody Wants To Rule The World",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Katon Bagaskara",
+      "artist_id": "4RSTuj15Y2BjrXR5fTDh2m",
+      "id": "5ylNhNzmJJx7WlmSYKxDMv",
+      "name": "Cinta Putih",
+      "origin": "local"
+    },
+    {
+      "artist": "Chrisye",
+      "artist_id": "2NteKKMj3takKR3ABTd279",
+      "id": "4M8GWntMnJ6aCCfXJuo1Al",
+      "name": "Kesan Di Matamu",
+      "origin": "local"
+    },
+    {
+      "artist": "D.O.T",
+      "artist_id": "26ueIhokPkgre7idgcGBuW",
+      "id": "1aTu6lelEuwsjSHuWMcAh4",
+      "name": "Jangan - Jangan",
+      "origin": "local"
+    },
+    {
+      "artist": "Iwa K",
+      "artist_id": "5V4Bmxj6CowUoOdcLUEQPt",
+      "id": "7uNOlS0fNOYI1ZSzpvGqGm",
+      "name": "Bebas",
+      "origin": "local"
+    },
+    {
+      "artist": "JASP.ER",
+      "artist_id": "1wBe2nbEVc01LGBk4YCxER",
+      "id": "0tAKNZXRgveQe647KEiBpP",
+      "name": "Yes Sir",
+      "origin": "abroad"
+    },
+    {
+      "artist": "L0NeL",
+      "artist_id": "4XP9zejE5ctxa0FVQTnRtJ",
+      "id": "3Wcr9A57tKGurWX3O6IzEQ",
+      "name": "CBA (Cinta Beda Agama)",
+      "origin": "local"
+    },
+    {
+      "artist": "Kenshi Yonezu",
+      "artist_id": "1snhtMLeb2DYoMOcVbb8iB",
+      "id": "6YRbYPBqvwosSDIak2jkS7",
+      "name": "春が灯り - When Spring Glows",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Adhitia Sofyan",
+      "artist_id": "3UlOKNAlGyi7POSE9kyhfR",
+      "id": "1E8NSFuObRZlHtHbHEg7o5",
+      "name": "Berbaring dan Menangis",
+      "origin": "local"
+    },
+    {
+      "artist": "U-KNOW",
+      "artist_id": "4lqxrwkJ16gYkKNumLA3SL",
+      "id": "53hgyzEeBXp6y1BZ97zBX6",
+      "name": "Midnight Magic",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Melly Goeslaw",
+      "artist_id": "6oM1PyiV3LidEUIHKubg3W",
+      "id": "5eE7GmlQLLbgGUAaPIrg84",
+      "name": "Doa",
+      "origin": "local"
+    },
+    {
+      "artist": "Ardy Minaj",
+      "artist_id": "28BE5MtjMC3Sqjzviljr6C",
+      "id": "5SomJK6OU0amNIhZWTnfE1",
+      "name": "Ngeblonk",
+      "origin": "unknown"
+    },
+    {
+      "artist": "AVIWKILA",
+      "artist_id": "5wZoqr9DBLE7BYXUC1PhSs",
+      "id": "14ZE99TAng8eW8JFO49bXe",
+      "name": "Yapping",
+      "origin": "unknown"
+    },
+    {
+      "artist": "PASSEDOUT!",
+      "artist_id": "5oUYeVZbEceqPxzpOVxKJN",
+      "id": "70SRnapyVjmIU1cFKwnuKp",
+      "name": "All In",
+      "origin": "local"
+    },
+    {
+      "artist": "YOOK SUNGJAE",
+      "artist_id": "7mFGOWJEkdlJBCXcJ5EWi9",
+      "id": "3tqmJUcvBqXHyhLWONbRa4",
+      "name": "Our Separate Ways",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Olivia Escuyos",
+      "artist_id": "3PCJrL2hXcXraI9EXA2mYM",
+      "id": "6aHbgqCZWG2ObzZVUigaQU",
+      "name": "BEFORE I GIVE MY LOVE AWAY",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Carrie Okay",
+      "artist_id": "5Xcl05w3NMn0R7SEcfIWjT",
+      "id": "2Vs5hiO0uAIyjNA8r0H1vl",
+      "name": "Dogfight",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Hitsujibungaku",
+      "artist_id": "6S8w5rLsEwjN21jQeRES0n",
+      "id": "4Obzjubi0jNVMGQywDCR3l",
+      "name": "Dispel",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Lomba Sihir",
+      "artist_id": "6wD3vtAV0P3gWB9zLs7I4j",
+      "id": "5PhAKbGCmIVuLSIwSI1Gtx",
+      "name": "Kembali Melangkah",
+      "origin": "local"
+    },
+    {
+      "artist": "earthsignchels",
+      "artist_id": "0O9Ul0wyw5ZstCJ7e3egUu",
+      "id": "3gSaAwG1iBJLSD5VXD7zn3",
+      "name": "I Like It",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Luvia band",
+      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
+      "id": "7BaK6OjMQ8UCbXMCjW7XDd",
+      "name": "Cinta Dibalas Dusta",
+      "origin": "local"
+    },
+    {
+      "artist": "OneRepublic",
+      "artist_id": "5Pwc4xIPtQLFEnJriah9YJ",
+      "id": "1u7I6Y3s3VSFQ7JdKw1Eh7",
+      "name": "Lean - PUBG MOBILE 2026 THEME SONG",
+      "origin": "abroad"
+    },
+    {
+      "artist": "DEAN",
+      "artist_id": "3eCd0TZrBPm2n9cDG6yWfF",
+      "id": "3wPCnAgIyrks8PgsSPCSnS",
+      "name": "XOXO",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Mister Aloy",
+      "artist_id": "0BmvTORCenToiDZ6ud814M",
+      "id": "5tYEgS5Ksz1nfzbUt6LqwX",
+      "name": "Ngutan",
+      "origin": "local"
+    },
+    {
+      "artist": "Aimyon",
+      "artist_id": "5kVZa4lFUmAQlBogl1fkd6",
+      "id": "2NtAgWZ1GEgVNPoctnmORn",
+      "name": "Orange juice",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Palaye Royale",
+      "artist_id": "0hAd6zwEgt9ILuMDY1prcI",
+      "id": "2ODwgq8eRwYbmzHHCoZgZo",
+      "name": "Allergic To Myself",
+      "origin": "abroad"
+    },
+    {
+      "artist": "3 Doors Down",
+      "artist_id": "2RTUTCvo6onsAnheUk3aL9",
+      "id": "3NLrRZoMF0Lx6zTlYqeIo4",
+      "name": "Here Without You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "My Chemical Romance",
+      "artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
+      "id": "4RAOI1etsgbh5NP3T5R8rN",
+      "name": "I Don't Love You",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Boomerang",
+      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+      "id": "0F4TOQnb8DUUDXILOoGOfi",
+      "name": "Pelangi",
+      "origin": "local"
+    },
+    {
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "id": "2a1iMaoWQ5MnvLFBDv4qkf",
+      "name": "High and Dry",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Drive",
+      "artist_id": "1DgveZI0VAdnZxNiEsZPuF",
+      "id": "0EFbPBUu01KbJZFqSgnXgp",
+      "name": "Tak Terbalas",
+      "origin": "local"
+    },
+    {
+      "artist": "Snow Patrol",
+      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
+      "id": "5hnyJvgoWiQUYZttV4wXy6",
+      "name": "Chasing Cars",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Jordan Susanto",
+      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
+      "id": "4T5h5k1W84Pu6IqwhkIGQS",
+      "name": "Senopati in the Rain",
+      "origin": "local"
+    },
+    {
+      "artist": "FUR",
+      "artist_id": "0e0z6v7dIm0XM7BgQTtB0a",
+      "id": "5gCTgcvFfs0d9ShWLY2S1V",
+      "name": "If You Know That I'm Lonely",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Mocca",
+      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
+      "id": "5n8RyA4QyskvfdkFrXLVjN",
+      "name": "The Best Thing - Alt Version 2026",
+      "origin": "local"
+    },
+    {
+      "artist": "Fanny Soegi",
+      "artist_id": "7xPtUXBZ8SaJfmJfsGeVoE",
+      "id": "1vnRDHIGegvoQcS3xcmaLd",
+      "name": "Jogja Lantai Dua",
+      "origin": "local"
+    },
+    {
+      "artist": "David Bayu",
+      "artist_id": "3jeN1xOULuoVF6284LDaQO",
+      "id": "5YlSK1oD8d3MbfkX3AGSp7",
+      "name": "Segalanya Itu Kamu",
+      "origin": "local"
+    },
+    {
+      "artist": "Saigon Kick",
+      "artist_id": "1Qt3QdA0ZoOoeWfrJzA12d",
+      "id": "6N0ApPFFpW9cPqvnxqSjRd",
+      "name": "I Love You - 2006 Remaster",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Bruno Mars",
+      "artist_id": "0du5cEVh5yTK9QJze8zA0C",
+      "id": "5y2ijHECwFYWqcAHKTZgzD",
+      "name": "Risk It All",
+      "origin": "abroad"
+    },
+    {
+      "artist": "Abdul & The Coffee Theory",
+      "artist_id": "7rTRICDeckWVatQYWZM93J",
+      "id": "33z3dIZdj2ikN6vgsoGUAs",
+      "name": "Coffee Baby",
+      "origin": "local"
+    },
+    {
+      "artist": "Sun Rai",
+      "artist_id": "6UOV42aOSJ5YrbYzLIfLwr",
+      "id": "5pjWzUc1tVcewUTdDJd6Ce",
+      "name": "San Francisco Street",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Maroon 5",
+      "artist_id": "04gDigrS5kc9YWfZHwBETP",
+      "id": "3JPbZa3mr7zul9ZRqo7pmN",
+      "name": "Just A Feeling",
+      "origin": "abroad"
+    },
+    {
+      "artist": "David Bayu",
+      "artist_id": "3jeN1xOULuoVF6284LDaQO",
+      "id": "2IXmEyixig8oN9CL6ULqGa",
+      "name": "Cincin (Janji Hati)",
+      "origin": "local"
+    },
+    {
+      "artist": "Payung Teduh",
+      "artist_id": "2Ooa3TrmlskyBftzenv6xQ",
+      "id": "4so9pTT3Sc5g6MikgT38Uo",
+      "name": "Diam Keroncong",
+      "origin": "local"
+    },
+    {
+      "artist": "Rahmania Astrini",
+      "artist_id": "0e5blBgpur3Y18wS1bzXQC",
+      "id": "7oMyVWg4N1eAcajR1mVa9f",
+      "name": "Untitled",
+      "origin": "local"
+    },
+    {
+      "artist": "Counting Crows",
+      "artist_id": "0vEsuISMWAKNctLlUAhSZC",
+      "id": "5fztgDIt1Nq32VHJrAHq0Y",
+      "name": "Big Yellow Taxi",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Coldiac",
+      "artist_id": "42BY4cYu4ZSj37CbSYjDgA",
+      "id": "03dMriWOKQpGxC7Irfam5K",
+      "name": "I Don't Mind",
+      "origin": "local"
+    },
+    {
+      "artist": "Lighthouse Family",
+      "artist_id": "6edGSAX5dVpeJVwu1Q0NwJ",
+      "id": "63RrpB6Vv5SYJufRu2hsGG",
+      "name": "Lost In Space",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Tompi",
+      "artist_id": "3FxQst3IlItxaNPGzjl17G",
+      "id": "50T1ETX2ZVB7ge9WKUeAjb",
+      "name": "If It's True",
+      "origin": "local"
+    },
+    {
+      "artist": "Reality Club",
+      "artist_id": "1DjZI46mVZZZYmmmygRnTw",
+      "id": "2ktoK3iAhuVDuMEleoFo0L",
+      "name": "Is It The Answer",
+      "origin": "unknown"
+    },
+    {
+      "artist": "Semisonic",
+      "artist_id": "1TqQi97nqeiuOJrIFv5Sw0",
+      "id": "6liaHE9iHh23PLVvw7lK8V",
+      "name": "Closing Time",
+      "origin": "unknown"
+    },
+    {
+      "artist": "PREP",
+      "artist_id": "31SBgHxc8eqZUk9MdveH42",
+      "id": "7xvpgEWTUWekq9uBcyW3yu",
+      "name": "Cheapest Flight",
+      "origin": "unknown"
+    },
+    {
+      "artist": "SIENNA SPIRO",
+      "artist_id": "02gSuSAWEdWa5UOvqzjX6v",
+      "id": "7gkZNvBHfI30qG7hA0eopT",
+      "name": "Die On This Hill",
+      "origin": "unknown"
+    }
+  ]
+}
