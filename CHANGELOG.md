@@ -4,8 +4,8 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
-| 2027-01-02 | — | New page `/sessions`: the listening sessions of the last 30 days on one long cassette tape, with the dbt models `int_session_plays` and `listening_sessions` and the export `sessions.json` behind it | [Spec](docs/specs/listening-sessions.md) |
-| 2027-01-02 | — | Samples of a listening-sessions chart as cassette tape (a first one and three versions of it), with their spec; made-up data, not part of the site | [Spec](docs/specs/listening-sessions.md) |
+| 2027-01-02 | [#51](https://github.com/imam-db/spotify-elt/pull/51) | New page `/sessions`: the listening sessions of the last 30 days on one long cassette tape, with the dbt models `int_session_plays` and `listening_sessions` and the export `sessions.json` behind it | [Spec](docs/specs/listening-sessions.md) |
+| 2027-01-02 | [#51](https://github.com/imam-db/spotify-elt/pull/51) | Samples of a listening-sessions chart as cassette tape (a first one and three versions of it), with their spec; made-up data, not part of the site | [Spec](docs/specs/listening-sessions.md) |
 | 2027-01-02 | [#50](https://github.com/imam-db/spotify-elt/pull/50) | Docs: README and architecture diagram match the pipeline again: 30 models, 116 data tests and 2 unit tests, Cloudflare cron as the trigger, and the record as the first picture | [Spec](docs/specs/duckdb-pipeline.md) |
 | 2027-01-02 | [#49](https://github.com/imam-db/spotify-elt/pull/49) | Docs: the new look is done and runs smoothly on the owner's phone | [Spec](docs/specs/visual-style.md) |
 | 2027-01-02 | [#48](https://github.com/imam-db/spotify-elt/pull/48) | New look for the whole site: the home page opens with the last 30 days as a lit vinyl record | [Spec](docs/specs/visual-style.md), [ADR 0014](docs/adr/0014-a-lit-record-as-the-site-look.md) |
@@ -58,7 +58,7 @@ Notable changes to spotify-elt, newest first.
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## 2027-01-02: listening sessions
+## 2027-01-02: listening sessions ([#51](https://github.com/imam-db/spotify-elt/pull/51))
 
 ### Added
 
