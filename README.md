@@ -1,10 +1,12 @@
 # spotify-elt
 
-My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers, no cloud account, no cost.
+My Spotify listening history, fetched **every hour** by GitHub Actions, stored as NDJSON in this repo, and modelled with **dbt on DuckDB**. No servers to look after and no data warehouse to pay for.
 
-**Site: [listening.vvizh.com](https://listening.vvizh.com)**, a static, Last.fm-style stats site: rankings by period, weekly charts with movement, a page per artist and a year in review. It reads JSON exports of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
+[![My days, pressed into a record: a vinyl record with one ring per day and one dot per song](site/preview.png)](https://listening.vvizh.com)
 
-![Architecture: GitHub Actions fetches Spotify plays every hour, commits monthly NDJSON to this repo, and dbt builds staging, dimension, fact and mart models in DuckDB](docs/architecture.svg)
+**Site: [listening.vvizh.com](https://listening.vvizh.com)**. It opens with the last days as a vinyl record: one ring per day, one dot per song. Behind it are rankings by period, weekly charts with movement, a page per artist, a year in review, Indonesian music vs music from abroad, and a page on how the pipeline itself is doing. The site is static and reads JSON exports of the marts. Artist and track names link back to Spotify, as Spotify's design guidelines ask ([ADR 0007](docs/adr/0007-listening-subdomain-and-spotify-attribution.md)).
+
+![Architecture: a Cloudflare cron starts a GitHub Actions job every hour. It fetches Spotify plays, commits monthly NDJSON to this repo, builds staging, dimension, fact and mart models with dbt in DuckDB, and exports JSON for the site](docs/architecture.svg)
 
 Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it at excalidraw.com, edit, and export SVG over `docs/architecture.svg`.
 
@@ -12,9 +14,9 @@ Source: [`docs/architecture.excalidraw`](docs/architecture.excalidraw). Open it 
 | --- | --- | --- |
 | Extract | Python + `requests` ([pipeline/extract.py](pipeline/extract.py)) | Cursor read from the data itself; no state file |
 | Raw storage | Monthly NDJSON in `data/raw/` | Idempotent, de-duplicated, readable diffs |
-| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 1 staging, 4 dimension, 2 fact and 5 mart models; 43 tests |
-| Serve | JSON export per page ([pipeline/export_stats.py](pipeline/export_stats.py)) + static site ([site/](site/)) on Cloudflare | Aggregates only; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
-| Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` hourly, `ci` on every PR |
+| Transform | dbt + DuckDB ([dbt_spotify/](dbt_spotify/)) | 30 models: 1 staging, 4 intermediate, 4 dimension, 2 fact and 19 marts; 116 data tests and 2 unit tests |
+| Serve | JSON export per page ([pipeline/export_stats.py](pipeline/export_stats.py)) + static site ([site/](site/)) on Cloudflare | Totals, and the single plays of the last 30 days for the record; refreshed by the hourly job ([ADR 0006](docs/adr/0006-static-dashboard-on-cloudflare.md)) |
+| Schedule & CI | GitHub Actions ([.github/workflows/](.github/workflows/)) | `ingest` every hour, started by a Cloudflare cron; `ci` on every PR |
 
 Earlier versions ran on Prefect, then on Cloud Run with BigQuery. Why this one is simpler: [ADR 0004](docs/adr/0004-duckdb-and-github-actions.md).
 
@@ -124,7 +126,7 @@ Spotify's API has no country for an artist. With `--musicbrainz` the script firs
 `site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`. The font is in `site/fonts/`, and `tools/link-preview.html` draws the picture shown for shared links. `js/record.js` draws the record on the overview ([visual style](docs/specs/visual-style.md)) and `js/clock.js` draws the listening clock on the year page, and on the overview where the record cannot be drawn. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js`, and when the Worker starts a run, are tested with `node --test tests/site/*.test.cjs tests/site/*.test.mjs`. After `dbt build`, the ingest job runs
 
 ```bash
-uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/
+uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index,record}.json, charts/, artists/, years/
                                         # and dbt_spotify/target -> site/data/pipeline.json (models, tests, last results)
 ```
 
@@ -138,8 +140,9 @@ npx wrangler dev
 
 ```bash
 uv run ruff check . && uv run pytest
+node --test tests/site/*.test.cjs tests/site/*.test.mjs
 ```
 
 ## Docs
 
-[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md), [listening stats](docs/specs/listening-stats.md), [local, time machine, pipeline](docs/specs/listening-angles.md), [weekly origin suggestions](docs/specs/weekly-origin-suggestions.md) · [Roadmap](docs/roadmap.md)
+[Changelog](CHANGELOG.md) · [ADRs](docs/adr/README.md) · Specs: [pipeline](docs/specs/duckdb-pipeline.md), [dashboard](docs/specs/dashboard.md), [listening stats](docs/specs/listening-stats.md), [local, time machine, pipeline](docs/specs/listening-angles.md), [visual style](docs/specs/visual-style.md), [weekly origin suggestions](docs/specs/weekly-origin-suggestions.md) · [Roadmap](docs/roadmap.md)
