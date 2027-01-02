@@ -17,3 +17,4 @@ Why the big decisions were made. Accepted ADRs are not edited; when a decision c
 | [0011](0011-artist-origin-from-a-seed.md) | Artist origin comes from a seed kept by hand; ISRC is only a default | Accepted | 2026-12-18 |
 | [0012](0012-cloudflare-cron-starts-the-hourly-ingest.md) | The Cloudflare cron starts the hourly ingest; GitHub's schedule is the fallback | Accepted; 30-minute gap superseded by 0013 | 2026-12-19 |
 | [0013](0013-hourly-trigger-five-minute-gap.md) | The hourly trigger yields only to a run from the last 5 minutes | Accepted | 2026-12-19 |
+| [0014](0014-a-lit-record-as-the-site-look.md) | The site gets its own look: a lit vinyl record on yellow | Accepted | 2027-01-02 |

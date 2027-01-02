@@ -1,0 +1,490 @@
+<!doctype html>
+<!-- Style sample for listening.vvizh.com (docs/specs/visual-style.md). Made-up data, not part of the site.
+     ?still shows the finished state, ?t=2.5 freezes the opening at that second, ?hour=8 puts the light there. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Style sample · listening</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" />
+    <style>
+      :root { --page: #f3b21c; --ink: #17110f; --home: #ffbe2e; --away: #a8cdf7; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.5 Archivo, system-ui, sans-serif; }
+      a { color: inherit; }
+      header { display: flex; flex-wrap: wrap; gap: 6px 28px; align-items: center; justify-content: space-between; padding: 20px 40px 0; font-size: 16px; }
+      header a { text-decoration: none; font-weight: 700; }
+      header nav { display: flex; gap: 24px; }
+      header nav a { font-weight: 500; padding-block: 8px; }
+      header nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+      header img { height: 22px; margin-left: 10px; vertical-align: middle; filter: brightness(0); }
+      main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: center; min-height: calc(100vh - 70px); padding: 0 40px 24px; }
+      h1 { margin: 0; font-size: clamp(2.7rem, 5.9vw, 7rem); line-height: 0.94; font-weight: 800; font-stretch: 112%; letter-spacing: -0.025em; text-wrap: balance; }
+      .how { max-width: 34ch; margin: 24px 0 0; font-size: 1.125rem; }
+      .legend { display: inline-flex; flex-wrap: wrap; gap: 6px 22px; margin: 24px 0 0; padding: 11px 20px; list-style: none; border-radius: 26px; background: var(--ink); color: #f6efe6; font-size: 15px; }
+      .legend i { display: inline-block; width: 11px; height: 11px; margin-right: 8px; border-radius: 50%; }
+      .row { display: flex; flex-wrap: wrap; gap: 16px 20px; align-items: center; margin-top: 28px; }
+      button { min-height: 48px; padding: 0 24px; border: 2px solid var(--ink); border-radius: 24px; background: transparent; color: var(--ink); font: 700 16px Archivo, sans-serif; cursor: pointer; }
+      button:hover { background: var(--ink); color: var(--page); }
+      :focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+      .said { min-height: 3em; margin: 0; max-width: 30ch; }
+      .said b { font-weight: 700; }
+      .dial { position: relative; justify-self: center; width: min(100%, calc(100vh - 110px), 860px); aspect-ratio: 1; }
+      canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: pointer; border-radius: 50%; }
+      .h { position: absolute; transform: translate(-50%, -50%); font-weight: 700; font-size: clamp(15px, 1.5vw, 20px); font-variant-numeric: tabular-nums; pointer-events: none; }
+      .label { position: absolute; left: 50%; top: 50%; width: 21%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; line-height: 1; font-variant-numeric: tabular-nums; }
+      .label b { display: block; font-size: clamp(17px, 2.5vw, 36px); font-weight: 800; font-stretch: 105%; letter-spacing: -0.02em; }
+      .label span { display: block; margin-top: 1.9em; font-size: clamp(11px, 1.15vw, 16px); font-weight: 600; }
+      .stat { position: fixed; right: 10px; bottom: 8px; font-size: 12px; opacity: 0.75; }
+      @media (max-width: 800px) {
+        header { padding: 12px 20px 0; font-size: 15px; }
+        header nav { order: 3; gap: 20px; }
+        main { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-height: 0; padding: 12px 20px 48px; }
+        .text { display: contents; }
+        .dial { order: 1; width: calc(100% + 28px); margin: 12px -14px 4px; }
+        .row { order: 2; margin-top: 4px; }
+        .how { order: 3; max-width: none; margin-top: 20px; }
+        .legend { order: 4; align-self: start; margin-top: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="https://vvizh.com">vvizh. / listening</a>
+      <nav aria-label="Sections"><a href="#" aria-current="page">Record</a><a href="#">Charts</a><a href="#">Artists</a><a href="#">Years</a></nav>
+      <span>Listening data from<img src="../site/spotify-logo-white.svg" alt="Spotify" /></span>
+    </header>
+    <main>
+      <div class="text">
+        <h1>My days, pressed into a record</h1>
+        <p class="how">Each dot is a song I played. Each ring is a day, the newest on the outside, and midnight is at the top.</p>
+        <ul class="legend" id="legend"></ul>
+        <div class="row">
+          <button type="button" id="play">Play the day</button>
+          <p class="said" id="said" aria-live="off"></p>
+        </div>
+      </div>
+      <div class="dial" id="dial">
+        <canvas id="c" tabindex="0" role="slider" aria-label="Hour of the day" aria-valuemin="0" aria-valuemax="23"></canvas>
+        <div class="label" aria-hidden="true"><b id="at"></b><span id="count"></span></div>
+      </div>
+    </main>
+    <div class="stat" id="stat"></div>
+
+    <script>
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+      const TAU = Math.PI * 2;
+      const q = new URLSearchParams(location.search);
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches || q.has("still") || q.has("hour");
+
+      // ---- Made-up plays: sessions of songs in a row, the way people really listen ----
+      let s = 20261217;
+      const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0), s / 2 ** 32);
+      const DAYS = 17;
+      const plays = [];
+      for (let d = 0; d < DAYS; d++) {
+        const weekend = d % 7 === 2 || d % 7 === 3;
+        const runs = weekend ? [[9.6, 1.4, 12], [14.5, 2, 12], [20.6, 1.3, 15]] : [[7.1, 0.5, 9], [12.2, 0.7, 5], [16.3, 1.5, 8], [20.8, 0.9, 17]];
+        for (const [start, spread, songs] of runs) {
+          if (rnd() < 0.2) continue;
+          let t = start + (rnd() - 0.5) * 2 * spread;
+          const home = rnd() < 0.42;
+          const n = Math.round(songs * (0.5 + rnd()));
+          for (let i = 0; i < n && t < 24; i++) {
+            const r = rnd();
+            plays.push({ d, t, o: r < 0.05 ? 2 : (r < 0.85) === home ? 0 : 1 });
+            t += (2.6 + rnd() * 2.4 + (rnd() < 0.08 ? 9 : 0)) / 60;
+          }
+        }
+      }
+      const LAST = 21 + 14 / 60;
+      const perHour = Array.from({ length: 24 }, (_, h) => plays.filter((p) => Math.floor(p.t) === h));
+      const ORIGIN = ["Indonesian", "From abroad", "Not yet known"];
+      $("legend").innerHTML = ORIGIN.map((name, o) => `<li><i style="${o === 2 ? "border:2px solid #b7ada4" : `background:var(--${o ? "away" : "home"})`}"></i>${name} ${plays.filter((p) => p.o === o).length}</li>`).join("");
+
+      // ---- Geometry shared by drawing and pointing. The record has radius 1 ----
+      const VIEW = 1.2; // half the canvas, in record radii
+      const IN = 0.35;
+      const OUT = 0.955;
+      const ring = (d) => IN + ((OUT - IN) * (d + 0.5)) / DAYS;
+      const angle = (t) => (t / 24) * TAU;
+      const beadSize = (r) => Math.min(0.019, Math.max(0.0115, r * 0.021));
+      for (const h of [0, 6, 12, 18]) {
+        const e = document.createElement("div");
+        e.className = "h";
+        e.textContent = String(h).padStart(2, "0");
+        e.style.left = `${50 + (50 * 1.15 * Math.sin(angle(h))) / VIEW}%`;
+        e.style.top = `${50 - (50 * 1.125 * Math.cos(angle(h))) / VIEW}%`;
+        $("dial").append(e);
+      }
+
+      // ---- Drawing ----
+      const canvas = $("c");
+      const gl = canvas.getContext("webgl2", { alpha: true, premultipliedAlpha: true, antialias: false, preserveDrawingBuffer: q.has("t") || still });
+      const HEAD = `#version 300 es
+        precision highp float;
+        uniform float uLight, uSweep, uPx, uDays;
+        const float IN = ${IN}, OUT = ${OUT};
+        vec2 dir(float a) { return vec2(sin(a), cos(a)); }
+        // A lamp low over the edge of the record
+        vec3 lamp() { return vec3(dir(uLight) * 1.18, 0.5); }
+        float hash(float n) { return fract(sin(n * 127.1) * 43758.5453); }
+        float noise(float x) { float i = floor(x), f = fract(x); f = f * f * (3. - 2. * f); return mix(hash(i), hash(i + 1.), f); }`;
+      const DISC_V = `#version 300 es
+        in vec2 a; out vec2 p; void main() { p = a * ${VIEW.toFixed(2)}; gl_Position = vec4(a, 0, 1); }`;
+      const DISC_F = `${HEAD}
+        in vec2 p; out vec4 col;
+        float groove(vec3 L, vec2 q, float r, float w) {
+          vec3 l = normalize(L - vec3(q, 0.)), h = normalize(l + vec3(0, 0, 1));
+          float k = dot(h.xy, vec2(q.y, -q.x) / r);
+          return exp(-k * k / (2. * w * w));
+        }
+        void main() {
+          float r = max(length(p), 1e-4), aa = uPx;
+          vec3 L = lamp();
+          // The page: a shadow that falls away from the lamp, and hour marks
+          vec2 away = -dir(uLight);
+          float sh = .34 * (1. - smoothstep(.95, 1.1, length(p - away * .035)));
+          sh = max(sh, .5 * (1. - smoothstep(.985, 1.025, length(p - away * .008))));
+          float hours = atan(p.x, p.y) / 6.2831853 * 24.;
+          float toHour = abs(fract(hours + .5) - .5) / 24. * 6.2831853 * r;
+          float main6 = step(abs(fract(hours / 6. + .5) - .5) * 6., .5);
+          float tick = (1. - smoothstep(.0022, .0022 + aa, toHour)) * smoothstep(1.03, 1.03 + aa, r) * (1. - smoothstep(mix(1.05, 1.065, main6), mix(1.05, 1.065, main6) + aa, r));
+          vec4 page = vec4(vec3(.09, .05, .03) * max(sh, tick * .85), max(sh, tick * .85));
+
+          // Vinyl: fine grooves, smooth bands between the days
+          float day = (r - IN) / (OUT - IN) * uDays;
+          float inside = step(IN, r) * step(r, OUT);
+          float edge = abs(fract(day + .5) - .5) * (OUT - IN) / uDays;
+          float band = inside * (1. - smoothstep(.0014, .0014 + aa * 1.5, edge));
+          band = max(band, 1. - inside);
+          float fine = .55 * noise(r * 420.) + .45 * noise(r * 150. + 7.);
+          float loud = .75 + .5 * noise(floor(day) * 3.7 + noise(hours * 1.3 + floor(day)) * 2.);
+          float rough = mix(.5 + .8 * fine * loud, 1.15, band);
+          float d = distance(L, vec3(p, 0.));
+          float att = 1. / (.25 + pow(d, 2.6));
+          vec3 warm = vec3(1., .86, .68), cool = vec3(.62, .74, 1.);
+          vec3 c = vec3(.036, .028, .030);
+          c += warm * att * rough * (.38 * groove(L, p, r, .045) + .15 * groove(L, p, r, .16));
+          c += warm * att * .035;
+          vec3 W = vec3(-1.5, 1.1, 1.6); // a window, so the record is an object before the lamp comes
+          c += cool * rough * .045 * groove(W, p, r, .10);
+          c *= mix(1., .55, band * .8);
+          c += warm * band * inside * att * .10 * groove(L, p, r, .09);
+          // Raised rim
+          float rim = smoothstep(.962, .972, r) * (1. - smoothstep(.985, 1., r));
+          c += warm * rim * att * .32 * groove(L, p, r, .3);
+
+          // Paper label
+          float lr = .285;
+          float lab = 1. - smoothstep(lr, lr + aa, r);
+          float fib = noise(p.x * 210. + noise(p.y * 90.) * 5.) * .5 + noise(p.y * 240. + noise(p.x * 70.) * 5.) * .5;
+          vec3 paper = vec3(.66, .80, .97) * (.84 + .07 * fib);
+          paper *= .80 + .42 * att * (.6 + .4 * dot(normalize(p + 1e-4), dir(uLight)) * r / lr);
+          paper *= 1. - .22 * smoothstep(.006, 0., abs(r - .262));
+          c = mix(c * (1. - .5 * (1. - smoothstep(lr, lr + .02, r))), paper, lab);
+          // Spindle hole
+          float hole = 1. - smoothstep(.021, .021 + aa, r);
+          c = mix(c, vec3(.11, .07, .03), hole);
+          c *= 1. - .35 * (1. - smoothstep(.021, .034, r)) * (1. - hole);
+
+          float on = 1. - smoothstep(1. - aa, 1. + aa, r);
+          col = mix(page, vec4(pow(c, vec3(.86)), 1.), on);
+        }`;
+      const BEAD_V = `${HEAD}
+        in vec2 a; in vec4 b; // corner; angle, radius, size, origin
+        uniform float uPick; uniform float uId0;
+        out vec2 uv; flat out float o; flat out vec2 at; flat out float lit; flat out float size; flat out float press;
+        void main() {
+          float since = (uSweep - b.x) / .5;                 // songs are pressed in as the lamp passes
+          press = clamp(since, 0., 1.);
+          float grow = press <= 0. ? 0. : 1. + 1.5 * pow(1. - press, 2.) * cos(press * 5.);
+          float off = abs(mod(uLight - b.x + 3.14159265, 6.2831853) - 3.14159265);
+          lit = exp(-off * off / (2. * .11 * .11));
+          float picked = float(gl_InstanceID) == uPick ? 1. : 0.;
+          size = b.z * grow * (1. + .22 * lit + .9 * picked);
+          at = dir(b.x) * b.y; uv = a * 1.9; o = b.w;
+          lit = max(lit, picked);
+          gl_Position = vec4((at + uv * size * .5) / ${VIEW.toFixed(2)}, 0, 1);
+        }`;
+      const BEAD_F = `${HEAD}
+        in vec2 uv; flat in float o; flat in vec2 at; flat in float lit; flat in float size; flat in float press; out vec4 col;
+        void main() {
+          float d = length(uv), aa = uPx * 2. / max(size, 1e-4);
+          vec3 l = normalize(lamp() - vec3(at, 0.));
+          float dist = distance(lamp(), vec3(at, 0.)), att = 1.5 / (.55 + dist * dist);
+          float shadow = .6 * (1. - smoothstep(.7, 1.6, length(uv + l.xy * .45)));
+          vec3 base = o < .5 ? vec3(1., .66, .08) : o < 1.5 ? vec3(.60, .79, 1.) : vec3(.66, .62, .58);
+          vec3 n = normalize(vec3(uv * .8, sqrt(max(1. - d * d * .8, .05))));
+          float diff = .84 + .26 * att * max(dot(n, l), 0.) + .30 * lit;
+          vec3 h = normalize(l + vec3(0, 0, 1));
+          vec3 c = base * diff + vec3(1., .93, .82) * pow(max(dot(n, h), 0.), 26.) * (.16 * att + .75 * lit);
+          c *= 1. - .22 * smoothstep(.55, 1., d);
+          float body = 1. - smoothstep(1. - aa, 1. + aa * .5, d);
+          if (o > 1.5) body *= smoothstep(.42 - aa, .42 + aa, d);  // not yet known: a hollow ring
+          float a = max(body, shadow * (1. - body)) * step(.001, press);
+          col = vec4(c * body, a);
+        }`;
+      function program(vs, fs) {
+        const p = gl.createProgram();
+        for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
+          const sh = gl.createShader(type);
+          gl.shaderSource(sh, src);
+          gl.compileShader(sh);
+          if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
+          gl.attachShader(p, sh);
+        }
+        gl.bindAttribLocation(p, 0, "a");
+        gl.bindAttribLocation(p, 1, "b");
+        gl.linkProgram(p);
+        const u = (n) => gl.getUniformLocation(p, n);
+        return { p, light: u("uLight"), sweep: u("uSweep"), px: u("uPx"), days: u("uDays"), pick: u("uPick") };
+      }
+      const disc = program(DISC_V, DISC_F);
+      const beads = program(BEAD_V, BEAD_F);
+      const vao = gl.createVertexArray();
+      gl.bindVertexArray(vao);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(0);
+      gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(plays.flatMap((p) => [angle(p.t), ring(p.d), beadSize(ring(p.d)) * 1.15, p.o])), gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(1);
+      gl.vertexAttribPointer(1, 4, gl.FLOAT, false, 0, 0);
+      gl.vertexAttribDivisor(1, 1);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+
+      let sharp = Math.min(devicePixelRatio || 1, 2);
+      let light = 0;
+      let speed = 0;
+      let goal = 0;
+      let sweep = 0;
+      let pick = -1;
+      function draw() {
+        const size = Math.round(canvas.clientWidth * sharp);
+        if (canvas.width !== size) canvas.width = canvas.height = size;
+        gl.viewport(0, 0, size, size);
+        gl.clearColor(0, 0, 0, 0);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+        for (const pr of [disc, beads]) {
+          gl.useProgram(pr.p);
+          gl.uniform1f(pr.light, light);
+          gl.uniform1f(pr.sweep, sweep);
+          gl.uniform1f(pr.px, (2 * VIEW) / size);
+          gl.uniform1f(pr.days, DAYS);
+          gl.uniform1f(pr.pick, pick);
+          if (pr === disc) gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+          else gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, plays.length);
+        }
+      }
+
+      // ---- What the light is on, in words ----
+      let shown = -1;
+      const two = (n) => String(n).padStart(2, "0");
+      const dayName = (d) => new Date(Date.UTC(2026, 11, 17 + d)).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+      function say() {
+        const h = Math.floor((((light / TAU) % 1) + 1) * 24 + 1e-6) % 24;
+        const key = pick >= 0 ? 100 + pick : h;
+        if (key === shown) return;
+        shown = key;
+        const list = perHour[h];
+        $("at").textContent = `${two(h)}:00`;
+        $("count").textContent = `${list.length} ${list.length === 1 ? "song" : "songs"}`;
+        canvas.setAttribute("aria-valuenow", h);
+        canvas.setAttribute("aria-valuetext", `${two(h)}:00, ${list.length} songs`);
+        if (pick >= 0) {
+          const p = plays[pick];
+          $("said").innerHTML = `<b>Sample song ${pick + 1}</b><br>${dayName(p.d)}, ${two(Math.floor(p.t))}:${two(Math.floor((p.t % 1) * 60))} · ${ORIGIN[p.o].toLowerCase()}`;
+        } else {
+          const home = list.filter((p) => p.o === 0).length;
+          $("said").innerHTML = list.length
+            ? `Around <b>${two(h)}:00</b> I played ${list.length} ${list.length === 1 ? "song" : "songs"}, ${home} of them Indonesian.`
+            : `Around <b>${two(h)}:00</b> the record is silent.`;
+        }
+      }
+
+      // ---- Sound: the record as a music box. Only after a press on the button ----
+      let audio = null;
+      const SCALE = [0, 2, 4, 7, 9];
+      function pluck(p) {
+        if (!audio) return;
+        const t = audio.ctx.currentTime;
+        const step = Math.round((p.d / (DAYS - 1)) * 12);
+        const f = 196 * 2 ** ((SCALE[step % 5] + 12 * Math.floor(step / 5)) / 12);
+        for (const [mult, level, len] of p.o === 0 ? [[1, 0.09, 1.1], [2.76, 0.03, 0.35]] : [[1, 0.07, 0.7], [2, 0.02, 0.3]]) {
+          const o = audio.ctx.createOscillator();
+          const g = audio.ctx.createGain();
+          o.type = "sine";
+          o.frequency.value = f * mult;
+          g.gain.setValueAtTime(0, t);
+          g.gain.linearRampToValueAtTime(level, t + 0.006);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+          o.connect(g).connect(audio.out);
+          o.start(t);
+          o.stop(t + len);
+        }
+      }
+
+      // ---- Motion ----
+      const REST = angle(q.has("hour") ? Number(q.get("hour")) + 0.5 : LAST);
+      const OPEN = 5.2;
+      const DAY = 26; // seconds for a played day
+      let mode = still ? "rest" : "open";
+      let clock = 0;
+      const smooth = (x) => x * x * x * (x * (6 * x - 15) + 10);
+      function step(dt) {
+        clock += dt;
+        if (mode === "open") {
+          const back = clock < 0.7 ? -0.16 * Math.sin((Math.PI * clock) / 0.7) : 0; // leans back, then goes
+          goal = back + (TAU + REST) * smooth(Math.min(1, Math.max(0, (clock - 0.55) / OPEN)));
+          if (clock > OPEN + 2.2) mode = "rest";
+        } else if (mode === "day") {
+          goal = Math.floor(light0 / TAU) * TAU + TAU * (clock / DAY) + TAU;
+          if (clock >= DAY) {
+            $("play").textContent = "Play the day";
+            aim(REST);
+            mode = "rest";
+          }
+        }
+        const before = light;
+        if (mode === "day") {
+          light += (goal - light) * Math.min(1, dt * 12);
+          speed = 0;
+        } else {
+          speed += ((goal - light) * 70 - speed * 11) * dt; // a little overshoot, then it settles
+          light += speed * dt;
+        }
+        if (mode === "day" && light > before)
+          for (const p of plays) {
+            const a = angle(p.t);
+            if (Math.floor((light - a) / TAU) > Math.floor((before - a) / TAU)) pluck(p);
+          }
+        sweep = Math.max(sweep, light);
+      }
+      function aim(a) {
+        const gap = ((((a - light) % TAU) + TAU * 1.5) % TAU) - Math.PI;
+        goal = light + gap;
+      }
+      let light0 = 0;
+      let last = 0;
+      let running = false;
+      let slow = 0;
+      let frames = 0;
+      let since = 0;
+      function frame(now) {
+        const dt = Math.min(0.1, (now - last) / 1000 || 0.016);
+        last = now;
+        for (let left = dt; left > 0; left -= 1 / 120) step(Math.min(left, 1 / 120));
+        say();
+        draw();
+        frames++;
+        if (now - since > 500) {
+          const fps = (frames * 1000) / (now - since);
+          slow = fps < 45 ? slow + 1 : 0;
+          if (slow >= 2 && sharp > 1) {
+            sharp = Math.max(1, sharp - 0.25);
+            slow = 0;
+          }
+          $("stat").textContent = `Sample data · ${Math.round(fps)} fps · ${sharp.toFixed(2)}×`;
+          frames = 0;
+          since = now;
+        }
+        // Nothing moves: stop drawing, so a phone stays cool
+        running = mode !== "rest" || Math.abs(goal - light) > 1e-3 || Math.abs(speed) > 1e-3;
+        if (running) requestAnimationFrame(frame);
+      }
+      function wake() {
+        if (running || q.has("t")) return;
+        running = true;
+        last = since = performance.now();
+        frames = 0;
+        requestAnimationFrame(frame);
+      }
+      function settle() {
+        light = goal = REST;
+        sweep = TAU * 2;
+      }
+
+      // ---- Hand: the lamp follows the pointer, the nearest song answers ----
+      function at(e) {
+        const box = canvas.getBoundingClientRect();
+        const x = (((e.clientX - box.left) / box.width) * 2 - 1) * VIEW;
+        const y = (1 - ((e.clientY - box.top) / box.height) * 2) * VIEW;
+        const r = Math.hypot(x, y);
+        if (r < 0.06 || r > 1.12) return false;
+        const a = (Math.atan2(x, y) + TAU) % TAU;
+        let best = e.pointerType === "touch" ? 0.06 : 0.022;
+        pick = -1;
+        plays.forEach((p, i) => {
+          const pr = ring(p.d);
+          const gap = Math.hypot(x - Math.sin(angle(p.t)) * pr, y - Math.cos(angle(p.t)) * pr);
+          if (gap < best) [best, pick] = [gap, i];
+        });
+        if (still) light = a;
+        aim(a);
+        return true;
+      }
+      const move = (e) => {
+        if (mode !== "rest") return;
+        if (!at(e)) leave();
+        wake();
+      };
+      const leave = () => {
+        pick = -1;
+        if (mode === "rest") aim(REST);
+        wake();
+      };
+      canvas.addEventListener("pointermove", move);
+      canvas.addEventListener("pointerdown", move);
+      canvas.addEventListener("pointerleave", (e) => e.pointerType !== "touch" && leave());
+      canvas.addEventListener("keydown", (e) => {
+        const by = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key];
+        if (!by || mode !== "rest") return;
+        e.preventDefault();
+        pick = -1;
+        const h = Math.floor((((goal / TAU) % 1) + 1) * 24 + 1e-6) % 24;
+        aim(angle(((h + by + 24) % 24) + 0.5));
+        wake();
+      });
+      $("play").addEventListener("click", () => {
+        if (mode === "day") {
+          mode = "rest";
+          $("play").textContent = "Play the day";
+          aim(REST);
+          return;
+        }
+        if (!audio) {
+          const ctx = new AudioContext();
+          const out = ctx.createDynamicsCompressor();
+          out.connect(ctx.destination);
+          audio = { ctx, out };
+        }
+        audio.ctx.resume();
+        pick = -1;
+        sweep = TAU * 4;
+        light = light % TAU;
+        light0 = light;
+        light = 0;
+        light0 = -TAU;
+        clock = 0;
+        mode = "day";
+        $("play").textContent = "Stop";
+        wake();
+      });
+      addEventListener("resize", wake);
+
+      // ---- Start ----
+      if (still) settle();
+      if (q.has("t")) {
+        for (let t = 0; t < Number(q.get("t")); t += 1 / 120) step(1 / 120);
+        say();
+        draw();
+        $("stat").textContent = `Sample data · frozen at ${q.get("t")} s`;
+      } else wake();
+      document.documentElement.dataset.ready = "1";
+    </script>
+  </body>
+</html>

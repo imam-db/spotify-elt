@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2027-01-02 | [#48](https://github.com/imam-db/spotify-elt/pull/48) | New look for the whole site: the home page opens with the last 30 days as a lit vinyl record | [Spec](docs/specs/visual-style.md), [ADR 0014](docs/adr/0014-a-lit-record-as-the-site-look.md) |
 | 2027-01-02 | [#47](https://github.com/imam-db/spotify-elt/pull/47) | Listening clock: plays by hour on a 24-hour dial, on the overview and the year page | [Spec](docs/specs/listening-stats.md) |
 | 2027-01-02 | [#46](https://github.com/imam-db/spotify-elt/pull/46) | Seed: `origin` filled by the owner for 16 more artists | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2027-01-02 | [#45](https://github.com/imam-db/spotify-elt/pull/45) | Seed: 62 new artists; `origin` filled for 46 found by Spotify artist ID | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -52,6 +53,31 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2027-01-02: new look ([#48](https://github.com/imam-db/spotify-elt/pull/48))
+
+### Added
+- The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. On wide screens the record takes nearly the full width. A lamp follows the pointer, a dot names its song on a card, and "Play the day" turns 24 hours into 26 seconds of music box.
+- `record.json`: every play of the last 30 days with its minute, track and origin.
+- `site/js/record.js` and `site/record.css`, with tests in `tests/site/record.test.cjs`; the Spotify logo in black for light pages.
+- Albums without artwork are drawn as records with their rank on the label.
+- The Archivo font files and their licence in `site/fonts/`, kept by browsers for a year (`site/_headers`), with a test that no page asks Google for a font.
+- `tools/link-preview.html`, which draws the picture for shared links with the site's own record.
+- ADR 0014 on the site's own look, its spec with four stages, and the approved sample in `tools/style-sample.html`.
+
+### Changed
+- The rest of the home page follows the record: local share, music age and rankings on blue, the weekly chart and the last songs on black. The four totals are one sentence below the record.
+- The period buttons no longer scroll sideways on a phone; all five are in sight.
+- The listening clock leaves the home page and stays there only as the fallback. The year page keeps it.
+- `site/styles.css` is written again: one palette and one typeface (Archivo) for every page, as full-width yellow, blue and black blocks. The green on black and the three DM typefaces are gone.
+- Charts, artists, artist, year, pipeline and 404 use the new look. The artist index is a festival poster: the more plays, the larger the name.
+- Weekly chart on a phone: peak and weeks sit under the artist's name instead of squeezing it.
+- Shared links show the record (`site/preview.png`) instead of a bar chart of hours. Like the old one, it is a still picture from real plays and names no song.
+- Pages no longer call Google's font servers.
+
+### Fixed
+- Text in the bar charts shrank to a few pixels on a phone. The charts are now drawn at the width they are shown at.
+- A release decade with less than half a percent of the plays showed as 0%; it now says <1%.
 
 ## 2027-01-02: listening clock ([#47](https://github.com/imam-db/spotify-elt/pull/47))
 

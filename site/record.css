@@ -1,0 +1,65 @@
+/* The home page's first screen: the record, its legend and its player. Colours and type come
+   from styles.css. */
+/* Wide screens: the title on one line, the record below it at nearly full width, and the legend
+   and the player in the two free corners beside its top. */
+.first { display: grid; grid-template-columns: 270px minmax(0, 1fr) 270px; padding-block: 8px 56px; }
+.first > .text { display: contents; }
+.first :is(h1, .how, .made) { grid-column: 1 / -1; justify-self: center; text-align: center; }
+.first :is(.dial, .clock-row) { grid-row: 4; grid-column: 1 / -1; }
+.first :is(.pill, .player, .by-hour) { grid-row: 4; align-self: start; z-index: 1; }
+.first :is(.pill, .by-hour) { grid-column: 1; justify-self: start; }
+.first .player { grid-column: 3; justify-content: flex-end; text-align: right; }
+.first h1 { font: 800 clamp(2.7rem, 5.7vw, 5.4rem)/0.98 var(--sans); font-stretch: 112%; letter-spacing: -0.025em; text-wrap: nowrap; }
+.first .how { margin: 14px 0 0; font-size: 1.125rem; }
+.first .made { margin: 4px 0 0; font-size: 1rem; color: var(--text-2); }
+.first .made a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pill { display: flex; flex-direction: column; gap: 6px 22px; margin: 24px 0 0; padding: 16px 22px; list-style: none; border-radius: 22px; background: var(--ink); color: #f6efe6; font-size: 15px; }
+.pill i { display: inline-block; width: 11px; height: 11px; margin-right: 8px; border-radius: 50%; }
+.pill .local { background: var(--home); }
+.pill .abroad { background: var(--away); }
+.pill .unknown { border: 2px solid #b7ada4; }
+
+.player { display: flex; flex-wrap: wrap; gap: 14px 12px; align-items: center; margin-top: 24px; }
+.player button { min-width: 48px; min-height: 48px; padding: 0 22px; border: 2px solid var(--ink); border-radius: 24px; background: transparent; color: var(--ink); font: 700 16px var(--sans); cursor: pointer; }
+.player button.turn { padding: 0; }
+@media (hover: hover) {
+  .player button:hover { background: var(--ink); color: var(--page); }
+}
+.player button:active { background: var(--ink); color: var(--page); }
+.player button svg { display: block; margin: auto; }
+.said { flex: 1 1 100%; min-height: 3em; margin: 0; max-width: 40ch; overflow-wrap: anywhere; }
+.said a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.said .song { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.said .song + br { display: none; }
+.first .by-hour { margin-top: 156px; }
+.by-hour[open] { padding: 12px 16px; border-radius: 16px; background: var(--page); box-shadow: 0 0 0 2px var(--ink); }
+
+.dial { position: relative; container-type: inline-size; justify-self: center; width: min(100%, 1180px); aspect-ratio: 1; }
+.dial canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; touch-action: pan-y; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.dial .hour { position: absolute; transform: translate(-50%, -50%); font-weight: 700; font-size: clamp(15px, 1.5vw, 20px); font-variant-numeric: tabular-nums; pointer-events: none; }
+.dial .label { position: absolute; left: 50%; top: 50%; width: 22%; margin: 0; transform: translate(-50%, -50%); font: 600 max(11px, 1.9cqw)/1 var(--sans); letter-spacing: 0; text-align: center; text-transform: none; color: var(--ink); font-variant-numeric: tabular-nums; pointer-events: none; }
+.dial .label b { display: block; font-size: max(18px, 5.1cqw); font-weight: 800; font-stretch: 105%; letter-spacing: -0.02em; }
+.dial .label span { display: block; margin-top: 1.9em; }
+.card-song { position: absolute; z-index: 2; width: max-content; max-width: 260px; margin: 0; padding: 12px 16px; border-radius: 14px; background: #f6efe6; color: var(--ink); font-size: 15px; line-height: 1.4; transform: translate(22px, -50%); overflow-wrap: anywhere; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45); }
+.card-song.left { transform: translate(calc(-100% - 22px), -50%); }
+.card-song a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* Without WebGL2 the listening clock takes the record's place. */
+.first .clock-row { grid-template-columns: minmax(0, 1fr); gap: 8px; max-width: 560px; justify-self: center; width: 100%; margin: 0; }
+.first .prose { margin: 8px 0 12px; font-size: 1.25rem; }
+.no-record :is(.dial, .player, .pill, .first .how, .by-hour) { display: none; }
+
+@media (max-width: 1099px), (max-aspect-ratio: 1/1) {
+  .first { display: flex; flex-direction: column; align-items: stretch; padding-bottom: 40px; }
+  .first h1 { text-wrap: balance; font-size: clamp(2.7rem, 7.6vw, 5rem); }
+  .first :is(h1, .how, .made) { align-self: start; text-align: left; }
+  .first .dial { order: 1; align-self: center; width: min(calc(100% + 28px), max(340px, 92vh)); margin: 12px -14px 4px; }
+  .first .clock-row { order: 1; margin-top: 16px; }
+  /* The song's name sits right under the record, where a tap is answered, and keeps two lines. */
+  .first .player { order: 2; margin-top: 4px; justify-content: flex-start; text-align: left; }
+  .card-song { display: none; }
+  .first .said { order: -1; max-width: none; }
+  .first .by-hour { order: 6; margin-top: 12px; }
+  .first .how { order: 3; max-width: none; margin-top: 12px; }
+  .first .pill { order: 4; flex-flow: row wrap; margin-top: 16px; padding: 11px 20px; border-radius: 26px; }
+  .first .made { order: 5; }
+}

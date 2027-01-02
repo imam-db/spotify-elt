@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- Draws site/preview.png, the picture shown when a link to the site is shared (docs/specs/visual-style.md).
+     It uses the site's own record. Serve the repository's root, open /tools/link-preview.html at
+     1200 x 630 and save the picture once <html data-ready> is set.
+     ?data=/path/record.json takes the plays from another file, ?hour=20 puts the lamp there. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Link preview · listening</title>
+    <style>
+      @font-face { font-family: "Archivo"; font-weight: 400 900; font-stretch: 62% 125%; src: url("../site/fonts/archivo-v25-latin.woff2") format("woff2"); }
+      * { box-sizing: border-box; }
+      body { position: relative; width: 1200px; height: 630px; margin: 0; overflow: hidden; background: #f3b21c; color: #17110f; font-family: Archivo, sans-serif; }
+      #dial { position: absolute; left: 505px; top: -177px; width: 984px; height: 984px; }
+      canvas { width: 100%; height: 100%; }
+      #dial p { position: absolute; left: 50%; top: 50%; margin: 0; transform: translate(-50%, -50%); font-size: 29px; font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; text-align: center; }
+      #dial p span { display: block; }
+      #dial p span + span { margin-top: 1.5em; }
+      h1 { position: absolute; left: 56px; top: 44px; margin: 0; font-size: 94px; font-weight: 800; font-stretch: 112%; line-height: 1.06; letter-spacing: -0.03em; }
+      .from { position: absolute; left: 58px; bottom: 50px; display: flex; align-items: center; gap: 14px; margin: 0; font-size: 25px; font-weight: 600; }
+      .from img { height: 36px; }
+    </style>
+    <script src="../site/js/record.js"></script>
+  </head>
+  <body>
+    <div id="dial">
+      <canvas id="record"></canvas>
+      <p><span>listening.</span><span>vvizh.com</span></p>
+    </div>
+    <h1>My days,<br />pressed<br />into a<br />record</h1>
+    <p class="from">Listening data from <img src="../site/spotify-logo-black.svg" alt="Spotify" /></p>
+    <script>
+      (async () => {
+        const ask = new URLSearchParams(location.search);
+        const record = await (await fetch(ask.get("data") ?? "../site/data/record.json")).json();
+        const days = Math.round((Date.parse(record.last_day) - Date.parse(record.first_day)) / 864e5) + 1;
+        const shown = Math.min(days, 16); // fewer, larger dots: the picture is often seen at a third of its size
+        const painter = recordPainter(document.getElementById("record"));
+        painter.load(placeBeads(readPlays(record), days, shown, { ...LARGE, height: 0.021 }));
+        await document.fonts.load("800 94px Archivo");
+        await document.fonts.ready;
+        const light = clockAngle(Number(ask.get("hour") ?? 20));
+        // A drawing only lasts until the next frame, so it is repeated for as long as the page is open
+        const frame = () => {
+          painter.draw({ light, sweep: TURN * 2, pick: -1, sharp: 1 });
+          requestAnimationFrame(frame);
+        };
+        frame();
+        requestAnimationFrame(() => (document.documentElement.dataset.ready = ""));
+      })();
+    </script>
+  </body>
+</html>

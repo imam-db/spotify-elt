@@ -70,12 +70,11 @@ function itemLink(kind, row, pages) {
   return spotifyLink(kind, row.id, row.name);
 }
 
-// Album art comes from the track catalog (spec phase 1). Until then, a tinted square
-// with the album's first letter keeps the grid's rhythm.
+// Album art comes from the track catalog (spec phase 1). Until then, styles.css draws the
+// album as a record with its rank on the label.
 function cover(item) {
   if (item.image) return `<img class="cover" src="${esc(item.image)}" alt="" width="300" height="300" loading="lazy">`;
-  const letter = [...String(item.name ?? "?").trim()][0] ?? "?";
-  return `<span class="cover" aria-hidden="true">${esc(letter.toUpperCase())}</span>`;
+  return `<span class="cover" aria-hidden="true"></span>`;
 }
 
 const MOVES = { up: "▲", down: "▼", same: "=", new: "NEW", "re-entry": "RE" };
@@ -103,7 +102,7 @@ function sparkline(values, label) {
   const pts = values.map((v, i) => [i * step, h - 2 - (v / max) * (h - 4)]);
   const line = pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
   const [lx, ly] = pts[pts.length - 1];
-  return `<svg class="spark" width="${w}" height="${h}" viewBox="-3 -1 ${w + 6} ${h + 2}" role="img" aria-label="${esc(label)}"><polyline points="${line}" fill="none" stroke="var(--series)" stroke-width="2" stroke-linejoin="round"></polyline><circle cx="${lx}" cy="${ly}" r="2.5" fill="var(--accent)"></circle></svg>`;
+  return `<svg class="spark" width="${w}" height="${h}" viewBox="-3 -1 ${w + 6} ${h + 2}" role="img" aria-label="${esc(label)}"><polyline points="${line}" fill="none" stroke-width="2" stroke-linejoin="round"></polyline><circle cx="${lx}" cy="${ly}" r="2.5"></circle></svg>`;
 }
 
 // One ranking table for artists, albums or tracks.
@@ -117,19 +116,21 @@ function rankTable(kind, rows, opts = {}) {
     withMove ? `<th scope="col" class="w-mv">${esc(opts.moveLabel ?? "Week")}</th>` : "",
     `<th scope="col">${noun}</th>`,
     `<th scope="col" class="w-pl r">Plays</th>`,
-    opts.chartCols ? `<th scope="col" class="w-pl r">Peak</th><th scope="col" class="w-pl r">Weeks</th>` : "",
+    opts.chartCols ? `<th scope="col" class="w-pl c-ch r">Peak</th><th scope="col" class="w-pl c-ch r">Weeks</th>` : "",
     withSpark ? `<th scope="col" class="w-sp r">${opts.sparkWeeks.length} wk</th>` : "",
   ].join("");
   const body = rows
     .map((row) => {
       const sub = kind === "artist" || opts.noArtist ? "" : `<span class="sub">${artistLink(row.artist_id, row.artist, opts.pages)}</span>`;
+      // On a phone the two chart columns become a line under the name.
+      const peak = opts.chartCols ? `<span class="sub small-only">Peak #${row.peak_rank}, ${plural(row.weeks_on_chart, "week")}</span>` : "";
       const spark = withSpark
         ? `<td class="c-sp">${sparkline(row.spark ?? [], `${row.name}: plays per week over ${opts.sparkWeeks.length} weeks`)}</td>`
         : "";
       return `<tr><td class="num">${String(row.rank).padStart(2, "0")}</td>${
         withMove ? `<td>${movement(opts.moves.get(row.id))}</td>` : ""
-      }<th scope="row">${itemLink(kind, row, opts.pages)}${sub}</th><td class="num plays r">${fmtInt.format(row.plays)}</td>${
-        opts.chartCols ? `<td class="num r">#${row.peak_rank}</td><td class="num r">${row.weeks_on_chart}</td>` : ""
+      }<th scope="row">${itemLink(kind, row, opts.pages)}${sub}${peak}</th><td class="num plays r">${fmtInt.format(row.plays)}</td>${
+        opts.chartCols ? `<td class="num c-ch r">#${row.peak_rank}</td><td class="num c-ch r">${row.weeks_on_chart}</td>` : ""
       }${spark}</tr>`;
     })
     .join("");
@@ -171,22 +172,32 @@ const tooltip = {
 
 // Rectangle with only the data end (the top) rounded.
 function topRounded(x, y, w, h) {
-  const r = Math.min(4, w / 2, h);
+  const r = Math.min(6, w / 2, h);
   return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`;
 }
 
-// Vertical bars, one series. points: [{label, tick, value, hollow}]. Bars stay thin
-// (16 px at most), the tallest bar is labelled, every bar has a hover tooltip, and a
+// Vertical bars, one series. points: [{label, tick, value, hollow}]. The chart is drawn at
+// the width it is shown at, so its text keeps its size; the tallest bar is labelled, every bar has a hover tooltip, and a
 // table view follows the chart. A hollow bar is drawn as an outline: a value resting on
 // too few plays to trust. `format` turns a value into the tooltip text.
-function barChart(container, points, { unit = "play", tickEvery = 1, caption = "", valueLabel = "Plays", format, width = 1120 } = {}) {
+function barChart(container, points, opts = {}) {
+  drawBars(container, points, opts);
+  let width = container.clientWidth;
+  window.addEventListener("resize", () => {
+    if (container.clientWidth === width) return;
+    width = container.clientWidth;
+    drawBars(container, points, opts);
+  });
+}
+
+function drawBars(container, points, { unit = "play", tickEvery = 1, caption = "", valueLabel = "Plays", format } = {}) {
   const say = format ?? ((v) => plural(v, unit));
-  const W = width; // 560 for a chart in a half-width column, so its text keeps its size
-  const H = 200;
-  const top = 24;
-  const base = 168;
+  const W = Math.round(container.clientWidth) || 1120;
+  const H = W < 700 ? 220 : 300;
+  const top = 30;
+  const base = H - 32;
   const band = W / points.length;
-  const bw = Math.min(16, Math.max(2, band - 4));
+  const bw = Math.min(points.length > 6 ? 64 : 120, Math.max(2, band * 0.66));
   const max = Math.max(1, ...points.map((p) => p.value));
   const fig = document.createElement("figure");
   fig.className = "figure";
@@ -198,7 +209,7 @@ function barChart(container, points, { unit = "play", tickEvery = 1, caption = "
     const cx = band * i + band / 2;
     if (p.value > 0) {
       const h = ((base - top) * p.value) / max;
-      const bar = svgEl("path", { class: p.hollow ? "bar hollow" : "bar", d: topRounded(cx - bw / 2, base - h, bw, h) }, svg);
+      const bar = svgEl("path", { class: `bar${p.hollow ? " hollow" : ""}${i === peak ? " peak" : ""}`, d: topRounded(cx - bw / 2, base - h, bw, h) }, svg);
       const hit = svgEl("rect", { class: "hit", x: band * i, y: 0, width: band, height: H }, svg);
       hit.addEventListener("pointerenter", (e) => {
         bar.classList.add("on");
@@ -220,9 +231,11 @@ function barChart(container, points, { unit = "play", tickEvery = 1, caption = "
     }
   });
   fig.appendChild(svg);
+  const open = container.querySelector("details")?.open;
   container.replaceChildren(fig);
   const rows = points.map((p) => `<tr><td>${esc(p.label)}</td><td>${p.value === null ? "–" : fmtInt.format(p.value)}${p.note ? ` (${esc(p.note)})` : ""}</td></tr>`).join("");
   const details = document.createElement("details");
+  details.open = Boolean(open);
   details.innerHTML = `<summary>Show as table</summary><table class="plain"><thead><tr><th scope="col">${esc(
     caption.split(":")[0] || "Period",
   )}</th><th scope="col">${esc(valueLabel)}</th></tr></thead><tbody>${rows}</tbody></table>`;
@@ -253,7 +266,7 @@ function originBar(groups) {
 
 function showError(target, error) {
   console.error(error);
-  target.innerHTML = `<div class="empty">Could not load the data. Try again in a moment.</div>`;
+  target.innerHTML = `<${target.tagName === "OL" ? "li" : "div"} class="wrap"><p class="empty">Could not load the data. Try again in a moment.</p></${target.tagName === "OL" ? "li" : "div"}>`;
 }
 
 // Every page needs the list of artists that have a page, for links.
