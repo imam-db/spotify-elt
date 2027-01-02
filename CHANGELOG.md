@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2027-01-02 | [#46](https://github.com/imam-db/spotify-elt/pull/46) | Seed: `origin` filled by the owner for 16 more artists | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2027-01-02 | [#45](https://github.com/imam-db/spotify-elt/pull/45) | Seed: 62 new artists; `origin` filled for 46 found by Spotify artist ID | [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
 | 2026-12-31 | — | Link preview picture on every page | — |
 | 2026-12-30 | [#44](https://github.com/imam-db/spotify-elt/pull/44) | Origin suggestions by Spotify artist ID, from Wikidata and MusicBrainz; `origin` filled for 36 more artists | [Spec](docs/specs/weekly-origin-suggestions.md), [ADR 0011](docs/adr/0011-artist-origin-from-a-seed.md) |
@@ -50,6 +51,12 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2027-01-02: origins the owner knew ([#46](https://github.com/imam-db/spotify-elt/pull/46))
+
+### Changed
+- `dbt_spotify/seeds/artist_origin.csv`: `origin` filled for 16 artists, all Indonesian, from the owner's own answers. 43 stay empty.
+- Plays by artists of unknown origin go from 8.2% to 5.2%.
 
 ## 2027-01-02: origins for 46 new artists ([#45](https://github.com/imam-db/spotify-elt/pull/45))
 

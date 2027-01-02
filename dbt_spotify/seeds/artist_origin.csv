@@ -223,7 +223,7 @@ artist_id,artist_name,origin,note
 4ysofssF3Jayfpuo5FBUKV,Achmad Albar,ID,"musicbrainz ID via name: Achmad Albar (7c964c48-cbfc-4fed-ae26-3ad66df18a06), check: matched by name only"
 2owBL6a90fnWufVtP70K8f,Ada Band,ID,"musicbrainz ID via name: ADA Band (8b65058a-f354-4abf-b233-2e105e7ae704), check: matched by name only"
 2WesZQbmMVktIMsl2Y1szZ,Adegan,ID,"musicbrainz ID via name: Adegan (64bcef2d-8813-407d-be3c-2655906ffc19), check: matched by name only"
-3UlOKNAlGyi7POSE9kyhfR,Adhitia Sofyan,,
+3UlOKNAlGyi7POSE9kyhfR,Adhitia Sofyan,ID,
 2TSeIynP2u22bqZOgKkbZm,Ahmad Dhani,ID,musicbrainz ID via spotify id: Ahmad Dhani (88852fdb-abb4-41a8-a2cb-40f4e8940f9c)
 25JtC3l1STnE2GptoHKXdD,Alex Crichton,CA,musicbrainz CA via spotify id: Alex Crichton (40af1757-8c0d-4ceb-9268-016efdc936b9)
 4tvKz56Tr39bkhcQUTO0Xr,Angus & Julia Stone,AU,musicbrainz AU via isrc: Angus & Julia Stone (69837400-8e31-4949-aac2-00b46b4df126)
@@ -245,7 +245,7 @@ artist_id,artist_name,origin,note
 3Gr3opnAGpJiTowsTyJFWG,Denny Caknan,ID,wikidata ID via spotify id: Q97257905
 5dPAU1hj01l7evl47KdU9L,Dua Empat,,
 1M2r6drZKKx40iwgn7EEdJ,Eldhy Victor,,
-0WlOmBhUcwcMtzJd0GLwWN,Erwin Gutawa,,
+0WlOmBhUcwcMtzJd0GLwWN,Erwin Gutawa,ID,
 0HZkAiKdcDbVNHvsWsHudM,EZMNY,,
 0agUNq8PH1QSgm88EuhM1u,eńau,ID,musicbrainz ID via spotify id: eńau (46f43744-573b-44aa-9a75-3414fc40ec11)
 68v2wNmrKf1vIJp52qqiOm,Fatur,,
@@ -254,30 +254,30 @@ artist_id,artist_name,origin,note
 4aR0TQTGQ2qkUrx4RO4ZZQ,FUNKOP,,
 4zw9fpiPphR8PBEiMLVT2e,Gery Gany,ID,"musicbrainz ID via name: Gery Gany (57684775-9708-49cf-9545-66adb1f27af8), check: matched by name only"
 1Qp56T7n950O3EGMsSl81D,Ghost,SE,musicbrainz SE via isrc: Ghost (2bcf2e02-5bc3-4c76-bf76-41126cb11444)
-0bPHN5TpcAXxpuPjgNbh7O,Harra.,,
+0bPHN5TpcAXxpuPjgNbh7O,Harra.,ID,
 4ubEZ6sMsrrbQChueyouCC,Hivi!,ID,wikidata ID via spotify id: Q12485634
 1xX7RmaDFxsvVtR9l8qJ4v,Holy City Rollers,,
 05TvJ2uTExkaxykVebDcJB,HOME,JP,musicbrainz JP via spotify id: HOME (c776be00-aa56-486b-bbb9-67ba598a27b2)
 2LOwKJMjuv7VsprtYaFzl0,IDER,GB,musicbrainz GB via spotify id: IDER (4a6cce80-a98f-42f5-a251-f3243c822691)
 2vbWy0ntJGJ2H1erLJFMZZ,Ifan Seventeen,ID,musicbrainz ID via spotify id: Ifan Seventeen (009c06cd-e360-4fcf-b3d8-2ef370b58b93)
-4DnkJItO6woQAeq1eEv6c7,Indra Lesmana,,"musicbrainz ID via name: Indra Lesmana (cbb26958-bf07-4973-aa09-7c206a0e20f7), check: matched by name only"
+4DnkJItO6woQAeq1eEv6c7,Indra Lesmana,ID,"musicbrainz ID via name: Indra Lesmana (cbb26958-bf07-4973-aa09-7c206a0e20f7), check: matched by name only"
 4g10GFwD6GAtYbugb9Ur7p,Jo Soegono,,"musicbrainz ID via name: Jo Soegono (d101c179-6abf-47d9-ad99-8ee6cb0b79b1), check: matched by name only"
 5fS7aONqrIhiw6YzgKVOsd,Judika,ID,"musicbrainz ID via name: Judika (b5630f2d-3b9e-429c-918f-ad76473cbe04), check: matched by name only"
 3uml27dlkZH4fmfJnMOty7,Karimata,,
 6jJ0s89eD6GaHleKKya26X,Katy Perry,US,musicbrainz US via isrc: Katy Perry (122d63fc-8671-43e4-9752-34e846d62a9c)
-011lDaj7WzDKxGzz3pFGHA,L.Y.O.N,,
+011lDaj7WzDKxGzz3pFGHA,L.Y.O.N,ID,
 1v1khTmozNfxB2ET1Ep288,Last Child,ID,"musicbrainz ID via name: Last Child (7d00be8d-5f27-440f-883a-9a42db32f8ec), check: matched by name only"
 2x1DNuXSksxjEjQK8UE3WD,Lealona,,
-1rsoXD6LIoAS14STRaxWYt,Liesta,,
+1rsoXD6LIoAS14STRaxWYt,Liesta,ID,
 4JNHXMx2g1NYT92mzEiNXz,Maharani,,
 245kyQmT6Bi2pNLiOSewiW,Mirriam Eka,ID,"musicbrainz ID via name: Mirriam Eka (f3a5d161-717d-4948-aabd-312d3ba02ec4), check: matched by name only"
-7jm6MsWHPzZETR9JkAVaQQ,Mocca,,
+7jm6MsWHPzZETR9JkAVaQQ,Mocca,ID,
 0IMAJ9BK0WcEm3CYyBSBW8,Muslih Fvnky,,
 7wBJWyjzlqa8tcLeq4N3lh,Muthia Nadhira,,
 2ZmXexIJAD7PgABrj0qQRb,N.Flying,KR,wikidata KR via spotify id: Q15727149
 0dlOr0VIysztGWvU1dpjmP,Natalie Imbruglia,AU,musicbrainz AU via spotify id: Natalie Imbruglia (60530915-9371-4b16-bc31-5c4456317ae0)
 4sEWznAKWWNcicTuLxzb6d,Nidji,ID,musicbrainz ID via isrc: Nidji (68796993-42b1-4f36-8570-6c0dbe2e7caa)
-2YrFBuZ3Ws9HvFhDfj3CAt,Nindy,,
+2YrFBuZ3Ws9HvFhDfj3CAt,Nindy,ID,
 6l7R1jntPahGxwJt7Tky8h,Obongjayar,GB,musicbrainz GB via spotify id: Obongjayar (9fef8897-8e04-455c-9ac4-cb4c0f855dc5)
 6vUNwmljZAcn7tNtUoxG45,Old Sea Brigade,,
 1McMsnEElThX1knmY4oliG,Olivia Rodrigo,US,musicbrainz US via isrc: Olivia Rodrigo (6925db17-f35e-42f3-a4eb-84ee6bf5d4b0)
@@ -288,7 +288,7 @@ artist_id,artist_name,origin,note
 6Pl3FO3ZfzNMhQtHWnXe1O,Putri Jasmin,,
 0izdWpzfkXzgI7IZqpj1xX,Rafli Pradanto,,
 5rK3miz7KZTAujUlqXQJCM,Rain Premiera,,
-5NLjSvyYNsyX1fyVFpgaGv,Ribas,,
+5NLjSvyYNsyX1fyVFpgaGv,Ribas,ID,
 3qa1tJNaxHvJ8GyRilzMR6,Ricky Rantung,,
 38C4mwWGvG6lMeHNEDt0r7,Rida Sita Dewi,ID,"musicbrainz ID via name: Rida Sita Dewi (bd57a26c-cc10-485a-9879-73718f9c07ea), check: matched by name only"
 0ejPHB5hhzjG2JtglWKjlZ,Rimba,ID,musicbrainz ID via spotify id: Rimba (fe325990-dddf-4915-943a-e5d5175cb285)
@@ -304,7 +304,7 @@ artist_id,artist_name,origin,note
 468r7StWj0OQhDHGuqxyVI,Taxman,,"musicbrainz GB via name: Taxman (acffb6a2-facf-44f0-a5e4-1d0b3e0c8de1), check: matched by name only"
 3yJ1arup3yyqX2GbCs3PUs,The Bakuucakar,ID,musicbrainz ID via spotify id: The Bakuucakar (1c870c14-ec89-4a0d-b4b4-704c933b41ed)
 4q6wWCZAcdPF5cjP3AhOBy,The Cottons,ID,musicbrainz ID via spotify id: The Cottons (13c0012a-35d7-44e6-bb81-2a4ce81839ae)
-033CdeW2csj8cY3XYDunkH,The Fly,,
+033CdeW2csj8cY3XYDunkH,The Fly,ID,
 7fxtWEwKKrFaykKItspdYg,The Milk Carton Kids,US,wikidata US via spotify id: Q7751419
 4oAZA3aniPjL9XINSvj7VP,Utopia,ID,musicbrainz ID via spotify id: Utopia (93707e03-6e4d-4c42-80f1-6f4a8cbceff4)
 5V9J1S3UkLy41GPRi0Kvx2,Wayang,ID,musicbrainz ID via spotify id: Wayang (d5f42f9d-e2b1-408f-a5c0-83c42898bed4)
@@ -314,16 +314,16 @@ artist_id,artist_name,origin,note
 6sf1OnuDZM48bgFQvPkbYm,Dongker,ID,musicbrainz ID via spotify id: Dongker (305f5994-7ae7-4d22-88c6-117cb7a29c5f)
 1dfeR4HaWDbWqFHLkxsg1d,Queen,GB,wikidata GB via spotify id: Q15862
 3qm84nBOXUEQ2vnTfUTTFC,Guns N' Roses,US,wikidata US via spotify id: Q11895
-4as27KzKPWkXzKvXHvL0Rg,Sounds From The Corner,,
+4as27KzKPWkXzKvXHvL0Rg,Sounds From The Corner,ID,
 3iDD7bnsjL9J4fO298r0L0,Chicago,US,wikidata US via spotify id: Q371938
 3jeN1xOULuoVF6284LDaQO,David Bayu,ID,musicbrainz ID via spotify id: David Bayu (434f7301-169c-44b1-a97a-8c7182dee561)
 54MtarS1T9nLsy1AFUxKuH,New Eta,ID,wikidata ID via spotify id: Q137916002
 2DaxqgrOhkeH0fpeiQq2f4,Oasis,GB,wikidata GB via spotify id: Q382890
 4lxfqrEsLX6N1N4OCSkILp,Phil Collins,GB,wikidata GB via spotify id: Q144622
-7BFLQOtMxZ3IwmRhIjL3Yg,Tahta band,,
+7BFLQOtMxZ3IwmRhIjL3Yg,Tahta band,ID,
 2RTUTCvo6onsAnheUk3aL9,3 Doors Down,US,wikidata US via spotify id: Q175097
 0LcJLqbBmaGUft1e9Mm8HV,ABBA,SE,wikidata SE via spotify id: Q18233
-7rTRICDeckWVatQYWZM93J,Abdul & The Coffee Theory,,
+7rTRICDeckWVatQYWZM93J,Abdul & The Coffee Theory,ID,
 5kVZa4lFUmAQlBogl1fkd6,Aimyon,JP,wikidata JP via spotify id: Q20038377
 0xliTEbFfy5HQHvsTknTkX,Alphaville,DE,wikidata DE via spotify id: Q153926
 28BE5MtjMC3Sqjzviljr6C,Ardy Minaj,,
@@ -334,11 +334,11 @@ artist_id,artist_name,origin,note
 3IYUhFvPQItj6xySrBmZkd,Creedence Clearwater Revival,US,wikidata US via spotify id: Q192463
 26ueIhokPkgre7idgcGBuW,D.O.T,,
 3eCd0TZrBPm2n9cDG6yWfF,DEAN,KR,wikidata KR via spotify id: Q23986703
-1DgveZI0VAdnZxNiEsZPuF,Drive,,
+1DgveZI0VAdnZxNiEsZPuF,Drive,ID,
 0ECwFtbIWEVNwjlrfc6xoL,Eagles,US,wikidata US via spotify id: Q189635
 0O9Ul0wyw5ZstCJ7e3egUu,earthsignchels,,
 6w7j5wQ5AI5OQYlcM15s2L,Extreme,US,wikidata US via spotify id: Q682710
-7xPtUXBZ8SaJfmJfsGeVoE,Fanny Soegi,,"musicbrainz ID via name: Fanny Soegi (647180a6-7e8f-4459-88d9-757029f79cb6), check: matched by name only"
+7xPtUXBZ8SaJfmJfsGeVoE,Fanny Soegi,ID,"musicbrainz ID via name: Fanny Soegi (647180a6-7e8f-4459-88d9-757029f79cb6), check: matched by name only"
 08GQAI4eElDnROBrJRGE0X,Fleetwood Mac,GB,wikidata GB via spotify id: Q106648
 0e0z6v7dIm0XM7BgQTtB0a,FUR,,
 6S8w5rLsEwjN21jQeRES0n,Hitsujibungaku,JP,wikidata JP via spotify id: Q97311286
@@ -353,7 +353,7 @@ artist_id,artist_name,origin,note
 6oM1PyiV3LidEUIHKubg3W,Melly Goeslaw,ID,musicbrainz ID via spotify id: Melly Goeslaw (d355892a-bdc5-4143-81f6-8602a739ac9c)
 0BmvTORCenToiDZ6ud814M,Mister Aloy,ID,wikidata ID via spotify id: Q136486177
 7clHI88xPUtvr6Q3DRDgYy,Mote Soundsystem,,
-1qAwDrmiiBt6JjepLcjXdp,NINEBALL,,
+1qAwDrmiiBt6JjepLcjXdp,NINEBALL,ID,
 3PCJrL2hXcXraI9EXA2mYM,Olivia Escuyos,AU,musicbrainz AU via spotify id: Olivia Escuyos (968e7758-67b6-4f52-bc1b-ddd9b43a2aea)
 5Pwc4xIPtQLFEnJriah9YJ,OneRepublic,US,wikidata US via spotify id: Q1438730
 0hAd6zwEgt9ILuMDY1prcI,Palaye Royale,US,musicbrainz US via spotify id: Palaye Royale (669b08a0-2144-4800-a446-1522cfef228c)
