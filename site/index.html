@@ -19,32 +19,33 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/theme.css" />
     <link rel="stylesheet" href="/record.css" />
     <script src="/js/common.js" defer></script>
     <script src="/js/clock.js" defer></script>
     <script src="/js/record.js" defer></script>
     <script src="/js/overview.js" defer></script>
   </head>
-  <body>
-    <div class="sleeve" id="sleeve">
-      <header class="wrap top">
-        <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / listening</p>
-        <nav class="nav" aria-label="Sections">
-          <a href="/" aria-current="page">Overview</a>
-          <a href="/chart">Charts</a>
-          <a href="/artists">Artists</a>
-          <a href="/year">Years</a>
-        </nav>
-        <!-- Attribution required by Spotify's design guidelines: full logo, black on a light colour, 70 px or wider. -->
-        <div class="attribution">
-          <span>Listening data from</span>
-          <img src="/spotify-logo-black.svg" alt="Spotify" width="88" height="24" />
-          <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
-        </div>
-      </header>
+  <body class="vinyl">
+    <header class="wrap top">
+      <p class="crumb"><a href="https://vvizh.com">vvizh.</a> / listening</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/chart">Charts</a>
+        <a href="/artists">Artists</a>
+        <a href="/year">Years</a>
+      </nav>
+      <!-- Attribution required by Spotify's design guidelines: full logo, black on a light colour, 70 px or wider. -->
+      <div class="attribution">
+        <span>Listening data from</span>
+        <img src="/spotify-logo-black.svg" alt="Spotify" width="88" height="24" />
+        <a href="https://open.spotify.com" target="_blank" rel="noopener">Open Spotify</a>
+      </div>
+    </header>
+
+    <main>
       <section class="wrap first" id="first" aria-label="My listening as a record">
         <div class="text">
           <h1>My days, pressed into a record</h1>
@@ -79,74 +80,75 @@
         </div>
         <div id="instead" hidden></div>
       </section>
-    </div>
+      <p class="wrap tally" id="totals"></p>
 
-    <main class="wrap">
-      <dl class="stats" id="totals" aria-label="Totals" style="padding-block: 56px 40px"></dl>
-
-      <div id="empty" class="empty" hidden>
-        No plays collected yet. This page fills itself in after the first hourly run that stores some.
+      <div id="empty" class="wrap" hidden>
+        <p class="empty">No plays collected yet. This page fills itself in after the first hourly run that stores some.</p>
       </div>
 
       <div id="content" hidden>
-        <div class="tabs" role="tablist" aria-label="Period" id="tabs"></div>
+        <div class="block label-blue">
+          <div class="wrap">
+            <div class="period">
+              <h2>On repeat</h2>
+              <div class="tabs" role="tablist" aria-label="Period" id="tabs"></div>
+            </div>
 
-        <section class="angles" id="angles" aria-label="Where the music comes from and how old it is" hidden>
-          <div class="card">
-            <div class="head" style="margin: 0"><p class="label">Local vs abroad</p><a class="more" href="/year">By year →</a></div>
-            <p class="lead" id="local-lead"></p>
-            <div id="origin"></div>
-          </div>
-          <div class="card">
-            <div class="head" style="margin: 0"><p class="label">Time machine</p><a class="more" href="/year">By decade →</a></div>
-            <p class="lead" id="age-lead"></p>
-            <dl class="minis" id="age"></dl>
-          </div>
-        </section>
+            <section class="angles" id="angles" aria-label="Where the music comes from and how old it is" hidden>
+              <div class="fact">
+                <p class="lead" id="local-lead"></p>
+                <div class="origin" id="origin"></div>
+                <a class="more" href="/year">Local share by year</a>
+              </div>
+              <div class="fact">
+                <p class="lead" id="age-lead"></p>
+                <dl class="minis" id="age"></dl>
+                <a class="more" href="/year">Plays by decade</a>
+              </div>
+            </section>
 
-        <section class="section" aria-labelledby="h-albums">
-          <div class="head"><h2 id="h-albums">Top albums</h2><span class="note" id="n-albums"></span></div>
-          <ol class="covers" id="albums"></ol>
-        </section>
+            <section aria-labelledby="h-albums">
+              <div class="head"><h2 id="h-albums">Top albums</h2><span class="note" id="n-albums"></span></div>
+              <ol class="covers" id="albums"></ol>
+            </section>
 
-        <section class="cols" aria-label="Rankings">
-          <div>
-            <div class="head"><h2>Top artists</h2><a class="more" href="/artists">All artists →</a></div>
-            <div id="artists"></div>
+            <div class="cols">
+              <section aria-labelledby="h-artists">
+                <div class="head"><h2 id="h-artists">Top artists</h2><a class="more" href="/artists">All artists</a></div>
+                <div id="artists"></div>
+              </section>
+              <section aria-labelledby="h-tracks">
+                <div class="head"><h2 id="h-tracks">Top tracks</h2><span class="note" id="n-tracks"></span></div>
+                <div id="tracks"></div>
+              </section>
+            </div>
           </div>
-          <div>
-            <div class="head"><h2>Top tracks</h2><span class="note" id="n-tracks"></span></div>
-            <div id="tracks"></div>
-          </div>
-        </section>
+        </div>
 
-        <section class="section" id="hours-sec" aria-labelledby="h-hours" style="padding-bottom: 0" hidden>
-          <div class="head"><h2 id="h-hours">When I listen</h2><span class="note" id="n-hours"></span></div>
-          <div id="hours"></div>
-        </section>
-
-        <section class="cols section">
-          <div class="card fill">
-            <p class="label">Weekly chart</p>
-            <h2 id="chart-title" style="margin: 8px 0 24px"></h2>
-            <ol class="chartlist" id="chart"></ol>
-            <p class="note" style="margin-top: 24px">
-              ▲ up · ▼ down · NEW first week · RE back after a gap · <a class="more" href="/chart">Full chart →</a>
-            </p>
+        <div class="block black">
+          <div class="wrap cols">
+            <section aria-labelledby="h-chart">
+              <div class="head" style="margin: 0"><h2 id="h-chart">This week's chart</h2><a class="more" href="/chart">Full chart</a></div>
+              <p class="week" id="chart-title"></p>
+              <ol class="chartlist" id="chart"></ol>
+              <p class="note" style="margin-top: 24px">▲ up, ▼ down, NEW first week, RE back after a gap</p>
+            </section>
+            <section aria-labelledby="h-recent">
+              <h2 id="h-recent">Just played</h2>
+              <ul class="recent" id="recent"></ul>
+              <p class="streak" id="streak"></p>
+            </section>
           </div>
-          <div class="card">
-            <p class="label">Recently played</p>
-            <ul class="recent" id="recent"></ul>
-            <p class="note" style="margin-top: 24px" id="streak"></p>
-          </div>
-        </section>
+        </div>
       </div>
     </main>
 
-    <footer class="wrap foot">
-      <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
-      <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="/pipeline">How it is made</a></span>
-    </footer>
+    <div class="block black">
+      <footer class="wrap foot">
+        <span>Built by <a href="https://vvizh.com">Imam Hambali</a> with Python, dbt, DuckDB and GitHub Actions.</span>
+        <span><a href="https://github.com/imam-db/spotify-elt">Source on GitHub</a> · <a href="/pipeline">How it is made</a></span>
+      </footer>
+    </div>
     <div class="tooltip" id="tooltip" role="status" hidden></div>
   </body>
 </html>

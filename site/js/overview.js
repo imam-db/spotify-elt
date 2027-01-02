@@ -11,13 +11,14 @@ const PERIODS = [
 
 function renderTotals(data) {
   const t = data.totals;
-  const items = [
-    ["Plays", t.plays],
-    ["Minutes", Math.round(t.minutes)],
-    ["Artists", t.artists],
-    ["Tracks", t.tracks],
-  ];
-  $("totals").innerHTML = items.map(([k, v]) => `<div><dt>${k}</dt><dd>${fmtInt.format(v)}</dd></div>`).join("");
+  const since = fmtDay(t.first_day);
+  const [plays, minutes, artists, tracks] = [
+    [t.plays, "play"],
+    [Math.round(t.minutes), "minute"],
+    [t.artists, "artist"],
+    [t.tracks, "track"],
+  ].map(([n, word]) => plural(n, word).replace(/^\S+/, "<b>$&</b>"));
+  $("totals").innerHTML = `${plays}, ${minutes}, ${artists} and ${tracks} since ${since}`;
   $("as-of").textContent = `Updated hourly · last play ${fmtInstant(data.as_of)}`;
 }
 
@@ -25,7 +26,7 @@ function renderTotals(data) {
 // before record.json (spec visual-style).
 function renderFirst(record, data, pages) {
   if (record && renderRecord(record, pages)) return;
-  $("sleeve").classList.add("no-record");
+  document.body.classList.add("no-record");
   document.querySelector("h1").textContent = "What I listen to";
   if (!data.hourly_plays?.length) return;
   $("instead").hidden = false;
@@ -68,15 +69,6 @@ function renderAngles(data, period) {
   ]
     .map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`)
     .join("");
-}
-
-// All plays on one clock, whatever period is picked above. Hidden until the export has it.
-function renderHours(data) {
-  if (!data.hourly_plays?.length) return;
-  const since = fmtDay(data.totals.first_day, { day: "numeric", month: "short", year: "numeric" });
-  $("hours-sec").hidden = false;
-  $("n-hours").textContent = `All plays since ${since}, WIB`;
-  hourClock($("hours"), data.hourly_plays, { period: `all plays since ${since}, WIB` });
 }
 
 function renderTabs(onPick, current) {
@@ -136,9 +128,10 @@ function renderRecent(data, pages) {
     .join("");
   const { current, longest } = data.streaks;
   const parts = [];
-  if (current) parts.push(`Current streak: ${plural(current.days, "day")}`);
-  if (longest) parts.push(`longest: ${plural(longest.days, "day")}`);
-  $("streak").textContent = parts.join(" · ");
+  const best = current && longest && current.days >= longest.days;
+  if (current) parts.push(`${plural(current.days, "day")} in a row so far${best ? ", my longest run yet" : ""}`);
+  if (longest && !best) parts.push(`${current ? "longest" : "Longest"} run ${plural(longest.days, "day")}`);
+  $("streak").textContent = parts.join(", ");
 }
 
 async function main() {
@@ -149,7 +142,7 @@ async function main() {
   ]);
   if (!data.totals.plays) {
     $("empty").hidden = false;
-    $("sleeve").classList.add("no-record");
+    document.body.classList.add("no-record");
     return;
   }
   renderTotals(data);
@@ -169,7 +162,6 @@ async function main() {
     renderPeriod(data, pages, moves, next);
   }, period);
   renderPeriod(data, pages, moves, period);
-  renderHours(data);
   renderChart(data.chart, pages);
   renderRecent(data, pages);
   $("content").hidden = false;

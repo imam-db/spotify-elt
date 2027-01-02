@@ -54,16 +54,21 @@ Notable changes to spotify-elt, newest first.
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 
-## Not released: new look, stage 1 (branch `feat/record-home`)
+## Not released: new look, stages 1 and 2 (branch `feat/record-home`)
 
 ### Added
 - The home page opens with a vinyl record on yellow: one ring per day, one dot per song, amber for Indonesian artists and pale blue for artists from abroad. On wide screens the record takes nearly the full width. A lamp follows the pointer, a dot names its song on a card, and "Play the day" turns 24 hours into 26 seconds of music box.
 - `record.json`: every play of the last 30 days with its minute, track and origin.
 - `site/js/record.js` and `site/record.css`, with tests in `tests/site/record.test.cjs`; the Spotify logo in black for light pages.
+- `site/theme.css`: the new palette and type, as full-width yellow, blue and black blocks. Only the home page uses it so far.
+- Albums without artwork are drawn as records with their rank on the label.
 - ADR 0014 on the site's own look, its spec with four stages, and the approved sample in `tools/style-sample.html`.
 
 ### Changed
-- The totals moved below the first screen. The rest of the home page and the other pages keep the old look until stages 2 and 3.
+- The rest of the home page follows the record: local share, music age and rankings on blue, the weekly chart and the last songs on black. The four totals are one sentence below the record.
+- The period buttons no longer scroll sideways on a phone; all five are in sight.
+- The listening clock leaves the home page and stays there only as the fallback. The year page keeps it.
+- The other pages keep the old look until stage 3.
 
 ## 2027-01-02: listening clock ([#47](https://github.com/imam-db/spotify-elt/pull/47))
 

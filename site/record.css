@@ -1,37 +1,5 @@
-/* The home page's first screen (ADR 0014): a lit record on yellow. The colours are set as the
-   site's own variables, so shared parts such as the listening clock follow them here.
-   Stage 2 and 3 of the spec visual-style move the rest of the site to this palette. */
-.sleeve {
-  color-scheme: light;
-  --page: #f3b21c;
-  --ink: #17110f;
-  --home: #ffbe2e;
-  --away: #a8cdf7;
-  --bg: var(--ink);
-  --text: var(--ink);
-  --text-2: #33260f;
-  --muted: #4a3710;
-  --accent: var(--ink);
-  --series: #6e4d08;
-  --cover: #e3a212;
-  --border: rgba(23, 17, 15, 0.45);
-  --grid: rgba(23, 17, 15, 0.25);
-  --serif: "Archivo", system-ui, sans-serif;
-  --sans: "Archivo", system-ui, sans-serif;
-  --mono: "Archivo", system-ui, sans-serif;
-  background: var(--page);
-  color: var(--ink);
-  font: 400 17px/1.5 var(--sans);
-}
-.sleeve .wrap { max-width: 1480px; }
-.sleeve a:hover { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
-.sleeve :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.sleeve .crumb { font-size: 16px; font-weight: 700; color: inherit; }
-.sleeve .nav { font-size: 16px; font-weight: 500; }
-.sleeve .nav a[aria-current="page"] { color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.sleeve .attribution { font-size: 14px; color: inherit; }
-.sleeve .attribution a { font-size: 13px; letter-spacing: 0; text-transform: none; }
-
+/* The home page's first screen: the record, its legend and its player. Colours and type come
+   from theme.css. */
 /* Wide screens: the title on one line, the record below it at nearly full width, and the legend
    and the player in the two free corners beside its top. */
 .first { display: grid; grid-template-columns: 270px minmax(0, 1fr) 270px; padding-block: 8px 56px; }
@@ -63,10 +31,8 @@
 .said a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .said .song { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .said .song + br { display: none; }
-.sleeve .by-hour { margin-top: 156px; }
+.vinyl .by-hour { margin-top: 156px; }
 .by-hour[open] { padding: 12px 16px; border-radius: 16px; background: var(--page); box-shadow: 0 0 0 2px var(--ink); }
-.sleeve details { margin-top: 4px; }
-.sleeve summary { font-size: 15px; }
 
 .dial { position: relative; container-type: inline-size; justify-self: center; width: min(100%, 1180px); aspect-ratio: 1; }
 .dial canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; touch-action: pan-y; cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -83,7 +49,6 @@
 .no-record :is(.dial, .player, .pill, .first .how, .by-hour) { display: none; }
 
 @media (max-width: 1099px), (max-aspect-ratio: 1/1) {
-  .sleeve .nav { gap: 4px 20px; }
   .first { display: flex; flex-direction: column; align-items: stretch; padding-bottom: 40px; }
   .first h1 { text-wrap: balance; font-size: clamp(2.7rem, 7.6vw, 5rem); }
   .first :is(h1, .how, .made) { align-self: start; text-align: left; }

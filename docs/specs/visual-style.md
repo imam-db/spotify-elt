@@ -1,6 +1,6 @@
 # Visual style
 
-Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). Stage 1 is built on the branch `feat/record-home` and was changed to version A below, and waits for the owner's verdict. Not tested on a phone yet. Nothing on the live site has changed.
+Status: look approved by the owner on 2 January 2027 ([ADR 0014](../adr/0014-a-lit-record-as-the-site-look.md)). On the branch `feat/record-home`, stage 1 (version A below) is approved and stage 2 is built and waits for the owner's verdict. Not tested on a phone yet. Nothing on the live site has changed.
 
 ## Aim
 
@@ -49,8 +49,8 @@ After the first build the owner asked for changes to the dots, colours, type and
 
 Each stage is judged before the next starts. All of them stay on a branch until stage 3 is approved, then go live together.
 
-1. **Home, first screen** (built, waiting for the verdict). Export `data/record.json`: the plays of the last 30 days with their time, track, artist and origin. Draw the record from it. On a phone, a tap picks the nearest play and the gaps between songs in a row stay visible. Without WebGL2, show the listening clock (#47).
-2. **Home, the rest.** Local vs abroad, time machine, top albums, artists and tracks, weekly chart and recent plays in the new palette. The listening clock leaves the home page, since the record shows the same hours.
+1. **Home, first screen** (approved on 2 January 2027: "Pas, lanjut tahap 2"). Export `data/record.json`: the plays of the last 30 days with their time, track, artist and origin. Draw the record from it. On a phone, a tap picks the nearest play and the gaps between songs in a row stay visible. Without WebGL2, show the listening clock (#47).
+2. **Home, the rest** (built, waiting for the verdict). The page follows the object: a yellow sleeve, a pale blue label with what was played in the chosen period, and black vinyl with the weekly chart and the last songs. The four totals became one sentence. Origin colours always sit on black, as on the record. An album without artwork is drawn as a record with its rank on the label; artwork, once the catalog has it, is shown whole (ADR 0007). The listening clock left the home page, since the record shows the same hours, and stays only as the fallback. Shared rules are in `site/theme.css`, switched on with `<body class="vinyl">`.
 3. **The other pages.** Charts, artists, artist, year (which keeps the listening clock), pipeline and 404.
 4. **Around it.** Link preview picture, and new screenshots for the card on vvizh.com.
 

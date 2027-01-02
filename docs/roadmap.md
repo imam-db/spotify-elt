@@ -9,5 +9,5 @@
 | Dashboard at listening.vvizh.com from a JSON export of the marts | Done: real data since 2026-12-17, deployed by Workers Builds on changes to `site/`; moved from spotify.vvizh.com for Spotify's guidelines (ADR 0007) | [Spec](specs/dashboard.md), [ADR 0006](adr/0006-static-dashboard-on-cloudflare.md) |
 | Local vs abroad, time machine and data kitchen (`/pipeline`) | Built: origin (#25), time machine (#26), pipeline facts (#27), site pages (#29) | [Spec](specs/listening-angles.md), [ADR 0011](adr/0011-artist-origin-from-a-seed.md) |
 | Weekly pull request with origin suggestions for new artists | Done: built (#39), started from Cloudflare (#40), first pull request opened 2026-12-22 (#41) | [Spec](specs/weekly-origin-suggestions.md), [ADR 0011](adr/0011-artist-origin-from-a-seed.md) |
-| New look: the listening history as a lit vinyl record | Look approved 2027-01-02; phone test, then stage 1 | [Spec](specs/visual-style.md), [ADR 0014](adr/0014-a-lit-record-as-the-site-look.md) |
+| New look: the listening history as a lit vinyl record | Look and stage 1 approved 2027-01-02; stage 2 built, waiting for a verdict | [Spec](specs/visual-style.md), [ADR 0014](adr/0014-a-lit-record-as-the-site-look.md) |
 | Write-up of findings (listening hours, top artists, heavy rotation) | Planned | — |

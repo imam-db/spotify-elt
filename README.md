@@ -121,7 +121,7 @@ Spotify's API has no country for an artist. With `--musicbrainz` the script firs
 
 ## Site
 
-`site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`. `js/record.js` draws the record on the overview ([visual style](docs/specs/visual-style.md)) and `js/clock.js` draws the listening clock on the overview and the year page. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js`, and when the Worker starts a run, are tested with `node --test tests/site/*.test.cjs tests/site/*.test.mjs`. After `dbt build`, the ingest job runs
+`site/` is plain HTML, CSS and JavaScript; there is no build step. Six pages (`index`, `chart`, `artists`, `artist`, `year`, `pipeline`) share `styles.css` and `js/common.js`; the overview adds the new look from `theme.css`. `js/record.js` draws the record on the overview ([visual style](docs/specs/visual-style.md)) and `js/clock.js` draws the listening clock on the year page, and on the overview where the record cannot be drawn. `/pipeline` also reads the last week of ingest runs from GitHub's API in the browser; its slot rules in `js/slots.js`, and when the Worker starts a run, are tested with `node --test tests/site/*.test.cjs tests/site/*.test.mjs`. After `dbt build`, the ingest job runs
 
 ```bash
 uv run python -m pipeline.export_stats  # spotify.duckdb -> site/data/{overview,recent,index}.json, charts/, artists/, years/
