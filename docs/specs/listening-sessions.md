@@ -1,6 +1,6 @@
 # Listening sessions
 
-Status: a sample is built, not judged yet. Nothing of this is in the pipeline or on the site.
+Status: the owner wants changes to the first sample; three versions are built, waiting for a choice. Nothing of this is in the pipeline or on the site.
 
 ## Aim
 
@@ -41,7 +41,18 @@ On the cassette a longer session gives a longer tape, but not in exact proportio
 
 | Attempt | File | Verdict | On the phone |
 | --- | --- | --- | --- |
-| 1. Cassette with pulled-out tape, 2027-01-02 | `tools/sessions-sample.html` | Not judged yet | Not tried yet |
+| 1. Cassette with pulled-out tape, 2027-01-02 | `tools/sessions-sample.html` | 2027-01-02: "Ada yang diubah" (cassette and tape, the list, the movement, text and layout), asked for several versions | Not tried |
+| 2. Three versions, 2027-01-02 | `tools/sessions/{a,b,c}.html` | Not judged yet | Not tried yet |
+
+The three versions share the made-up data and the cassette (`kit.js`, `kit.css`):
+
+| Version | Form | What it shows best | Movement |
+| --- | --- | --- | --- |
+| A | All sessions on one tape that winds down the page, newest first; a white piece is a break | All listening at once, song by song | A roll lays the tape down as the reader scrolls |
+| B | A pile of cassettes, one for each session, the longest at the bottom | How long a session lasts, and the median | Tapes drop onto the pile; the chosen one sticks out |
+| C | A deck that plays one session, and a table of days by hours | At what hour sessions start and end | The cassette drops in and plays, with working keys |
+
+Weak points: in A a long session runs over several rows, so lengths are hard to compare. In B the shortest tapes have no room for a date on a phone. In C a phone shows the shares of each origin in a session instead of its songs.
 
 ## Technical limits
 
