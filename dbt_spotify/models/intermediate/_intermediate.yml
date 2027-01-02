@@ -64,7 +64,49 @@ models:
           - accepted_values:
               arguments: {values: ['local', 'abroad', 'unknown']}
 
+  - name: int_session_plays
+    description: >-
+      Every play with its listening session: numbered from the first play, a new one
+      after 30 minutes of silence (var session_gap_minutes). started_at is the end of
+      the play minus the time listened, never before the previous play ended.
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns: [session_number, position]
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "started_at <= ended_at"
+    columns:
+      - name: ended_at
+        data_tests: [unique, not_null]
+      - name: session_number
+        data_tests: [not_null]
+
 unit_tests:
+  - name: session_rules
+    description: >-
+      Silence is counted from the end of a song to the start of the next: one second
+      under 30 minutes keeps the session, exactly 30 opens a new one. A skipped song
+      starts when the one before it ended. Midnight in Jakarta (17:00 UTC) changes nothing.
+    model: int_session_plays
+    given:
+      - input: ref('int_plays')
+        rows:
+          - {played_at: "2026-12-01 16:55:00+00", duration_ms: 180000, ms_played: null}
+          - {played_at: "2026-12-01 16:59:00+00", duration_ms: 240000, ms_played: null}
+          - {played_at: "2026-12-01 17:00:00+00", duration_ms: 240000, ms_played: null}
+          - {played_at: "2026-12-01 17:32:59+00", duration_ms: 180000, ms_played: null}
+          - {played_at: "2026-12-01 18:05:59+00", duration_ms: 180000, ms_played: null}
+          - {played_at: "2026-12-01 19:00:00+00", duration_ms: 240000, ms_played: 60000}
+    expect:
+      rows:
+        - {ended_at: "2026-12-01 16:55:00+00", session_number: 1, position: 1, started_at: "2026-12-01 16:52:00+00", minutes: 3}
+        - {ended_at: "2026-12-01 16:59:00+00", session_number: 1, position: 2, started_at: "2026-12-01 16:55:00+00", minutes: 4}
+        - {ended_at: "2026-12-01 17:00:00+00", session_number: 1, position: 3, started_at: "2026-12-01 16:59:00+00", minutes: 1}
+        - {ended_at: "2026-12-01 17:32:59+00", session_number: 1, position: 4, started_at: "2026-12-01 17:29:59+00", minutes: 3}
+        - {ended_at: "2026-12-01 18:05:59+00", session_number: 2, position: 1, started_at: "2026-12-01 18:02:59+00", minutes: 3}
+        - {ended_at: "2026-12-01 19:00:00+00", session_number: 3, position: 1, started_at: "2026-12-01 18:59:00+00", minutes: 1}
+
   - name: origin_rules
     description: >-
       The seed wins over the ISRC; an empty seed origin falls through; an ID ISRC

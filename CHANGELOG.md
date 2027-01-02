@@ -4,6 +4,7 @@ Notable changes to spotify-elt, newest first.
 
 | Date | PR / commit | Change | Spec / ADR |
 | --- | --- | --- | --- |
+| 2027-01-02 | — | New page `/sessions`: the listening sessions of the last 30 days on one long cassette tape, with the dbt models `int_session_plays` and `listening_sessions` and the export `sessions.json` behind it | [Spec](docs/specs/listening-sessions.md) |
 | 2027-01-02 | — | Samples of a listening-sessions chart as cassette tape (a first one and three versions of it), with their spec; made-up data, not part of the site | [Spec](docs/specs/listening-sessions.md) |
 | 2027-01-02 | [#50](https://github.com/imam-db/spotify-elt/pull/50) | Docs: README and architecture diagram match the pipeline again: 30 models, 116 data tests and 2 unit tests, Cloudflare cron as the trigger, and the record as the first picture | [Spec](docs/specs/duckdb-pipeline.md) |
 | 2027-01-02 | [#49](https://github.com/imam-db/spotify-elt/pull/49) | Docs: the new look is done and runs smoothly on the owner's phone | [Spec](docs/specs/visual-style.md) |
@@ -56,6 +57,18 @@ Notable changes to spotify-elt, newest first.
 | 2026-10-24 | [#1](https://github.com/imam-db/spotify-elt/pull/1) | Single CLI entrypoint, cursor in GCS from max `played_at`, Prefect deployment removed | [ADR 0002](docs/adr/0002-cloud-run-and-external-table.md) |
 | 2026-02-10 | `91d42cb` | Richer API fields, incremental cursor, dimension and fact models | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
 | 2026-02-10 | `0b9e0ae` | First version: daily Prefect flow Spotify → GCS, dbt models for BigQuery | [ADR 0001](docs/adr/0001-prefect-gcs-bigquery.md) |
+
+## 2027-01-02: listening sessions
+
+### Added
+
+- `int_session_plays` and `listening_sessions`: plays grouped into sessions, a new one after 30 minutes of silence (var `session_gap_minutes`), with two unit tests and 13 data tests. Measured on the real data: `played_at` is the end of a play, not its start.
+- `sessions.json`: the sessions of the last 30 days and their plays.
+- `/sessions`: every session on one cassette tape that a roll lays down as the reader scrolls. Each song answers with its links, a table holds the same sessions, and the page works without WebGL2 and with reduced motion.
+
+### Changed
+
+- The menu has a fifth link, Sessions; on a phone its links stand a little closer together to stay on one line.
 
 ## 2027-01-02: new look ([#48](https://github.com/imam-db/spotify-elt/pull/48))
 

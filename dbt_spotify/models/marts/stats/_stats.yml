@@ -199,3 +199,47 @@ models:
     columns:
       - name: month_start
         data_tests: [unique, not_null]
+
+  - name: listening_sessions
+    description: >-
+      One row per listening session (spec listening-sessions): start and end, length with
+      the pauses, songs by origin, and its rank by length. It belongs to the local day on
+      which it starts.
+    data_tests:
+      - dbt_utils.expression_is_true:
+          arguments:
+            expression: "ended_at >= started_at and listened_minutes <= minutes + 0.001"
+    columns:
+      - name: session_number
+        data_tests: [unique, not_null]
+      - name: length_rank
+        data_tests: [unique]
+      - name: plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 1}
+      - name: unknown_plays
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments: {min_value: 0}
+
+unit_tests:
+  - name: session_past_midnight
+    description: >-
+      A session from 23:50 to 00:10 in Jakarta counts for the day it starts; its length
+      includes the pause; a song by an artist without a known origin is counted as such.
+    model: listening_sessions
+    given:
+      - input: ref('int_session_plays')
+        rows:
+          - {session_number: 1, started_at: "2026-12-01 16:50:00+00", ended_at: "2026-12-01 16:54:00+00", minutes: 4, artist_id: home}
+          - {session_number: 1, started_at: "2026-12-01 17:05:00+00", ended_at: "2026-12-01 17:10:00+00", minutes: 5, artist_id: new}
+          - {session_number: 2, started_at: "2026-12-02 01:00:00+00", ended_at: "2026-12-02 01:03:00+00", minutes: 3, artist_id: away}
+      - input: ref('int_artist_origin')
+        rows:
+          - {artist_id: home, origin_group: local}
+          - {artist_id: away, origin_group: abroad}
+    expect:
+      rows:
+        - {session_number: 1, session_date: "2026-12-01", start_hour: 23, minutes: 20, listened_minutes: 9, plays: 2, local_plays: 1, abroad_plays: 0, unknown_plays: 1, length_rank: 1}
+        - {session_number: 2, session_date: "2026-12-02", start_hour: 8, minutes: 3, listened_minutes: 3, plays: 1, local_plays: 0, abroad_plays: 1, unknown_plays: 0, length_rank: 2}

@@ -1,6 +1,6 @@
 # Listening sessions
 
-Status: the owner wants changes to the first sample; three versions are built, waiting for a choice. Nothing of this is in the pipeline or on the site.
+Status: version A chosen by the owner and built, from the dbt model to the page. Not released, and not tried on a phone yet.
 
 ## Aim
 
@@ -12,7 +12,7 @@ For the pipeline it adds sessionization: turning a stream of events into session
 
 Plays in a row belong to one session. A gap of 30 minutes or more without music starts a new one.
 
-The gap runs from the end of one song to the start of the next. Before the model is written, check whether `played_at` marks the start or the end of a play, since the two readings differ by the length of a song.
+The gap runs from the end of one song to the start of the next. Spotify does not say whether `played_at` marks the start or the end of a play, so this was measured on the real data. Of 610 pairs of plays less than 15 minutes apart, the time between them equals the length of the second song (to 3 seconds) in 515, and the length of the first in only 21. So **`played_at` is the end of a play**, and its start is that time minus the time listened. A skipped song would then start before the song in front of it had ended; its start moves up to that end.
 
 The limit was tried on the real data of 2 January 2027 (657 plays), by a script that prints counts only and takes four minutes for every song:
 
@@ -24,25 +24,25 @@ The limit was tried on the real data of 2 January 2027 (657 plays), by a script 
 | 45 min | 36 | 89 min | 213 min | 3 |
 | 60 min | 34 | 96 min | 265 min | 1 |
 
-Between 30 and 45 minutes the result hardly changes, so 30 is a safe choice. No session passes midnight yet, but the model must allow it: a session belongs to the day on which it starts.
+Between 30 and 45 minutes the result hardly changes, so 30 is a safe choice. The finished model, with the real length of every song, gives 36 sessions from the same plays: median 88 minutes, longest 212, three of one song. No session passes midnight yet, but the model must allow it: a session belongs to the day on which it starts.
 
 ## The idea
 
-A session is a strip of cassette tape, in the look of [the record](visual-style.md).
+The owner chose version A of the samples: all sessions of the last 30 days on one tape, in the look of [the record](visual-style.md).
 
-- On yellow: a cassette with a pale-blue label that names the day, the times and the number of songs. Its tape is pulled out over the page. One coloured piece is one song: amber Indonesian, pale blue abroad, hollow not yet known. Silence stays bare tape.
-- The two reels hold all listening of the period: what was played before this session is on the right reel, the rest on the left.
-- On black: every session as a tape from its first song, the longest on top, with a line at the median. Here length can be compared exactly.
-- Choosing a row rewinds the cassette and loads that session.
-
-On the cassette a longer session gives a longer tape, but not in exact proportion: a session of 20 minutes would otherwise be a stub that nobody can read. The times under the tape show the real scale.
+- On yellow: a cassette with a pale-blue label that gives the hours, the days and the number of songs. Its tape runs down the whole page, from the last song back in time.
+- One coloured piece is one song, as long on the tape as it was played: amber Indonesian, pale blue abroad, hollow not yet known. Silence inside a session stays bare tape, and a white piece of leader tape marks the break between two sessions.
+- A roll lays the tape down as the reader scrolls. The reel in the cassette empties as the tape runs out.
+- Day and length stand above the sessions that have room for them, and the longest one is named.
+- A song answers to the pointer, or to a tap, with its links to Spotify. The rest of the tape dims, so its session stands out.
 
 ## Attempts
 
 | Attempt | File | Verdict | On the phone |
 | --- | --- | --- | --- |
 | 1. Cassette with pulled-out tape, 2027-01-02 | `tools/sessions-sample.html` | 2027-01-02: "Ada yang diubah" (cassette and tape, the list, the movement, text and layout), asked for several versions | Not tried |
-| 2. Three versions, 2027-01-02 | `tools/sessions/{a,b,c}.html` | Not judged yet | Not tried yet |
+| 2. Three versions, 2027-01-02 | `tools/sessions/{a,b,c}.html` | 2027-01-02: "Versi A" | Not tried |
+| 3. Version A as a page of the site, 2027-01-02 | `site/sessions.html` | Not judged yet | Not tried yet |
 
 The three versions share the made-up data and the cassette (`kit.js`, `kit.css`):
 
@@ -54,21 +54,18 @@ The three versions share the made-up data and the cassette (`kit.js`, `kit.css`)
 
 Weak points: in A a long session runs over several rows, so lengths are hard to compare. In B the shortest tapes have no room for a date on a phone. In C a phone shows the shares of each origin in a session instead of its songs.
 
-## Technical limits
+## How it is built
 
-- The sample uses made-up plays. It never reads `site/data`.
-- One HTML file, WebGL2, no library. It stops drawing when nothing moves, and lowers its sharpness below 45 frames a second.
+- **dbt**: `int_session_plays` gives every play its session, with `lag` and a running sum; `listening_sessions` has one row per session. The limit is the var `session_gap_minutes`, so changing it later is one line and a rebuild; that is why it has no ADR. Two unit tests cover the gap of just under and exactly 30 minutes, a skipped song, sessions of one song and sessions past midnight. Two data tests check that every play is in exactly one session and that sessions are never closer together than the limit.
+- **Export**: `sessions.json` holds the sessions of the last 30 days and their plays, packed like `record.json`.
+- **Site**: a page of its own, `/sessions`, second in the menu. WebGL2 without a library. It draws only while something moves and lowers its sharpness below 45 frames a second.
+- Without WebGL2 the table of all sessions opens instead; it is there for every reader under "Show as table".
 - With `prefers-reduced-motion` the finished tape shows at once.
-
-## After approval
-
-1. dbt: `int_sessions` from `int_plays` with `lag` and a running sum; a mart with one row per session; a unit test for the gap, for a session of one song and for one that passes midnight.
-2. Export: sessions in a JSON file for the site.
-3. Site: where it goes (own page or a part of the overview) is still to be decided.
+- Until the first hourly run after the release has written `sessions.json`, the page says that it fills itself in.
 
 ## Done when
 
-- [ ] The owner approves the look
-- [ ] The meaning of `played_at` is checked and written down here
-- [ ] The model and its tests are built
+- [x] The owner chooses the look (version A)
+- [x] The meaning of `played_at` is checked and written down here
+- [x] The model and its tests are built
 - [ ] The site shows it with real data, and it is smooth on the owner's phone
