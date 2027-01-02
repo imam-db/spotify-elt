@@ -1,0 +1,58 @@
+{
+  "albums": 1,
+  "best_chart_rank": 6,
+  "days_played": 3,
+  "first_played_at": "2026-12-23T13:01:30.084000Z",
+  "id": "5LcNPa8f8bRmZqELgoRFkN",
+  "last_played_at": "2027-01-02T11:37:41.610000Z",
+  "minutes": 21.54,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 4
+    },
+    {
+      "month": "2027-01",
+      "plays": 2
+    }
+  ],
+  "name": "Raim Laode",
+  "peak_week": {
+    "plays": 4,
+    "week": "2026-W52"
+  },
+  "plays": 6,
+  "rank": 13,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "name": "iqro'",
+      "plays": 6
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "1sVQuuvFDKu6vklPVeiUXT",
+      "name": "Dunia Yang Nanti",
+      "plays": 2
+    },
+    {
+      "id": "2ImWVGyYTRMi64861WCCcq",
+      "name": "iqro'",
+      "plays": 2
+    },
+    {
+      "id": "4GSwtvjwdbUmb4blyUyCnD",
+      "name": "Lesung Pipi",
+      "plays": 1
+    },
+    {
+      "id": "4DrJqdZgPBHoMNVG5iOLlG",
+      "name": "Bersenja Gurau",
+      "plays": 1
+    }
+  ],
+  "tracks": 4,
+  "weeks_on_chart": 1
+}

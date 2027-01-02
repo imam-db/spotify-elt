@@ -1,9 +1,9 @@
 {
-  "albums": 61,
-  "artists": 61,
+  "albums": 80,
+  "artists": 79,
   "busiest_day": {
-    "date": "2027-01-01",
-    "plays": 34
+    "date": "2027-01-02",
+    "plays": 49
   },
   "days_played": 2,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
@@ -25,21 +25,21 @@
     2,
     5,
     15,
-    4,
-    0,
+    14,
+    11,
     0,
     2,
     16,
     10,
     0
   ],
-  "last_played_at": "2027-01-02T10:14:20.419000Z",
-  "minutes": 238.45,
+  "last_played_at": "2027-01-02T11:37:41.610000Z",
+  "minutes": 321.07,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 34,
-      "plays": 62
+      "new_artists": 41,
+      "plays": 83
     },
     {
       "month": "2027-02",
@@ -100,24 +100,24 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 12,
-        "share": 0.19
+        "plays": 35,
+        "share": 0.42
       },
       "local": {
-        "plays": 19,
-        "share": 0.31
+        "plays": 36,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 31,
-        "share": 0.5
+        "plays": 12,
+        "share": 0.14
       }
     },
     "monthly": [
       {
-        "abroad": 12,
-        "local": 19,
+        "abroad": 35,
+        "local": 36,
         "month": "2027-01",
-        "unknown": 31
+        "unknown": 12
       },
       {
         "abroad": 0,
@@ -188,100 +188,100 @@
     ],
     "top_local_artists": [
       {
+        "id": "0NbKRRBuiIUwS9irPvi7wD",
+        "name": "Perunggu",
+        "plays": 2,
+        "rank": 1
+      },
+      {
+        "id": "3jeN1xOULuoVF6284LDaQO",
+        "name": "David Bayu",
+        "plays": 2,
+        "rank": 2
+      },
+      {
+        "id": "5LcNPa8f8bRmZqELgoRFkN",
+        "name": "Raim Laode",
+        "plays": 2,
+        "rank": 3
+      },
+      {
         "id": "4RSTuj15Y2BjrXR5fTDh2m",
         "name": "Katon Bagaskara",
         "plays": 1,
-        "rank": 1
+        "rank": 4
       },
       {
         "id": "38WNCkKE1yfMPShLzqvSDR",
         "name": "Boomerang",
         "plays": 1,
-        "rank": 2
+        "rank": 5
       },
       {
         "id": "68LnYWYS7UQ67awNV3RO6a",
         "name": "Luvia band",
         "plays": 1,
-        "rank": 3
+        "rank": 6
       },
       {
         "id": "5ZLrUYtJDZYWQXicVVO8On",
         "name": "Putri Ariani",
         "plays": 1,
-        "rank": 4
+        "rank": 7
+      },
+      {
+        "id": "3VTinmaVJ65oaRB2QYynkI",
+        "name": "Jordan Susanto",
+        "plays": 1,
+        "rank": 8
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 1,
-        "rank": 5
+        "rank": 9
       },
       {
         "id": "6oM1PyiV3LidEUIHKubg3W",
         "name": "Melly Goeslaw",
         "plays": 1,
-        "rank": 6
-      },
-      {
-        "id": "1R5epBLStJFYOgdgP0UbjY",
-        "name": "Humania",
-        "plays": 1,
-        "rank": 7
-      },
-      {
-        "id": "0e5blBgpur3Y18wS1bzXQC",
-        "name": "Rahmania Astrini",
-        "plays": 1,
-        "rank": 8
-      },
-      {
-        "id": "1cmNv6nRmcxsTGv3o8PHoB",
-        "name": "Base Jam",
-        "plays": 1,
-        "rank": 9
-      },
-      {
-        "id": "2NteKKMj3takKR3ABTd279",
-        "name": "Chrisye",
-        "plays": 1,
         "rank": 10
       }
     ]
   },
-  "plays": 62,
+  "plays": 83,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 62,
+    "dated_plays": 83,
     "decades": [
       {
         "decade": 1990,
-        "plays": 10,
+        "plays": 13,
         "share": 0.16
       },
       {
         "decade": 2000,
-        "plays": 8,
-        "share": 0.13
+        "plays": 14,
+        "share": 0.17
       },
       {
         "decade": 2010,
-        "plays": 5,
-        "share": 0.08
+        "plays": 8,
+        "share": 0.1
       },
       {
         "decade": 2020,
-        "plays": 39,
-        "share": 0.63
+        "plays": 48,
+        "share": 0.58
       }
     ],
-    "mean_age_years": 10.0,
-    "median_age_years": 1.0,
+    "mean_age_years": 10.8,
+    "median_age_years": 3.0,
     "monthly": [
       {
-        "dated_plays": 62,
+        "dated_plays": 83,
         "low_sample": false,
-        "median_age_years": 1.0,
+        "median_age_years": 3.0,
         "month": "2027-01"
       },
       {
@@ -351,7 +351,7 @@
         "month": "2027-12"
       }
     ],
-    "new_music_share": 0.52,
+    "new_music_share": 0.43,
     "oldest_track": {
       "artist": "Guns N' Roses",
       "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
@@ -361,16 +361,32 @@
       "plays": 1,
       "release_year": 1991
     },
-    "reissue_share": 0.02
+    "reissue_share": 0.04
   },
   "top_albums": [
+    {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "name": "Memorandum",
+      "plays": 2,
+      "rank": 1
+    },
     {
       "artist": "David Bayu",
       "artist_id": "3jeN1xOULuoVF6284LDaQO",
       "id": "3U6KwvL66WWDcmnBxlNKV4",
       "name": "Segalanya Itu Kamu",
       "plays": 2,
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "name": "iqro'",
+      "plays": 2,
+      "rank": 3
     },
     {
       "artist": "Guns N' Roses",
@@ -378,7 +394,15 @@
       "id": "0CxPbTRARqKUYighiEY9Sz",
       "name": "Use Your Illusion I",
       "plays": 1,
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "artist": "Lighthouse Family",
+      "artist_id": "6edGSAX5dVpeJVwu1Q0NwJ",
+      "id": "0yt5HBehM950wQDBIIcldi",
+      "name": "Postcards From Heaven",
+      "plays": 1,
+      "rank": 5
     },
     {
       "artist": "Olivia Rodrigo",
@@ -386,7 +410,7 @@
       "id": "3WZZF72ihlKPZBS4zSsNHl",
       "name": "you seem pretty sad for a girl so in love",
       "plays": 1,
-      "rank": 3
+      "rank": 6
     },
     {
       "artist": "Audioslave",
@@ -394,7 +418,7 @@
       "id": "7ysDeat0kDelEE7M6MUwXZ",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 4
+      "rank": 7
     },
     {
       "artist": "Katon Bagaskara",
@@ -402,7 +426,7 @@
       "id": "0e1ZgRDpjXSQr92pbikwiB",
       "name": "Gemini",
       "plays": 1,
-      "rank": 5
+      "rank": 8
     },
     {
       "artist": "Boomerang",
@@ -410,7 +434,7 @@
       "id": "3HDXOkDlasGIrkhIoLz5Dj",
       "name": "X'TRAVAGANZA",
       "plays": 1,
-      "rank": 6
+      "rank": 9
     },
     {
       "artist": "The Goo Goo Dolls",
@@ -418,91 +442,67 @@
       "id": "4UMjBXcRqIgMZ1XumU2x5T",
       "name": "Dizzy up the Girl",
       "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "Luvia band",
-      "artist_id": "68LnYWYS7UQ67awNV3RO6a",
-      "id": "0a4XSwvMSHTjYmUFNSgFxi",
-      "name": "Cinta Dibalas Dusta",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Snow Patrol",
-      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
-      "id": "3k7bXPw2u0C0SBKPMsgMS3",
-      "name": "Eyes Open",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "6ZG5lRT77aJ3btmArcykra",
-      "name": "Parachutes",
-      "plays": 1,
       "rank": 10
     }
   ],
   "top_artists": [
     {
+      "id": "0NbKRRBuiIUwS9irPvi7wD",
+      "name": "Perunggu",
+      "plays": 2,
+      "rank": 1
+    },
+    {
       "id": "3jeN1xOULuoVF6284LDaQO",
       "name": "David Bayu",
       "plays": 2,
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "id": "5LcNPa8f8bRmZqELgoRFkN",
+      "name": "Raim Laode",
+      "plays": 2,
+      "rank": 3
+    },
+    {
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 2,
+      "rank": 4
     },
     {
       "id": "3qm84nBOXUEQ2vnTfUTTFC",
       "name": "Guns N' Roses",
       "plays": 1,
-      "rank": 2
+      "rank": 5
+    },
+    {
+      "id": "6edGSAX5dVpeJVwu1Q0NwJ",
+      "name": "Lighthouse Family",
+      "plays": 1,
+      "rank": 6
     },
     {
       "id": "1McMsnEElThX1knmY4oliG",
       "name": "Olivia Rodrigo",
       "plays": 1,
-      "rank": 3
+      "rank": 7
     },
     {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "4RSTuj15Y2BjrXR5fTDh2m",
       "name": "Katon Bagaskara",
       "plays": 1,
-      "rank": 5
+      "rank": 9
     },
     {
       "id": "38WNCkKE1yfMPShLzqvSDR",
       "name": "Boomerang",
-      "plays": 1,
-      "rank": 6
-    },
-    {
-      "id": "2sil8z5kiy4r76CRTXxBCA",
-      "name": "The Goo Goo Dolls",
-      "plays": 1,
-      "rank": 7
-    },
-    {
-      "id": "68LnYWYS7UQ67awNV3RO6a",
-      "name": "Luvia band",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "id": "3rIZMv9rysU7JkLzEaC5Jp",
-      "name": "Snow Patrol",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "name": "Coldplay",
       "plays": 1,
       "rank": 10
     }
@@ -517,12 +517,28 @@
       "rank": 1
     },
     {
+      "artist": "Perunggu",
+      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
+      "id": "2pOLzpYmuDlcbTJUXYkPSr",
+      "name": "33x",
+      "plays": 1,
+      "rank": 2
+    },
+    {
+      "artist": "Lighthouse Family",
+      "artist_id": "6edGSAX5dVpeJVwu1Q0NwJ",
+      "id": "63RrpB6Vv5SYJufRu2hsGG",
+      "name": "Lost In Space",
+      "plays": 1,
+      "rank": 3
+    },
+    {
       "artist": "Olivia Rodrigo",
       "artist_id": "1McMsnEElThX1knmY4oliG",
       "id": "55pBIZO1cqoldeqpp5WR7H",
       "name": "the cure",
       "plays": 1,
-      "rank": 2
+      "rank": 4
     },
     {
       "artist": "Audioslave",
@@ -530,7 +546,7 @@
       "id": "2xt2piJx6jlFkjS77YiqpL",
       "name": "Like a Stone",
       "plays": 1,
-      "rank": 3
+      "rank": 5
     },
     {
       "artist": "Katon Bagaskara",
@@ -538,7 +554,7 @@
       "id": "5ylNhNzmJJx7WlmSYKxDMv",
       "name": "Cinta Putih",
       "plays": 1,
-      "rank": 4
+      "rank": 6
     },
     {
       "artist": "Boomerang",
@@ -546,7 +562,7 @@
       "id": "0F4TOQnb8DUUDXILOoGOfi",
       "name": "Pelangi",
       "plays": 1,
-      "rank": 5
+      "rank": 7
     },
     {
       "artist": "The Goo Goo Dolls",
@@ -554,7 +570,15 @@
       "id": "6Qyc6fS4DsZjB2mRW9DsQs",
       "name": "Iris",
       "plays": 1,
-      "rank": 6
+      "rank": 8
+    },
+    {
+      "artist": "Semisonic",
+      "artist_id": "1TqQi97nqeiuOJrIFv5Sw0",
+      "id": "6liaHE9iHh23PLVvw7lK8V",
+      "name": "Closing Time",
+      "plays": 1,
+      "rank": 9
     },
     {
       "artist": "Luvia band",
@@ -562,33 +586,9 @@
       "id": "7BaK6OjMQ8UCbXMCjW7XDd",
       "name": "Cinta Dibalas Dusta",
       "plays": 1,
-      "rank": 7
-    },
-    {
-      "artist": "Snow Patrol",
-      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
-      "id": "5hnyJvgoWiQUYZttV4wXy6",
-      "name": "Chasing Cars",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "artist": "Coldplay",
-      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "id": "3AJwUDP919kvQ9QcozQPxg",
-      "name": "Yellow",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Sun Rai",
-      "artist_id": "6UOV42aOSJ5YrbYzLIfLwr",
-      "id": "5pjWzUc1tVcewUTdDJd6Ce",
-      "name": "San Francisco Street",
-      "plays": 1,
       "rank": 10
     }
   ],
-  "tracks": 62,
+  "tracks": 83,
   "year": 2027
 }

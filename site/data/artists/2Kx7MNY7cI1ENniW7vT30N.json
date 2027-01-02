@@ -1,11 +1,11 @@
 {
   "albums": 7,
   "best_chart_rank": 1,
-  "days_played": 3,
+  "days_played": 4,
   "first_played_at": "2026-12-18T13:47:03.415000Z",
   "id": "2Kx7MNY7cI1ENniW7vT30N",
-  "last_played_at": "2026-12-23T05:17:41.353000Z",
-  "minutes": 64.46,
+  "last_played_at": "2027-01-02T11:34:19.005000Z",
+  "minutes": 71.06,
   "monthly": [
     {
       "month": "2026-12",
@@ -13,7 +13,7 @@
     },
     {
       "month": "2027-01",
-      "plays": 0
+      "plays": 2
     }
   ],
   "name": "Norah Jones",
@@ -21,19 +21,19 @@
     "plays": 18,
     "week": "2026-W51"
   },
-  "plays": 19,
+  "plays": 21,
   "rank": 1,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "3ArSFkv4OQOosOvYTrZNIl",
       "name": "Come Away With Me (Super Deluxe Edition)",
-      "plays": 10
+      "plays": 11
     },
     {
       "id": "7GaAXgbFSpcJOiLlFGYyOL",
       "name": "Feels Like Home",
-      "plays": 4
+      "plays": 5
     },
     {
       "id": "7ampUMuhfCx0briKjYNKRQ",
@@ -65,6 +65,11 @@
     {
       "id": "1zNXF2svmdlNxfS5XeNUgr",
       "name": "Don't Know Why",
+      "plays": 3
+    },
+    {
+      "id": "0AMKZWRgdFfGYYTxiWrwwH",
+      "name": "What Am I To You?",
       "plays": 2
     },
     {
@@ -95,11 +100,6 @@
     {
       "id": "3URb74mrpnRWY1HtTBEUKH",
       "name": "Be Here To Love Me",
-      "plays": 1
-    },
-    {
-      "id": "0AMKZWRgdFfGYYTxiWrwwH",
-      "name": "What Am I To You?",
       "plays": 1
     },
     {

@@ -3,7 +3,7 @@
     {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
-      "plays": 19
+      "plays": 21
     },
     {
       "id": "4dwdTW1Lfiq0cM8nBAqIIz",
@@ -11,13 +11,13 @@
       "plays": 15
     },
     {
-      "id": "4gzpq5DPGxSnKTe4SA8HAU",
-      "name": "Coldplay",
-      "plays": 11
-    },
-    {
       "id": "6sf1OnuDZM48bgFQvPkbYm",
       "name": "Dongker",
+      "plays": 12
+    },
+    {
+      "id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "name": "Coldplay",
       "plays": 11
     },
     {
@@ -56,6 +56,16 @@
       "plays": 7
     },
     {
+      "id": "0NbKRRBuiIUwS9irPvi7wD",
+      "name": "Perunggu",
+      "plays": 6
+    },
+    {
+      "id": "5LcNPa8f8bRmZqELgoRFkN",
+      "name": "Raim Laode",
+      "plays": 6
+    },
+    {
       "id": "3qm84nBOXUEQ2vnTfUTTFC",
       "name": "Guns N' Roses",
       "plays": 5
@@ -63,6 +73,11 @@
     {
       "id": "0L8ExT028jH3ddEcZwqJJ5",
       "name": "Red Hot Chili Peppers",
+      "plays": 5
+    },
+    {
+      "id": "3FxQst3IlItxaNPGzjl17G",
+      "name": "Tompi",
       "plays": 5
     },
     {

@@ -1,0 +1,63 @@
+{
+  "albums": 2,
+  "best_chart_rank": 7,
+  "days_played": 5,
+  "first_played_at": "2026-12-17T15:01:54.424000Z",
+  "id": "3FxQst3IlItxaNPGzjl17G",
+  "last_played_at": "2027-01-02T10:50:26.431000Z",
+  "minutes": 22.88,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 4
+    },
+    {
+      "month": "2027-01",
+      "plays": 1
+    }
+  ],
+  "name": "Tompi",
+  "peak_week": {
+    "plays": 3,
+    "week": "2026-W52"
+  },
+  "plays": 5,
+  "rank": 16,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "26dXMvMY7SSrfGfvMYFmxe",
+      "name": "My Happy Life",
+      "plays": 4
+    },
+    {
+      "id": "62rTiBMQVHYQDcck1DIFzb",
+      "name": "Sedari Awal 03-12",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "59l92FgZxqRAAat5pc5P09",
+      "name": "Sedari Dulu",
+      "plays": 2
+    },
+    {
+      "id": "50T1ETX2ZVB7ge9WKUeAjb",
+      "name": "If It's True",
+      "plays": 1
+    },
+    {
+      "id": "6VmfI8TnfhrFHqImmvubvZ",
+      "name": "Menghujam Jantungku",
+      "plays": 1
+    },
+    {
+      "id": "6nVbQC4CpoynzALFmjWah0",
+      "name": "Selalu Denganmu",
+      "plays": 1
+    }
+  ],
+  "tracks": 4,
+  "weeks_on_chart": 1
+}
