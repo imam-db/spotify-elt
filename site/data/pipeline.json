@@ -1,14 +1,14 @@
 {
   "counts": {
-    "data_tests": 116,
+    "data_tests": 129,
     "models": {
-      "intermediate": 4,
-      "marts": 25,
+      "intermediate": 5,
+      "marts": 26,
       "staging": 1
     },
     "seeds": 1,
     "sources": 1,
-    "unit_tests": 2
+    "unit_tests": 4
   },
   "dbt_version": "1.11.17",
   "freshness": [
@@ -23,7 +23,7 @@
     "error": 0,
     "fail": 0,
     "not run": 0,
-    "pass": 118,
+    "pass": 133,
     "skipped": 0,
     "warn": 0
   },
@@ -271,6 +271,26 @@
     },
     {
       "check": "accepted_range",
+      "column": "plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_listening_sessions_plays__1.38897fa3cb",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "dbt_utils_accepted_range_listening_sessions_plays__1",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
+      "column": "unknown_plays",
+      "id": "test.spotify_analytics.dbt_utils_accepted_range_listening_sessions_unknown_plays__0.6cfe687bbf",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "dbt_utils_accepted_range_listening_sessions_unknown_plays__0",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "accepted_range",
       "column": "days",
       "id": "test.spotify_analytics.dbt_utils_accepted_range_listening_streaks_days__1.da7f9f933b",
       "kind": "data",
@@ -372,6 +392,26 @@
     {
       "check": "expression_is_true",
       "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_int_session_plays_started_at_ended_at.ea7788f025",
+      "kind": "data",
+      "model": "int_session_plays",
+      "name": "dbt_utils_expression_is_true_int_session_plays_started_at_ended_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_expression_is_true_listening_sessions_ended_at_started_at_and_listened_minutes_minutes_0_001.be2fe750f3",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "dbt_utils_expression_is_true_listening_sessions_ended_at_started_at_and_listened_minutes_minutes_0_001",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "expression_is_true",
+      "column": null,
       "id": "test.spotify_analytics.dbt_utils_expression_is_true_listening_streaks_streak_end_streak_start.91ebd9d23d",
       "kind": "data",
       "model": "listening_streaks",
@@ -418,6 +458,16 @@
       "name": "dbt_utils_unique_combination_of_columns_decades_by_period_period__release_decade",
       "status": "pass",
       "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique_combination_of_columns",
+      "column": null,
+      "id": "test.spotify_analytics.dbt_utils_unique_combination_of_columns_int_session_plays_session_number__position.741c90dc65",
+      "kind": "data",
+      "model": "int_session_plays",
+      "name": "dbt_utils_unique_combination_of_columns_int_session_plays_session_number__position",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
     },
     {
       "check": "unique_combination_of_columns",
@@ -781,6 +831,36 @@
     },
     {
       "check": "not_null",
+      "column": "ended_at",
+      "id": "test.spotify_analytics.not_null_int_session_plays_ended_at.a55ef28266",
+      "kind": "data",
+      "model": "int_session_plays",
+      "name": "not_null_int_session_plays_ended_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "session_number",
+      "id": "test.spotify_analytics.not_null_int_session_plays_session_number.60dca38b3a",
+      "kind": "data",
+      "model": "int_session_plays",
+      "name": "not_null_int_session_plays_session_number",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "not_null",
+      "column": "session_number",
+      "id": "test.spotify_analytics.not_null_listening_sessions_session_number.aee100df96",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "not_null_listening_sessions_session_number",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "not_null",
       "column": "length_rank",
       "id": "test.spotify_analytics.not_null_listening_streaks_length_rank.be68e9ed81",
       "kind": "data",
@@ -938,6 +1018,26 @@
       "name": "relationships_fct_listening_history_track_id__track_id__ref_dim_tracks_",
       "status": "pass",
       "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/_marts.yml"
+    },
+    {
+      "check": "singular",
+      "column": null,
+      "id": "test.spotify_analytics.sessions_are_apart",
+      "kind": "data",
+      "model": null,
+      "name": "sessions_are_apart",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/tests/sessions_are_apart.sql"
+    },
+    {
+      "check": "singular",
+      "column": null,
+      "id": "test.spotify_analytics.sessions_hold_every_play",
+      "kind": "data",
+      "model": null,
+      "name": "sessions_hold_every_play",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/tests/sessions_hold_every_play.sql"
     },
     {
       "check": "not_null",
@@ -1131,6 +1231,36 @@
     },
     {
       "check": "unique",
+      "column": "ended_at",
+      "id": "test.spotify_analytics.unique_int_session_plays_ended_at.e7a14dd9b7",
+      "kind": "data",
+      "model": "int_session_plays",
+      "name": "unique_int_session_plays_ended_at",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "unique",
+      "column": "length_rank",
+      "id": "test.spotify_analytics.unique_listening_sessions_length_rank.67736d11d1",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "unique_listening_sessions_length_rank",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
+      "column": "session_number",
+      "id": "test.spotify_analytics.unique_listening_sessions_session_number.3ec3688405",
+      "kind": "data",
+      "model": "listening_sessions",
+      "name": "unique_listening_sessions_session_number",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
+    },
+    {
+      "check": "unique",
       "column": "length_rank",
       "id": "test.spotify_analytics.unique_listening_streaks_length_rank.46f49550a6",
       "kind": "data",
@@ -1208,6 +1338,26 @@
       "name": "release_dates",
       "status": "pass",
       "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "session_rules",
+      "column": null,
+      "id": "unit_test.spotify_analytics.int_session_plays.session_rules",
+      "kind": "unit",
+      "model": "int_session_plays",
+      "name": "session_rules",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/intermediate/_intermediate.yml"
+    },
+    {
+      "check": "session_past_midnight",
+      "column": null,
+      "id": "unit_test.spotify_analytics.listening_sessions.session_past_midnight",
+      "kind": "unit",
+      "model": "listening_sessions",
+      "name": "session_past_midnight",
+      "status": "pass",
+      "url": "https://github.com/imam-db/spotify-elt/blob/main/dbt_spotify/models/marts/stats/_stats.yml"
     }
   ]
 }
