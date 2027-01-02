@@ -3,7 +3,7 @@
     {
       "id": "2Kx7MNY7cI1ENniW7vT30N",
       "name": "Norah Jones",
-      "plays": 20
+      "plays": 21
     },
     {
       "id": "4dwdTW1Lfiq0cM8nBAqIIz",
@@ -61,6 +61,11 @@
       "plays": 6
     },
     {
+      "id": "5LcNPa8f8bRmZqELgoRFkN",
+      "name": "Raim Laode",
+      "plays": 6
+    },
+    {
       "id": "3qm84nBOXUEQ2vnTfUTTFC",
       "name": "Guns N' Roses",
       "plays": 5
@@ -83,11 +88,6 @@
     {
       "id": "18PmEN8ZiHBQlDpxrgR2xs",
       "name": "MALIQ & D'Essentials",
-      "plays": 5
-    },
-    {
-      "id": "5LcNPa8f8bRmZqELgoRFkN",
-      "name": "Raim Laode",
       "plays": 5
     }
   ],

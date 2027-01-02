@@ -4,8 +4,8 @@
   "days_played": 3,
   "first_played_at": "2026-12-23T13:01:30.084000Z",
   "id": "5LcNPa8f8bRmZqELgoRFkN",
-  "last_played_at": "2027-01-02T10:33:21.523000Z",
-  "minutes": 18.17,
+  "last_played_at": "2027-01-02T11:37:41.610000Z",
+  "minutes": 21.54,
   "monthly": [
     {
       "month": "2026-12",
@@ -13,7 +13,7 @@
     },
     {
       "month": "2027-01",
-      "plays": 1
+      "plays": 2
     }
   ],
   "name": "Raim Laode",
@@ -21,17 +21,22 @@
     "plays": 4,
     "week": "2026-W52"
   },
-  "plays": 5,
-  "rank": 18,
+  "plays": 6,
+  "rank": 13,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "4FiZgqcHTC0jmfnnG2pDp0",
       "name": "iqro'",
-      "plays": 5
+      "plays": 6
     }
   ],
   "top_tracks": [
+    {
+      "id": "1sVQuuvFDKu6vklPVeiUXT",
+      "name": "Dunia Yang Nanti",
+      "plays": 2
+    },
     {
       "id": "2ImWVGyYTRMi64861WCCcq",
       "name": "iqro'",
@@ -40,11 +45,6 @@
     {
       "id": "4GSwtvjwdbUmb4blyUyCnD",
       "name": "Lesung Pipi",
-      "plays": 1
-    },
-    {
-      "id": "1sVQuuvFDKu6vklPVeiUXT",
-      "name": "Dunia Yang Nanti",
       "plays": 1
     },
     {

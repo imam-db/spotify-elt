@@ -1,9 +1,9 @@
 {
-  "albums": 75,
-  "artists": 75,
+  "albums": 80,
+  "artists": 79,
   "busiest_day": {
     "date": "2027-01-02",
-    "plays": 43
+    "plays": 49
   },
   "days_played": 2,
   "first_played_at": "2027-01-01T07:52:46.151000Z",
@@ -26,20 +26,20 @@
     5,
     15,
     14,
-    5,
+    11,
     0,
     2,
     16,
     10,
     0
   ],
-  "last_played_at": "2027-01-02T11:16:29.035000Z",
-  "minutes": 299.91,
+  "last_played_at": "2027-01-02T11:37:41.610000Z",
+  "minutes": 321.07,
   "monthly": [
     {
       "month": "2027-01",
-      "new_artists": 40,
-      "plays": 77
+      "new_artists": 41,
+      "plays": 83
     },
     {
       "month": "2027-02",
@@ -100,24 +100,24 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 32,
+        "plays": 35,
         "share": 0.42
       },
       "local": {
-        "plays": 34,
-        "share": 0.44
+        "plays": 36,
+        "share": 0.43
       },
       "unknown": {
-        "plays": 11,
+        "plays": 12,
         "share": 0.14
       }
     },
     "monthly": [
       {
-        "abroad": 32,
-        "local": 34,
+        "abroad": 35,
+        "local": 36,
         "month": "2027-01",
-        "unknown": 11
+        "unknown": 12
       },
       {
         "abroad": 0,
@@ -200,78 +200,78 @@
         "rank": 2
       },
       {
+        "id": "5LcNPa8f8bRmZqELgoRFkN",
+        "name": "Raim Laode",
+        "plays": 2,
+        "rank": 3
+      },
+      {
         "id": "4RSTuj15Y2BjrXR5fTDh2m",
         "name": "Katon Bagaskara",
         "plays": 1,
-        "rank": 3
+        "rank": 4
       },
       {
         "id": "38WNCkKE1yfMPShLzqvSDR",
         "name": "Boomerang",
         "plays": 1,
-        "rank": 4
+        "rank": 5
       },
       {
         "id": "68LnYWYS7UQ67awNV3RO6a",
         "name": "Luvia band",
         "plays": 1,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "5ZLrUYtJDZYWQXicVVO8On",
         "name": "Putri Ariani",
         "plays": 1,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "3VTinmaVJ65oaRB2QYynkI",
         "name": "Jordan Susanto",
         "plays": 1,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "3dsl8Wa4Dd1lcVxUz5rRSh",
         "name": "Rnjb Beats",
         "plays": 1,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "6oM1PyiV3LidEUIHKubg3W",
         "name": "Melly Goeslaw",
         "plays": 1,
-        "rank": 9
-      },
-      {
-        "id": "1R5epBLStJFYOgdgP0UbjY",
-        "name": "Humania",
-        "plays": 1,
         "rank": 10
       }
     ]
   },
-  "plays": 77,
+  "plays": 83,
   "schema_version": 2,
   "time_machine": {
-    "dated_plays": 77,
+    "dated_plays": 83,
     "decades": [
       {
         "decade": 1990,
-        "plays": 12,
+        "plays": 13,
         "share": 0.16
       },
       {
         "decade": 2000,
-        "plays": 13,
+        "plays": 14,
         "share": 0.17
       },
       {
         "decade": 2010,
-        "plays": 7,
-        "share": 0.09
+        "plays": 8,
+        "share": 0.1
       },
       {
         "decade": 2020,
-        "plays": 45,
+        "plays": 48,
         "share": 0.58
       }
     ],
@@ -279,7 +279,7 @@
     "median_age_years": 3.0,
     "monthly": [
       {
-        "dated_plays": 77,
+        "dated_plays": 83,
         "low_sample": false,
         "median_age_years": 3.0,
         "month": "2027-01"
@@ -381,12 +381,20 @@
       "rank": 2
     },
     {
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "name": "iqro'",
+      "plays": 2,
+      "rank": 3
+    },
+    {
       "artist": "Guns N' Roses",
       "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
       "id": "0CxPbTRARqKUYighiEY9Sz",
       "name": "Use Your Illusion I",
       "plays": 1,
-      "rank": 3
+      "rank": 4
     },
     {
       "artist": "Lighthouse Family",
@@ -394,7 +402,7 @@
       "id": "0yt5HBehM950wQDBIIcldi",
       "name": "Postcards From Heaven",
       "plays": 1,
-      "rank": 4
+      "rank": 5
     },
     {
       "artist": "Olivia Rodrigo",
@@ -402,7 +410,7 @@
       "id": "3WZZF72ihlKPZBS4zSsNHl",
       "name": "you seem pretty sad for a girl so in love",
       "plays": 1,
-      "rank": 5
+      "rank": 6
     },
     {
       "artist": "Audioslave",
@@ -410,7 +418,7 @@
       "id": "7ysDeat0kDelEE7M6MUwXZ",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 6
+      "rank": 7
     },
     {
       "artist": "Katon Bagaskara",
@@ -418,7 +426,7 @@
       "id": "0e1ZgRDpjXSQr92pbikwiB",
       "name": "Gemini",
       "plays": 1,
-      "rank": 7
+      "rank": 8
     },
     {
       "artist": "Boomerang",
@@ -426,21 +434,13 @@
       "id": "3HDXOkDlasGIrkhIoLz5Dj",
       "name": "X'TRAVAGANZA",
       "plays": 1,
-      "rank": 8
+      "rank": 9
     },
     {
       "artist": "The Goo Goo Dolls",
       "artist_id": "2sil8z5kiy4r76CRTXxBCA",
       "id": "4UMjBXcRqIgMZ1XumU2x5T",
       "name": "Dizzy up the Girl",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "artist": "Semisonic",
-      "artist_id": "1TqQi97nqeiuOJrIFv5Sw0",
-      "id": "6KaEKR4KsmFWVrb0ktQo2T",
-      "name": "Feeling Strangely Fine (20th Anniversary Edition)",
       "plays": 1,
       "rank": 10
     }
@@ -459,50 +459,50 @@
       "rank": 2
     },
     {
+      "id": "5LcNPa8f8bRmZqELgoRFkN",
+      "name": "Raim Laode",
+      "plays": 2,
+      "rank": 3
+    },
+    {
+      "id": "2Kx7MNY7cI1ENniW7vT30N",
+      "name": "Norah Jones",
+      "plays": 2,
+      "rank": 4
+    },
+    {
       "id": "3qm84nBOXUEQ2vnTfUTTFC",
       "name": "Guns N' Roses",
       "plays": 1,
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "6edGSAX5dVpeJVwu1Q0NwJ",
       "name": "Lighthouse Family",
       "plays": 1,
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "1McMsnEElThX1knmY4oliG",
       "name": "Olivia Rodrigo",
       "plays": 1,
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "2ziB7fzrXBoh1HUPS6sVFn",
       "name": "Audioslave",
       "plays": 1,
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "4RSTuj15Y2BjrXR5fTDh2m",
       "name": "Katon Bagaskara",
       "plays": 1,
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "38WNCkKE1yfMPShLzqvSDR",
       "name": "Boomerang",
-      "plays": 1,
-      "rank": 8
-    },
-    {
-      "id": "2sil8z5kiy4r76CRTXxBCA",
-      "name": "The Goo Goo Dolls",
-      "plays": 1,
-      "rank": 9
-    },
-    {
-      "id": "1TqQi97nqeiuOJrIFv5Sw0",
-      "name": "Semisonic",
       "plays": 1,
       "rank": 10
     }
@@ -589,6 +589,6 @@
       "rank": 10
     }
   ],
-  "tracks": 77,
+  "tracks": 83,
   "year": 2027
 }

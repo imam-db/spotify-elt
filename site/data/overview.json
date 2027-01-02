@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 651,
+      "dated_plays": 657,
       "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 651,
+      "dated_plays": 657,
       "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 211,
+      "dated_plays": 217,
       "median_age_years": 11.0,
-      "new_music_share": 0.18
+      "new_music_share": 0.19
     },
     "90d": {
-      "dated_plays": 651,
+      "dated_plays": 657,
       "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 651,
+      "dated_plays": 657,
       "median_age_years": 15.0,
       "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-02T11:16:29.035000Z",
+  "as_of": "2027-01-02T11:37:41.610000Z",
   "chart": {
     "albums": [
       {
@@ -381,71 +381,71 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 279,
+        "plays": 282,
         "share": 0.43
       },
       "local": {
-        "plays": 333,
+        "plays": 335,
         "share": 0.51
       },
       "unknown": {
-        "plays": 39,
+        "plays": 40,
         "share": 0.06
       }
     },
     "365d": {
       "abroad": {
-        "plays": 279,
+        "plays": 282,
         "share": 0.43
       },
       "local": {
-        "plays": 333,
+        "plays": 335,
         "share": 0.51
       },
       "unknown": {
-        "plays": 39,
+        "plays": 40,
         "share": 0.06
       }
     },
     "7d": {
       "abroad": {
-        "plays": 82,
+        "plays": 85,
         "share": 0.39
       },
       "local": {
-        "plays": 109,
-        "share": 0.52
+        "plays": 111,
+        "share": 0.51
       },
       "unknown": {
-        "plays": 20,
-        "share": 0.09
+        "plays": 21,
+        "share": 0.1
       }
     },
     "90d": {
       "abroad": {
-        "plays": 279,
+        "plays": 282,
         "share": 0.43
       },
       "local": {
-        "plays": 333,
+        "plays": 335,
         "share": 0.51
       },
       "unknown": {
-        "plays": 39,
+        "plays": 40,
         "share": 0.06
       }
     },
     "all": {
       "abroad": {
-        "plays": 279,
+        "plays": 282,
         "share": 0.43
       },
       "local": {
-        "plays": 333,
+        "plays": 335,
         "share": 0.51
       },
       "unknown": {
-        "plays": 39,
+        "plays": 40,
         "share": 0.06
       }
     }
@@ -477,13 +477,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 21.54,
+          "name": "iqro'",
+          "plays": 6,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        {
           "artist": "Perunggu",
           "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
           "id": "5kMUjEYuu9ms8xLlk2b0V4",
           "minutes": 26.09,
           "name": "Memorandum",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -506,7 +529,7 @@
           "minutes": 23.83,
           "name": "Lain Dunia",
           "plays": 5,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -529,7 +552,7 @@
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -546,13 +569,13 @@
           ]
         },
         {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 18.17,
-          "name": "iqro'",
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 17.2,
+          "name": "Feels Like Home",
           "plays": 5,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -563,8 +586,8 @@
             0,
             0,
             0,
-            0,
             4,
+            0,
             1
           ]
         },
@@ -575,7 +598,7 @@
           "minutes": 27.33,
           "name": "Use Your Illusion I",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -598,7 +621,7 @@
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -621,7 +644,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -644,7 +667,7 @@
           "minutes": 16.9,
           "name": "Last Chapter",
           "plays": 4,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -659,37 +682,14 @@
             0,
             1
           ]
-        },
-        {
-          "artist": "Tompi",
-          "artist_id": "3FxQst3IlItxaNPGzjl17G",
-          "id": "26dXMvMY7SSrfGfvMYFmxe",
-          "minutes": 16.82,
-          "name": "My Happy Life",
-          "plays": 4,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            1
-          ]
         }
       ],
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 67.56,
+          "minutes": 71.06,
           "name": "Norah Jones",
-          "plays": 20,
+          "plays": 21,
           "rank": 1,
           "spark": [
             0,
@@ -703,7 +703,7 @@
             0,
             18,
             1,
-            1
+            2
           ]
         },
         {
@@ -1155,13 +1155,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 21.54,
+          "name": "iqro'",
+          "plays": 6,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        {
           "artist": "Perunggu",
           "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
           "id": "5kMUjEYuu9ms8xLlk2b0V4",
           "minutes": 26.09,
           "name": "Memorandum",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -1184,7 +1207,7 @@
           "minutes": 23.83,
           "name": "Lain Dunia",
           "plays": 5,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1207,7 +1230,7 @@
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1224,13 +1247,13 @@
           ]
         },
         {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 18.17,
-          "name": "iqro'",
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 17.2,
+          "name": "Feels Like Home",
           "plays": 5,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1241,8 +1264,8 @@
             0,
             0,
             0,
-            0,
             4,
+            0,
             1
           ]
         },
@@ -1253,7 +1276,7 @@
           "minutes": 27.33,
           "name": "Use Your Illusion I",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -1276,7 +1299,7 @@
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -1299,7 +1322,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -1322,7 +1345,7 @@
           "minutes": 16.9,
           "name": "Last Chapter",
           "plays": 4,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -1337,37 +1360,14 @@
             0,
             1
           ]
-        },
-        {
-          "artist": "Tompi",
-          "artist_id": "3FxQst3IlItxaNPGzjl17G",
-          "id": "26dXMvMY7SSrfGfvMYFmxe",
-          "minutes": 16.82,
-          "name": "My Happy Life",
-          "plays": 4,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            1
-          ]
         }
       ],
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 67.56,
+          "minutes": 71.06,
           "name": "Norah Jones",
-          "plays": 20,
+          "plays": 21,
           "rank": 1,
           "spark": [
             0,
@@ -1381,7 +1381,7 @@
             0,
             18,
             1,
-            1
+            2
           ]
         },
         {
@@ -2511,13 +2511,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 21.54,
+          "name": "iqro'",
+          "plays": 6,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        {
           "artist": "Perunggu",
           "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
           "id": "5kMUjEYuu9ms8xLlk2b0V4",
           "minutes": 26.09,
           "name": "Memorandum",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -2540,7 +2563,7 @@
           "minutes": 23.83,
           "name": "Lain Dunia",
           "plays": 5,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2563,7 +2586,7 @@
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2580,13 +2603,13 @@
           ]
         },
         {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 18.17,
-          "name": "iqro'",
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 17.2,
+          "name": "Feels Like Home",
           "plays": 5,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2597,8 +2620,8 @@
             0,
             0,
             0,
-            0,
             4,
+            0,
             1
           ]
         },
@@ -2609,7 +2632,7 @@
           "minutes": 27.33,
           "name": "Use Your Illusion I",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -2632,7 +2655,7 @@
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -2655,7 +2678,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2678,7 +2701,7 @@
           "minutes": 16.9,
           "name": "Last Chapter",
           "plays": 4,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -2693,37 +2716,14 @@
             0,
             1
           ]
-        },
-        {
-          "artist": "Tompi",
-          "artist_id": "3FxQst3IlItxaNPGzjl17G",
-          "id": "26dXMvMY7SSrfGfvMYFmxe",
-          "minutes": 16.82,
-          "name": "My Happy Life",
-          "plays": 4,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            1
-          ]
         }
       ],
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 67.56,
+          "minutes": 71.06,
           "name": "Norah Jones",
-          "plays": 20,
+          "plays": 21,
           "rank": 1,
           "spark": [
             0,
@@ -2737,7 +2737,7 @@
             0,
             18,
             1,
-            1
+            2
           ]
         },
         {
@@ -3189,13 +3189,36 @@
           ]
         },
         {
+          "artist": "Raim Laode",
+          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+          "id": "4FiZgqcHTC0jmfnnG2pDp0",
+          "minutes": 21.54,
+          "name": "iqro'",
+          "plays": 6,
+          "rank": 2,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2
+          ]
+        },
+        {
           "artist": "Perunggu",
           "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
           "id": "5kMUjEYuu9ms8xLlk2b0V4",
           "minutes": 26.09,
           "name": "Memorandum",
           "plays": 5,
-          "rank": 2,
+          "rank": 3,
           "spark": [
             0,
             0,
@@ -3218,7 +3241,7 @@
           "minutes": 23.83,
           "name": "Lain Dunia",
           "plays": 5,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3241,7 +3264,7 @@
           "minutes": 19.16,
           "name": "All is Love and Pain in the Mouse Parade",
           "plays": 5,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3258,13 +3281,13 @@
           ]
         },
         {
-          "artist": "Raim Laode",
-          "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
-          "id": "4FiZgqcHTC0jmfnnG2pDp0",
-          "minutes": 18.17,
-          "name": "iqro'",
+          "artist": "Norah Jones",
+          "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+          "id": "7GaAXgbFSpcJOiLlFGYyOL",
+          "minutes": 17.2,
+          "name": "Feels Like Home",
           "plays": 5,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3275,8 +3298,8 @@
             0,
             0,
             0,
-            0,
             4,
+            0,
             1
           ]
         },
@@ -3287,7 +3310,7 @@
           "minutes": 27.33,
           "name": "Use Your Illusion I",
           "plays": 4,
-          "rank": 6,
+          "rank": 7,
           "spark": [
             0,
             0,
@@ -3310,7 +3333,7 @@
           "minutes": 21.09,
           "name": "Sesuatu Yang Tertunda",
           "plays": 4,
-          "rank": 7,
+          "rank": 8,
           "spark": [
             0,
             0,
@@ -3333,7 +3356,7 @@
           "minutes": 17.22,
           "name": "Dongker di Gema Loka (Live di Gema Loka)",
           "plays": 4,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -3356,7 +3379,7 @@
           "minutes": 16.9,
           "name": "Last Chapter",
           "plays": 4,
-          "rank": 9,
+          "rank": 10,
           "spark": [
             0,
             0,
@@ -3371,37 +3394,14 @@
             0,
             1
           ]
-        },
-        {
-          "artist": "Tompi",
-          "artist_id": "3FxQst3IlItxaNPGzjl17G",
-          "id": "26dXMvMY7SSrfGfvMYFmxe",
-          "minutes": 16.82,
-          "name": "My Happy Life",
-          "plays": 4,
-          "rank": 10,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            1
-          ]
         }
       ],
       "artists": [
         {
           "id": "2Kx7MNY7cI1ENniW7vT30N",
-          "minutes": 67.56,
+          "minutes": 71.06,
           "name": "Norah Jones",
-          "plays": 20,
+          "plays": 21,
           "rank": 1,
           "spark": [
             0,
@@ -3415,7 +3415,7 @@
             0,
             18,
             1,
-            1
+            2
           ]
         },
         {
@@ -3844,6 +3844,60 @@
   },
   "recent": [
     {
+      "album": "iqro'",
+      "album_id": "4FiZgqcHTC0jmfnnG2pDp0",
+      "artist": "Raim Laode",
+      "artist_id": "5LcNPa8f8bRmZqELgoRFkN",
+      "played_at": "2027-01-02T11:37:41.610000Z",
+      "track": "Dunia Yang Nanti",
+      "track_id": "1sVQuuvFDKu6vklPVeiUXT"
+    },
+    {
+      "album": "Feels Like Home",
+      "album_id": "7GaAXgbFSpcJOiLlFGYyOL",
+      "artist": "Norah Jones",
+      "artist_id": "2Kx7MNY7cI1ENniW7vT30N",
+      "played_at": "2027-01-02T11:34:19.005000Z",
+      "track": "What Am I To You?",
+      "track_id": "0AMKZWRgdFfGYYTxiWrwwH"
+    },
+    {
+      "album": "Woodland",
+      "album_id": "1lq6KMHFACcE6GQZysxnSZ",
+      "artist": "The Paper Kites",
+      "artist_id": "79hrYiudVcFyyxyJW0ipTy",
+      "played_at": "2027-01-02T11:30:48.530000Z",
+      "track": "Bloom - Bonus Track",
+      "track_id": "1HMQmOWrkieKYWlFsjUP3D"
+    },
+    {
+      "album": "Maybe You've Been Brainwashed Too",
+      "album_id": "13btXEnBerpA1UjIVtsMAR",
+      "artist": "New Radicals",
+      "artist_id": "0Grjlu7ncIuCaSYvCs9fcd",
+      "played_at": "2027-01-02T11:27:17.930000Z",
+      "track": "Someday We'll Know",
+      "track_id": "5X0zqWSaSnulsbf74CrljV"
+    },
+    {
+      "album": "Teh Hijau",
+      "album_id": "7A38wbAswxuZGB5aFvK9Qn",
+      "artist": "Tulus",
+      "artist_id": "2iDVt6mFbtbDEZG5ax0dTi",
+      "played_at": "2027-01-02T11:23:39.914000Z",
+      "track": "Teh Hijau",
+      "track_id": "4R9G7azXaZe93KTX65P9fU"
+    },
+    {
+      "album": "Visitor",
+      "album_id": "1Aye7tEOHfJ3hDJIeJFggF",
+      "artist": "SIENNA SPIRO",
+      "artist_id": "02gSuSAWEdWa5UOvqzjX6v",
+      "played_at": "2027-01-02T11:20:06.566000Z",
+      "track": "Die On This Hill",
+      "track_id": "7gkZNvBHfI30qG7hA0eopT"
+    },
+    {
       "album": "Come Away With Me (Super Deluxe Edition)",
       "album_id": "3ArSFkv4OQOosOvYTrZNIl",
       "artist": "Norah Jones",
@@ -3878,60 +3932,6 @@
       "played_at": "2027-01-02T11:04:19.028000Z",
       "track": "Disarankan di Bandung",
       "track_id": "5VyWqCgmRSa1o364B4UGI8"
-    },
-    {
-      "album": "Is It The Answer",
-      "album_id": "0scgnwPve5kfK5g16Fz4Vf",
-      "artist": "Reality Club",
-      "artist_id": "1DjZI46mVZZZYmmmygRnTw",
-      "played_at": "2027-01-02T11:01:45.687000Z",
-      "track": "Is It The Answer",
-      "track_id": "2ktoK3iAhuVDuMEleoFo0L"
-    },
-    {
-      "album": "Memorandum",
-      "album_id": "5kMUjEYuu9ms8xLlk2b0V4",
-      "artist": "Perunggu",
-      "artist_id": "0NbKRRBuiIUwS9irPvi7wD",
-      "played_at": "2027-01-02T10:57:52.620000Z",
-      "track": "Ini Abadi",
-      "track_id": "6v5RJuJ9yhvaXkMXMeMZBw"
-    },
-    {
-      "album": "Undiscovered (International Version)",
-      "album_id": "0cHXj1g4NdFEQinwxj4soZ",
-      "artist": "James Morrison",
-      "artist_id": "3LpLGlgRS1IKPPwElnpW35",
-      "played_at": "2027-01-02T10:54:00.126000Z",
-      "track": "You Give Me Something",
-      "track_id": "6bFsQ6yOp3z5mGNkhWP0P1"
-    },
-    {
-      "album": "My Happy Life",
-      "album_id": "26dXMvMY7SSrfGfvMYFmxe",
-      "artist": "Tompi",
-      "artist_id": "3FxQst3IlItxaNPGzjl17G",
-      "played_at": "2027-01-02T10:50:26.431000Z",
-      "track": "If It's True",
-      "track_id": "50T1ETX2ZVB7ge9WKUeAjb"
-    },
-    {
-      "album": "Postcards From Heaven",
-      "album_id": "0yt5HBehM950wQDBIIcldi",
-      "artist": "Lighthouse Family",
-      "artist_id": "6edGSAX5dVpeJVwu1Q0NwJ",
-      "played_at": "2027-01-02T10:46:22.581000Z",
-      "track": "Lost In Space",
-      "track_id": "63RrpB6Vv5SYJufRu2hsGG"
-    },
-    {
-      "album": "Lemons Made Lemonade",
-      "album_id": "1PDPzPuUMXG8TWsKQRFber",
-      "artist": "Coldiac",
-      "artist_id": "42BY4cYu4ZSj37CbSYjDgA",
-      "played_at": "2027-01-02T10:41:01.729000Z",
-      "track": "I Don't Mind",
-      "track_id": "03dMriWOKQpGxC7Irfam5K"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 621,
+      "plays": 627,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 621,
+      "plays": 627,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 507,
-    "artists": 380,
+    "albums": 508,
+    "artists": 381,
     "days_played": 18,
     "first_day": "2026-12-15",
     "last_day": "2027-01-02",
-    "minutes": 2710.84,
-    "plays": 651,
-    "tracks": 572
+    "minutes": 2732.0,
+    "plays": 657,
+    "tracks": 573
   }
 }
