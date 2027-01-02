@@ -100,16 +100,16 @@
   "origin": {
     "groups": {
       "abroad": {
-        "plays": 213,
-        "share": 0.37
+        "plays": 247,
+        "share": 0.43
       },
       "local": {
-        "plays": 272,
-        "share": 0.47
+        "plays": 299,
+        "share": 0.52
       },
       "unknown": {
-        "plays": 89,
-        "share": 0.16
+        "plays": 28,
+        "share": 0.05
       }
     },
     "monthly": [
@@ -180,70 +180,70 @@
         "unknown": 0
       },
       {
-        "abroad": 213,
-        "local": 272,
+        "abroad": 247,
+        "local": 299,
         "month": "2026-12",
-        "unknown": 89
+        "unknown": 28
       }
     ],
     "top_local_artists": [
       {
+        "id": "6sf1OnuDZM48bgFQvPkbYm",
+        "name": "Dongker",
+        "plays": 11,
+        "rank": 1
+      },
+      {
         "id": "14kOlzXpWXGqpmhb05NcyU",
         "name": "Kla Project",
         "plays": 10,
-        "rank": 1
+        "rank": 2
       },
       {
         "id": "6PL8FkAt5nOZwYpPIhuAJg",
         "name": "Padi",
         "plays": 10,
-        "rank": 2
+        "rank": 3
       },
       {
         "id": "48bKH1ugFBhERC1rdojP9d",
         "name": "Dewa 19",
         "plays": 8,
-        "rank": 3
+        "rank": 4
       },
       {
         "id": "2NteKKMj3takKR3ABTd279",
         "name": "Chrisye",
         "plays": 7,
-        "rank": 4
+        "rank": 5
       },
       {
         "id": "1cmNv6nRmcxsTGv3o8PHoB",
         "name": "Base Jam",
         "plays": 6,
-        "rank": 5
+        "rank": 6
       },
       {
         "id": "1sqYIwXAmhrcSTsYmsTFAr",
         "name": "Ari Lasso",
         "plays": 5,
-        "rank": 6
+        "rank": 7
       },
       {
         "id": "0NbKRRBuiIUwS9irPvi7wD",
         "name": "Perunggu",
         "plays": 4,
-        "rank": 7
+        "rank": 8
       },
       {
         "id": "3FxQst3IlItxaNPGzjl17G",
         "name": "Tompi",
         "plays": 4,
-        "rank": 8
+        "rank": 9
       },
       {
         "id": "4rUYk0fV0Z4pOtwVbEAyK9",
         "name": "Glenn Fredly",
-        "plays": 4,
-        "rank": 9
-      },
-      {
-        "id": "2Gp3RWqEXPEV38Oqv5ZiNf",
-        "name": "Gigi",
         "plays": 4,
         "rank": 10
       }

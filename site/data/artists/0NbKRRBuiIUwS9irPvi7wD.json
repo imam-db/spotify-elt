@@ -1,0 +1,58 @@
+{
+  "albums": 2,
+  "best_chart_rank": 2,
+  "days_played": 3,
+  "first_played_at": "2026-12-23T14:27:03.417000Z",
+  "id": "0NbKRRBuiIUwS9irPvi7wD",
+  "last_played_at": "2027-01-02T10:57:52.620000Z",
+  "minutes": 31.1,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 4
+    },
+    {
+      "month": "2027-01",
+      "plays": 2
+    }
+  ],
+  "name": "Perunggu",
+  "peak_week": {
+    "plays": 4,
+    "week": "2026-W52"
+  },
+  "plays": 6,
+  "rank": 12,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "5kMUjEYuu9ms8xLlk2b0V4",
+      "name": "Memorandum",
+      "plays": 5
+    },
+    {
+      "id": "1Mhq1R6xMuXuWUgbl6B6Iv",
+      "name": "Dalam Dinamika",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "6v5RJuJ9yhvaXkMXMeMZBw",
+      "name": "Ini Abadi",
+      "plays": 3
+    },
+    {
+      "id": "2pOLzpYmuDlcbTJUXYkPSr",
+      "name": "33x",
+      "plays": 2
+    },
+    {
+      "id": "7EPJbZ3UygY2fqhOdqOSaT",
+      "name": "Gemilang",
+      "plays": 1
+    }
+  ],
+  "tracks": 3,
+  "weeks_on_chart": 2
+}

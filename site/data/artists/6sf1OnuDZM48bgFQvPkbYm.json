@@ -1,11 +1,11 @@
 {
   "albums": 6,
   "best_chart_rank": 1,
-  "days_played": 1,
+  "days_played": 2,
   "first_played_at": "2026-12-28T02:54:41.442000Z",
   "id": "6sf1OnuDZM48bgFQvPkbYm",
-  "last_played_at": "2026-12-28T03:50:59.047000Z",
-  "minutes": 40.26,
+  "last_played_at": "2027-01-02T11:04:19.028000Z",
+  "minutes": 42.81,
   "monthly": [
     {
       "month": "2026-12",
@@ -13,22 +13,27 @@
     },
     {
       "month": "2027-01",
-      "plays": 0
+      "plays": 1
     }
   ],
   "name": "Dongker",
   "peak_week": {
-    "plays": 11,
+    "plays": 12,
     "week": "2026-W53"
   },
-  "plays": 11,
-  "rank": 4,
+  "plays": 12,
+  "rank": 3,
   "schema_version": 2,
   "top_albums": [
     {
       "id": "4alQcP4rbpg9jQRfp5DCtZ",
       "name": "I Don't Know and I Dongker",
       "plays": 3
+    },
+    {
+      "id": "2sWnxMD4J3KUECb0YsB9jL",
+      "name": "Disarankan di Bandung (Explicit)",
+      "plays": 2
     },
     {
       "id": "7dlxVHTaBEFpG8FVikgRfx",
@@ -49,14 +54,14 @@
       "id": "0m427lJ1D0DQWE1InrS3pw",
       "name": "Sedih Memandang Mimpi",
       "plays": 1
-    },
-    {
-      "id": "2sWnxMD4J3KUECb0YsB9jL",
-      "name": "Disarankan di Bandung (Explicit)",
-      "plays": 1
     }
   ],
   "top_tracks": [
+    {
+      "id": "5VyWqCgmRSa1o364B4UGI8",
+      "name": "Disarankan di Bandung",
+      "plays": 2
+    },
     {
       "id": "4xYEJThtK88ZnqvyDjJmGa",
       "name": "tang ting tung",
@@ -100,11 +105,6 @@
     {
       "id": "7waJSIrn75LoYhYNw1JQ6s",
       "name": "Merajam Dendam",
-      "plays": 1
-    },
-    {
-      "id": "2quaRosC1NzpHKLNKfEfWO",
-      "name": "Batas Pedut",
       "plays": 1
     }
   ],
