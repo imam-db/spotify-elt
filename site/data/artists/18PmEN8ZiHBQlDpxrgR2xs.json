@@ -1,0 +1,63 @@
+{
+  "albums": 3,
+  "best_chart_rank": 10,
+  "days_played": 4,
+  "first_played_at": "2026-12-17T07:57:10.112000Z",
+  "id": "18PmEN8ZiHBQlDpxrgR2xs",
+  "last_played_at": "2027-01-02T10:10:13.214000Z",
+  "minutes": 19.35,
+  "monthly": [
+    {
+      "month": "2026-12",
+      "plays": 4
+    },
+    {
+      "month": "2027-01",
+      "plays": 1
+    }
+  ],
+  "name": "MALIQ & D'Essentials",
+  "peak_week": {
+    "plays": 3,
+    "week": "2026-W52"
+  },
+  "plays": 5,
+  "rank": 15,
+  "schema_version": 2,
+  "top_albums": [
+    {
+      "id": "0qG0Ij0WCn6JgWREX8eAaK",
+      "name": "1st (Special Edition)",
+      "plays": 2
+    },
+    {
+      "id": "1ulyttRqzm7i53b0RASe0R",
+      "name": "Aku Disini Untukmu",
+      "plays": 2
+    },
+    {
+      "id": "163yHPYgK5ScZO4YF1fYeB",
+      "name": "CAN MACHINES FALL IN LOVE?",
+      "plays": 1
+    }
+  ],
+  "top_tracks": [
+    {
+      "id": "4B7HlckUObfIFzhWHtfS6c",
+      "name": "Liil Thing",
+      "plays": 2
+    },
+    {
+      "id": "0J7eKnQIrajXmR5VePSvTx",
+      "name": "Aku Disini Untukmu",
+      "plays": 2
+    },
+    {
+      "id": "6zqzQuWvPU4fvgOWq9mloU",
+      "name": "Aduh",
+      "plays": 1
+    }
+  ],
+  "tracks": 3,
+  "weeks_on_chart": 1
+}

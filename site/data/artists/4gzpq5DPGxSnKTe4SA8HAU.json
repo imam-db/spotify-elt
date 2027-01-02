@@ -1,11 +1,11 @@
 {
   "albums": 9,
   "best_chart_rank": 3,
-  "days_played": 2,
+  "days_played": 3,
   "first_played_at": "2026-12-17T08:44:37.813000Z",
   "id": "4gzpq5DPGxSnKTe4SA8HAU",
-  "last_played_at": "2026-12-19T23:07:30.317000Z",
-  "minutes": 41.4,
+  "last_played_at": "2027-01-02T09:54:46.832000Z",
+  "minutes": 45.85,
   "monthly": [
     {
       "month": "2026-12",
@@ -13,7 +13,7 @@
     },
     {
       "month": "2027-01",
-      "plays": 0
+      "plays": 1
     }
   ],
   "name": "Coldplay",
@@ -21,10 +21,15 @@
     "plays": 10,
     "week": "2026-W51"
   },
-  "plays": 10,
-  "rank": 6,
+  "plays": 11,
+  "rank": 3,
   "schema_version": 2,
   "top_albums": [
+    {
+      "id": "6ZG5lRT77aJ3btmArcykra",
+      "name": "Parachutes",
+      "plays": 2
+    },
     {
       "id": "3cfAM8b8KqJRoIzt3zLKqw",
       "name": "A Head Full of Dreams",
@@ -64,14 +69,14 @@
       "id": "1CEODgTmTwLyabvwd7HBty",
       "name": "Viva La Vida or Death and All His Friends",
       "plays": 1
-    },
-    {
-      "id": "6ZG5lRT77aJ3btmArcykra",
-      "name": "Parachutes",
-      "plays": 1
     }
   ],
   "top_tracks": [
+    {
+      "id": "3AJwUDP919kvQ9QcozQPxg",
+      "name": "Yellow",
+      "plays": 2
+    },
     {
       "id": "2nvC4i2aMo4CzRjRflysah",
       "name": "In My Place",
@@ -115,11 +120,6 @@
     {
       "id": "1ZqHjApl3pfzwjweTfMi0g",
       "name": "Violet Hill",
-      "plays": 1
-    },
-    {
-      "id": "3AJwUDP919kvQ9QcozQPxg",
-      "name": "Yellow",
       "plays": 1
     }
   ],

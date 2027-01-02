@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 621,
-      "median_age_years": 16.0,
+      "dated_plays": 636,
+      "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 621,
-      "median_age_years": 16.0,
+      "dated_plays": 636,
+      "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 181,
-      "median_age_years": 16.0,
+      "dated_plays": 196,
+      "median_age_years": 11.0,
       "new_music_share": 0.19
     },
     "90d": {
-      "dated_plays": 621,
-      "median_age_years": 16.0,
+      "dated_plays": 636,
+      "median_age_years": 15.0,
       "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 621,
-      "median_age_years": 16.0,
+      "dated_plays": 636,
+      "median_age_years": 15.0,
       "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-02T09:13:54.115000Z",
+  "as_of": "2027-01-02T10:14:20.419000Z",
   "chart": {
     "albums": [
       {
@@ -381,72 +381,72 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 222,
-        "share": 0.36
+        "plays": 225,
+        "share": 0.35
       },
       "local": {
-        "plays": 287,
+        "plays": 291,
         "share": 0.46
       },
       "unknown": {
-        "plays": 112,
-        "share": 0.18
+        "plays": 120,
+        "share": 0.19
       }
     },
     "365d": {
       "abroad": {
-        "plays": 222,
-        "share": 0.36
+        "plays": 225,
+        "share": 0.35
       },
       "local": {
-        "plays": 287,
+        "plays": 291,
         "share": 0.46
       },
       "unknown": {
-        "plays": 112,
-        "share": 0.18
+        "plays": 120,
+        "share": 0.19
       }
     },
     "7d": {
       "abroad": {
-        "plays": 25,
+        "plays": 28,
         "share": 0.14
       },
       "local": {
-        "plays": 65,
-        "share": 0.36
+        "plays": 69,
+        "share": 0.35
       },
       "unknown": {
-        "plays": 91,
-        "share": 0.5
+        "plays": 99,
+        "share": 0.51
       }
     },
     "90d": {
       "abroad": {
-        "plays": 222,
-        "share": 0.36
+        "plays": 225,
+        "share": 0.35
       },
       "local": {
-        "plays": 287,
+        "plays": 291,
         "share": 0.46
       },
       "unknown": {
-        "plays": 112,
-        "share": 0.18
+        "plays": 120,
+        "share": 0.19
       }
     },
     "all": {
       "abroad": {
-        "plays": 222,
-        "share": 0.36
+        "plays": 225,
+        "share": 0.35
       },
       "local": {
-        "plays": 287,
+        "plays": 291,
         "share": 0.46
       },
       "unknown": {
-        "plays": 112,
-        "share": 0.18
+        "plays": 120,
+        "share": 0.19
       }
     }
   },
@@ -728,11 +728,32 @@
           ]
         },
         {
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 45.85,
+          "name": "Coldplay",
+          "plays": 11,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            1
+          ]
+        },
+        {
           "id": "6sf1OnuDZM48bgFQvPkbYm",
           "minutes": 40.26,
           "name": "Dongker",
           "plays": 11,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -753,7 +774,7 @@
           "minutes": 51.3,
           "name": "Kla Project",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -774,7 +795,7 @@
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -787,27 +808,6 @@
             0,
             4,
             6,
-            0
-          ]
-        },
-        {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 41.4,
-          "name": "Coldplay",
-          "plays": 10,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            10,
-            0,
             0
           ]
         },
@@ -1406,11 +1406,32 @@
           ]
         },
         {
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 45.85,
+          "name": "Coldplay",
+          "plays": 11,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            1
+          ]
+        },
+        {
           "id": "6sf1OnuDZM48bgFQvPkbYm",
           "minutes": 40.26,
           "name": "Dongker",
           "plays": 11,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -1431,7 +1452,7 @@
           "minutes": 51.3,
           "name": "Kla Project",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -1452,7 +1473,7 @@
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -1465,27 +1486,6 @@
             0,
             4,
             6,
-            0
-          ]
-        },
-        {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 41.4,
-          "name": "Coldplay",
-          "plays": 10,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            10,
-            0,
             0
           ]
         },
@@ -2189,11 +2189,32 @@
           ]
         },
         {
+          "id": "18PmEN8ZiHBQlDpxrgR2xs",
+          "minutes": 11.32,
+          "name": "MALIQ & D'Essentials",
+          "plays": 3,
+          "rank": 8,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3,
+            1
+          ]
+        },
+        {
           "id": "7oPftvlwr6VrsViSDV7fJY",
           "minutes": 9.96,
           "name": "Green Day",
           "plays": 3,
-          "rank": 8,
+          "rank": 9,
           "spark": [
             0,
             0,
@@ -2214,27 +2235,6 @@
           "minutes": 12.93,
           "name": "Metallica",
           "plays": 2,
-          "rank": 9,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            2
-          ]
-        },
-        {
-          "id": "3dEgx5Jp6QjQOAkjvqsYJN",
-          "minutes": 11.01,
-          "name": "Senjien",
-          "plays": 2,
           "rank": 10,
           "spark": [
             0,
@@ -2246,7 +2246,7 @@
             0,
             0,
             0,
-            0,
+            1,
             0,
             2
           ]
@@ -2762,11 +2762,32 @@
           ]
         },
         {
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 45.85,
+          "name": "Coldplay",
+          "plays": 11,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            1
+          ]
+        },
+        {
           "id": "6sf1OnuDZM48bgFQvPkbYm",
           "minutes": 40.26,
           "name": "Dongker",
           "plays": 11,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -2787,7 +2808,7 @@
           "minutes": 51.3,
           "name": "Kla Project",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -2808,7 +2829,7 @@
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -2821,27 +2842,6 @@
             0,
             4,
             6,
-            0
-          ]
-        },
-        {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 41.4,
-          "name": "Coldplay",
-          "plays": 10,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            10,
-            0,
             0
           ]
         },
@@ -3440,11 +3440,32 @@
           ]
         },
         {
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "minutes": 45.85,
+          "name": "Coldplay",
+          "plays": 11,
+          "rank": 3,
+          "spark": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            1
+          ]
+        },
+        {
           "id": "6sf1OnuDZM48bgFQvPkbYm",
           "minutes": 40.26,
           "name": "Dongker",
           "plays": 11,
-          "rank": 3,
+          "rank": 4,
           "spark": [
             0,
             0,
@@ -3465,7 +3486,7 @@
           "minutes": 51.3,
           "name": "Kla Project",
           "plays": 10,
-          "rank": 4,
+          "rank": 5,
           "spark": [
             0,
             0,
@@ -3486,7 +3507,7 @@
           "minutes": 49.51,
           "name": "Padi",
           "plays": 10,
-          "rank": 5,
+          "rank": 6,
           "spark": [
             0,
             0,
@@ -3499,27 +3520,6 @@
             0,
             4,
             6,
-            0
-          ]
-        },
-        {
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "minutes": 41.4,
-          "name": "Coldplay",
-          "plays": 10,
-          "rank": 6,
-          "spark": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            10,
-            0,
             0
           ]
         },
@@ -3844,94 +3844,94 @@
   },
   "recent": [
     {
-      "album": "The Best Thing (Alt Version 2026)",
-      "album_id": "1Y2ofnFQn8sBLOPscjXipW",
-      "artist": "Mocca",
-      "artist_id": "7jm6MsWHPzZETR9JkAVaQQ",
-      "played_at": "2027-01-02T09:13:54.115000Z",
-      "track": "The Best Thing - Alt Version 2026",
-      "track_id": "5n8RyA4QyskvfdkFrXLVjN"
+      "album": "Untitled",
+      "album_id": "159wgX2H8Vp070agKF1b8X",
+      "artist": "Rahmania Astrini",
+      "artist_id": "0e5blBgpur3Y18wS1bzXQC",
+      "played_at": "2027-01-02T10:14:20.419000Z",
+      "track": "Untitled",
+      "track_id": "7oMyVWg4N1eAcajR1mVa9f"
     },
     {
-      "album": "If You Know That I'm Lonely",
-      "album_id": "3Yu98xOo5qwPjK7fN3gctY",
-      "artist": "FUR",
-      "artist_id": "0e0z6v7dIm0XM7BgQTtB0a",
-      "played_at": "2027-01-02T09:10:42.231000Z",
-      "track": "If You Know That I'm Lonely",
-      "track_id": "5gCTgcvFfs0d9ShWLY2S1V"
+      "album": "1st (Special Edition)",
+      "album_id": "0qG0Ij0WCn6JgWREX8eAaK",
+      "artist": "MALIQ & D'Essentials",
+      "artist_id": "18PmEN8ZiHBQlDpxrgR2xs",
+      "played_at": "2027-01-02T10:10:13.214000Z",
+      "track": "Liil Thing",
+      "track_id": "4B7HlckUObfIFzhWHtfS6c"
     },
     {
-      "album": "Last Chapter",
-      "album_id": "7HR1fm1dJEryGWTo2pTDTA",
-      "artist": "Rnjb Beats",
-      "artist_id": "3dsl8Wa4Dd1lcVxUz5rRSh",
-      "played_at": "2027-01-02T09:07:55.233000Z",
-      "track": "Back to Reality",
-      "track_id": "7GboXuQoFbERuCVdujXuHP"
+      "album": "Mendengar Suara",
+      "album_id": "5GLQ5ReERUTZQwf7IYc5ci",
+      "artist": "Payung Teduh",
+      "artist_id": "2Ooa3TrmlskyBftzenv6xQ",
+      "played_at": "2027-01-02T10:06:27.135000Z",
+      "track": "Diam Keroncong",
+      "track_id": "4so9pTT3Sc5g6MikgT38Uo"
     },
     {
-      "album": "Jordan",
-      "album_id": "0Oen6xqyueJY7WTL2OzGOD",
-      "artist": "Jordan Susanto",
-      "artist_id": "3VTinmaVJ65oaRB2QYynkI",
-      "played_at": "2027-01-02T09:03:35.033000Z",
-      "track": "Senopati in the Rain",
-      "track_id": "4T5h5k1W84Pu6IqwhkIGQS"
+      "album": "Segalanya Itu Kamu",
+      "album_id": "3U6KwvL66WWDcmnBxlNKV4",
+      "artist": "David Bayu",
+      "artist_id": "3jeN1xOULuoVF6284LDaQO",
+      "played_at": "2027-01-02T10:02:19.629000Z",
+      "track": "Cincin (Janji Hati)",
+      "track_id": "2IXmEyixig8oN9CL6ULqGa"
     },
     {
-      "album": "Eyes Open",
-      "album_id": "3k7bXPw2u0C0SBKPMsgMS3",
-      "artist": "Snow Patrol",
-      "artist_id": "3rIZMv9rysU7JkLzEaC5Jp",
-      "played_at": "2027-01-02T08:59:13.729000Z",
-      "track": "Chasing Cars",
-      "track_id": "5hnyJvgoWiQUYZttV4wXy6"
+      "album": "Take Me",
+      "album_id": "69ftN9B8qgkkoGIClNGTj4",
+      "artist": "Dreane",
+      "artist_id": "3jGBrkfigCO8a21DpyiOMa",
+      "played_at": "2027-01-02T09:58:26.129000Z",
+      "track": "Take Me",
+      "track_id": "0VuFk53c4raMOONjMCvT8E"
     },
     {
-      "album": "Use Your Illusion I",
-      "album_id": "0CxPbTRARqKUYighiEY9Sz",
-      "artist": "Guns N' Roses",
-      "artist_id": "3qm84nBOXUEQ2vnTfUTTFC",
-      "played_at": "2027-01-02T01:44:16.289000Z",
-      "track": "November Rain",
-      "track_id": "3YRCqOhFifThpSRFJ1VWFM"
+      "album": "Parachutes",
+      "album_id": "6ZG5lRT77aJ3btmArcykra",
+      "artist": "Coldplay",
+      "artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
+      "played_at": "2027-01-02T09:54:46.832000Z",
+      "track": "Yellow",
+      "track_id": "3AJwUDP919kvQ9QcozQPxg"
     },
     {
-      "album": "Audioslave",
-      "album_id": "7ysDeat0kDelEE7M6MUwXZ",
-      "artist": "Audioslave",
-      "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
-      "played_at": "2027-01-02T01:30:51.832000Z",
-      "track": "Like a Stone",
-      "track_id": "2xt2piJx6jlFkjS77YiqpL"
+      "album": "you seem pretty sad for a girl so in love",
+      "album_id": "3WZZF72ihlKPZBS4zSsNHl",
+      "artist": "Olivia Rodrigo",
+      "artist_id": "1McMsnEElThX1knmY4oliG",
+      "played_at": "2027-01-02T09:50:19.531000Z",
+      "track": "the cure",
+      "track_id": "55pBIZO1cqoldeqpp5WR7H"
     },
     {
-      "album": "Esok Lebih Baik",
-      "album_id": "6y7pEyCdtNkOJ1VHqtxNbH",
-      "artist": "Drive",
-      "artist_id": "1DgveZI0VAdnZxNiEsZPuF",
-      "played_at": "2027-01-02T01:25:57.414000Z",
-      "track": "Tak Terbalas",
-      "track_id": "0EFbPBUu01KbJZFqSgnXgp"
+      "album": "Hands All Over (Asia Standard Jewel Case Version)",
+      "album_id": "1nZO44p9pu7ZIjdawEykyw",
+      "artist": "Maroon 5",
+      "artist_id": "04gDigrS5kc9YWfZHwBETP",
+      "played_at": "2027-01-02T09:45:21.919000Z",
+      "track": "Just A Feeling",
+      "track_id": "3JPbZa3mr7zul9ZRqo7pmN"
     },
     {
-      "album": "The Bends",
-      "album_id": "35UJLpClj5EDrhpNIi4DFg",
-      "artist": "Radiohead",
-      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
-      "played_at": "2027-01-02T01:22:18.132000Z",
-      "track": "High and Dry",
-      "track_id": "2a1iMaoWQ5MnvLFBDv4qkf"
+      "album": "Pocket Music",
+      "album_id": "5Y7du83uUhCUXobupkRCjN",
+      "artist": "Sun Rai",
+      "artist_id": "6UOV42aOSJ5YrbYzLIfLwr",
+      "played_at": "2027-01-02T09:41:34.927000Z",
+      "track": "San Francisco Street",
+      "track_id": "5pjWzUc1tVcewUTdDJd6Ce"
     },
     {
-      "album": "X'TRAVAGANZA",
-      "album_id": "3HDXOkDlasGIrkhIoLz5Dj",
-      "artist": "Boomerang",
-      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
-      "played_at": "2027-01-02T01:18:00.069000Z",
-      "track": "Pelangi",
-      "track_id": "0F4TOQnb8DUUDXILOoGOfi"
+      "album": "Old Fashioned Way",
+      "album_id": "0z8ipHoQLEcx1nTUAJitTh",
+      "artist": "Abdul & The Coffee Theory",
+      "artist_id": "7rTRICDeckWVatQYWZM93J",
+      "played_at": "2027-01-02T09:37:07.731000Z",
+      "track": "Coffee Baby",
+      "track_id": "33z3dIZdj2ikN6vgsoGUAs"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 591,
+      "plays": 606,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 591,
+      "plays": 606,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 492,
-    "artists": 366,
+    "albums": 501,
+    "artists": 374,
     "days_played": 18,
     "first_day": "2026-12-15",
     "last_day": "2027-01-02",
-    "minutes": 2589.07,
-    "plays": 621,
-    "tracks": 555
+    "minutes": 2649.38,
+    "plays": 636,
+    "tracks": 565
   }
 }
