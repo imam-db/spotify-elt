@@ -1,32 +1,32 @@
 {
   "age": {
     "30d": {
-      "dated_plays": 611,
+      "dated_plays": 615,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "365d": {
-      "dated_plays": 611,
+      "dated_plays": 615,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "7d": {
-      "dated_plays": 171,
+      "dated_plays": 175,
       "median_age_years": 16.0,
       "new_music_share": 0.19
     },
     "90d": {
-      "dated_plays": 611,
+      "dated_plays": 615,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     },
     "all": {
-      "dated_plays": 611,
+      "dated_plays": 615,
       "median_age_years": 16.0,
       "new_music_share": 0.17
     }
   },
-  "as_of": "2027-01-02T01:13:08.432000Z",
+  "as_of": "2027-01-02T01:30:51.832000Z",
   "chart": {
     "albums": [
       {
@@ -381,11 +381,11 @@
   "origin": {
     "30d": {
       "abroad": {
-        "plays": 220,
+        "plays": 222,
         "share": 0.36
       },
       "local": {
-        "plays": 282,
+        "plays": 284,
         "share": 0.46
       },
       "unknown": {
@@ -395,11 +395,11 @@
     },
     "365d": {
       "abroad": {
-        "plays": 220,
+        "plays": 222,
         "share": 0.36
       },
       "local": {
-        "plays": 282,
+        "plays": 284,
         "share": 0.46
       },
       "unknown": {
@@ -409,25 +409,25 @@
     },
     "7d": {
       "abroad": {
-        "plays": 23,
-        "share": 0.13
+        "plays": 25,
+        "share": 0.14
       },
       "local": {
-        "plays": 61,
+        "plays": 63,
         "share": 0.36
       },
       "unknown": {
         "plays": 87,
-        "share": 0.51
+        "share": 0.5
       }
     },
     "90d": {
       "abroad": {
-        "plays": 220,
+        "plays": 222,
         "share": 0.36
       },
       "local": {
-        "plays": 282,
+        "plays": 284,
         "share": 0.46
       },
       "unknown": {
@@ -437,11 +437,11 @@
     },
     "all": {
       "abroad": {
-        "plays": 220,
+        "plays": 222,
         "share": 0.36
       },
       "local": {
-        "plays": 282,
+        "plays": 284,
         "share": 0.46
       },
       "unknown": {
@@ -1105,11 +1105,11 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "Audioslave",
+          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+          "id": "2xt2piJx6jlFkjS77YiqpL",
+          "minutes": 9.8,
+          "name": "Like a Stone",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1122,9 +1122,9 @@
             0,
             0,
             0,
+            1,
             0,
-            2,
-            0
+            1
           ]
         }
       ]
@@ -1783,11 +1783,11 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "Audioslave",
+          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+          "id": "2xt2piJx6jlFkjS77YiqpL",
+          "minutes": 9.8,
+          "name": "Like a Stone",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -1800,9 +1800,9 @@
             0,
             0,
             0,
+            1,
             0,
-            2,
-            0
+            1
           ]
         }
       ]
@@ -3139,11 +3139,11 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "Audioslave",
+          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+          "id": "2xt2piJx6jlFkjS77YiqpL",
+          "minutes": 9.8,
+          "name": "Like a Stone",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3156,9 +3156,9 @@
             0,
             0,
             0,
+            1,
             0,
-            2,
-            0
+            1
           ]
         }
       ]
@@ -3817,11 +3817,11 @@
           ]
         },
         {
-          "artist": "Padi",
-          "artist_id": "6PL8FkAt5nOZwYpPIhuAJg",
-          "id": "1oAWbr6TXkRajJKgSm1vF5",
-          "minutes": 9.78,
-          "name": "Kasih Tak Sampai",
+          "artist": "Audioslave",
+          "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+          "id": "2xt2piJx6jlFkjS77YiqpL",
+          "minutes": 9.8,
+          "name": "Like a Stone",
           "plays": 2,
           "rank": 10,
           "spark": [
@@ -3834,15 +3834,51 @@
             0,
             0,
             0,
+            1,
             0,
-            2,
-            0
+            1
           ]
         }
       ]
     }
   },
   "recent": [
+    {
+      "album": "Audioslave",
+      "album_id": "7ysDeat0kDelEE7M6MUwXZ",
+      "artist": "Audioslave",
+      "artist_id": "2ziB7fzrXBoh1HUPS6sVFn",
+      "played_at": "2027-01-02T01:30:51.832000Z",
+      "track": "Like a Stone",
+      "track_id": "2xt2piJx6jlFkjS77YiqpL"
+    },
+    {
+      "album": "Esok Lebih Baik",
+      "album_id": "6y7pEyCdtNkOJ1VHqtxNbH",
+      "artist": "Drive",
+      "artist_id": "1DgveZI0VAdnZxNiEsZPuF",
+      "played_at": "2027-01-02T01:25:57.414000Z",
+      "track": "Tak Terbalas",
+      "track_id": "0EFbPBUu01KbJZFqSgnXgp"
+    },
+    {
+      "album": "The Bends",
+      "album_id": "35UJLpClj5EDrhpNIi4DFg",
+      "artist": "Radiohead",
+      "artist_id": "4Z8W4fKeB5YxbusRsdQVPb",
+      "played_at": "2027-01-02T01:22:18.132000Z",
+      "track": "High and Dry",
+      "track_id": "2a1iMaoWQ5MnvLFBDv4qkf"
+    },
+    {
+      "album": "X'TRAVAGANZA",
+      "album_id": "3HDXOkDlasGIrkhIoLz5Dj",
+      "artist": "Boomerang",
+      "artist_id": "38WNCkKE1yfMPShLzqvSDR",
+      "played_at": "2027-01-02T01:18:00.069000Z",
+      "track": "Pelangi",
+      "track_id": "0F4TOQnb8DUUDXILOoGOfi"
+    },
     {
       "album": "The Black Parade",
       "album_id": "0FZK97MXMm5mUQ8mtudjuK",
@@ -3896,42 +3932,6 @@
       "played_at": "2027-01-01T15:24:09.099000Z",
       "track": "My mess",
       "track_id": "7vWAiI1ApTNL6cWKqOaat2"
-    },
-    {
-      "album": "Ngutan",
-      "album_id": "3xWInoCA5GsmrNplFsRbuO",
-      "artist": "Mister Aloy",
-      "artist_id": "0BmvTORCenToiDZ6ud814M",
-      "played_at": "2027-01-01T15:21:12.378000Z",
-      "track": "Ngutan",
-      "track_id": "5tYEgS5Ksz1nfzbUt6LqwX"
-    },
-    {
-      "album": "2:22",
-      "album_id": "2EwmSywCxM6yrxRXkdqrOX",
-      "artist": "DEAN",
-      "artist_id": "3eCd0TZrBPm2n9cDG6yWfF",
-      "played_at": "2027-01-01T15:18:30.852000Z",
-      "track": "XOXO",
-      "track_id": "3wPCnAgIyrks8PgsSPCSnS"
-    },
-    {
-      "album": "Lean (PUBG MOBILE 2026 THEME SONG)",
-      "album_id": "28j3vMUvQzKa69fJppJtXS",
-      "artist": "OneRepublic",
-      "artist_id": "5Pwc4xIPtQLFEnJriah9YJ",
-      "played_at": "2027-01-01T15:14:26.004000Z",
-      "track": "Lean - PUBG MOBILE 2026 THEME SONG",
-      "track_id": "1u7I6Y3s3VSFQ7JdKw1Eh7"
-    },
-    {
-      "album": "Morning Acid Rain",
-      "album_id": "2QcPs93S8H9cvmWAGK2qfr",
-      "artist": "HOME",
-      "artist_id": "05TvJ2uTExkaxykVebDcJB",
-      "played_at": "2027-01-01T15:11:25.204000Z",
-      "track": "Morning Acid Rain",
-      "track_id": "2XZ9DAIxYZJjLBesJMxugt"
     }
   ],
   "schema_version": 2,
@@ -3953,25 +3953,25 @@
     "current": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 581,
+      "plays": 585,
       "start": "2026-12-17"
     },
     "longest": {
       "days": 17,
       "end": "2027-01-02",
-      "plays": 581,
+      "plays": 585,
       "start": "2026-12-17"
     }
   },
   "timezone": "Asia/Jakarta",
   "totals": {
-    "albums": 485,
-    "artists": 362,
+    "albums": 488,
+    "artists": 363,
     "days_played": 18,
     "first_day": "2026-12-15",
     "last_day": "2027-01-02",
-    "minutes": 2543.34,
-    "plays": 611,
-    "tracks": 548
+    "minutes": 2561.03,
+    "plays": 615,
+    "tracks": 551
   }
 }
